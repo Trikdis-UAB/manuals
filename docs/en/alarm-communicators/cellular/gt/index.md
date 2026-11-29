@@ -1178,6 +1178,11 @@ When the configuration and installation is complete, perform a system check:
 !!! note
     When the communicator is connected to TrikdisConfig, the program will automatically offer to update the device’s firmware if updates are present. Updates require an internet connection. Antivirus software, firewall or strict access to internet settings can block the automatic firmware updates. In this case, you will need to reconfigure your antivirus program. The communicator’s firmware can also be updated or changed manually. After an update, all previously set settings will remain unchanged. When writing firmware manually, it can be changed to a newer or older version. To update:
 
+<!-- DRAFT (PR #28): Jaroslav in DLPR3I05-264, 9 Nov, said this for GET 2.06; assumed the same for this model, confirm. 1.66.71 is the first build with the later fixes (6 Nov, not public yet). Confirm the TrikdisConfig version at release. -->
+
+> [!IMPORTANT]
+> **Updating from firmware 1.xx to 2.xx:** use TrikdisConfig 1.66.71 or later. After the update, restore the factory settings (see [Restoring factory settings](#610-restoring-factory-settings)) and configure the communicator again.
+
 1.  Run ***TrikdisConfig**.*
 
 2.  Connect the communicator via USB cable to the computer or connect to the communicator remotely.
