@@ -21,17 +21,35 @@ export const SAMPLE = {
 const G16 = { configurator: 'g16', fixture: 'g16-family.json' };
 export const MODELS = {
   'GET':   { ...G16, hwId: '4E', deviceId: 0x4e, hwType: 'GET',  name: 'GET',  firmware: '1.35', revision: 'x1x1', bt: '0103', firmwareConfirmed: true, revisionConfirmed: true },
-  'GT':    { ...G16, hwId: '53', deviceId: 0x53, hwType: 'GT',   name: 'GT',   firmware: '1.30', revision: null, bt: '0103' },
-  'GT+':   { ...G16, hwId: '52', deviceId: 0x52, hwType: 'GT+',  name: 'GT+',  firmware: '1.30', revision: null, bt: '0103' },
-  'G16':   { ...G16, hwId: '42', deviceId: 0x42, hwType: 'G16',  name: 'G16',  firmware: '1.12', revision: null, bt: '0103' },
-  'G16T':  { ...G16, hwId: '45', deviceId: 0x45, hwType: 'G16T', name: 'G16T', firmware: '1.12', revision: null, bt: '0103' },
-  'E16':   { ...G16, hwId: '3A', deviceId: 0x3a, hwType: 'E16',  name: 'E16',  firmware: '1.12', revision: null, bt: '0103' },
-  'E16T':  { ...G16, hwId: '3C', deviceId: 0x3c, hwType: 'E16T', name: 'E16T', firmware: '1.12', revision: null, bt: '0103' },
+  'GT':    { ...G16, hwId: '53', deviceId: 0x53, hwType: 'GT',   name: 'GT',   firmware: '1.30', revision: null, bt: '0103', comType: 1 },
+  'GT+':   { ...G16, hwId: '52', deviceId: 0x52, hwType: 'GT+',  name: 'GT+',  firmware: '1.30', revision: null, bt: '0103', comType: 1 },
+  'G16':   { ...G16, hwId: '42', deviceId: 0x42, hwType: 'G16',  name: 'G16',  firmware: '1.12', revision: null, bt: '0103', comType: 1 },
+  // G16T and E16T have one output (OUT); the others have 2-3 I/O terminals, two of them outputs in the sample.
+  'G16T':  { ...G16, hwId: '45', deviceId: 0x45, hwType: 'G16T', name: 'G16T', firmware: '1.12', revision: null, bt: '0103', comType: 1, outputs: 1 },
+  'E16':   { ...G16, hwId: '3A', deviceId: 0x3a, hwType: 'E16',  name: 'E16',  firmware: '1.12', revision: null, bt: '0103', comType: 2, uid: '001A2B3C4D5E' },
+  'E16T':  { ...G16, hwId: '3C', deviceId: 0x3c, hwType: 'E16T', name: 'E16T', firmware: '1.12', revision: null, bt: '0103', comType: 2, uid: '001A2B3C4D5E', outputs: 1 },
   // SP5 firmware 1.00: every SP5 on the beta server reports it (7 test systems, read 2026-10-12).
   // Revision 1E7LWB.0 and bootloader 1.00 from a real test panel's config/info (2026-10-19), which
   // reports its version as "SP5_1E7LWB.0_1.00": the firmware part is dotted, not x100.
+  // VideoHub: every VideoHub on the beta server reports fw_version 1.04 (two systems, read 2026-11-27),
+  // and 1.04 is the version installers are told to use. How it names itself in config/info is not known:
+  // the app takes the firmware from the last "_" part (x100 or dotted) and shows the rest as the name, so
+  // "VideoHub_0104" shows "VideoHub" and 1.04 without inventing a revision. Capability list and
+  // direct control as the real systems report them (supported_commands contains 29: camera detection).
+  'VH':    { configurator: 'vh', fixture: 'vh.json', hwId: '5D', deviceId: 0x5d, hwType: 'VH', name: 'VideoHub', firmware: '1.04', revision: null, bt: '0104', firmwareConfirmed: true, comType: 2,
+             systemFwVersion: '1.04', supportedCommands: '.1.2.9.18.1F.24.29.2B.2C.2D.2E.2F.30.' },
   'SP5':   { configurator: 'sp5', fixture: 'sp5.json', hwId: '5A', deviceId: 0x5a, hwType: 'SP5', name: 'SP5', firmware: '1.00', revision: '1E7LWB.0', bt: '1.00', fwFormat: 'dotted', firmwareConfirmed: true, revisionConfirmed: true },
+  // FLEXi SP3: the panel in the manual's TrikdisConfig screenshots reports SP3_1E74, firmware 1.23,
+  // bootloader 1.02 (revision ends in 4: RF-LORA and RF-S8 receivers, up to 64 zones). Whether 1.23 is
+  // the current release is not confirmed.
+  'SP3':   { configurator: 'sp3', fixture: 'sp3.json', hwId: '3B', deviceId: 0x3b, hwType: 'SP3', name: 'SP3', firmware: '1.23', revision: '1E74', bt: '1.02', fwFormat: 'dotted', comType: 1, revisionConfirmed: true },
 };
+
+// How the device connects, which the dashboard draws next to "Online": 1 = cellular (signal bars),
+// 2 = Ethernet (port icon). Models without `comType` use 2.
+// The Unique ID a person types when adding the device: the IMEI, or the MAC address on Ethernet-only
+// models (their manuals say so). Models without `uid` use the sample IMEI.
+export function sampleUid(model) { return MODELS[model].uid ?? SAMPLE.imei; }
 
 export function setFirmware(model, { firmware, revision }) {
   if (firmware) MODELS[model].firmware = firmware;
@@ -96,7 +114,7 @@ export function sampleSystem(modelName) {
     id: SAMPLE.systemId,
     name: 'Sample system',
     hwType: m.hwType,
-    supported_commands: '',
+    supported_commands: m.supportedCommands ?? '',
     supported_wireless: '',
     address: 'Sample street 1',
     amIMaster: false,
@@ -140,19 +158,20 @@ export function sampleSystem(modelName) {
     created_at: 1767225600,
     related_permissions: [],
     tags: [],
-    installerAccess: null,
+    // No installerAccess: the server leaves it out unless an assisting installer has a grant, and the
+    // beta reads .transferred whenever it is not undefined (null throws).
     showSosButton: false,
     status: {
       id: 1, system_id: SAMPLE.systemId, system_status: 'online', subscription_status: '', signal_level: 8,
       cellular: null, operator: null, lte_band: null, frequency: null, registration_id: null, person: null,
-      activated_at: 1767225600, com_type: 2, discovering_cameras: false, cam_discovery_started_at: null,
+      activated_at: 1767225600, com_type: m.comType ?? 2, discovering_cameras: false, cam_discovery_started_at: null,
     },
     stabilityScore: 0,
     stabilityScoreDate: null,
     stabilityScoreTier: 'unavailable',
     showStabilityScore: false,
     canUpgradeFirmware: false,
-    fw_version: deviceVersion(m),
+    fw_version: m.systemFwVersion ?? deviceVersion(m),
     sos_type: 0,
     troubles: [],
     devices: [],
@@ -166,7 +185,52 @@ export function sampleSystem(modelName) {
   };
 }
 
-export function sampleMe({ regions, modelName, withSystem }) {
+// The panel code a GET reports for a Paradox SP4000-SP7000 (the app's panel list). Not DSC (0x10-0x1F),
+// so the third arming button reads "Sleep", not "Away".
+export const PARADOX_SP = 0x21;
+
+// What a user arms from the app: a communicator wired to a panel it controls directly (Arm, Disarm, Sleep,
+// Stay, area PIN codes, zone bypass), two areas and six zones. Area status is the app's AreaState:
+// 2 armed, 7 disarmed and ready to arm. `showKeypad: true` means no PIN is remembered for the area.
+export function sampleAreaSystem(modelName) {
+  const s = sampleSystem(modelName);
+  const area = (id, queueNo, name, status) => ({
+    id, system_id: s.id, name, queue_no: queueNo, status, status_time: null, alarm_in_memory: false, last_person_name: '',
+    alarm_time: null, alarm_type: 0, monas_id: null, autoarm_with_area_id: null, disarm_when_autoarmed: false,
+    showKeypad: true, canBypass: true, zones: [],
+  });
+  const zone = (id, queueNo, name, areaId) => ({ id, queue_no: queueNo, name, native: true, visible: true, area_id: areaId, icon_id: 0 });
+  // Garage's events today, in the documented shape and wording (GET /v3/api/events); reactions 5 arm, 6 disarm.
+  const event = (id, title, reaction, hh, mm) => ({
+    id, title, subTitle: 'Garage', time: todayAt(hh, mm, s.timeZone), area: 900202, reaction, area_event: true, system_id: s.id,
+    event_id: 0, zone_id: 0, qualifier: 'E', type: '401', area_info: '2', pgm_info: null, user_id: null, user_name: 'Sample user',
+    tags: [], latitude: null, longitude: null, alarm_type: 0, related_event_id: null, parent_system_id: null, verification_url: null,
+  });
+  return {
+    ...s, direct: 1, centralPanel: PARADOX_SP, supported_commands: '.3.9.', canBypassZone: true, canUnbypassZone: true,
+    events: { events: [event(900502, 'Area disarmed', 6, 17, 18), event(900501, 'Area armed', 5, 7, 42)] },
+    areas: [area(900201, 1, 'Home', 2), area(900202, 2, 'Garage', 7)],
+    zones: [
+      zone(900401, 1, 'Front door', 900201), zone(900402, 2, 'Hall motion', 900201),
+      zone(900403, 3, 'Garage door', 900202), zone(900404, 4, 'Back door', 900202),
+      zone(900405, 5, 'Garage window', 900202), zone(900406, 6, 'Garage motion', 900202),
+    ],
+  };
+}
+
+// Unix time of hh:mm today in a time zone. Events at fixed times of today keep the app's day title
+// ("Today") and the times the same whatever day the capture runs.
+function todayAt(hh, mm, timeZone) {
+  const now = new Date();
+  const [y, m, d] = new Intl.DateTimeFormat('en-CA', { timeZone }).format(now).split('-').map(Number);
+  const asUtc = Date.UTC(y, m - 1, d, hh, mm);
+  const offset = new Intl.DateTimeFormat('en', { timeZone, timeZoneName: 'longOffset' }).formatToParts(new Date(asUtc))
+    .find((p) => p.type === 'timeZoneName').value.match(/([+-])(\d\d):(\d\d)/);
+  const minutes = offset ? (offset[1] === '-' ? -1 : 1) * (Number(offset[2]) * 60 + Number(offset[3])) : 0;
+  return Math.floor((asUtc - minutes * 60000) / 1000);
+}
+
+export function sampleMe({ regions, modelName, withSystem, system = null }) {
   const me = {
     success: true,
     id: SAMPLE.userId,
@@ -207,7 +271,7 @@ export function sampleMe({ regions, modelName, withSystem }) {
     regions,
   };
   if (withSystem) {
-    me.lastSystem = sampleSystem(modelName);
+    me.lastSystem = system ?? sampleSystem(modelName);
     me.lastSystemStatus = false;
     me.relatedSystems = [];
   }
@@ -258,8 +322,8 @@ export function wizardDeviceInfo(modelName) {
   return {
     success: true,
     data: {
-      zones: 0, outputs: 2, version: deviceVersion(m), hwId: m.hwId, fireReset: false, supports_custom_outputs: false,
-      supported_commands: '3', ns: false, central_panel: 0, uid: SAMPLE.imei, sn: '000123', bt: m.bt, dr: '', areas: 0,
+      zones: 0, outputs: m.outputs ?? 2, version: deviceVersion(m), hwId: m.hwId, fireReset: false, supports_custom_outputs: false,
+      supported_commands: '3', ns: false, central_panel: 0, uid: sampleUid(modelName), sn: '000123', bt: m.bt, dr: '', areas: 0,
       supported_wireless: null, ipcom: 1, objectId: 'sample', signalLevel: 80, isInForeignRegion: false, foreignRegion: '',
     },
     foreignSystem: null, ownRegion: null, srv: 1, systemName: null,
@@ -270,6 +334,13 @@ export const WIZARD_DEVICE_STATUS = {
   success: true,
   data: { newType: true, areas: {}, zones: {}, pgms: { 1: { enabled: true, on: false }, 2: { enabled: true, on: false } }, sensors: {}, signal: '-110 - -54 dBm', troubles: null, error: '' },
 };
+
+// get-system-status-new during the wizard: no areas, and one enabled output per output the model has.
+export function wizardDeviceStatus(modelName) {
+  const n = MODELS[modelName].outputs ?? 2;
+  const pgms = Object.fromEntries(Array.from({ length: n }, (_, i) => [i + 1, { enabled: true, on: false }]));
+  return { success: true, data: { ...WIZARD_DEVICE_STATUS.data, pgms } };
+}
 
 const pgm = (id, queueNo, name) => ({
   id, queue_no: queueNo, name, enabled: 1, on: 0, pgm_as_area_ck: 0, area_to_arm: 0, type: 'level', pulse_time_in_seconds: 3,
@@ -283,13 +354,61 @@ export function wizardCreatedSystem(modelName, body) {
   const sys = {
     ...base,
     id: NEW_SYSTEM_ID, name: body?.systemName || modelName, timeZone: body?.systemTimeZone || base.timeZone,
-    imei: SAMPLE.imei, online: true, direct: 0, supported_commands: body?.deviceInfo?.supported_commands || '.3.',
+    imei: sampleUid(modelName), online: true, direct: 0, supported_commands: body?.deviceInfo?.supported_commands || '.3.',
     areas: [], zones: [], orders: [], rereads: [], protegus_users: [], config_read: 1,
     // An hour ago: within 80 s of creation the dashboard adds a "may take up to 1 minute" notice.
     created_at: Math.floor(Date.now() / 1000) - 3600,
     status: { ...base.status, id: 2, system_id: NEW_SYSTEM_ID },
-    pgms: [pgm(900301, 1, 'PGM1'), pgm(900302, 2, 'PGM2')],
+    pgms: [pgm(900301, 1, 'PGM1'), pgm(900302, 2, 'PGM2')].slice(0, MODELS[modelName].outputs ?? 2),
   };
   delete sys.assistedById;
   return sys;
+}
+
+// --- VideoHub ---------------------------------------------------------------------------------
+
+// Camera pictures: served by the guard from fixtures/media/ (MEDIA_HOST in lib/guard.mjs).
+export const media = (file) => `https://media.example.com/videohub/${file}`;
+
+// The VideoHub's cameras as the platform stores them (GET /system -> cameras, TCamera in models/camera.ts),
+// matching the device's own list in fixtures/config/vh.json. related_id is the camera's number in the
+// hub; a camera with one is shown live over WebRTC.
+export function vhCameras(cfg) {
+  return cfg.camera.cameras.map((c, i) => ({
+    id: 900601 + i, name: c.name, protocol: 'rtsp', host: c.address, port: String(c.port), user: c.username, pass: c.password,
+    path: c.stream_path, fullUrl: `rtsp://${c.username}:${c.password}@${c.address}:${c.port}${c.stream_path}`,
+    system_id: SAMPLE.systemId, assigned_pgms: [], assignedPgms: [], assigned_zones: [], assignedZones: [], related_id: c.id,
+    fps: c.fps, resolution: c.resolution, live_resolution: c.live_resolution, lpr_enabled: c.lpr_enabled, button_style: 1, button_snapshot: 0,
+    detection_mode: c.detection_mode, detection_objects: c.detection_objects, improve_contrast: c.improve_contrast,
+    motion_sensitivity: c.motion_sensitivity, min_object_size: c.min_object_size, motion_masks: c.motion_masks,
+    merge_detections: c.merge_detections, detection_zones: c.detection_zones, detection_path: c.detection_path,
+    last_snapshot: media(c.name === 'Backyard' ? 'backyard-person-crop.jpg' : 'street-car-crop.jpg'),
+  }));
+}
+
+// A VideoHub system: one area, the cameras, direct control (as the real ones report).
+export function vhSystem(modelName, cfg) {
+  const s = sampleSystem(modelName);
+  return {
+    ...s, direct: 1, cameras: vhCameras(cfg),
+    areas: [{ id: 900201, system_id: s.id, name: 'Video', queue_no: 1, status: 7, status_time: null, alarm_in_memory: false, last_person_name: '',
+      alarm_time: null, alarm_type: 0, monas_id: null, autoarm_with_area_id: null, disarm_when_autoarmed: false, showKeypad: false, canBypass: false, zones: [] }],
+  };
+}
+
+// Detections, newest first, in the shape of GET /visual-events (VisualEventItem, src/api/v3/event.ts).
+// Times are fixed hours of the capture day. hires_status 2 = the video is available.
+export function vhVisualEvents({ companyId = 0, companyName = null } = {}) {
+  const at = (hh, mm) => todayAt(hh, mm, 'Europe/Vilnius');
+  const ev = (id, camera, cameraId, time, crop, full, preview, video, reviewed = null) => ({
+    id, system_id: SAMPLE.systemId, camera_name: camera, camera_id: cameraId, event_time: time, related_event_id: `${time}.000000-sample${id}`,
+    cropped_snapshot: media(crop), full_snapshot: media(full), preview_lowres: preview ? media(preview) : null, preview_hires: video ? media(video) : null,
+    hires_status: video ? 2 : 0, system_name: 'Sample system', company_id: companyId, company_name: companyName,
+    reviewed_by: reviewed ? 'Sample Operator' : null, reviewed_at: reviewed, has_event_notes: false,
+  });
+  return [
+    ev(900703, 'Backyard', 900601, at(7, 59), 'backyard-car-crop.jpg', 'backyard-car-full.jpg', 'backyard-car-preview.gif', 'backyard-car.mp4'),
+    ev(900702, 'Backyard', 900601, at(7, 58), 'backyard-person-crop.jpg', 'backyard-person-full.jpg', 'backyard-person-preview.gif', 'backyard-person.mp4'),
+    ev(900701, 'Street', 900602, at(7, 51), 'street-car-crop.jpg', 'street-car-full.jpg', 'street-car-preview.gif', 'street-car.mp4'),
+  ];
 }

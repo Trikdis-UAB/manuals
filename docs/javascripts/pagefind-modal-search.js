@@ -2,7 +2,7 @@
   var SEARCH_DEBOUNCE_MS = 180;
   var MAX_RESULTS = 20;
   var DEFAULT_LANG = "en";
-  var KNOWN_LANGS = new Set(["en", "lt", "es", "ru"]);
+  var KNOWN_LANGS = new Set(["en", "lt", "es", "ru", "sv"]);
   var EXPANSION_VARIANT_LIMIT = 8;
   var TOKEN_EXPANSION_PAGE_THRESHOLD = 3;
   var LANGUAGE_SCOPE_MAX_SUBRESULTS_PER_PAGE = 4;
@@ -32,7 +32,7 @@
         en: "English",
         lt: "Lithuanian",
         es: "Spanish",
-        ru: "Russian"
+        ru: "Cyrillic"
       }
     },
     lt: {
@@ -41,7 +41,7 @@
       loadError: "Paieška nepasiekiama. Nepavyko įkelti paieškos indekso.",
       one: "1 atitinkantis dokumentas",
       other: "# atitinkantys dokumentai",
-      noResultsManual: "Šiame vadove atitinkančių dokumentų nerasta.",
+      noResultsManual: "Šioje instrukcijoje atitinkančių dokumentų nerasta.",
       noResultsDocument: "Šiame puslapyje atitikmenų nerasta.",
       oneInDocument: "1 atitiktis šiame puslapyje",
       otherInDocument: "# atitiktys šiame puslapyje",
@@ -52,7 +52,7 @@
         en: "anglų",
         lt: "lietuvių",
         es: "ispanų",
-        ru: "rusų"
+        ru: "kirilica"
       }
     },
     es: {
@@ -72,7 +72,7 @@
         en: "inglés",
         lt: "lituano",
         es: "español",
-        ru: "ruso"
+        ru: "cirílico"
       }
     },
     ru: {
@@ -92,7 +92,7 @@
         en: "английском",
         lt: "литовском",
         es: "испанском",
-        ru: "русском"
+        ru: "кириллице"
       }
     }
   };
@@ -111,7 +111,7 @@
     },
     lt: {
       "alarm-communicators": "Komunikatoriai",
-      "control-panels": "Apsaugos centrelės",
+      "control-panels": "Apsaugos centralės",
       "gate-controllers": "Valdikliai",
       receivers: "Imtuvai",
       keypads: "Klaviatūros",
@@ -1275,6 +1275,7 @@
 
   function navigateToResult(urlValue) {
     recordSearchNow();  // opening a result settles the search
+    window.dispatchEvent(new CustomEvent("trikdocs:search-result-opened"));
     var parsedUrl = parseResultUrl(urlValue);
     if (!parsedUrl) {
       return;
@@ -1820,6 +1821,9 @@
       return;
     }
     state.lastRecorded = term.toLowerCase();
+    // For the chat's invitation (support-chat.js): a search with no results, or two different ones
+    // without opening a result. In the page only; the term is never stored or sent from there.
+    window.dispatchEvent(new CustomEvent("trikdocs:search-settled", { detail: { scope: outcome.scope, term: term.toLowerCase() } }));
     var props = { search_term: term, search_scope: outcome.scope, search_lang: state.scopes.lang || "" };
     // The same event in the cookieless analytics (analytics-cookieless.js), which needs no consent.
     if (window.trikdocsAnalytics) {

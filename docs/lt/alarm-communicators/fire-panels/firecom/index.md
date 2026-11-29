@@ -949,7 +949,7 @@ Paspaudus mygtuką **Skaityti [F4]**, programa nuskaitys ir parodys nustatymus, 
 
 Nustatyti laiką galima paspaudus mygtuką „**Nustatyti PK**“. Jei „**Laiko nustatymas**“ lauke nurodyta „**Išjungta**“, tai komunikatoriuje bus nustatytas kompiuterio laikas. Jei „**Laiko nustatymas**“ lauke nurodytas serveris arba modemas, tai komunikatorius sinchronizuos savo laiką pagal nurodytą serverį arba modemą.
 
-- **Laiko juosta (min)** – nurodykite savo šalies laiko juostą. Jei komunikatorių montuosite Lietuvoje, nustatykite „**+3**“ reikšmę.
+- **Laiko juosta (min)** – nurodykite savo šalies laiko juostą. Jei komunikatorių montuosite Lietuvoje, nustatykite „**+2**“ reikšmę.
 
 - **Laiko nustatymas** – nurodykite, su kuriuo serveriu ***FIRECOM*** sinchronizuos vidinį laikrodį. Sinchronizacija vyksta kai komunikatorius įjungiamas.
 
@@ -1410,7 +1410,7 @@ Komunikatoriaus veikimo programą galima atnaujinti ar pakeisti ir rankiniu būd
 
 Komunikatorių turi įrengti ir prižiūrėti kvalifikuoti specialistai.
 
-Prieš instaliavimą prašome atidžiai perskaityti šį vadovą, kad išvengtumėte klaidų, dėl kurių galimi įrangos darbo sutrikimai ar net rimti gedimai.
+Prieš instaliavimą prašome atidžiai perskaityti šią instrukciją, kad išvengtumėte klaidų, dėl kurių galimi įrangos darbo sutrikimai ar net rimti gedimai.
 
 Prieš jungdami bet kokius elektros kontaktus, atjunkite elektros tiekimą.
 

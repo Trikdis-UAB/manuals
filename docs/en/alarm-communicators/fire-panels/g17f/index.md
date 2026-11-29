@@ -542,7 +542,7 @@ To turn on the communicator, you must first provide a power source for the fire 
     "NETWORK" diode, the Cellular signal level is insufficient. We recommend
     choosing a different place for installing the communicator or using a
     more sensitive Cellular antenna. / If the indication is different, search for
-    the explanation in chapter 1.4 "LED indication of operation". / If the
+    the explanation in chapter 1.5 "LED indication of operation". / If the
     G17F's indicator lights are completely inactive, check the power
     supply and connections.
 ## Remote control 
@@ -717,7 +717,7 @@ When the **Read [F4]** button is clicked, the program will read and show setting
 
 **“Time zone” settings group**
 
-- **Time zone** – specify your country’s time zone. For example, if the communicator will be installed in Lithuania, enter **+3.**
+- **Time zone** – specify your country’s time zone. For example, if the communicator will be installed in Lithuania, enter **+2.**
 
 - **Daylight saving time** – if you check the box, the communicator's internal clock will be automatically switched to summer or winter time.
 

@@ -268,6 +268,9 @@ Siguiendo uno de estos diagramas provistos a continuación, conecte el comunicad
 
 <img class="wiring-diagram" alt="Diagrama de conexión: BUS de Datos del panel DSC al E16. RED (+12 V) a +DC, BLK a -DC, YEL a CLK y GRN a DATA." src="./wiring-dsc.webp" width="530" height="489" />
 
+!!! note "Nota"
+    A través del bus de teclado, el comunicador recibe del panel los estados generales de las zonas y no puede distinguir el tipo de zona (incendio, robo, fuga de agua, etc.). Todas las alarmas se envían como alarma general, Contact ID E130, y algunas CRA gestionan estos eventos de forma distinta a la del tipo de zona que realmente se activó. E16 no tiene terminales TIP/RING. Para enviar los eventos con los códigos Contact ID propios del panel (por ejemplo, E110 para una alarma de incendio), utilice un comunicador que se conecte al mismo tiempo al bus de teclado y a los terminales TIP/RING del panel: GT, GT+ o GET.
+
 #### PARADOX
 
 <img class="wiring-diagram" alt="Diagrama de conexión del puerto serial del panel PARADOX al E16 con el cable EX-CRP2.4. R (rojo, +12 V) a +DC, B (negro) a -DC, Y (amarillo) a CLK y G (verde) a DATA." src="./wiring-paradox.webp" width="661" height="468" />
@@ -493,9 +496,11 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 2.  Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
 3. De clic en "Añadir nuevo sistema" un nuevo sistema e ingrese la dirección MAC *E16*. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "Siguiente".
 
-2.  Ingrese el nombre del sistema. Haga clic en el botón "Siguiente".
+![Pantalla Escanear código QR de Protegus2 para añadir un sistema: campo ID único/IMEI vacío, «O», botón Escanear Código QR, el texto «Escanee el código QR o complete el campo de texto.» y un dibujo de la etiqueta del producto con el código QR resaltado. Botones Cancelar y Siguiente.](./protegus-app/e16-add-system-qr-phone.webp){ .trik-mob-img }
 
-<img alt="Pantalla Escanear código QR de Protegus2. Muestra el campo ID único/IMEI, un botón Escanear código QR y una etiqueta de ejemplo con el código QR resaltado. Un recuadro indica introducir la dirección MAC y buscarla en la caja, detrás del comunicador o como ID único en TrikdisConfig." src="./image29.webp" style="width:2.9606299212598426in;height:3.7401574803149606in" />
+4.  Ingrese el nombre del sistema. Haga clic en el botón "Siguiente".
+
+![Pantalla Añadir nuevo sistema de Protegus2: Nombre E16, círculo de color Fondo y Zona horaria Europe/Madrid. Botones Cancelar y Siguiente.](./protegus-app/e16-add-system-details-phone.webp){ .trik-mob-img }
 
 !!! note "Nota"
     Al agregar E16 a Protegus2, revise si:
@@ -518,21 +523,21 @@ Siga las instrucciones de abajo si el panel de control no será controlado de fo
 
 1.  Haga clic en el botón "**Continuar**".
 
-<img alt="Protegus2, pantalla El sistema no se controla de forma remota. Indica conectar la salida al terminal de entrada del sistema de seguridad y configurar Protegus2 Europe para habilitar o deshabilitar el sistema. Abajo aparece el botón Continuar." src="./image30.webp" style="width:2.220472440944882in;height:3.4803149606299213in" />
+![Pantalla de Protegus2 «El sistema no se controla de forma remota»: dibujo de un comunicador junto a una persona pensativa, «¡Qué necesita saber!» y la indicación de conectar la salida al terminal de entrada del sistema de seguridad y configurar Protegus2 para armar o desarmar el sistema. Botón Continuar.](./protegus-app/e16-add-system-indirect-phone.webp){ .trik-mob-img }
 
-2. Ingrese "**Nombre de partición**". Habilite el control de salida PGM mediante la aplicación Protegus2.
+2. Ingrese "**Nombre del área**". Habilite el control de salida PGM mediante la aplicación Protegus2.
 
-2.  Seleccione “**Pulso**” o “**Nivel**”, dependiendo de cómo esté configurado el tipo de zona del interruptor de llave. Si es necesario, puede cambiar el intervalo de pulso.
+3.  Seleccione “**Pulso**” o “**Nivel**”, dependiendo de cómo esté configurado el tipo de zona del interruptor de llave. Si es necesario, puede cambiar el intervalo de pulso.
 
-3.  Haga clic en el botón "**Guardar**".
+4.  Haga clic en el botón "**Guardar**".
 
-<img alt="Pantalla Agregar nueva partición de Protegus2: Número de partición 1 y Nombre de partición «1 Area». El interruptor «Control con Protegus2 Europe» está activado. La salida asignada es PGM1; Pulso está seleccionado con un intervalo de 3 segundos. También aparecen Nivel y los botones Cancelar y Guardar." src="./image31.webp" style="width:2.220472440944882in;height:3.4803149606299213in" />
+![Pantalla Agregar nueva área de Protegus2: Número de área 1, Nombre del área Casa, armado automático «No ut…» (texto cortado), desarmado automático desactivado, «Control con Protegus2» activado, Assigned Output PGM1 (sin traducir en la app), Pulso seleccionado con intervalo de 3 segundos, Nivel sin seleccionar. Botones Cancelar y Guardar.](./protegus-app/e16-add-system-area-phone.webp){ .trik-mob-img }
 
-4. Si hay otra sección de alarmas de seguridad, debes hacer clic en “**Haga clic para agregar una partición**”. La configuración de la salida PGM es similar a la descrita anteriormente.
+5. Si hay otra sección de alarmas de seguridad, debes hacer clic en “**Haga clic para agregar un área**”. La configuración de la salida PGM es similar a la descrita anteriormente.
 
-2.  Después de completar la configuración, haga clic en el botón "**Saltar**".
+6.  Después de completar la configuración, haga clic en el botón "**Saltar**".
 
-<img alt="Pantalla Áreas de Protegus2: la partición 1 Area figura como Controlado con: PGM1. Debajo aparecen el botón para agregar una partición y las opciones Saltar y Siguiente." src="./image32.webp" style="width:2.216535433070866in;height:1.9921259842519685in" />
+![Pantalla Áreas de Protegus2: área Casa, «Controlado con: PGM1», con botón para eliminar; debajo, botón con signo más y «Haga clic para agregar un área». Botones Saltar y Siguiente.](./protegus-app/e16-add-system-area-list-phone.webp){ .trik-mob-img }
 
 ### Control del sistema con Protegus2 
 
@@ -540,7 +545,7 @@ Siga las instrucciones de abajo si el panel de control no será controlado de fo
 
 2.  *Protegus2* recibirá un mensaje sobre el cambio en el estado del sistema de seguridad y el ícono de estado cambiará de estado.
 
-<img alt="Pantalla principal del sistema E16 en Protegus2: «En línea», «1 Area» con estado «Desconocido», botones «Arm» y «Desarm» y control «PGM2»." src="./image33.webp" style="width:2.220472440944882in;height:2.688976377952756in" />
+![Pantalla principal del sistema E16 en Protegus2: En línea, área Casa con estado Desconocido, botones Arm y Desarm, y botón de la salida PGM2.](./protegus-app/e16-add-system-dashboard-phone.webp){ .trik-mob-img }
 
 ## Descripción de la ventana de TrikdisConfig 
 

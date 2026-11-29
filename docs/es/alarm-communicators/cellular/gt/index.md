@@ -18,6 +18,8 @@ El comunicador también funciona con la aplicación Protegus2. Con Protegus2, lo
 
 El comunicador GT se puede conectar al bus serie (Serial bus) o al bus de teclado (Keypad bus) o al comunicador telefónico (TIP/RING) del panel de control.
 
+Los paneles DSC se pueden conectar al mismo tiempo al bus de teclado y a los terminales TIP/RING del panel. El bus de teclado se utiliza para el control y el estado del panel, y los eventos se envían con los códigos Contact ID propios del panel.
+
 Envía eventos al receptor en una CRA:
 
 - Envía eventos a los receptores de hardware o software TRIKDIS que funcionan con cualquier software de monitoreo.
@@ -81,6 +83,8 @@ Funciona con la aplicación Protegus2:
 | Honeywell® | <u>Ademco Vista-15</u>, <u>Ademco Vista-20</u>, <u>Ademco Vista-48</u> |
 
 **<u>Subrayado</u>** - paneles de control controlados directamente por GT. Paneles de control Paradox, que se controlan directamente, debe contener la versión de firmware V.4 o superior.
+
+Los paneles DSC se pueden conectar solo al bus de teclado, o al bus de teclado y a los terminales TIP/RING al mismo tiempo (consulte la sección 3.2.1).
 
 \*Los paneles de control de otros fabricantes se conectan al comunicador GT a través de un comunicador telefónico (que admite el protocolo de comunicación Contact ID transmitido por tonos DTMF) del panel de control.
 
@@ -231,6 +235,8 @@ A continuación, habrá una descripción de las opciones que necesitan ser confi
 
 3.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
 
+Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**Dual tone**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
+
 !!! note "Nota"
     Para que funcione el control directo del panel, usted necesitará cambiar
     las opciones del panel. El cómo hacer esto está descrito en el capítulo
@@ -354,11 +360,56 @@ Siguiendo uno de estos diagramas provistos a continuación, conecte el comunicad
 
 #### DSC
 
+##### Bus de teclado
+
 <img class="wiring-diagram" alt="Diagrama de conexión: bus de datos del panel DSC al GT. RED a +DC, BLK a -DC, YEL a CLK y GRN a DATA." src="./wiring-dsc.webp" width="545" height="481" />
+
+!!! note "Nota"
+    Solo con el bus de teclado, el comunicador recibe del panel los estados generales de las zonas y no puede distinguir el tipo de zona (incendio, robo, fuga de agua, etc.). Todas las alarmas se envían como alarma general, Contact ID E130, y algunas CRA gestionan estos eventos de forma distinta a la del tipo de zona que realmente se activó. Para enviar los eventos con los códigos Contact ID propios del panel (por ejemplo, E110 para una alarma de incendio), conecte también los terminales TIP/RING; consulte la sección 3.2.1.2.
+
+##### Bus de teclado y TIP/RING
+
+<img class="wiring-diagram" alt="Diagrama de conexión: panel DSC al GT. Bus de datos: RED a +DC (+12V), BLK a -DC, YEL a CLK y GRN a DATA. Terminales del comunicador telefónico: TIP del panel a TIP del GT y RING del panel a RING del GT." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
+
+El bus de teclado se utiliza para el control y el estado del panel: armado/desarmado remoto y estados de las particiones y las zonas. Los eventos se envían a través del comunicador telefónico del panel conectado a los terminales TIP/RING, por lo que llegan con los códigos Contact ID propios del panel. Mientras se utiliza TIP/RING, los eventos del bus de teclado no se envían por segunda vez.
+
+Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del panel de control, debe realizar las siguientes configuraciones para el comunicador GT en la ventana “**Configuración del panel**”:
+
+1.  Configure “**Protocolo de comunicación**” en “**Dual tone**”.
+
+2.  Seleccione el modelo del panel DSC en “**Tipo de panel**”.
+
+3.  Seleccione “**Control directo**” si desea que los usuarios puedan controlar el panel usando la aplicación Protegus2.
+
+El comunicador telefónico del panel DSC debe programarse para enviar los eventos, como se describe en la sección 4.1.1 "DSC".
 
 #### PARADOX
 
+##### Puerto serie
+
 <img class="wiring-diagram" alt="Diagrama de conexión: puerto serial del panel PARADOX al GT mediante el cable EX-CRP2.4. R (rojo) a +DC, B (negro) a -DC, Y (amarillo) a CLK y G (verde) a DATA." src="./wiring-paradox.webp" width="650" height="481" />
+
+##### Bus de teclado y TIP/RING (SP/SP+/MG/MG+)
+
+<img class="wiring-diagram" alt="Diagrama de conexión: panel PARADOX SP/SP+/MG/MG+ al GT. Bus de Datos: +AUX (+12V) a + DC, -AUX a - DC, GRN a DATA, YEL a CLK. Comunicador telefónico: TIP a TIP, RING a RING." src="./image21.webp" width="650" height="548" />
+
+Esta conexión utiliza el bus de teclado del panel en lugar de su puerto serie, por lo que no se necesita el desbloqueo de pago del puerto serie de Paradox.
+
+!!! note "Nota"
+    Esta conexión requiere el firmware del comunicador 1.21 o posterior.
+
+Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del panel de control, debe realizar las siguientes configuraciones para el comunicador GT:
+
+1.  Seleccione “**Dual tone**”.
+
+2.  Seleccione el modelo de panel de control “**7. Paradox SP+/MG+ series KeyBus**”.
+
+3.  Seleccione “**Control directo**” si desea que los usuarios puedan controlar el panel usando la aplicación Protegus2 usando su propio código de teclado.
+1.  Para controlar directamente el panel de control, ingrese la “**Contraseña de descarga de PC**”. Debe coincidir con la contraseña ingresada en el panel de control.
+
+<img alt="TrikdisConfig, Configuración del panel. Las llamadas numeradas señalan: 1, Protocolo de comunicación: 2. Dual Tone; 2, Tipo de panel: 7. PARADOX SP+/MG+; 3, Control directo marcado; 4, Contraseña de descarga de PC." src="./image22.webp" style="width:7.086614173228346in;height:1.968503937007874in" />
+
+El panel de control Paradox debe programarse para transmitir eventos al CMS y para control remoto desde la aplicación Protegus2, como se describe en la sección 4.1.2 "PARADOX".
 
 #### CADDX
 
@@ -383,32 +434,6 @@ Siguiendo uno de estos diagramas provistos a continuación, conecte el comunicad
 #### Panel de control (comunicador telefónico, TIP/RING)
 
 <img class="wiring-diagram" alt="Diagrama de conexión: terminales del comunicador de línea telefónica de un panel de control al GT. +AUX a +DC, -AUX a -DC, TIP a TIP y RING a RING." src="./wiring-control-panel-tip-ring.webp" width="620" height="477" />
-
-### Diagrama para conectar el comunicador al bus de teclado y comunicador telefónico (terminales TIP/RING) del panel PARADOX SP/SP+/MG/MG+ 
-
-!!! note "Nota"
-    Esta conexión requiere el firmware del comunicador 1.21 o posterior.
-
-<img alt="Diagrama de conexión: panel PARADOX SP/SP+/MG/MG+ al GT. Bus de Datos: +AUX (+12V) a + DC, -AUX a - DC, GRN a DATA, YEL a CLK. Comunicador telefónico: TIP a TIP, RING a RING." src="./image21.webp" style="width:3.4666732283464565in;height:2.923338801399825in" />
-
-Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del panel de control, debe realizar las siguientes configuraciones para el comunicador GT:
-
-1.  Seleccione “**Dual tone**”.
-
-2.  Seleccione el modelo de panel de control “**7. Paradox SP+/MG+ series KeyBus**”.
-
-3.  Seleccione “**Control directo**” si desea que los usuarios puedan controlar el panel usando la aplicación Protegus2 usando su propio código de teclado.
-1.  Para controlar directamente el panel de control, ingrese la “**Contraseña de descarga de PC**”. Debe coincidir con la contraseña ingresada en el panel de control.
-
-<img alt="TrikdisConfig, Configuración del panel. Las llamadas numeradas señalan: 1, Protocolo de comunicación: 2. Dual Tone; 2, Tipo de panel: 7. PARADOX SP+/MG+; 3, Control directo marcado; 4, Contraseña de descarga de PC." src="./image22.webp" style="width:7.086614173228346in;height:1.968503937007874in" />
-
-El panel de control Paradox debe programarse para transmitir eventos al CMS y para control remoto desde la aplicación Protegus2.
-
-| **Celda** |    **Datos**     | **Celda** | **Datos** |
-|:---------:|:----------------:|:---------:|:---------:|
-|    801    | \*\*\*\*\*\*\*\* |    815    |  123456   |
-|    811    |       1111       |    911    |   1234    |
-|    812    |       2222       |           |           |
 
 ### Diagramas de conexión para control el panel de control a través de la zona de keyswitch 
 
@@ -474,7 +499,27 @@ Para habilitar el control remoto del panel de control, debe marcar el campo "**C
 
 #### DSC
 
-Los paneles DSC no necesitan ser programados.
+**Bus de teclado.** Los paneles DSC no necesitan ser programados.
+
+**Bus de teclado y TIP/RING.** Programe el comunicador telefónico del panel para que envíe los eventos. La tabla corresponde a **DSC PowerSeries PC1616** (**PC1832, PC1864**). Con el teclado conectado al panel, entre en el modo de programación: [\*][8][código de instalador], y luego introduzca el número de sección.
+
+| Sección | Valor |
+|---------|-------|
+| [301] Primer número de teléfono | Cualquier número de más de cuatro dígitos, sin D al principio (por ejemplo, 5555555). La D hace que el panel espere el tono de marcación; sin ella, el número se marca más rápido. El comunicador responde a todas las llamadas |
+| [310] Número de cuenta del sistema | Número de cuenta de cuatro dígitos seguido de FF (por ejemplo, 1234FF). Use HEX A en lugar de cualquier dígito 0 |
+| [311] Número de cuenta de la partición 1 | Número de cuenta de cuatro dígitos. Use HEX A en lugar de cualquier dígito 0 |
+| [350] Formato del comunicador | 03 (Contact ID) para el número de teléfono 1 |
+| [351]–[376] Direcciones de llamada del comunicador | Active los grupos de eventos necesarios para el número de teléfono 1: Alarma/Restauración, Apertura/Cierre, Alarma/Restauración de sabotaje, Mantenimiento del sistema, Transmisiones de prueba. Revise especialmente Apertura/Cierre: en algunos paneles DSC viene desactivado de fábrica |
+| [380] Primera opción del comunicador | Opción 1 ON (comunicador habilitado). Opción 3 OFF (marcación DTMF) |
+| [381] Segunda opción del comunicador | Opción 7 OFF (los códigos de reporte Contact ID se generan automáticamente) |
+| [320]–[349] Códigos de reporte | Cualquier valor distinto de 00 para los eventos que se deben enviar |
+| [015] Tercera opción del sistema | Opción 7 OFF (supervisión de la línea telefónica, TLM, desactivada) |
+
+!!! note "Nota"
+    Desactive la supervisión de la línea telefónica. Si TLM queda activada, el panel puede indicar un problema de línea telefónica. El retardo del problema de TLM se configura en la sección [377].
+
+!!! note "Nota"
+    Los números de sección anteriores corresponden a PC1616, PC1832 y PC1864 (guía de instalación v4.x). Otros modelos DSC pueden usar números de sección distintos; consulte el manual de programación del panel.
 
 #### PARADOX
 
@@ -487,6 +532,14 @@ Para establecer esta contraseña, con el teclado conectado al panel de control:
 - Para las series MAGELLAN, SPECTRA: vaya a la celda 911 e ingrese la contraseña de cuatro dígitos de la descarga de computadora.
 
 - Para las series DIGIPLEX EVO: vaya a la celda 3012 e ingrese la contraseña de cuatro dígitos de la descarga de computadora.
+
+**Bus de teclado y TIP/RING (SP/SP+/MG/MG+).** El panel también debe programarse para transmitir eventos a la CRA y para el control remoto desde la aplicación Protegus2:
+
+| **Celda** |    **Datos**     | **Celda** | **Datos** |
+|:---------:|:----------------:|:---------:|:---------:|
+|    801    | \*\*\*\*\*\*\*\* |    815    |  123456   |
+|    811    |       1111       |    911    |   1234    |
+|    812    |       2222       |           |           |
 
 
 #### TEXECOM
@@ -655,7 +708,7 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 
 1\. Descargue y abra la aplicación Protegus2 o utilice la versión de navegador de internet: www.protegus.app:
 
-1.  Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
+2.  Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
 
 !!! note "Nota"
     Al agregar GT a Protegus2, revise si:
@@ -673,13 +726,13 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
     4.  El comunicador GT está conectado a la red móvil (el LED de
         "NETWORK" de iluminarse de color verde y parpadear de color
         amarillo).
-2. De clic en "**Añadir nuevo sistema**" e ingrese el número de GT “**IMEI/Unique ID**”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "**Siguiente**".
+3. De clic en "**Añadir nuevo sistema**" e ingrese el número de GT “**IMEI/Unique ID**”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "**Siguiente**".
 
-<img alt="Protegus2, pantalla Escanear código QR. El campo ID único/IMEI está vacío; una indicación dice que el IMEI se encuentra en la caja, en la parte trasera del comunicador o en TrikdisConfig como ID único. Se muestran Escanear código QR y Siguiente." src="./image33.webp" style="width:2.9606299212598426in;height:3.7401574803149606in" />
+![Pantalla Escanear código QR de Protegus2 para añadir un sistema: campo ID único/IMEI vacío, «O», botón Escanear Código QR, el texto «Escanee el código QR o complete el campo de texto.» y un dibujo de la etiqueta del producto con el código QR resaltado. Botones Cancelar y Siguiente.](./protegus-app/gt-add-system-qr-phone.webp){ .trik-mob-img }
 
-3. Ingrese el nombre del sistema. Haga clic en el botón "**Siguiente**".
+4. Ingrese el nombre del sistema. Haga clic en el botón "**Siguiente**".
 
-<img alt="Pantalla Añadir nuevo sistema de Protegus2: Nombre GT, Fondo azul y Zona horaria Europe/Vilnius. Abajo aparecen Cancelar y Siguiente." src="./image34.webp" style="width:2.220472440944882in;height:2.220472440944882in" />
+![Pantalla Añadir nuevo sistema de Protegus2: Nombre GT, círculo de color Fondo y Zona horaria Europe/Madrid. Botones Cancelar y Siguiente.](./protegus-app/gt-add-system-details-phone.webp){ .trik-mob-img }
 
 ### Configuraciones adicionales para armar/desarmar el sistema con la zona keyswitch 
 
@@ -690,21 +743,21 @@ Siga las instrucciones de abajo si el panel de control no será controlado de fo
 
 1.  Haga clic en el botón "**Continuar**".
 
-<img alt="Protegus2, pantalla El sistema no se controla de forma remota. Indica conectar la salida al terminal de entrada del sistema de seguridad y configurar Protegus2 Europe para habilitar o deshabilitar el sistema. Abajo aparece el botón Continuar." src="./image35.webp" style="width:2.220472440944882in;height:3.4803149606299213in" />
+![Pantalla de Protegus2 «El sistema no se controla de forma remota»: dibujo de un comunicador junto a una persona pensativa, «¡Qué necesita saber!» y la indicación de conectar la salida al terminal de entrada del sistema de seguridad y configurar Protegus2 para armar o desarmar el sistema. Botón Continuar.](./protegus-app/gt-add-system-indirect-phone.webp){ .trik-mob-img }
 
-2. Ingrese "**Nombre de partición**". Habilite el control de salida PGM mediante la aplicación Protegus2.
+2. Ingrese "**Nombre del área**". Habilite el control de salida PGM mediante la aplicación Protegus2.
 
-2.  Seleccione “**Pulso**” o “**Nivel**”, dependiendo de cómo esté configurado el tipo de zona del interruptor de llave. Si es necesario, puede cambiar el intervalo de pulso.
+3.  Seleccione “**Pulso**” o “**Nivel**”, dependiendo de cómo esté configurado el tipo de zona del interruptor de llave. Si es necesario, puede cambiar el intervalo de pulso.
 
-3.  Haga clic en el botón "**Guardar**".
+4.  Haga clic en el botón "**Guardar**".
 
-<img alt="Pantalla Agregar nueva partición de Protegus2: Número de partición 1 y Nombre de partición «1 Area». El interruptor «Control con Protegus2 Europe» está activado. La salida asignada es PGM1; Pulso está seleccionado con un intervalo de 3 segundos. También aparecen Nivel y los botones Cancelar y Guardar." src="./image36.webp" style="width:2.220472440944882in;height:3.4803149606299213in" />
+![Pantalla Agregar nueva área de Protegus2: Número de área 1, Nombre del área Casa, armado automático «No ut…» (texto cortado), desarmado automático desactivado, «Control con Protegus2» activado, Assigned Output PGM1 (sin traducir en la app), Pulso seleccionado con intervalo de 3 segundos, Nivel sin seleccionar. Botones Cancelar y Guardar.](./protegus-app/gt-add-system-area-phone.webp){ .trik-mob-img }
 
-4. Si hay otra sección área, debes hacer clic en “**Haga clic para agregar una partición**”. La configuración de la salida PGM es similar a la descrita anteriormente.
+5. Si hay otra sección área, debes hacer clic en “**Haga clic para agregar un área**”. La configuración de la salida PGM es similar a la descrita anteriormente.
 
-2.  Después de completar la configuración, haga clic en el botón "**Saltar**".
+6.  Después de completar la configuración, haga clic en el botón "**Saltar**".
 
-<img alt="Pantalla Áreas de Protegus2: la partición 1 Area figura como Controlado con: PGM1. Debajo aparecen el botón para agregar una partición y las opciones Saltar y Siguiente." src="./image37.webp" style="width:2.216535433070866in;height:1.9921259842519685in" />
+![Pantalla Áreas de Protegus2: área Casa, «Controlado con: PGM1», con botón para eliminar; debajo, botón con signo más y «Haga clic para agregar un área». Botones Saltar y Siguiente.](./protegus-app/gt-add-system-area-list-phone.webp){ .trik-mob-img }
 
 ### Control del sistema con Protegus2 
 
@@ -712,7 +765,7 @@ Siga las instrucciones de abajo si el panel de control no será controlado de fo
 
 2.  *Protegus2* recibirá un mensaje sobre el cambio en el estado del sistema de seguridad y el ícono de estado cambiará de estado.
 
-<img alt="Protegus2, pantalla principal del sistema GT: estado «En línea» con barras de señal; «1 Area» muestra «Desconocido», los botones «Arm» y «Desarm», y el botón de salida «PGM2» abajo a la izquierda." src="./image40.webp" style="width:2.220472440944882in;height:2.6968503937007875in" />
+![Pantalla principal del sistema GT en Protegus2: En línea, área Casa con estado Desconocido, botones Arm y Desarm, y botón de la salida PGM2.](./protegus-app/gt-add-system-dashboard-phone.webp){ .trik-mob-img }
 
 ### Lista de comando SMS 
 
@@ -1102,17 +1155,19 @@ Después de que la configuración y la instalación hayan sido completadas, llev
 
 1.  Generar un evento:
 
-- Armando y desarmando el modo de seguridad usando el teclado del panel de control.
+    - Armando y desarmando el modo de seguridad usando el teclado del panel de control.
 
-- Activando una alarma de zona cuando el sistema de seguridad esté armado.
+    - Activando una alarma de zona cuando el sistema de seguridad esté armado.
 
-1.  Asegúrese de que el evento llegue al CRA y/o sea recibido en la aplicación de Protegus2.
+2.  Asegúrese de que el evento llegue al CRA y/o sea recibido en la aplicación de Protegus2.
 
-2.  Active la entrada del comunicador y verifique que los usuarios reciban mensajes de eventos.
+3.  Active la entrada del comunicador y verifique que los usuarios reciban mensajes de eventos.
 
-3.  Active las salidas del comunicador de forma remota y asegúrese de que las salidas se activen y que los usuarios reciban mensajes de eventos.
+4.  Active las salidas del comunicador de forma remota y asegúrese de que las salidas se activen y que los usuarios reciban mensajes de eventos.
 
-4.  Si el panel de control será controlado de forma remota, arme/desarme el sistema de seguridad de forma remota al usar la app Protegus2.
+5.  Si el panel de control será controlado de forma remota, arme/desarme el sistema de seguridad de forma remota al usar la app Protegus2.
+
+6.  Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, arme el sistema y active una alarma en una zona de incendio. La CRA debe recibir el evento con el código Contact ID del tipo de zona (por ejemplo, E110), no como alarma general E130.
 
 ## Actualización del firmware 
 

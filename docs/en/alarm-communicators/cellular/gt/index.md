@@ -20,6 +20,8 @@ Communicator also works with Protegus2 application. With Protegus2 users can con
 
 Connects to the control panel’s serial or keyboard bus or telephone line (TIP/RING).
 
+DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID codes.
+
 Sends events to monitoring station receiver:
 
 - Sends events to TRIKDIS software or hardware receivers that work with any monitoring software.
@@ -83,6 +85,8 @@ Sends events to monitoring station receiver:
 | Honeywell® | <u>Ademco Vista-15</u>, <u>Ademco Vista-20</u>, <u>Ademco Vista-48</u> |
 
 **<u>Underlined</u>** - Control panels directly controlled by GT. Firmware PARADOX security panels, which are directly controlled, must be V.4 or higher.
+
+DSC panels can be connected to the keypad bus only, or to the keypad bus and the TIP/RING terminals together (see 3.2.1).
 
 \*Other manufacturers’ control panels connect to the GT communicator via the control panel’s TIP/RING terminals (which supports the Contact ID communication protocol transmitted by DTMF tones) of the control panel.
 
@@ -234,6 +238,8 @@ The communicator is connected to the keypad bus or serial bus of the control pan
 
 4.  For the direct control of Paradox and Texecom panels enter “**Security panel PC download password**”. It must match the password that is entered in the control panel.
 
+When a DSC panel is connected to both the keypad bus and the TIP/RING terminals, set “**Communication protocol**” to “**Dual tone**” and select the DSC panel model in “**Security panel model**”. Select “**Remote Arm/Disarm**” to control the panel from Protegus2. See 3.2.1.2.
+
 !!! note
     For the direct panel control to work, you will need to change the panel settings. How to do this is described in chapter 4 “Programming the control panel”. In this section you will find information on how to change the PC download/UDL password. **In “User reporting” window, “PROTEGUS Cloud” tab:**
 
@@ -288,7 +294,7 @@ After finishing configuration, click the button **Write \[F5\]** and disconnect 
 
 3.  **Communication type** - select the **IP** connection method.
 
-4.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GUARD receivers).
+4.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GARD receivers).
 
 5.  **Encryption key** - enter the encryption key that is set in the receiver.
 
@@ -353,11 +359,58 @@ Following one of the schematics provided below, connect communicator to the cont
 
 #### DSC
 
+##### Keypad bus
+
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel keypad bus to GT. RED to +DC, BLK to -DC, YEL to CLK, GRN to DATA." src="./wiring-dsc.webp" width="545" height="480" />
+
+!!! note
+    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.2.1.2.
+
+##### Keypad bus and TIP/RING
+
+<img class="wiring-diagram" alt="Wiring diagram: DSC panel to GT. Keypad bus: RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA. Telephone line communicator terminals: panel TIP to GT TIP, panel RING to GT RING." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
+
+The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
+
+When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GT communicator in the “**Panel settings**” window:
+
+1.  Set “**Communication protocol**” to “**Dual tone**”.
+
+2.  Select the DSC panel model in “**Security panel model**”.
+
+3.  Select “**Remote Arm/Disarm**” if you want users to be able to control the panel using the Protegus2 app.
+
+The DSC panel's landline dialer must be programmed to send events, as described in 4.1.1 "DSC".
 
 #### PARADOX
 
+##### Serial port
+
 <img class="wiring-diagram" alt="Wiring diagram: PARADOX panel serial port to GT through the EX-CRP2.4 cable (ordered separately). Red wire to +DC, black to -DC, yellow to CLK, green to DATA." src="./wiring-paradox.webp" width="650" height="480" />
+
+##### Keypad bus and TIP/RING (SP/SP+/MG/MG+)
+
+<img class="wiring-diagram" alt="Wiring diagram: PARADOX SP, SP+, MG or MG+ panel to GT. Keypad bus: +AUX (+12 V) to +DC, -AUX to -DC, GRN to DATA, YEL to CLK. Telephone communicator: panel TIP to GT TIP, panel RING to GT RING." src="./image22.webp" width="650" height="542" />
+
+This connection uses the panel's keypad bus instead of its serial port, so the paid Paradox serial port unlock is not needed.
+
+!!! note
+    This connection needs communicator firmware 1.21 or later.
+
+
+When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GT communicator:
+
+1.  Select “**Dual tone**”.
+
+2.  Select the control panel model “**7. Paradox SP+/MG+ series KeyBus**“.
+
+3.  Select “**Remote Arm/Disarm**” if you want users to be able to control the panel using the Protegus2 app using their own keypad code.
+
+4.  To directly control the security panel, enter the “**Security panel PC download password**”. It must match the password entered in the security panel.
+
+<img alt="TrikdisConfig software, Panel settings tab, TLC group: Communication protocol '2. Dual Tone' (highlighted); Serial Bus group: Event coding protocol 'CID', Security panel model '7. PARADOX SP+/MG+' (highlighted), Remote Arm/Disarm ticked (highlighted), Event unticked, Security panel PC download password '1234' (highlighted)." src="./image23.webp" style="width:7.086614173228346in;height:1.9881889763779528in" />
+
+The Paradox control panel must be programmed to transmit events to the CMS and for remote control from the Protegus2 application, as described in 4.1.2 "PARADOX".
 
 #### CADDX
 
@@ -383,33 +436,6 @@ Following one of the schematics provided below, connect communicator to the cont
 
 <img class="wiring-diagram" alt="Wiring diagram: any control panel's telephone line communicator terminals to GT. +AUX to +DC, -AUX to -DC, TIP to TIP, RING to RING." src="./wiring-control-panel-tip-ring.webp" width="621" height="476" />
 
-### Schematic for wiring of the communicator to the keypad bus and telephone communicator (TIP/RING terminals) of the PARADOX SP/SP+/MG/MG+ control panel
-
-!!! note
-    This connection needs communicator firmware 1.21 or later.
-
-<img alt="Wiring diagram: PARADOX SP, SP+, MG or MG+ panel to GT. Keypad bus: +AUX (+12 V) to +DC, -AUX to -DC, GRN to DATA, YEL to CLK. Telephone communicator: panel TIP to GT TIP, panel RING to GT RING." src="./image22.webp" style="width:3.4666732283464565in;height:2.8900054680664917in" />
-
-When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GT communicator:
-
-1.  Select “**Dual tone**”.
-
-2.  Select the control panel model “**7. Paradox SP+/MG+ series KeyBus**“.
-
-3.  Select “**Remote Arm/Disarm**” if you want users to be able to control the panel using the Protegus2 app using their own keypad code.
-
-4.  To directly control the security panel, enter the “**Security panel PC download password**”. It must match the password entered in the security panel.
-
-<img alt="TrikdisConfig software, Panel settings tab, TLC group: Communication protocol '2. Dual Tone' (highlighted); Serial Bus group: Event coding protocol 'CID', Security panel model '7. PARADOX SP+/MG+' (highlighted), Remote Arm/Disarm ticked (highlighted), Event unticked, Security panel PC download password '1234' (highlighted)." src="./image23.webp" style="width:7.086614173228346in;height:1.9881889763779528in" />
-
-The Paradox control panel must be programmed to transmit events to the CMS and for remote control from the Protegus2 application.
-
-| **Cell** |     **Data**     | **Cell** | **Data** |
-|:--------:|:----------------:|:--------:|:--------:|
-|   801    | \*\*\*\*\*\*\*\* |   815    |  123456  |
-|   811    |       1111       |   911    |   1234   |
-|   812    |       2222       |          |          |
-
 ### Schematic for connecting to panel keyswitch zone
 
 Follow this schematic if the control panel will be armed/disarmed with a GT PGM output turning on/off the panel’s keyswitch zone.
@@ -432,7 +458,7 @@ Connect the input according to the selected input type (NO, NC, NO/EOL, NC/EOL, 
 <img alt="Six input wiring schematics, each from COM to INx. NO: Short - Alarm, Open - Restore. NC: Short - Restore, Open - Alarm. NC with a 2,2k end of line resistor in series (EOL 2,2k): Short - Alarm, Open - Alarm, 2,2k - Restore. NO with a 2,2k EOL resistor in parallel: Short - Alarm, Open - Alarm, 2,2k - Restore. NO with tamper recognition (DEOL): tamper switch and a 2,2k resistor in series, then the NO contact with a second 2,2k resistor across it; Short - Tamper, Open - Tamper, 2,2k - Alarm, 3,3k-5,5k - Restore. NC with tamper recognition (DEOL): the same with an NC contact; Short - Tamper, Open - Tamper, 2,2k - Restore, 3,3k-5,5k - Alarm." src="./image26.webp" style="width:5.169291338582677in;height:4.003937007874016in" />
 
 !!! note
-    If more inputs or outputs need to be connected to the communicator, connect the TRIKDIS iO-8 expander. Connection method is described in the [iO-8 manual](../../../expanders/io-8/index.md) and chapter 3.7 “Schematics for connecting iO-8 expansion modules”.
+    If more inputs or outputs need to be connected to the communicator, connect the TRIKDIS iO-8 expander. Connection method is described in the [iO-8 manual](../../../expanders/io-8/index.md) and chapter 3.6 “Schematics for connecting iO-8 expansion modules”.
 
 ### Schematic for wiring a relay
 
@@ -455,7 +481,7 @@ To start the communicator, turn on the security control panel’s power supply. 
 - “NETWORK” LED illuminates green and blinks yellow when the communicator is registered to the network.
 
 !!! note
-    Sufficient strength of 4G signal is level three (three “NETWORK” indicator flashes in yellow color). / If you count less yellow “NETWORK” LED flashes, the network signal strength is insufficient. We recommend to select a different place to install the communicator, or to use a more sensitive cellular antenna. / If you see a different LED indication, it indicates a certain malfunction. Diagnose it by following the LED indication table in chapter 1.6 “LED indication of operation”. / If the GT indication does not illuminate at all, check the power supply and connections.
+    Sufficient strength of 4G signal is level three (three “NETWORK” indicator flashes in yellow color). / If you count less yellow “NETWORK” LED flashes, the network signal strength is insufficient. We recommend to select a different place to install the communicator, or to use a more sensitive cellular antenna. / If you see a different LED indication, it indicates a certain malfunction. Diagnose it by following the LED indication table in chapter 1.7 “LED indication of operation”. / If the GT indication does not illuminate at all, check the power supply and connections.
 
 ## Programming the control panel
 
@@ -467,7 +493,27 @@ To enable remote control of the security panel, make sure that the checkbox “*
 
 #### DSC
 
-DSC panels do not need to be programmed.
+**Keypad bus.** DSC panels do not need to be programmed.
+
+**Keypad bus and TIP/RING.** Program the panel's landline dialer so that it sends the events. The table is for **DSC PowerSeries PC1616** (**PC1832, PC1864**). With the keypad connected to the panel, enter programming mode: [\*][8][installer code], then enter the section number.
+
+| Section | Value |
+|---------|-------|
+| [301] First telephone number | Any number longer than four digits, without D at the start (for example 5555555). D makes the panel wait for a dial tone; without it the number is dialed faster. The communicator answers every call |
+| [310] System account number | Four-digit account number followed by FF (for example 1234FF). Use HEX A in place of any digit 0 |
+| [311] Partition 1 account number | Four-digit account number. Use HEX A in place of any digit 0 |
+| [350] Communicator format | 03 (Contact ID) for telephone number 1 |
+| [351]–[376] Communicator call directions | Enable the required event groups for telephone number 1: Alarm/Restore, Opening/Closing, Tamper Alarm/Restore, System Maintenance, Test Transmissions. Check Opening/Closing in particular: some DSC panels have it turned off by default |
+| [380] First communicator option | Option 1 ON (communicator enabled). Option 3 OFF (DTMF dialing) |
+| [381] Second communicator option | Option 7 OFF (Contact ID reporting codes are generated automatically) |
+| [320]–[349] Reporting codes | Any value other than 00 for the events to be reported |
+| [015] Third system option | Option 7 OFF (telephone line monitoring, TLM, disabled) |
+
+!!! note
+    Disable telephone line monitoring. If TLM stays enabled, the panel may show a telephone line trouble. The TLM trouble delay is set in section [377].
+
+!!! note
+    The section numbers above are for PC1616, PC1832 and PC1864 (installation guide v4.x). Other DSC models may use different section numbers; see the panel's programming manual.
 
 #### PARADOX
 
@@ -480,6 +526,14 @@ To set this password, with the keypad connected to the security control panel:
 - For MAGELLAN, SPECTRA series: go to cell 911 and enter 4-digit PC download password.
 
 - For DIGIPLEX EVO series: go to cell 3012 and enter 4-digit PC download password.
+
+**Keypad bus and TIP/RING (SP/SP+/MG/MG+).** The panel must also be programmed to transmit events to the CMS and for remote control from the Protegus2 application:
+
+| **Cell** |     **Data**     | **Cell** | **Data** |
+|:--------:|:----------------:|:--------:|:--------:|
+|   801    | \*\*\*\*\*\*\*\* |   815    |  123456  |
+|   811    |       1111       |   911    |   1234   |
+|   812    |       2222       |          |          |
 
 #### TEXECOM
 
@@ -667,11 +721,11 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 3.  Click “**Add new system”** and enter the GT’s “*IMEI/Unique ID*” number. This number can be found on the device and the packaging sticker. Click “**Next”**.
 
-<img alt="Protegus2 app, Scan QR code screen: a callout points to the 'Unique ID/IMEI' field, with text explaining the IMEI code can be found on the package, on the PCB board, or in TrikdisConfig as the Unique ID; below, a 'Scan QR code' button and an example product label with the QR-code area highlighted." src="./image36.webp" style="width:2.858267716535433in;height:3.704724409448819in" />
+![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/gt-add-system-qr-phone.webp){ .trik-mob-img }
 
 4.  Enter the system „**Name**”. Click “**Next**”.
 
-<img alt="Protegus2 app 'Add new system' screen: Name field set to GT, a Background colour picker, Time zone set to Europe/Vilnius, with Cancel and Next buttons." src="./image37.webp" style="width:2.220472440944882in;height:2.220472440944882in" />
+![Protegus2 app 'Add new system' page: Name GT, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/gt-add-system-details-phone.webp){ .trik-mob-img }
 
 ### Additional settings to arm/disarm the system using the control panel’s keyswitch zone
 
@@ -680,7 +734,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 1.  Click „**Continue**“.
 
-<img alt="Protegus2 app screen titled 'The system is not controlled remotely': an illustration of a communicator with NETWORK, DATA, POWER and TROUBLE LEDs and terminals +DC, -DC, CLK, DATA, A485, B485, COM, IN, OUT1, OUT2, beside a puzzled person. Text below: You must connect the output to the security system input terminal and configure Protegus2 Europe to enable or disable your security system. Continue button." src="./image38.webp" style="width:2.220472440944882in;height:3.4803149606299213in" />
+![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/gt-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2.  Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 
@@ -688,13 +742,13 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 4.  Click „**Save**“.
 
-<img alt="Protegus2 app 'Add new area' screen: Area number 1, Area name '1 Area', 'Control with Protegus2 Europe' toggle on, Assigned Output PGM1, Pulse option selected with Pulse interval in seconds set to 3, Level option unselected, Cancel and Save buttons." src="./image39.webp" style="width:2.220472440944882in;height:3.5118110236220472in" />
+![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/gt-add-system-area-phone.webp){ .trik-mob-img }
 
-3.  If there is another Area for the security system, then you need to click “**Click to add an area**”. Setting up the PGM output is similar to that described above.
+5.  If there is another Area for the security system, then you need to click “**Click to add an area**”. Setting up the PGM output is similar to that described above.
 
-4.  After completing the settings, click the “**Skip**” button.
+6.  After completing the settings, click the “**Skip**” button.
 
-<img alt="Protegus2 app 'Areas' screen: list showing '1 Area, Controlled with: PGM1' with a remove (X) button, a plus button and 'Click to add an area' text below, and Skip / Next buttons." src="./image40.webp" style="width:2.2244094488188977in;height:2.0078740157480315in" />
+![Protegus2 app 'Areas' page: area Home, 'Controlled with: PGM1', with a remove button; below it a plus button and 'Click to add an area'. Buttons: Skip, Next.](./protegus-app/gt-add-system-area-list-phone.webp){ .trik-mob-img }
 
 ### Arming/disarming the alarm system with Protegus2
 
@@ -702,7 +756,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 2.  *Protegus2* will receive a message about a change in the status of the security system and the status icon will change its state.
 
-<img alt="Protegus2 app home screen for system GT: status Online with signal bars, '1 Area' showing status Unknown, Arm and Disarm buttons, and a PGM2 output toggle button at bottom left." src="./image41.webp" style="width:2.220472440944882in;height:2.661417322834646in" />
+![Protegus2 app home screen of the GT system: Online, area Home with status Unknown and Arm and Disarm buttons, and a PGM2 output button.](./protegus-app/gt-add-system-dashboard-phone.webp){ .trik-mob-img }
 
 ### Control with SMS messages
 
@@ -738,7 +792,7 @@ After connecting the GT and clicking **Read \[F4\], *TrikdisConfig*** will provi
 | Status         | Operating condition                                |
 | Device         | Device type (GT should be shown)                   |
 | SN             | Device serial number                               |
-| BL             | Browser version                                    |
+| BL             | Bootloader version                                 |
 | FW             | Device firmware version                            |
 | HW             | Device hardware version                            |
 | State          | Connection to program type (via USB or remote)     |
@@ -828,7 +882,7 @@ Communication is encoded and password protected. A TRIKDIS receiver is required 
 
 - **Communication type** - select which method for connecting to the monitoring station receiver will be used: **IP**.
 
-- **Protocol** - select in which coding the events should be sent: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GUARD receivers).
+- **Protocol** - select in which coding the events should be sent: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GARD receivers).
 
 - **Encryption key** - message encryption key. The key written to the communicator must match the receiver’s key.
 
@@ -1105,17 +1159,19 @@ When the configuration and installation is complete, perform a system check:
 
 1.  Generate an event:
 
-- by arming/disarming the system with the control panel’s keypad;
+    - by arming/disarming the system with the control panel’s keypad;
 
-- by triggering a zone alarm when the security system is armed.
+    - by triggering a zone alarm when the security system is armed.
 
-1.  Make sure that the event arrives to the CMS (Central Monitoring Station) and/or is received in the Protegus2 application.
+2.  Make sure that the event arrives to the CMS (Central Monitoring Station) and/or is received in the Protegus2 application.
 
-2.  To test communicator input, trigger it and make sure to receive the correct event.
+3.  To test communicator input, trigger it and make sure to receive the correct event.
 
-3.  To test the communicator outputs, activate them remotely and check their operation.
+4.  To test the communicator outputs, activate them remotely and check their operation.
 
-4.  If the security control panel will be controlled remotely, arm/disarm the security system remotely by using the Protegus2 app.
+5.  If the security control panel will be controlled remotely, arm/disarm the security system remotely by using the Protegus2 app.
+
+6.  If a DSC panel is connected to the keypad bus and the TIP/RING terminals, arm the system and trigger a fire zone alarm. The monitoring station must receive the event with the Contact ID code of the zone type (for example E110), not as general alarm E130.
 
 ## Firmware update
 

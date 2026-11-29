@@ -268,6 +268,9 @@ Sujunkite komunikatorių su centrale pagal vieną iš žemiau pateiktų prijungi
 
 <img class="wiring-diagram" alt="Prijungimo schema: DSC centralės klaviatūros magistralė jungiama prie E16. RED (+12V) jungiamas prie +DC, BLK – prie -DC, YEL – prie CLK, GRN – prie DATA." src="./wiring-dsc.webp" width="545" height="479" />
 
+!!! note "Pastaba"
+    Per klaviatūros magistralę komunikatorius gauna iš centralės bendras zonų būsenas ir negali atskirti zonos tipo (gaisro, įsilaužimo, vandens nuotėkio ir kt.). Visi aliarmai perduodami kaip bendras aliarmas, Contact ID E130, o kai kurie stebėjimo pultai tokius įvykius apdoroja kitaip nei iš tikrųjų suveikusios zonos tipo įvykius. E16 neturi TIP/RING gnybtų. Kad įvykiai būtų perduodami su pačios centralės Contact ID kodais (pvz., E110 gaisro aliarmui), naudokite komunikatorių, kuris jungiamas kartu prie klaviatūros magistralės ir centralės TIP/RING gnybtų: GT, GT+ arba GET.
+
 #### PARADOX
 
 <img class="wiring-diagram" alt="Prijungimo schema: PARADOX centralės nuoseklioji jungtis jungiama prie E16 atskirai užsakomu kabeliu EX-CRP2.4. R (raudona, +12V) jungiamas prie +DC, B (juoda) – prie -DC, Y (geltona) – prie CLK, G (žalia) – prie DATA." src="./wiring-paradox.webp" width="646" height="464" />
@@ -512,10 +515,12 @@ Su Protegus2 vartotojai galės valdyti savo apsaugos sistemą nuotoliniu būdu. 
     
     3.  Prisiregistravęs prie tinklo („NETWORK" LED šviečia žaliai ).
 3. Paspauskite **Pridėti sistemą** ir įveskite E16 MAC adresą. MAC adresą rasite ant gaminio ir pakuotės lipduko. Įvedę, paspauskite „**Toliau**“.
-4. Paspauskite “Pridėti sistemą” ir įveskite *E16* MAC adresą. MAC adresą rasite ant gaminio ir pakuotės lipduko. Įvedę, paspauskite „Toliau“.
-1.  Įveskite sistemos „Pavadinimą“. Spustelėkite „Toliau".
 
-<img alt="Protegus2 lange „Nuskaityti QR kodą“ galima įvesti MAC adresą į lauką „Unikalus ID“ arba nuskaityti pavyzdinėje gaminio etiketėje pažymėtą QR kodą. Išnašoje nurodyta, kad MAC adresas yra ant pakuotės, valdiklio plokštės arba programoje TrikdisConfig kaip unikalus ID. Apačioje yra mygtukai „Atšaukti“ ir „Toliau“." src="./image29.webp" style="width:3.0in;height:3.673228346456693in" />
+![Protegus2 programėlės langas „Nuskaityti QR kodą“ sistemai pridėti: tuščias laukas „Unikalus ID“, „ARBA“, mygtukas „Nuskaityti QR kodą“, užrašas „Nuskaitykite QR kodą arba užpildykite teksto lauką.“ ir gaminio lipduko piešinys su pažymėtu QR kodu. Mygtukai „Atšaukti“ ir „Toliau“.](./protegus-app/e16-add-system-qr-phone.webp){ .trik-mob-img }
+
+4.  Įveskite sistemos „Pavadinimą“. Spustelėkite „Toliau“.
+
+![Protegus2 langas „Pridėti sistemą“: pavadinimas E16, fono spalvos apskritimas „Fonas“ ir laiko juosta Europe/Vilnius. Mygtukai „Atšaukti“ ir „Toliau“.](./protegus-app/e16-add-system-details-phone.webp){ .trik-mob-img }
 
 ### Papildomi nustatymai sistemos įjungimui/išjungimui su jungiklio zoną
 
@@ -526,27 +531,27 @@ Sekite nurodymus žemiau, jei apsaugos centralė bus valdoma su E16 PGM išėjim
 
 1.  Paspauskite „**Tęsti**“.
 
-<img alt="Protegus2 pranešimas „Sistema nėra valdoma nuotoliniu būdu“. Paaiškinime nurodyta prijungti išvestį prie apsaugos sistemos įvesties terminalo ir sukonfigūruoti Protegus2 Europe, kad būtų galima įjungti arba išjungti apsaugos sistemą; apačioje yra „Tęsti“." src="./image30.webp" style="width:2.220472440944882in;height:3.559055118110236in" />
+![Protegus2 langas „Sistema nėra valdoma nuotoliniu būdu“: komunikatoriaus piešinys šalia susimąsčiusio žmogaus, „Ką reikia žinoti!“ ir paaiškinimas, kad išėjimą reikia prijungti prie apsaugos sistemos įvesties ir sukonfigūruoti Protegus2, kad būtų galima įjungti arba išjungti apsaugą. Mygtukas „Tęsti“.](./protegus-app/e16-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Įveskite „**Srities pavadinimas**“. Įgalinkite PGM išėjimo valdymą naudodami Protegus2 programą.
 
-2.  Pasirinkite "**Impulsas**" arba "**Lygis**", priklausomai nuo to, kaip sukonfigūruotas centralės jungiklio zonos tipas. Jei reikia, galite pakeisti „**Impulso**“ intervalą.
-3. Paspauskite „**Išsaugoti**“.
+3.  Pasirinkite "**Impulsas**" arba "**Lygis**", priklausomai nuo to, kaip sukonfigūruotas centralės jungiklio zonos tipas. Jei reikia, galite pakeisti „**Impulso**“ intervalą.
+4. Paspauskite „**Išsaugoti**“.
 
-<img alt="Protegus2 ekranas „Pridėti naują sritį“: srities numeris 1, pavadinimas „Sritis1“, įjungta „Valdyti naudojant Protegus2 Europe“, priskirtas išėjimas PGM1. Pasirinktas „Impulsas“, jo trukmė 3 sekundės; apačioje yra „Išsaugoti“." src="./image31.webp" style="width:2.220472440944882in;height:3.4960629921259843in" />
+![Protegus2 langas „Pridėti naują sritį“: srities numeris 1, srities pavadinimas „Namai“, automatinio apsaugos įjungimo eilutė (reikšmė nukirpta: „Nena…“), automatinis išjungimas išjungtas, „Valdyti naudojant Protegus2“ įjungta, priskirtas išėjimas PGM1, pasirinktas „Impulsas“ su 3 s trukme, „Lygis“ nepasirinktas. Mygtukai „Atšaukti“ ir „Išsaugoti“.](./protegus-app/e16-add-system-area-phone.webp){ .trik-mob-img }
 
-4. Jei apsaugos sistemoje yra kita sritis, tuomet reikia spustelėti „**Spustelėkite, kad pridėtumėte sritį**“. PGM išvesties nustatymas yra panašus į aprašytą aukščiau.
+5. Jei apsaugos sistemoje yra kita sritis, tuomet reikia spustelėti „**Spustelėkite, kad pridėtumėte sritį**“. PGM išvesties nustatymas yra panašus į aprašytą aukščiau.
 
-2.  Atlikę nustatymus, spustelėkite mygtuką „**Praleisti**“.
+6.  Atlikę nustatymus, spustelėkite mygtuką „**Praleisti**“.
 
-<img alt="Protegus2 ekranas „Sritys“: pridėta „Sritis1“, valdoma su PGM1. Po sričių sąrašu yra pridėjimo mygtukas su pliusu, o apačioje – „Praleisti“ ir „Toliau“." src="./image32.webp" style="width:2.220472440944882in;height:2.031496062992126in" />
+![Protegus2 langas „Sritys“: sritis „Namai“, „Valdoma su: PGM1“, su pašalinimo mygtuku; žemiau pliuso mygtukas ir „Spustelėkite, kad pridėtumėte sritį“. Mygtukai „Praleisti“ ir „Toliau“.](./protegus-app/e16-add-system-area-list-phone.webp){ .trik-mob-img }
 
 ### Sistemos įjungimas/išjungimas su *Protegus2*
 
 1.  Pagrindiniame lange spustelėkite būsenos piktogramą „Išjungti“.
-1.  *Protegus2* gaus pranešimą apie pasikeitusią apsaugos sistemos būseną ir būsenos piktograma pakeis jos būseną.
+2.  *Protegus2* gaus pranešimą apie pasikeitusią apsaugos sistemos būseną ir būsenos piktograma pakeis jos būseną.
 
-<img alt="Protegus2 E16 pagrindiniame lange rodoma „Prisijungtas“, „Sritis1“ su būsena „Nežinoma“, mygtukai „Įjungti“ ir „Išjungti“ bei PGM2 valdiklis." src="./image33.webp" style="width:2.220472440944882in;height:2.688976377952756in" />
+![Protegus2 pagrindinis E16 sistemos langas: „Prijungta“, sritis „Namai“ su būsena „Nežinoma“ ir mygtukais „Įjungti“ ir „Išjungti“, PGM2 išėjimo mygtukas.](./protegus-app/e16-add-system-dashboard-phone.webp){ .trik-mob-img }
 
 ## TrikdisConfig langų aprašymas
 
@@ -898,7 +903,7 @@ Komunikatoriaus veikimo programą galima atnaujinti ar pakeisti ir rankiniu būd
 
 Komunikatorių turi įrengti ir prižiūrėti kvalifikuoti specialistai.
 
-Prieš instaliavimą prašome atidžiai perskaityti šį vadovą, kad išvengtumėte klaidų, dėl kurių galimi įrangos darbo sutrikimai ar net rimti gedimai.
+Prieš instaliavimą prašome atidžiai perskaityti šią instrukciją, kad išvengtumėte klaidų, dėl kurių galimi įrangos darbo sutrikimai ar net rimti gedimai.
 
 Prieš jungdami bet kokius elektros kontaktus atjunkite elektros tiekimą.
 

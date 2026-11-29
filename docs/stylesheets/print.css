@@ -37,6 +37,25 @@
     break-after: avoid;
   }
 
+  /* A tab that starts with its window's title ("“Settings” tab", marked .trik-tab-title in the Markdown) and a
+     screenshot: keep the label, the title and the screenshot together. Chrome ignores break-after on the
+     ::before label, and on the SP3 page it left 6 labels and titles at page bottoms with the screenshot on
+     the next page (2026-11-26). Only marked titles, so other pages (GET) paginate exactly as before. */
+  .md-typeset .tabbed-set.tabbed-alternate > .tabbed-content > .tabbed-block[data-label] > p.trik-tab-title:first-child {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  .md-typeset .tabbed-set.tabbed-alternate > .tabbed-content > .tabbed-block[data-label] > p.trik-tab-title:first-child + * {
+    break-before: avoid-page;
+    page-break-before: avoid;
+  }
+
+  .md-typeset .tabbed-set.tabbed-alternate > .tabbed-content > .tabbed-block[data-label]:has(> p.trik-tab-title:first-child):has(> :nth-child(2):last-child) {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
   /* Fallback when the script didn't run: flex column with each label moved above its
      block by Material's print `order` rules. */
   .md-typeset .tabbed-set.tabbed-alternate:not(:has(> .tabbed-content > .tabbed-block[data-label])) {
@@ -121,8 +140,48 @@
     margin: 0 auto 12px;
   }
 
-  .md-typeset h4:has(+ p > img.wiring-diagram) {
+  .md-typeset h4:has(+ p > img.wiring-diagram),
+  .md-typeset h5:has(+ p > img.wiring-diagram),
+  .md-typeset h4:has(+ h5) {
     break-after: avoid;
     page-break-after: avoid;
+  }
+
+  /* Quick setup step cards (.steps-grid, base.user.v2.css): tall phone screenshots, two to a
+     row on screen. In print Chrome split the grid rows across pages: 28 of 32 images were cut
+     in the DSC PowerSeries PDF (2026-11-12). Three cards to a row, each screenshot capped so
+     two rows fit on a page, and a card is never split. */
+  .md-typeset .steps-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .md-typeset .step-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .md-typeset .step-card img {
+    width: auto;
+    max-width: 100%;
+    max-height: 100mm;
+    margin: 6px auto 0;
+  }
+
+  /* No image taller than most of a page: one that is (e.g. the portrait wiring drawings on the
+     LT Honeywell Vista and Interlogix NX-8V2 quick setups) can't be kept whole and gets
+     split wherever it lands, or leaves the page before it empty. object-fit keeps the
+     proportions if the width is fixed. */
+  .md-typeset img {
+    max-height: 200mm;
+    object-fit: contain;
+  }
+
+  /* Setting names that differ between the tools (.trik-term, tool-switcher.css): print both,
+     "Account No. (TrikdisConfig: Object ID)", whatever was chosen on screen. */
+  .md-typeset .trik-term-app,
+  .md-typeset .trik-term-tc,
+  .md-typeset .trik-term-note {
+    display: inline !important;
   }
 }

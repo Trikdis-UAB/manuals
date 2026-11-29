@@ -269,6 +269,9 @@ Following one of the schematics provided below, connect communicator to the cont
 
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel keypad bus to E16. RED (+12V) to +DC, BLK to -DC, YEL to CLK, GRN to DATA." src="./wiring-dsc.webp" width="546" height="481" />
 
+!!! note
+    Over the keypad bus, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. E16 has no TIP/RING terminals. To report events with the panel's own Contact ID codes (for example E110 for a fire alarm), use a communicator that connects to the keypad bus and the panel's TIP/RING terminals together: GT, GT+ or GET.
+
 #### PARADOX
 
 <img class="wiring-diagram" alt="Wiring diagram: PARADOX panel serial port to E16 through the EX-CRP2.4 cable, ordered separately. R (red, +12V) to +DC, B (black) to -DC, Y (yellow) to CLK, G (green) to DATA." src="./wiring-paradox.webp" width="650" height="456" />
@@ -363,7 +366,7 @@ With relay contacts you can control (turn on/off) various electronic appliances.
 
 ### Schematics for connecting iO series expansion modules
 
-If more inputs or outputs need to be connected to the communicator, or if you want to connect a temperature sensor, connect the TRIKDIS iO series wired or wireless output expander. Configuration of expander modules connected to the E16 is described in chapter 6.6 ““RS485 modules” window”.
+If more inputs or outputs need to be connected to the communicator, or if you want to connect a temperature sensor, connect the TRIKDIS iO series wired or wireless output expander. Configuration of expander modules connected to the E16 is described in chapter 6.7 ““RS485 modules” window”.
 
 <img alt="Wiring diagram: control panel to E16, iO, iO-8 and iO-MOD. Power (+12 V): +AUX to each +DC; -AUX to each -DC. RS485: E16 A RS485 to each A (RS485); B RS485 to each B (RS485). Wireless: iO-MOD to iO-WL, up to 300 m. Separate 12-28 V DC, 0,5 A supply to iO-WL +DC and -DC. DS18B20 or DS18S20 sensor: Vdd+ to +5 V, DQ to 1-Wire, COM to COM." src="./image20.webp" style="width:7.0875in;height:3.4944444444444445in" />
 
@@ -378,7 +381,7 @@ To start the communicator, turn on the security control panel’s power supply. 
 !!! note
     If you see a different LED indication, it indicates a certain
     malfunction. Diagnose it by following the LED indication table in
-    chapter 1.5 "LED indication of operation". / If the E16 indication
+    chapter 1.6 "LED indication of operation". / If the E16 indication
     does not illuminate at all, check the power supply and connections.
 ## Programming the control panel 
 
@@ -508,17 +511,18 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 !!! warning "Important"
     When adding the E16 to Protegus2 check if:
 
-    1.  Protegus cloud is enabled. See chapter 6.4 ""User
-        reporting" windows";
+    1.  Protegus cloud is enabled. See chapter 6.4 "User reporting" window;
 
     2.  Power supply is connected ("POWER" LED illuminates green);
 
     3.  Registered to the network ("NETWORK" LED illuminates green).
 3. Click “Add new system” and enter the *E16*’s “*MAC*” number. This number can be found on the device and the packaging sticker. Click “Next”.
 
-2.  Enter the system „Name”. Click "Next".
+![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/e16-add-system-qr-phone.webp){ .trik-mob-img }
 
-<img alt="Protegus2 Scan QR code screen. Enter the MAC address in the Unique ID/IMEI field or tap Scan QR code; the device label shows where to scan. A callout says the MAC address is on the package, PCB board or in TrikdisConfig as a Unique ID. Cancel and Next appear below." src="./image28.webp" style="width:2.858267716535433in;height:3.704724409448819in" />
+4.  Enter the system „Name”. Click "Next".
+
+![Protegus2 app 'Add new system' page: Name E16, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/e16-add-system-details-phone.webp){ .trik-mob-img }
 
 ### Additional settings to arm/disarm the system using the control panel’s keyswitch zone 
 
@@ -529,20 +533,20 @@ Follow the instructions below if the security control panel will be controlled w
 
 1.  Click „**Continue**“.
 
-<img alt="Protegus2 app screen titled 'The system is not controlled remotely': an illustration of a communicator with NETWORK, DATA, POWER and TROUBLE LEDs and terminals +DC, -DC, CLK, DATA, A485, B485, COM, IN, OUT1, OUT2, beside a puzzled person. Text below: You must connect the output to the security system input terminal and configure Protegus2 Europe to enable or disable your security system. Continue button." src="./image29.webp" style="width:2.220472440944882in;height:3.4803149606299213in" />
+![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/e16-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-2.  Click „**Save**“.
+4.  Click „**Save**“.
 
-<img alt="Protegus2 app 'Add new area' screen: Area number 1, Area name '1 Area', 'Control with Protegus2 Europe' toggle on, Assigned Output PGM1, Pulse option selected with Pulse interval in seconds set to 3, Level option unselected, Cancel and Save buttons." src="./image30.webp" style="width:2.220472440944882in;height:3.5118110236220472in" />
+![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/e16-add-system-area-phone.webp){ .trik-mob-img }
 
-3. If there is another Area for the security system, then you need to click “**Click to add an area**”. Setting up the PGM output is similar to that described above.
+5. If there is another Area for the security system, then you need to click “**Click to add an area**”. Setting up the PGM output is similar to that described above.
 
-2.  After completing the settings, click the “**Skip**” button.
+6.  After completing the settings, click the “**Skip**” button.
 
-<img alt="Protegus2 app 'Areas' screen: list showing '1 Area, Controlled with: PGM1' with a remove (X) button, a plus button and 'Click to add an area' text below, and Skip / Next buttons." src="./image31.webp" style="width:2.2244094488188977in;height:2.0078740157480315in" />
+![Protegus2 app 'Areas' page: area Home, 'Controlled with: PGM1', with a remove button; below it a plus button and 'Click to add an area'. Buttons: Skip, Next.](./protegus-app/e16-add-system-area-list-phone.webp){ .trik-mob-img }
 
 ### Arming/disarming the alarm system with Protegus2
 
@@ -550,7 +554,7 @@ Follow the instructions below if the security control panel will be controlled w
 
 2.  *Protegus2* will receive a message about a change in the status of the security system and the status icon will change its state.
 
-<img alt="Protegus2 E16 system home screen shows Online, 1 Area with status Unknown, Arm and Disarm buttons, and a PGM2 control." src="./image32.webp" style="width:2.220472440944882in;height:2.65748031496063in" />
+![Protegus2 app home screen of the E16 system: Online, area Home with status Unknown and Arm and Disarm buttons, and a PGM2 output button.](./protegus-app/e16-add-system-dashboard-phone.webp){ .trik-mob-img }
 
 ## TrikdisConfig window description
 
@@ -566,7 +570,7 @@ After connecting the E16 and clicking **Read [F4], *TrikdisConfig*** will provid
 | Status        | Operating condition                                |
 | Device        | Device type (E16 should be shown)            |
 | SN            | Device serial number                               |
-| BL            | Browser version                                    |
+| BL            | Bootloader version                                 |
 | FW            | Device firmware version                            |
 | HW            | Device hardware version                            |
 | Status        | Connection to program type (via USB or remote)     |

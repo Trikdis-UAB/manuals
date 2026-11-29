@@ -5,11 +5,23 @@
 
 **FAQ system** (support-case-sourced Q&A: entry format, the numbering-exclusion gotcha, nav visibility, how to add an entry): see `agents.md` §13.
 
+**Control-panel manuals** (how the SP5 page was built and how to do SP3 the same way: structure, where facts come from, screenshots, checks): see the `control-panel-manual` skill, `.claude/skills/control-panel-manual/SKILL.md`.
+
 **Who confirms which product facts** (software vs product/commercial vs hardware — who to ask for an unknown, and why the source usually beats asking): see `NOTES/agent-lessons/who-confirms-product-facts.md`.
 
 **Language versions differ** (image numbers, order and even content are not the same across en/lt/es/ru — never map images by number): see `NOTES/agent-lessons/language-versions-differ.md`.
 
+**What the site stores in visitors' browsers** (every cookie, localStorage and sessionStorage key and the cookieless PostHog events, for the cookie/privacy policy; update it with any script that adds a key): see `NOTES/browser-storage.md`.
+
 **Committing while other sessions have work in this tree** (only your lines, even inside a file someone else is editing; rebasing without stash or autostash): see `NOTES/agent-lessons/commit-in-shared-tree.md`.
+
+**Checking PDFs before a print-affecting change ships** (staging builds no PDFs; local export with system Chrome; labels print in capitals; where the check helpers live): see `NOTES/agent-lessons/pdf-print-check.md`.
+
+**Previewing a branch without an approval** (a new `.claude/launch.json` entry makes `preview_start` ask Andrius even though the tool is allowed; use a strict build and the PR's Netlify preview instead): see `NOTES/agent-lessons/preview-without-approval.md`.
+
+**Links to a section** (use the numbered id from the built page; nothing rewrites a link for you, Cyrillic slugs collapse to `3212-tipring`): see `NOTES/agent-lessons/section-anchor-links.md`.
+
+**Swedish manuals (`docs/sv`)** (Sonnet translates page by page, Opus checks; glossary and style from Teletec's Swedish manuals; hidden from the language menu and robots until Erik at Teletec has reviewed): see `projects/swedish/README.md`, then `TRANSLATION-BRIEF.md`.
 
 **Protegus app screenshots** (configurator screens from the released web app with sample data, no device or account; the network guard; adding a screen): see `tools/app-screenshots/README.md`, and the `protegus-app-screenshots` skill (`tools/app-screenshots/skill/SKILL.md`).
 
