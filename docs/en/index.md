@@ -22,6 +22,9 @@ class: language-home
   <span class="nav-callout__text--mobile">Use the ☰ menu to browse manuals by product.</span>
 </div>
 
+<!-- Joy's invitation: support-chat.js fills and shows it where the chat is on. -->
+<div class="trikdocs-chat-invite" data-chat-placement="home" data-pagefind-ignore hidden></div>
+
 ### Quick actions
 
 - Use Search to jump straight to a model or keyword.
