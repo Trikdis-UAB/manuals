@@ -8,7 +8,7 @@
 
 ??? question "Comment configurer un seul lecteur Wiegand (sans clavier) pour impulser une sortie de porte ?"
 
-    --8<-- "en/faq/index.md:sp3-wiegand-reader-door-output-body"
+    --8<-- "fr/faq/index.md:sp3-wiegand-reader-door-output-body"
 
     Voir la section complète : [Association des badges RFID (cartes)](#541-association-des-badges-rfid-cartes).
 
@@ -1220,7 +1220,7 @@ Ces paramètres définissent comment la centrale communique avec les canaux du C
     Vous pouvez ajouter des badges RFID (cartes) en saisissant leurs numéros d’identification dans le champ Tag code de *TrikdisConfig*. Cliquez sur le bouton Write [F5] pour écrire la liste des badges RFID (cartes) dans la centrale.
 
 
---8<-- "en/faq/index.md:sp3-wiegand-reader-door-output"
+--8<-- "fr/faq/index.md:sp3-wiegand-reader-door-output"
 
 <img alt="Carte RFID dont le numéro d'identification imprimé est entouré en rouge près du bord inférieur." src="./image62.webp" style="width:2.3833377077865268in;height:1.5166699475065617in" />
 
