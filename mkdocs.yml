@@ -63,6 +63,9 @@ extra:
   - name: Svenska
     link: /sv/
     lang: sv
+  - name: Français
+    link: /fr/
+    lang: fr
   social:
   - icon: material/help-circle
     name: Support
@@ -531,6 +534,11 @@ plugins:
           - R11: receivers/radio/r11/index.md
           - RR-IP12: receivers/radio/rr-ip12/index.md
         - Telelinje RTH2: receivers/landline/rth2/index.md
+    - locale: fr
+      name: Français
+      build: true
+      nav:
+      - Home: index.md
 - search:
     lang:
     - en
@@ -538,6 +546,7 @@ plugins:
     - es
     - ru
     - sv
+    - fr
     separator: '[\s\-]+'
 - add-number:
     order: 2

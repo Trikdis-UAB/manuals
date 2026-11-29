@@ -1,0 +1,1325 @@
+key	en	fr
+configurators.buttons.readConfig	Read	Lire
+configurators.buttons.writeConfig	Write	Ecrire
+configurators.buttons.close	Close	Fermer
+configurators.buttons.finish	Finish	Terminer
+configurators.buttons.addSystem	Add to app	Ajouter à l'application
+configurators.buttons.connect	Connect	Connecter
+configurators.buttons.downloadSettings	Download settings	Télécharger les paramètres
+configurators.buttons.uploadSettings	Upload settings	Envoyer les paramètres
+configurators.labels.serialNumber	Serial	Série
+configurators.labels.bootVersion	Boot	Démarrer
+configurators.labels.imeiUid	Unique ID	Identifiant unique
+configurators.labels.unsavedData	"Settings have been changed press ""Write"" to save them."	"Les paramètres ont été modifiez. Cliquez sur ""Ecrire"" pour les enregistrer."
+configurators.labels.uidCopy	Unique ID copied	Identifiant unique copié
+configurators.labels.adminCode	Configuration access code	Code administrateur
+configurators.labels.after	after	après
+configurators.labels.msLong	milliseconds	millisecondes
+configurators.labels.secondsLong	seconds	secondes
+configurators.labels.hoursLong	hours	heures
+configurators.labels.days	day(s)	jour(s)
+configurators.labels.enabled	Enabled	Activé
+configurators.labels.disabled	Disabled	Désactivé
+configurators.labels.timeZone	Time zone	Fuseau horaire
+configurators.labels.weekDays.mondayShort	Mon	Lun
+configurators.labels.weekDays.tuesdayShort	Tue	Mar
+configurators.labels.weekDays.wednesdayShort	Wed	Mer
+configurators.labels.weekDays.thursdayShort	Thu	Jeu
+configurators.labels.weekDays.fridayShort	Fri	Ven
+configurators.labels.weekDays.saturdayShort	Sat	Sam
+configurators.labels.weekDays.sundayShort	Sun	Dim
+configurators.labels.none	None	Aucun
+configurators.labels.attempts	attempts	tentatives
+configurators.labels.empty	<empty>	<vide>
+configurators.labels.notAvailableShort	N/A	N/D
+configurators.labels.on	on	le
+configurators.labels.off	off	arrêt
+configurators.labels.year	Year	Année
+configurators.labels.month	Month	Mois
+configurators.labels.day	Day	Jour
+configurators.labels.notSet	Not set	Non-défini
+configurators.labels.times	time(s)	fois
+configurators.labels.metersLong	meters	mètres
+configurators.labels.unsavedConfigChangesQ	Changes have been made to the configuration. If you leave this window, they will not be saved. Are you sure?	Des modifications ont été apportées à la configuration. Si vous quittez cette fenêtre, elles ne seront pas enregistrées. Êtes-vous sûr ?
+configurators.labels.readWhenUnsavedQ	There are unsaved changes. If you read the configuration from the device, these changes will be lost. Do you want to proceed?	Des modifications non enregistrées existent. Si vous lisez la configuration depuis l'appareil, ces modifications seront perdues. Voulez-vous continuer ?
+configurators.labels.lost	Lost	Perdu
+configurators.labels.network	Network	Réseau
+configurators.labels.configFileApplied	Configuration file applied successfully	Fichier de configuration appliqué avec succès
+configurators.labels.configFileApplyError	Error applying configuration file. Please ensure the file is valid and try again.	Erreur lors de l'application du fichier de configuration. Veuillez vérifier que le fichier est valide et réessayer.
+configurators.labels.confirmConfigUpload	Uploading a configuration file will overwrite the currently loaded settings. Are you sure you want to proceed?	L'envoi d'un fichier de configuration écrasera les paramètres actuellement chargés. Êtes-vous sûr de vouloir continuer ?
+configurators.labels.configFileTampered	The configuration file appears to be damaged. Please ensure you are uploading a compatible file.	Le fichier de configuration semble endommagé. Veuillez vous assurer que vous envoyez un fichier compatible.
+configurators.statuses.preparing	Preparing…	Préparation…
+configurators.statuses.reading	Reading configuration…	Lecture de la configuration…
+configurators.statuses.writing	Writing configuration…	Ecriture de la configuration…
+configurators.statuses.restarting	Restarting device…	Redémarrage de l'appareil…
+configurators.statuses.waitingDevice	Waiting for device…	En attente de l'appareil…
+configurators.statuses.readingUsers	Reading user list…	Lecture de la liste d'utilisateurs…
+configurators.statuses.connecting	Connecting…	Connexion…
+configurators.errors.badCode	Incorrect access code	Code administrateur incorrect
+configurators.errors.serverSideError	Server error. If this repeats, please contact us at support@trikdis.lt	Erreur serveur. Si cela se reproduit, veuillez nous contacter via support@trikdis.lt
+configurators.errors.emailIncorrect	Email address seems to be incorrect. Please double check it.	L'adresse e-mail semble erronée. Veuillez la vérifier.
+configurators.errors.badFwVersion	Your device has incompatible firmware version. Minimum supported version is :version	Votre appareil a une version du firmware incompatible. La version minimale prise en charge est :version
+configurators.hid.connectedDevicePrompt	Configurable device connected (Unique ID/IMEI: :imei). Do you want to configure it now?	Appareil configurable connecté (ID unique/IMEI : :imei). Voulez-vous le configurer maintenant ?
+configurators.hid.unableToReadConfigMessage	Unable to read device configuration. Please check that the device is properly connected. If the problem persists, try reconnecting the device and then try again.	Impossible de lire la configuration de l'appareil. Veuillez vérifier que l'appareil est correctement connecté. Si le problème persiste, essayez de reconnecter l'appareil puis réessayez.
+configurators.hid.unableToWriteConfigMessage	Unable to write device configuration. Please check that the device is properly connected. If the problem persists, try reconnecting the device and then try again.	Impossible d'écrire la configuration de l'appareil. Veuillez vérifier que l'appareil est correctement connecté. Si le problème persiste, essayez de reconnecter l'appareil puis réessayez.
+configurators.hid.unsupportedDeviceConfigMessage	This device is not supported for configuration.	Cet appareil n'est pas pris en charge pour la configuration.
+configurators.hid.cannotWriteConfigMessage	Unable to write device configuration. Please check that the device is properly connected. If the problem persists, try reconnecting the device and then try again.	Impossible d'écrire la configuration de l'appareil. Veuillez vérifier que l'appareil est correctement connecté. Si le problème persiste, essayez de reconnecter l'appareil puis réessayez.
+configurators.hid.writeConfigSuccessMessage	Device configuration was written successfully.	La configuration de l'appareil a été écrite avec succès.
+configurators.hid.failedToWriteConfigMessage	Failed to write device configuration. Please ensure the device is properly connected and try again.	Échec de l'écriture de la configuration de l'appareil. Veuillez vous assurer que l'appareil est correctement connecté et réessayer.
+configurators.hid.noSupportedDevices	No supported devices connected.	Aucun appareil pris en charge connecté.
+configurators.hid.howToConnect	How to connect and configure your device	Comment connecter et configurer votre appareil
+configurators.hid.connectViaCable	Connect your supported device to the computer using a USB cable.	Connectez votre appareil pris en charge à l'ordinateur à l'aide d'un câble USB.
+configurators.hid.clickConnectDevice	Click the :button button above.	Cliquez sur le bouton :button ci-dessus.
+configurators.hid.connectDevice	Connect device	Connecter l'appareil
+configurators.hid.selectDeviceWhenPrompted	When prompted, select your device from the list to grant the application access.	Lorsque vous y êtes invité, sélectionnez votre appareil dans la liste pour accorder l'accès à l'application.
+configurators.hid.deviceWillOnceAccessGranted	Once access is granted, your device will appear in the list and be available for configuration.	Une fois l'accès accordé, votre appareil apparaîtra dans la liste et sera disponible pour la configuration.
+configurators.hid.supportedDevices	Currently supported devices	Appareils actuellement pris en charge
+configurators.hid.notConnectedViaUsbPrompt	The device with IMEI :imei is not connected via USB. Do you want to read the configuration remotely?	L'appareil portant l'IMEI :imei n'est pas connecté via USB. Voulez-vous lire la configuration à distance ?
+configurators.inOut.function	Function	Fonction
+configurators.inOut.in	IN	ENTRÉE
+configurators.inOut.out	OUT	SORTIE
+configurators.inOut.alarm	Alarm	Alarme
+configurators.inOut.tamper	Tamper	Autoprotection
+configurators.inOut.io	I/O	E/S
+configurators.navigation.dashboard	Dashboard	Tableau de bord
+configurators.navigation.systemOptions	System options	Options système
+configurators.navigation.areasAndZones	Areas and zones	Partitions et zones
+configurators.navigation.accessControl	Access control	Contrôle d'accès
+configurators.navigation.terminals	Terminals	Bornes
+configurators.navigation.devicesAndInterfaces	Devices & Interfaces	Appareils et interfaces
+configurators.navigation.users	Users	Utilisateurs
+configurators.navigation.panelEvents	System events	Événements de la centrale
+configurators.navigation.automation	Automation	Automatisation
+configurators.navigation.communicationChildren.connection	Networks	Connexion
+configurators.navigation.communicationChildren.cmsReporting	CMS Reporting	Transmission télésurveillance
+configurators.navigation.areasAndZonesChildren.areas	Areas (Partitions)	Partitions
+configurators.navigation.accessControlChildren.doors	Doors	Portes
+configurators.navigation.accessControlChildren.interlock	Interlock	Verrouillage mutuel
+configurators.navigation.devicesAndInterfacesChildren.keypads	Keypads	Claviers
+configurators.navigation.devicesAndInterfacesChildren.expanders	Expanders	Extensions
+configurators.navigation.devicesAndInterfacesChildren.wireless	Wireless	Sans fil
+configurators.navigation.devicesAndInterfacesChildren.temperatureSensors	Sensors	Capteurs de température
+configurators.navigation.devicesAndInterfacesChildren.cameras	Cameras	Caméras
+configurators.navigation.usersChildren.userList	User list	Liste des utilisateurs
+configurators.navigation.usersChildren.groups	Groups	Groupes
+configurators.navigation.usersChildren.importExport	Import/export	Importation/exportation
+configurators.navigation.usersChildren.blacklist	Black list	Liste noire
+configurators.navigation.automationChildren.schedules	Schedules	Plannings
+configurators.navigation.automationChildren.scenes	Scenes	Scènes
+configurators.navigation.automationChildren.holidays	Holidays	Jours fériés
+configurators.navigation.diagnosticsChildren.walktest	Walktest	Test de marche
+configurators.navigation.diagnosticsChildren.log	Log	Journal
+configurators.navigation.diagnosticsChildren.exportImportSettings	Export/import settings	Exporter/importer les paramètres
+configurators.navigation.diagnosticsChildren.systemRestore	System restore	Restauration du système
+configurators.settings.labels.objectId	Account ID	N° de compte
+configurators.settings.labels.objectName	Object Name	Nom du compte
+configurators.settings.labels.simCard	SIM Card	Carte SIM
+configurators.settings.labels.lastUsed	Last used	Dernière utilisation
+configurators.settings.labels.connectedVia	Connected via	Connecté via
+configurators.settings.labels.clearHistory	Clear history	Effacer l'historique
+configurators.settings.labels.noModule	No device	Aucun appareil
+configurators.settings.labels.viaCloud	Via Protegus2 cloud	Via le cloud Protegus2
+configurators.settings.labels.lastConfigured	Last configured	Dernière configuration
+configurators.settings.labels.updateTo	Update to	Mettre à jour vers
+configurators.settings.labels.upToDate	Up to date	À jour
+configurators.settings.labels.mac	MAC Address	Adresse MAC
+configurators.settings.labels.ntpServerAddress	NTP Server Address (LAN or WiFi)	Adresse du serveur NTP (LAN ou WiFi)
+configurators.settings.labels.accountId	Account ID	ID de compte
+configurators.settings.labels.moduleId	Module ID	ID du module
+configurators.settings.labels.connectivity	Connectivity	Connectivité
+configurators.settings.labels.status	Status	État
+configurators.settings.labels.ipAddress	IP Address	Adresse IP
+configurators.settings.labels.gateway	Gateway	Passerelle
+configurators.settings.labels.operator	Operator/SSID	Opérateur
+configurators.settings.labels.signalQuality	Signal	Signal/Qualité
+configurators.settings.labels.faultTrouble	Fault	Défaut
+configurators.settings.labels.number	Number	Numéro
+configurators.settings.labels.refreshStatus	Refresh status	Actualiser l'état
+configurators.settings.labels.name	Name	Nom
+configurators.settings.labels.area	Area	Partition
+configurators.settings.labels.definition	Definition	Définition
+configurators.settings.labels.input	Input	Entrée
+configurators.settings.labels.nameProperties	:name properties	Propriétés de :name
+configurators.settings.labels.resetIOTerminal	Reset I/O terminal	Réinitialiser la borne E/S
+configurators.settings.labels.enterZoneName	Enter zone name	Saisir le nom de la zone
+configurators.settings.labels.assignTerminal	Assign terminal	Affecter une borne
+configurators.settings.labels.assignArea	Assign area	Affecter une partition
+configurators.settings.labels.delay	MIN MAX alarm delay	Temporisation
+configurators.settings.labels.intelliZone	Intelli zone	Zone Intelli
+configurators.settings.labels.zoneBehavior	Zone Behavior	Comportement de la zone
+configurators.settings.labels.chime	Chime (Entry alert)	Carillon (alerte d'entrée)
+configurators.settings.labels.allowBypass	Can be bypassed	Autoriser l'exclusion
+configurators.settings.labels.forceArm	Auto bypass on arm (force arm)	Armement forcé
+configurators.settings.labels.statusReminder	Violation reminder	Rappel d'état
+configurators.settings.labels.interval	Reminder interval	Intervalle
+configurators.settings.labels.report	Report	Transmission
+configurators.settings.labels.cmsStation	CMS (Central monitoring station)	TLS (station de télésurveillance centrale)
+configurators.settings.labels.terminal	Terminal	Borne
+configurators.settings.labels.wireless	Wireless	Sans fil
+configurators.settings.labels.keypad	Keypad	Clavier
+configurators.settings.labels.details	Details	Détails
+configurators.settings.labels.sensor	Sensor	Capteur
+configurators.settings.labels.noAreasEnabled	No areas enabled	Aucune partition activée
+configurators.settings.labels.resetSensor	Reset sensor	Réinitialiser le capteur
+configurators.settings.labels.inactiveTime	Inactivity time	Durée d’inactivité
+configurators.settings.labels.addManually	Add manually	Ajouter manuellement
+configurators.settings.labels.deviceType	Device type	Type d’appareil
+configurators.settings.labels.areas	Areas	Partitions
+configurators.settings.labels.outputs	Outputs	Sorties
+configurators.settings.troubles.1	AC Fault	Défaut secteur
+configurators.settings.troubles.2	Battery Trouble	Défaut de batterie
+configurators.settings.troubles.3	Aux Trouble	Défaut auxiliaire
+configurators.settings.troubles.4	Bell Missing	Sirène manquante
+configurators.settings.troubles.5	Bell Overcurrent	Surintensité de la sirène
+configurators.settings.troubles.6	CMS Communication Trouble	Défaut de communication télésurveillance
+configurators.settings.troubles.7	RS485 Module Fault	Défaut du module RS485
+configurators.settings.troubles.8	Wireless Device Lost	Appareil sans fil perdu
+configurators.settings.troubles.9	Wireless Device Low Battery	Batterie faible de l'appareil sans fil
+configurators.settings.troubles.10	Fire Loop Trouble	Défaut de boucle incendie
+configurators.settings.troubles.11	Tamper Fault	Défaut d'autoprotection
+configurators.settings.troubles.12	2-Wire Fire Sensors in Alarm	Détecteurs incendie 2 fils en alarme
+configurators.settings.troubles.13	Antimasking fault	Défaut d'antimasquage
+configurators.settings.sections.configuration.enterModuleIdForConfiguration	Enter the Unique ID for remote configuration	Saisissez l'ID unique pour la configuration à distance
+configurators.settings.sections.configuration.usbConfigRequiresAccess	USB configuration requires granting access when a device is connected.	La configuration USB nécessite l'octroi d'un accès lorsqu'un appareil est connecté.
+configurators.settings.sections.configuration.howToStartProgramming	To start programming, connect the device via USB or enter its IMEI or MAC address.	Pour commencer la programmation, connectez l'appareil via USB ou saisissez son adresse IMEI ou MAC.
+configurators.settings.sections.configuration.enterModuleId	Enter Unique ID	Saisir l'ID unique
+configurators.settings.sections.configuration.moduleConfiguration	Device Configuration	Configuration de l'appareil
+configurators.settings.sections.configuration.unregisteredUsersUsbConfigOnly	Unregistered users can only access USB configuration. Log in to configure devices remotely.	Les utilisateurs non enregistrés ne peuvent accéder qu'à la configuration USB. Connectez-vous pour configurer les appareils à distance.
+configurators.settings.sections.configuration.usbConfiguration	USB Device Configuration	Configuration de l'appareil USB
+configurators.settings.sections.configuration.recentlyUsedModulesNote	Recent devices	Appareils récents
+configurators.settings.sections.configuration.noRecentlyUsedModules	No recent devices	Aucun appareil récent
+configurators.settings.sections.configuration.noDevicesMatchingSearchQuery	No devices matching the search query were found.	Aucun appareil correspondant à la recherche n'a été trouvé.
+configurators.settings.sections.configuration.recentlyUsedModulesBleNote	Note: Bluetooth configuration not available from recent list.	Remarque : la configuration Bluetooth n’est pas disponible depuis la liste des appareils récents.
+configurators.settings.sections.configuration.ble.title	Bluetooth Configuration	Configuration Bluetooth
+configurators.settings.sections.configuration.ble.deniedWarning	Bluetooth access is required for device configuration. Please grant Bluetooth permissions and try again.	L’accès Bluetooth est requis pour configurer l’appareil. Autorisez Bluetooth, puis réessayez.
+configurators.settings.sections.configuration.ble.configuration	Bluetooth Device Configuration	Configuration de l’appareil Bluetooth
+configurators.settings.sections.configuration.ble.enterSetupToken	Enter setup token	Saisir le jeton de configuration
+configurators.settings.sections.configuration.ble.description	To configure the device via Bluetooth, enter UID and setup token. This token is required to establish a secure connection between the device and the application. The token can be found by scanning the 'BT PAIRING' QR code.	Pour configurer l’appareil via Bluetooth, saisissez l’UID et le jeton de configuration. Ce jeton est nécessaire pour établir une connexion sécurisée entre l’appareil et l’application. Vous le trouverez en scannant le code QR « BT PAIRING ».
+configurators.settings.sections.configuration.ble.errors.invalidServiceUuid	Invalid Bluetooth service identifier. Please try again.	Identifiant de service Bluetooth non valide. Réessayez.
+configurators.settings.sections.configuration.ble.errors.unsupported	Bluetooth Low Energy is not supported on this device.	Le Bluetooth Low Energy n’est pas pris en charge par cet appareil.
+configurators.settings.sections.configuration.ble.errors.adapterOff	Bluetooth is turned off. Please enable Bluetooth and try again.	Le Bluetooth est désactivé. Activez-le, puis réessayez.
+configurators.settings.sections.configuration.ble.errors.scannerUnavailable	Bluetooth scanner is unavailable. Please try again in a moment.	Le scanner Bluetooth est indisponible. Réessayez dans un instant.
+configurators.settings.sections.configuration.ble.errors.permissionDenied	Bluetooth permissions are required. Please grant them in Settings.	Les autorisations Bluetooth sont requises. Accordez-les dans les Paramètres.
+configurators.settings.sections.configuration.ble.errors.scanFailed	Scanning for nearby devices failed. Please try again.	La recherche des appareils à proximité a échoué. Réessayez.
+configurators.settings.sections.configuration.ble.errors.deviceNotFound	Device not found. Make sure it is powered on and within range.	Appareil introuvable. Vérifiez qu’il est allumé et à portée.
+configurators.settings.sections.configuration.ble.errors.connectionFailed	Connection to the device failed. Please try again.	La connexion à l’appareil a échoué. Réessayez.
+configurators.settings.sections.configuration.ble.errors.serviceDiscoveryFailed	Could not read the device's capabilities. Please try again.	Impossible de read the appareil's capabilities. Veuillez try again.
+configurators.settings.sections.configuration.ble.errors.serviceNotFound	The required service was not found on this device.	Le service requis est introuvable sur cet appareil.
+configurators.settings.sections.configuration.ble.errors.connectFailed	Could not initiate a connection to the device.	Impossible d’établir une connexion avec l’appareil.
+configurators.settings.sections.configuration.ble.errors.connectionTimeout	Connection timed out. Move closer to the device and try again.	La connexion a expiré. Rapprochez-vous de l’appareil et réessayez.
+configurators.settings.sections.configuration.ble.errors.disconnected	The operation was cancelled because the device disconnected.	L’opération a été annulée car l’appareil s’est déconnecté.
+configurators.settings.sections.configuration.ble.errors.unrecognizedDevice	The connected device is not recognized as a compatible device.	L’appareil connecté n’est pas reconnu comme compatible.
+configurators.settings.sections.configuration.ble.errors.adapterNotAvailable	Bluetooth adapter is not available. Please ensure your device supports Bluetooth and that it is enabled.	L’adaptateur Bluetooth est indisponible. Vérifiez que votre appareil prend en charge Bluetooth et qu’il est activé.
+configurators.settings.sections.configuration.ble.errors.userCancelled	The operation was cancelled by the user.	L’opération a été annulée par l’utilisateur.
+configurators.settings.sections.configuration.ble.errors.permissionDeniedWeb	Bluetooth permissions are required to configure the device. Please grant permissions and try again.	Les autorisations Bluetooth sont requises pour configurer l’appareil. Accordez-les, puis réessayez.
+configurators.settings.sections.configuration.ble.errors.att.writeNotPermitted	This device does not allow writing to the selected characteristic.	Cet appareil n’autorise pas l’écriture dans la caractéristique sélectionnée.
+configurators.settings.sections.configuration.ble.errors.att.insufficientAuthentication	Authentication is required to perform this operation.	Une authentification est requise pour effectuer cette opération.
+configurators.settings.sections.configuration.ble.errors.att.invalidLength	The data sent to the device has an invalid length.	Les données envoyées à l’appareil ont une longueur non valide.
+configurators.settings.sections.configuration.ble.errors.att.operationTimeout	The operation timed out. Move closer to the device and try again.	L’opération a expiré. Rapprochez-vous de l’appareil et réessayez.
+configurators.settings.sections.configuration.ble.errors.att.failed	A communication error occurred. Please try again.	Une erreur de communication s’est produite. Réessayez.
+configurators.settings.sections.systemOptions.title	System Options	Options du système
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.title	System Identity & Behavior	Identité et comportement du système
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.systemBehavior	System Behavior	Comportement du système
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.clearBufferEventsAfterReboot	Clear buffer events after reboot	Effacer les événements en mémoire après le redémarrage
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.powerFailureDelay	Power failure delay	Temporisation de coupure d'alimentation
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.incommingCallHandling	Incoming Call Handling	Gestion des appels entrants
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.hangUpCallAfter	Hang-up call after	Raccrocher l'appel après
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.preventEventFlooding	Prevent event flooding (Suspend reporting)	Prévenir l'afflux d'événements (suspendre la transmission)
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.suspendIfRepeating	Suspend if the same event repeats more than	Suspendre si le même événement se répète plus de
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.within	within	dans un délai de
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.resumeReportingAfter	Resume reporting automatically after	Reprendre la transmission automatiquement après
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.callAttemptsToUser	Call attempts to user	Tentatives d'appel vers l'utilisateur
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.wiredZoneResistor	Wired Zone Resistor Values (EOL Type)	Valeurs de résistance des zones filaires (type EOL)
+configurators.settings.sections.systemOptions.systemIdentityAndBehavior.eolResistorConfiguration	EOL Resistor Configuration	Configuration des résistances EOL
+configurators.settings.sections.systemOptions.accessAndPermissions.title	Access & Permissions	Accès et autorisations
+configurators.settings.sections.systemOptions.accessAndPermissions.extraSecurityNote	These codes are extra security layer used for direct system configuration locally (via USB, Bluetooth and Protegus 2).	Ces codes constituent une couche de sécurité supplémentaire utilisée pour la configuration directe et locale du système (via USB, Bluetooth et Protegus 2).
+configurators.settings.sections.systemOptions.accessAndPermissions.administrator	Full access	Administrateur
+configurators.settings.sections.systemOptions.accessAndPermissions.forSmsProgramming	SMS programming	Pour la programmation par SMS
+configurators.settings.sections.systemOptions.accessAndPermissions.installer	Limited access	Installateur
+configurators.settings.sections.systemOptions.accessAndPermissions.installerPermissions	Limited access permissions	Autorisations de l'installateur
+configurators.settings.sections.systemOptions.accessAndPermissions.cloudAccessCode	Cloud access code	Code d'accès au cloud
+configurators.settings.sections.systemOptions.timeAndLanguage.title	Time & Language	Heure et langue
+configurators.settings.sections.systemOptions.timeAndLanguage.timeZone	Time zone	Fuseau horaire
+configurators.settings.sections.systemOptions.timeAndLanguage.timeSynchronization	Time synchronization	Synchronisation de l'heure
+configurators.settings.sections.systemOptions.timeAndLanguage.daylightSavingTime	Daylight saving time	Heure d'été
+configurators.settings.sections.systemOptions.timeAndLanguage.textEncoding	Text encoding	Encodage du texte
+configurators.settings.sections.systemOptions.timeAndLanguage.periodicTimeCheck	Periodic time update	Vérification périodique de l'heure
+configurators.settings.sections.systemOptions.timeAndLanguage.checkInterval	Update interval	Intervalle de vérification
+configurators.settings.sections.systemOptions.timeAndLanguage.panelCurrentTime	Panel current time	Heure actuelle de la centrale
+configurators.settings.sections.systemOptions.timeAndLanguage.setFromPc	Set from PC	Définir depuis le PC
+configurators.settings.sections.systemOptions.armingRestrictions.title	Arming Restrictions	Restrictions d'armement
+configurators.settings.sections.systemOptions.armingRestrictions.selectWhichTroublesShouldPreventArming	Select which troubles should prevent the system from being armed.	Sélectionnez les défauts qui doivent empêcher l'armement du système.
+configurators.settings.sections.object.title	Object	Objet
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.0	English	Anglais
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.1	Baltic	Balte
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.2	Cyrillic alphabet	Alphabet cyrillique
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.3	Central European	Europe centrale
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.4	Greek	Grec
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.5	Turkish	Turc
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.6	Hebrew	Hébreu
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.7	Arabic	Arabe
+configurators.settings.sections.systemOptionsSystemGeneralGeneral.languageList.8	Vietnamese	Vietnamien
+configurators.settings.sections.systemOptionsPartitions.addArea	Add new area	Ajouter une nouvelle partition
+configurators.settings.sections.systemOptionsPartitions.addAreas	Add areas	Ajouter des partitions
+configurators.settings.sections.systemOptionsPartitions.singlePartition	Area	Partition
+configurators.settings.sections.systemOptionsPartitions.partitionName	Area name	Nom de la partition
+configurators.settings.sections.systemOptionsPartitions.entryDelay	Entry delay	Temporisation d'entrée
+configurators.settings.sections.systemOptionsPartitions.exitDelay	Exit delay	Temporisation de sortie
+configurators.settings.sections.systemOptionsPartitions.bellTime	Bell time	Durée de la sirène
+configurators.settings.sections.systemOptionsPartitions.squack	Squawk	Bip de confirmation
+configurators.settings.sections.systemOptionsPartitions.reArm	Re-ARM	Réarmement
+configurators.settings.sections.systemOptionsPartitions.keyswitch	Keyswitch mode	Mode interrupteur à clé
+configurators.settings.sections.systemOptionsPartitions.keyswitchModes.level	Level	Niveau
+configurators.settings.sections.systemOptionsPartitions.keyswitchModes.pulse	Pulse	Impulsion
+configurators.settings.sections.systemOptionsPartitions.tamper	Tamper action	Action en cas d'autoprotection
+configurators.settings.sections.systemOptionsPartitions.tamperActions.silent	No area alarm	Silencieuse
+configurators.settings.sections.systemOptionsPartitions.tamperActions.audibleArmed	Alarm when armed	Sonore lorsque armé
+configurators.settings.sections.systemOptionsPartitions.tamperActions.audible	Always alarm	Toujours sonore
+configurators.settings.sections.systemOptionsPartitions.stayModes.arm	Arm away	Armement total
+configurators.settings.sections.systemOptionsPartitions.stayModes.sleep	Sleep	Nuit
+configurators.settings.sections.systemOptionsPartitions.stayModes.stay	Stay	Présence
+configurators.settings.sections.systemOptionsPartitions.zonesViolatedTotal	Zones (Violated/Total)	Zones (en défaut/total)
+configurators.settings.sections.systemOptionsPartitions.removeArea	Remove area	Supprimer la partition
+configurators.settings.sections.systemOptionsPartitions.enterPartitionNumber	Enter partition number	Saisir le numéro de partition
+configurators.settings.sections.systemOptionsPartitions.enterPartitionName	Enter partition name	Saisir le nom de la partition
+configurators.settings.sections.systemOptionsPartitions.assignZone	Assigned zone	Affecter une zone
+configurators.settings.sections.systemOptionsPartitions.enterEntryDelay	Enter entry delay	Saisir la temporisation d'entrée
+configurators.settings.sections.systemOptionsPartitions.enterExitDelay	Enter exit delay	Saisir la temporisation de sortie
+configurators.settings.sections.systemOptionsPartitions.enterSirenTime	Enter siren time	Saisir la durée de la sirène
+configurators.settings.sections.systemOptionsPartitions.advanced	Advanced	Avancé
+configurators.settings.sections.systemOptionsPartitions.autoArm	Auto-arm	Armement automatique
+configurators.settings.sections.systemOptionsPartitions.autoArmTime	Auto-arm time	Heure d'armement automatique
+configurators.settings.sections.systemOptionsPartitions.armModeIfNoExit	Arm mode if no exit	Mode d'armement si aucune sortie
+configurators.settings.sections.systemOptionsPartitions.intellizoneDelay	Intellizone delay	Temporisation Intellizone
+configurators.settings.sections.systemOptionsPartitions.conditionalArming	Conditional arming	Armement conditionnel
+configurators.settings.sections.systemOptionsPartitions.messages.areaNumberChangeMessage	Changing the area number will replace the current parameters and discard unsaved changes.	La modification du numéro de partition remplacera les paramètres actuels et annulera les modifications non enregistrées.
+configurators.settings.sections.systemOptionsPartitions.messages.reArmMessage	Automatically arm the system after it has been disarmed via the APP or by phone, if no system zone has been violated.	Réarme automatiquement la partition après un événement d'alarme et l'expiration de la sirène pour assurer une protection continue.
+configurators.settings.sections.systemOptionsPartitions.messages.autoArmMessage	Automatically arm the area after a set time, regardless of any conditions.	Arme automatiquement la partition après une période d'inactivité définie.
+configurators.settings.sections.systemOptionsPartitions.messages.intellizoneDelayMessage	At least two zones must trigger within the configured time.	Au moins deux zones doivent se déclencher dans le délai configuré.
+configurators.settings.sections.systemOptionsPartitions.messages.armModeIfNoExitMessage	Redefines the arming mode to STAY/SLEEP if no one exits the premises during the countdown.	Redéfinit le mode d'armement sur PRÉSENCE/NUIT si personne ne quitte les lieux pendant le compte à rebours.
+configurators.settings.sections.systemOptionsPartitions.messages.conditionalArmingMessage	Linked Area Arming: Select which other areas must be armed for this specific area to be armed automatically. If the selected areas are not secured, this area will remain disarmed.	Armement de partitions liées : sélectionnez quelles autres partitions doivent être armées pour que cette partition s'arme automatiquement. Si les partitions sélectionnées ne sont pas sécurisées, cette partition restera désarmée.
+configurators.settings.sections.systemOptionsAccess.permissions.edit	Read/Write	Modifiable
+configurators.settings.sections.systemOptionsAccess.permissions.view	Read only	Visible
+configurators.settings.sections.systemOptionsAccess.permissions.hidden	Hidden	Masqué
+configurators.settings.sections.systemOptionsSystemGeneralTime.timeSyncServers.0	Disabled	Désactivé
+configurators.settings.sections.systemOptionsSystemGeneralTime.timeSyncServers.4	Cloud application	Application cloud
+configurators.settings.sections.systemOptionsSystemGeneralTime.timeSyncServers.5	CMS1	TLS1
+configurators.settings.sections.systemOptionsSystemGeneralTime.timeSyncServers.6	CMS2	TLS2
+configurators.settings.sections.communicationConnection.status.dis	Disabled	Désactivé
+configurators.settings.sections.communicationConnection.status.fault	Fault	Défaut
+configurators.settings.sections.communicationConnection.status.act	Active	Actif
+configurators.settings.sections.communicationConnection.status.cms	CMS	TLS
+configurators.settings.sections.communicationConnection.status.back	Standby	Veille
+configurators.settings.sections.communicationConnection.dhcpStatus.stat	Disabled	Désactivé
+configurators.settings.sections.communicationConnection.dhcpStatus.fail	No IP obtained	Aucune IP obtenue
+configurators.settings.sections.communicationConnection.dhcpStatus.ok	Enabled	Activé
+configurators.settings.sections.communicationConnection.troubles.sim	No SIM	Pas de SIM
+configurators.settings.sections.communicationConnection.troubles.pin	PIN error	Erreur PIN
+configurators.settings.sections.communicationConnection.troubles.lte	LTE issues	Problèmes LTE
+configurators.settings.sections.communicationConnection.troubles.gsm	Unable to register to network	Impossible de s'enregistrer sur le réseau
+configurators.settings.sections.communicationConnection.troubles.com	Unknown error	Erreur inconnue
+configurators.settings.sections.communicationConnection.troubles.ssid	No SSID	Pas de SSID
+configurators.settings.sections.communicationConnection.troubles.con	Not connected to SSID	Non connecté au SSID
+configurators.settings.sections.communicationConnection.troubles.int	No internet	Pas d'Internet
+configurators.settings.sections.communicationConnection.troubles.sel	Method not selected	WiFi non sélectionné comme type de connexion
+configurators.settings.sections.communicationConnection.troubles.cab	No LAN cable	Pas de câble LAN
+configurators.settings.sections.communicationConnection.troubles.dhcp	DHCP trouble	Problème DHCP
+configurators.settings.sections.communicationConnection.troubles.dns	DNS trouble	Problème DNS
+configurators.settings.sections.communicationConnection.troubles.volt	No voltage	Pas de tension
+configurators.settings.sections.communicationConnection.off	OFF	ARRÊT
+configurators.settings.sections.communicationConnection.mainPath	Main path	Canal principal
+configurators.settings.sections.communicationConnection.backUp	Back up	Secours
+configurators.settings.sections.communicationConnection.fallbackBackUp	Fallback back up	Secours de repli
+configurators.settings.sections.communicationConnection.switchBackTo	Switch back to	Revenir à
+configurators.settings.sections.communicationConnection.after	after	après
+configurators.settings.sections.communicationConnection.reportingToCms	Reporting to CMS	Transmission vers la télésurveillance
+configurators.settings.sections.communicationConnection.reportingToCloud	Reporting to Cloud	Transmission vers le cloud
+configurators.settings.sections.communicationConnection.pin	SIM PIN	PIN
+configurators.settings.sections.communicationConnection.simIccidLock	SIM ICCID Lock	Verrouillage ICCID SIM
+configurators.settings.sections.communicationConnection.preferredNetwork	Preferred network	Réseau préféré
+configurators.settings.sections.communicationConnection.networkDatabase	Network database	Base de données réseau
+configurators.settings.sections.communicationConnection.faultIndication	Fault indication	Indication de défaut
+configurators.settings.sections.communicationConnection.hideSimWarning	Hide SIM warning	Masquer l'avertissement SIM
+configurators.settings.sections.communicationConnection.useSmsCallsWithInternet	Use SMS/Calls with internet	Utiliser les SMS/appels avec Internet
+configurators.settings.sections.communicationConnection.disableSimData	Disable SIM data	Désactiver les données SIM
+configurators.settings.sections.communicationConnection.subnetMask	Subnet mask	Masque de sous-réseau
+configurators.settings.sections.communicationConnection.gatewayAddress	Gateway address	Adresse de la passerelle
+configurators.settings.sections.communicationConnection.trouble	Show trouble if any	Défaut
+configurators.settings.sections.communicationConnection.reportParallelCms	Report in parallel with CMS	Transmettre en parallèle au CMS
+configurators.settings.sections.communicationConnection.sendToCloudAndCms	Send to Protegus2 at the same time as CMS, not only after delivery.	Envoyer à Protegus2 en même temps qu’au CMS, et pas seulement après la livraison.
+configurators.settings.sections.communicationConnection.cloudSettings	Cloud settings	Cloud paramètres
+configurators.settings.sections.communicationConnection.enableCloudService	Enable cloud service	Activer le service cloud
+configurators.settings.sections.communicationReportingCmsReporting.primaryChannel	Primary channel	Canal principal
+configurators.settings.sections.communicationReportingCmsReporting.backupChannel	Backup channel	Canal de secours
+configurators.settings.sections.communicationReportingCmsReporting.backupChannel2	Backup channel 2	Canal de secours 2
+configurators.settings.sections.communicationReportingCmsReporting.parallelChannel	Parallel channel	Canal parallèle
+configurators.settings.sections.communicationReportingCmsReporting.parallelBackupChannel	Parallel backup channel	Canal de secours parallèle
+configurators.settings.sections.communicationReportingCmsReporting.parallelBackupChannel2	Parallel backup channel 2	Canal de secours parallèle 2
+configurators.settings.sections.communicationReportingCmsReporting.commType	Communication type	Type de communication
+configurators.settings.sections.communicationReportingCmsReporting.communicationMethod	Communication method	Méthode de communication
+configurators.settings.sections.communicationReportingCmsReporting.host	Domain or IP	Domaine ou IP
+configurators.settings.sections.communicationReportingCmsReporting.protocol	Protocol	Protocole
+configurators.settings.sections.communicationReportingCmsReporting.phone	Phone number	Numéro de téléphone
+configurators.settings.sections.communicationReportingCmsReporting.enableEncryption	Enable encryption	Activer le chiffrement
+configurators.settings.sections.communicationReportingCmsReporting.encryptionKey	Encryption key	Clé de chiffrement
+configurators.settings.sections.communicationReportingCmsReporting.keyIsHex	Key is HEX	Clé au format HEX
+configurators.settings.sections.communicationReportingCmsReporting.domainOrIp	Domain or IP	Domaine ou IP
+configurators.settings.sections.communicationReportingCmsReporting.messages.smsPrimaryChannelUnavailable	When SMS is set as the primary channel, a backup is unavailable. SMS is a one-way reporting method and does not support the two-way communication required for connection supervision.	Lorsque le SMS est défini comme canal principal, aucun secours n'est disponible. Le SMS est une méthode de transmission unidirectionnelle et ne prend pas en charge la communication bidirectionnelle requise pour la supervision de la connexion.
+configurators.settings.sections.communicationReportingCmsReporting.enableFallbackSmsChannel	Enable fallback SMS channel	Activer le canal SMS de repli
+configurators.settings.sections.communicationReportingCmsReporting.enableBackupChannel	Enable backup channel	Activer le canal de secours
+configurators.settings.sections.communicationReportingCmsReporting.number	Number	Numéro
+configurators.settings.sections.communicationReportingCmsReporting.behavior	Behavior	Comportement
+configurators.settings.sections.communicationReportingCmsReporting.fallback	Fallback	Repli
+configurators.settings.sections.communicationReportingCmsReporting.switchToBackupAfter	Switch to backup after	Basculer vers le secours après
+configurators.settings.sections.communicationReportingCmsReporting.switchBackToPrimaryAfter	Switch back to primary after	Revenir au canal principal après
+configurators.settings.sections.communicationReportingCmsReporting.startTest	Start test	Démarrer le test
+configurators.settings.sections.communicationReportingCmsReporting.periodicTest	Periodic test	Test périodique
+configurators.settings.sections.communicationReportingCmsReporting.backupCommTest	Communication path test	Test de communication de secours
+configurators.settings.sections.communicationReportingCmsReporting.networkIpPing	Network (IP) Ping	Ping réseau (IP)
+configurators.settings.sections.communicationReportingCmsReporting.smsPing	SMS Ping	Ping SMS
+configurators.settings.sections.communicationReportingCmsReporting.testEvery	Test every	Tester tous les
+configurators.settings.sections.zones.noZonesFound	No zones found	Aucune zone trouvée
+configurators.settings.sections.zones.keypadId	Keypad :id IN	Clavier :id ENTRÉE
+configurators.settings.sections.zones.wirelessDeviceId	:device ID	ID :device
+configurators.settings.sections.zones.wlSirenTamperId	Wireless siren tamper ID	ID d'autoprotection de la sirène sans fil
+configurators.settings.sections.zones.wlShSirenTamperId	Wireless ShS siren tamper ID	ID d'autoprotection de la sirène ShS sans fil
+configurators.settings.sections.zones.wkKeypadTamperId	Wireless keypad tamper ID	ID d'autoprotection du clavier sans fil
+configurators.settings.sections.zones.keyfobId	Keyfob ID	ID de la télécommande
+configurators.settings.sections.zones.4ioAsFire	2-wire fire zone	Zone incendie 2 fils
+configurators.settings.sections.zones.vibrationSensor	Vibration sensor	Capteur de vibration
+configurators.settings.sections.zones.addNewZone	Add new zone	Ajouter une nouvelle zone
+configurators.settings.sections.zones.addAtzZone	Add ATZ zone	Ajouter une zone ATZ
+configurators.settings.sections.zones.addMultipleZones	Add multiple zones	Ajouter plusieurs zones
+configurators.settings.sections.zones.addFromTemplate	Add from template	Ajouter à partir d'un modèle
+configurators.settings.sections.zones.atzZoneProperties	ATZ Zone properties	Propriétés de la zone ATZ
+configurators.settings.sections.zones.configureAtzZonesMessage	Configure two logical zones on a single physical terminal	Configurer deux zones logiques sur une seule borne physique
+configurators.settings.sections.zones.addMultipleZonesDescription	Select multiple available terminals and apply shared properties to create several zones at once.	Sélectionnez plusieurs bornes disponibles et appliquez des propriétés communes pour créer plusieurs zones à la fois.
+configurators.settings.sections.zones.noTerminalAssignedQ	No terminal assigned to this zone. It will be removed from other settings that use it, such as scenes. Do you want to continue?	Aucune borne affectée à cette zone. Voulez-vous continuer ?
+configurators.settings.sections.zones.status.bypass	Bypassed	Exclue
+configurators.settings.sections.zones.status.violated	Violated	En défaut
+configurators.settings.sections.zones.status.trouble	Trouble	Défaut
+configurators.settings.sections.zones.definitions.sp5.0	24 Hour	24 heures
+configurators.settings.sections.zones.definitions.sp5.1	Keyswitch	Interrupteur à clé
+configurators.settings.sections.zones.definitions.sp5.2	Instant	Instantanée
+configurators.settings.sections.zones.definitions.sp5.3	Voltage	Tension
+configurators.settings.sections.zones.definitions.sp5.4	Fire	Incendie
+configurators.settings.sections.zones.definitions.sp5.5	Delay	Temporisée
+configurators.settings.sections.zones.definitions.sp5.6	Interior	Intérieure
+configurators.settings.sections.zones.definitions.sp5.7	Silent	Silencieuse
+configurators.settings.sections.zones.definitions.sp5.8	Silent 24h	Silencieuse 24 h
+configurators.settings.sections.zones.definitions.sp5.9	Interior Stay	Intérieure Présence
+configurators.settings.sections.zones.definitions.sp5.10	Instant Stay	Instantanée Présence
+configurators.settings.sections.zones.definitions.sp5.11	Delay 2	Temporisée 2
+configurators.settings.sections.zones.definitions.sp5.12	Mimic	Mimétique
+configurators.settings.sections.zones.internalZones.sp5.0	SP5 1 I/O	SP5 1 E/S
+configurators.settings.sections.zones.internalZones.sp5.1	SP5 2 I/O	SP5 2 E/S
+configurators.settings.sections.zones.internalZones.sp5.2	SP5 3 I/O	SP5 3 E/S
+configurators.settings.sections.zones.internalZones.sp5.3	SP5 4 I/O	SP5 4 E/S
+configurators.settings.sections.zones.internalZones.sp5.4	SP5 5 I/O	SP5 5 E/S
+configurators.settings.sections.zones.internalZones.sp5.5	SP5 6 I/O	SP5 6 E/S
+configurators.settings.sections.zones.internalZones.sp5.6	SP5 7 I/O	SP5 7 E/S
+configurators.settings.sections.zones.internalZones.sp5.7	SP5 8 I/O	SP5 8 E/S
+configurators.settings.sections.zones.internalZones.sp5.8	SP5 9 I/O	SP5 9 E/S
+configurators.settings.sections.zones.internalZones.sp5.9	SP5 10 I/O	SP5 10 E/S
+configurators.settings.sections.wireless.title	Wireless devices	Appareils sans fil
+configurators.settings.sections.wireless.noDevicesFound	No wireless devices found	Aucun appareil sans fil trouvé
+configurators.settings.sections.wireless.battery	Battery	Batterie
+configurators.settings.sections.wireless.deleteDevice	Delete Sensor	Supprimer le capteur
+configurators.settings.sections.wireless.backToList	Back to list	Retour à la liste
+configurators.settings.sections.wireless.applyFromTemplate	Apply from template	Appliquer à partir d'un modèle
+configurators.settings.sections.wireless.statusScanning	Status: Scanning	État : Recherche en cours
+configurators.settings.sections.wireless.learnModeSubtitle	System is now in learning mode and is listening for new devices.	Le système est maintenant en mode d'apprentissage et est à l'écoute de nouveaux appareils.
+configurators.settings.sections.wireless.learnPressKey	Press networking key according to the prompt until the sensor/device green light lasts for 2 seconds.	Appuyez sur la touche d'association selon l'invite jusqu'à ce que le voyant vert du capteur/de l'appareil reste allumé pendant 2 secondes.
+configurators.settings.sections.wireless.learnAutoDetect	The system will automatically detect all new devices that send a signal.	Le système détectera automatiquement tous les nouveaux appareils qui envoient un signal.
+configurators.settings.sections.wireless.devicesSuccessfullyPaired	The following devices were successfully paired.	Les appareils suivants ont été associés avec succès.
+configurators.settings.sections.wireless.configureToAssignAreas	Please configure them to assign them to areas.	Veuillez les configurer pour les affecter à des partitions.
+configurators.settings.sections.wireless.notConfigured	Not Configured	Non configuré
+configurators.settings.sections.wireless.configured	Configured	Configuré
+configurators.settings.sections.wireless.noNewDevicesFound	No new devices were found.	Aucun nouvel appareil n'a été trouvé.
+configurators.settings.sections.wireless.noDevicesPairingHint	Make sure the device is in pairing mode and within range, then try scanning again.	Assurez-vous que l'appareil est en mode d'association et à portée, puis relancez la recherche.
+configurators.settings.sections.wireless.scanningEndsIn	Scanning will end in: :seconds s	La recherche se terminera dans : :seconds s
+configurators.settings.sections.wireless.scanComplete	Scan Complete: :count New Device(s) Added	Recherche terminée : :count nouvel(s) appareil(s) ajouté(s)
+configurators.settings.sections.wireless.learningFail1	The operation is aborted. Check that all Areas are disarmed and the System has no faults.	L'opération est interrompue. Vérifiez que toutes les partitions sont désarmées et que le système ne présente aucun défaut.
+configurators.settings.sections.wireless.learningFail2	Learning mode was terminated due to timeout or internal error	Le mode d'apprentissage a été interrompu en raison d'un délai d'attente ou d'une erreur interne.
+configurators.settings.sections.wireless.noWirelessReceiver	There is no wireless sensor receiver in the system	Il n'y a aucun récepteur de capteurs sans fil dans le système.
+configurators.settings.sections.wireless.types.sp5.1	PIR detector	Détecteur PIR
+configurators.settings.sections.wireless.types.sp5.2	Magnetic contact	Contact magnétique
+configurators.settings.sections.wireless.types.sp5.3	Flood detector	Détecteur d'inondation
+configurators.settings.sections.wireless.types.sp5.4	Smoke detector	Détecteur de fumée
+configurators.settings.sections.wireless.types.sp5.5	Glass detector	Détecteur de bris de verre
+configurators.settings.sections.wireless.types.sp5.6	Vibration detector	Détecteur de vibration
+configurators.settings.sections.wireless.types.sp5.7	Combo detector	Détecteur combiné
+configurators.settings.sections.wireless.types.sp5.8	Siren	Sirène
+configurators.settings.sections.wireless.types.sp5.9	Keyfob	Télécommande
+configurators.settings.sections.wireless.types.sp5.10	ShockSensor siren	Sirène ShockSensor
+configurators.settings.sections.wireless.types.sp5.11	Wireless keypad	Clavier sans fil
+configurators.settings.sections.wireless.types.sp5.12	Camera PIR	PIR à caméra
+configurators.settings.sections.wireless.types.sp5.13	2-wire wireless PGM	PGM sans fil 2 fils
+configurators.settings.sections.wireless.types.sp5.14	2-wire wireless zone	Zone sans fil 2 fils
+configurators.settings.sections.wireless.types.sp5.15	Repeater	Répéteur
+configurators.settings.sections.wireless.types.sp5.16	SH Smoke S	Détecteur de fumée SFW2
+configurators.settings.sections.wireless.types.sp5.17	Magnetic contact (square)	Contact magnétique (carré)
+configurators.settings.sections.wireless.types.sp5.18	Panic button	Bouton panique
+configurators.settings.sections.wireless.assignedUser	Assigned user	Utilisateur affecté
+configurators.settings.sections.wireless.key3	Key 3 action	Action de la touche 3
+configurators.settings.sections.wireless.key4	Key 4 action	Action de la touche 4
+configurators.settings.sections.wireless.keyActions.none	None	Aucune
+configurators.settings.sections.wireless.keyActions.arm	Arm	Armer
+configurators.settings.sections.wireless.keyActions.disarm	Disarm	Désarmer
+configurators.settings.sections.wireless.keyActions.stay	Stay	Armement Présence
+configurators.settings.sections.wireless.keyActions.sleep	Sleep	Armement Nuit
+configurators.settings.sections.wireless.keyActions.panic	Panic	Panique
+configurators.settings.sections.wireless.keyActions.silentPanic	Silent panic	Panique silencieuse
+configurators.settings.sections.keypads.alarmTypes.audible	Audible	Sonore
+configurators.settings.sections.keypads.alarmTypes.silent	Silent	Silencieuse
+configurators.settings.sections.keypads.scanForNewKeypads	Scan for new keypads	Rechercher de nouveaux claviers
+configurators.settings.sections.keypads.noKeypadsFound	No keypads found	Aucun clavier trouvé
+configurators.settings.sections.keypads.globalKeypadParameters	Global Keypad Parameters	Paramètres globaux du clavier
+configurators.settings.sections.keypads.allConnectedKeypadsDescription	These settings apply to ALL connected keypads.	Ces paramètres s'appliquent à TOUS les claviers connectés.
+configurators.settings.sections.keypads.securityAndAccess	Security & Access	Sécurité et accès
+configurators.settings.sections.keypads.duressCodeType	Duress code type	Type de code de contrainte
+configurators.settings.sections.keypads.lockKeypadFor	Lock keypad for	Verrouiller le clavier pendant
+configurators.settings.sections.keypads.incorrectCodes	:numberOf incorrect codes.	Après :numberOf codes incorrects.
+configurators.settings.sections.keypads.allowQuickArm	ARM without code	Autoriser l'armement rapide
+configurators.settings.sections.keypads.sixDigitUserCode	6-digit user code	Code utilisateur à 6 chiffres
+configurators.settings.sections.keypads.emergencyAlarms	Emergency Alarms	Alarmes d'urgence
+configurators.settings.sections.keypads.emergencyAlarmsDescription	Select how the system should react to emergency calls from a keypad.	Sélectionnez la manière dont le système doit réagir aux appels d'urgence émis depuis un clavier.
+configurators.settings.sections.keypads.panicAlarm	Panic Alarm	Alarme panique
+configurators.settings.sections.keypads.medicalAlarm	Medical Alarm	Alarme médicale
+configurators.settings.sections.keypads.fireAlarm	Fire Alarm	Alarme incendie
+configurators.settings.sections.keypads.technicalSettings	Technical Settings	Paramètres techniques
+configurators.settings.sections.keypads.customEntryBeep	Custom Entry Beep	Bip d'entrée personnalisé
+configurators.settings.sections.keypads.enableFingerprintSupport	Enable Fingerprint Support	Activer la prise en charge des empreintes digitales
+configurators.settings.sections.keypads.doNotChangeCharset	Do Not Change Charset	Ne pas modifier le jeu de caractères
+configurators.settings.sections.keypads.duressCodeTypes.higherLastDigit	Higher last digit	Dernier chiffre supérieur
+configurators.settings.sections.keypads.duressCodeTypes.zeroInsteadOfFirst	Zero instead of first digit	Zéro à la place du premier chiffre
+configurators.settings.sections.keypads.scanForNewDevices	Scan for new devices	Rechercher de nouveaux appareils
+configurators.settings.sections.keypads.scanningTitle	Scanning Keypad and RS485 buses	Recherche sur les bus clavier et RS485
+configurators.settings.sections.keypads.scanningSubtitle	This may take up to 60 seconds.	Cela peut prendre jusqu'à 60 secondes.
+configurators.settings.sections.keypads.deviceType	Device Type	Type d'appareil
+configurators.settings.sections.keypads.busAddress	Bus/Address	Bus/Adresse
+configurators.settings.sections.sensors.liveReading	Live Reading	Lecture en direct
+configurators.settings.sections.sensors.assignedTo	Assigned to	Affecté à
+configurators.settings.sections.sensors.noSensorsFound	No sensors found	Aucun capteur trouvé
+configurators.settings.sections.sensors.typeVoltageInternal	Voltage (internal)	Tension (interne)
+configurators.settings.sections.sensors.typeTemperatureZone	Temperature (zone)	Température (zone)
+configurators.settings.sections.sensors.typeWirelessTemperature	Wireless Temperature	Température sans fil
+configurators.settings.sections.sensors.typeWirelessHumidity	Wireless Humidity	Humidité sans fil
+configurators.settings.sections.sensors.typeWirelessVoltage	Wireless Voltage	Tension sans fil
+configurators.settings.sections.sensors.typeKeypadTemperature	Keypad Temperature	Température du clavier
+configurators.settings.sections.sensors.assignThermostat	Assign thermostat	Affecter un thermostat
+configurators.settings.sections.sensors.bConstant	B Constant	Constante B
+configurators.settings.sections.sensors.sensorInput	Sensor input	Entrée de capteur
+configurators.settings.sections.sensors.noTerminalAssignedQ	No terminal assigned to this sensor. It will be removed from other settings that use it, such as scenes and thermostats. Do you want to continue?	Aucune borne n’est affectée à ce capteur. Voulez-vous continuer ?
+configurators.settings.sections.modulesRs485.scanForNewExpanders	Scan for new expanders	Rechercher de nouvelles extensions
+configurators.settings.sections.modulesRs485.noExpandersFound	No expanders found	Aucune extension trouvée
+configurators.settings.sections.modulesRs485.modules.0	None	Aucun
+configurators.settings.sections.modulesRs485.modules.2	FLS Fuel Sensor	Capteur de carburant FLS
+configurators.settings.sections.modulesRs485.modules.30	iO expander	Extension iO
+configurators.settings.sections.modulesRs485.modules.31	iO-WL radio expander	Extension radio iO-WL
+configurators.settings.sections.modulesRs485.modules.37	iO-MO expander	Extension iO-MO
+configurators.settings.sections.modulesRs485.modules.38	iO-LO expander	Extension iO-LO
+configurators.settings.sections.modulesRs485.modules.41	iO8 expander	Extension iO8
+configurators.settings.sections.modulesRs485.modules.42	T16 communicator	Communicateur T16
+configurators.settings.sections.modulesRs485.modules.74	iO8-Lora expander	Extension iO8-Lora
+configurators.settings.sections.modulesRs485.modules.79	T16v2 communicator	Communicateur T16v2
+configurators.settings.sections.modulesRs485.addManuallyWarning	Use when automatic scan doesn't detect the device. Normally, use <b>Scan for new expanders</b> instead. The device connects automatically via RS485 once registered.	Use when automatic scan doesn't detect the appareil. Normally, use <b>Scan for new expanders</b> instead. The appareil connects automatically via RS485 once registered.
+configurators.settings.sections.modulesRs485.serialNumberHint	Printed on the device label	Inscrit sur l’étiquette de l’appareil
+configurators.settings.sections.modulesRs485.addExpanderButton	Add expander	Ajouter un expandeur
+configurators.settings.sections.modulesRs485.noAvailableSlots	No available slots. Remove an expander first.	Aucun emplacement disponible. Retirez d’abord un expandeur.
+configurators.settings.sections.cameras.noCamerasFound	No cameras found	Aucune caméra trouvée
+configurators.settings.sections.thermostats.noThermostatsFound	No thermostats found	Aucun thermostat trouvé
+configurators.settings.sections.thermostats.removeThermostat	Remove thermostat	Supprimer le thermostat
+configurators.settings.sections.thermostats.if	if	si
+configurators.settings.sections.thermostats.then	then	alors
+configurators.settings.sections.thermostats.when	When	Lorsque
+configurators.settings.sections.thermostats.isBelow	is below	est inférieur à
+configurators.settings.sections.thermostats.isAbove	is above	est supérieur à
+configurators.settings.sections.thermostats.selectTriggerSubtitle	Select a trigger that will start action.	Sélectionnez un déclencheur qui lancera l'action.
+configurators.settings.sections.thermostats.selectActionSubtitle	Select an action that will be performed.	Sélectionnez une action à exécuter.
+configurators.settings.sections.terminals.header	Assign terminal function	Affecter une fonction à la borne
+configurators.settings.sections.terminals.moreFunctions	More functions	Autres fonctions
+configurators.settings.sections.terminals.zoneInputTitle	Zone input	Entrée de zone
+configurators.settings.sections.terminals.zoneInputDesc	The terminal acts as a sensor or detector input. A new logical zone is created and assigned to an area — configure its type (entry delay, instant, 24h fire, tamper) and alarm behavior independently.	Le terminal agit comme un capteur ou un détecteur d'entrée. Une nouvelle zone logique est créée et assignée à une partition — configurez son type (temporisation d'entrée, instantané, incendie 24h, autoprotection) et son comportement d'alarme indépendamment.
+configurators.settings.sections.terminals.assignZoneInput	Assign zone input	Affecter une entrée de zone
+configurators.settings.sections.terminals.pgmOutputTitle	PGM output	Sortie PGM
+configurators.settings.sections.terminals.pgmOutputDesc	The terminal drives an external device — relay, lock, gate motor, or indicator light. Set its operating mode (level, pulse), activation conditions, and link it to areas, automation rules, or manual control.	The borne drives an external appareil — relay, lock, gate motor, or indicator light. Set its operating mode (level, pulse), activation conditions, and link it to partitions, automation rules, or manual contrôle.
+configurators.settings.sections.terminals.assignPgmOutput	Assign PGM output	Affecter une sortie PGM
+configurators.settings.sections.terminals.temperatureDesc	Connects an NTC 10K resistive temperature sensor. Measured values are visible in Protegus and can be used as conditions in automation rules — e.g. trigger an output when temperature exceeds a threshold.	Connects an NTC 10K resistive temperature capteur. Measured values are visible in Protegus and can be used as conditions in automation rules — e.g. trigger an sortie when temperature exceeds a threshold.
+configurators.settings.sections.terminals.assignTemperature	Assign temperature input	Assign temperature entrée
+configurators.settings.sections.terminals.voltageDesc	Measures an external DC voltage (0–12V, or 0-30V if IO8). The value is visible in Protegus and can trigger automation rules — e.g. detect battery charge level or external power presence.	Mesure une tension continue externe (0-30 V). La valeur est visible dans Protegus et peut déclencher des règles d'automatisation — par exemple détecter le niveau de charge de la batterie ou la présence d'une alimentation externe.
+configurators.settings.sections.terminals.assignVoltage	Assign voltage input	Assign voltage entrée
+configurators.settings.sections.terminals.resistanceDesc	Measures the resistance of an external element (e.g. an NTC or resistive sensor). The value is visible in Protegus and can be used as a condition in automation rules.	Measures the resistance of an external element (e.g. an NTC or resistive capteur). The value is visible in Protegus and can be used as a condition in automation rules.
+configurators.settings.sections.terminals.assignResistance	Assign resistance input	Assign resistance entrée
+configurators.settings.sections.terminals.infoNote	Additional function types — 2-wire fire loop (IO10 only) and wireless module inputs — will be available in the full configuration.	Ajouteritional fonction types — 2-wire fire loop (IO10 only) and wireless module entrées — will be disponible in the full configuration.
+configurators.settings.sections.terminals.techInfo	Tech. info	Informations techniques
+configurators.settings.sections.terminals.addName	+ Add name	+ Ajouter un nom
+configurators.settings.sections.terminals.assignFunction	Assign function	Affecter une fonction
+configurators.settings.sections.terminals.noTerminalsFound	No terminals found	Aucune borne trouvée
+configurators.settings.sections.terminals.available	-- Available --	-- Disponible --
+configurators.settings.sections.terminals.availableTerminal	-- Available terminal --	-- Borne disponible --
+configurators.settings.sections.terminals.printList	Print list	Imprimer la liste
+configurators.settings.sections.terminals.noAvailableZones	No available zones	Aucune zone disponible
+configurators.settings.sections.terminals.noAvailableSensors	No available sensors	Aucun capteur disponible
+configurators.settings.sections.terminals.noAvailableOutputs	No available outputs	Aucune sortie disponible
+configurators.settings.sections.outputs.pulseTime	Pulse time	Durée de l’impulsion
+configurators.settings.sections.outputs.modes.level	Level	Niveau
+configurators.settings.sections.outputs.modes.pulse	Pulse	Impulsion
+configurators.settings.sections.users.summary.totalUsers	Total users	Nombre total d’utilisateurs
+configurators.settings.sections.users.summary.totalUsersHint	Panel user slot limit	Limite des emplacements utilisateur du panneau
+configurators.settings.sections.users.summary.supervisors	Supervisors	Superviseurs (Master inclus)
+configurators.settings.sections.users.summary.supervisorsAvailable	:available of :total available	:available sur :total disponibles
+configurators.settings.sections.users.summary.appUsers	App users	Utilisateurs de l'application
+configurators.settings.sections.users.summary.appUsersHint	Connected to Protegus2	Connecté à Protegus2
+configurators.settings.sections.users.summary.inactiveUsersHint	Hidden from normal workflows	Masqués des flux de travail normaux
+configurators.settings.sections.users.titles.newUser	New user	Nouvel utilisateur
+configurators.settings.sections.users.titles.editGroup	Edit group: :group	Modifier le groupe : :group
+configurators.settings.sections.users.titles.addGroups	Add groups	Ajouter des groupes
+configurators.settings.sections.users.titles.addToBlacklist	Add to black list	Ajouter à la liste noire
+configurators.settings.sections.users.titles.editBlacklistEntry	Edit black list entry	Modifier l'entrée de la liste noire
+configurators.settings.sections.users.sections.identity	Panel user identity	Identité de l'utilisateur du panneau
+configurators.settings.sections.users.sections.validity	Validity	Validité
+configurators.settings.sections.users.sections.validityPeriod	Validity period	Période de validité
+configurators.settings.sections.users.sections.accessCredentials	Access credentials	Identifiants d'accès
+configurators.settings.sections.users.sections.controlPermissions	Control permissions	Autorisations de contrôle
+configurators.settings.sections.users.sections.dialControl	Dial / call control	Numérotation / contrôle d'appel
+configurators.settings.sections.users.sections.smsNotifications	Notifications	Notifications SMS
+configurators.settings.sections.users.sections.groupAssignment	Group assignment	Affectation de groupe
+configurators.settings.sections.users.buttons.deleteUser	Delete user	Supprimer l’utilisateur
+configurators.settings.sections.users.buttons.deleteGroup	Delete group	Supprimer le groupe
+configurators.settings.sections.users.buttons.deleteEntry	Delete entry	Supprimer l’entrée
+configurators.settings.sections.users.buttons.changeNumber	Change number	Modifier le numéro
+configurators.settings.sections.users.buttons.addInPermissions	+ Add in Permissions tab	+ Ajouter dans l'onglet Autorisations
+configurators.settings.sections.users.labels.credentials	Credentials	Identifiants
+configurators.settings.sections.users.labels.permissions	Permissions	Autorisations
+configurators.settings.sections.users.labels.permissionsSummary	Permissions summary	Résumé des autorisations
+configurators.settings.sections.users.labels.assignedUsers	Assigned users	Utilisateurs affectés
+configurators.settings.sections.users.labels.blockedIdentifier	Blocked identifier	Identifiant bloqué
+configurators.settings.sections.users.labels.systemProfile	System profile	Profil système
+configurators.settings.sections.users.labels.userNumber	User number	Numéro d’utilisateur
+configurators.settings.sections.users.labels.autoAssigned	auto-assigned	auto-affecté
+configurators.settings.sections.users.labels.entryLimit	Entry limit	Limite d'entrées
+configurators.settings.sections.users.labels.unlimited	Unlimited	Illimité
+configurators.settings.sections.users.labels.rfidCard	RFID / Card number	RFID / Numéro de carte
+configurators.settings.sections.users.labels.enableValidity	Limit access to a time period	Activer la validité de l’accès
+configurators.settings.sections.users.labels.allowArm	Allow arm	Autoriser l’armement
+configurators.settings.sections.users.labels.allowDisarm	Allow disarm	Autoriser le désarmement
+configurators.settings.sections.users.labels.allowControl	Allow control	Autoriser le contrôle
+configurators.settings.sections.users.labels.dial	Dial	Appeler
+configurators.settings.sections.users.labels.dialTargets	Automatic control targets	Cibles de contrôle d'appel
+configurators.settings.sections.users.labels.assignedGroup	Assigned group	Groupe affecté
+configurators.settings.sections.users.labels.forwardSms	Forward unknown SMS	Transférer les SMS
+configurators.settings.sections.users.labels.receiveAckSms	Command replies (ACK)	Recevoir le SMS ACK
+configurators.settings.sections.users.labels.greetings	Greeting SMS on new user	Message d'accueil à l'appel
+configurators.settings.sections.users.labels.basePermissions	Base permissions	Autorisations de base
+configurators.settings.sections.users.labels.individualAdditions	Individual additions	Ajouts individuels
+configurators.settings.sections.users.labels.allOutputs	All outputs	Toutes les sorties
+configurators.settings.sections.users.labels.noRestriction	No restriction — always allowed	Aucune restriction — toujours autorisé
+configurators.settings.sections.users.labels.scheduleSlot	Schedule :no	Programme :no
+configurators.settings.sections.users.labels.validUntil	Valid until :date	Valide jusqu'au :date
+configurators.settings.sections.users.labels.appAccessPending	App access pending	Accès à l'application en attente
+configurators.settings.sections.users.labels.setupPending	Setup pending	Configuration en attente
+configurators.settings.sections.users.messages.infoNote	User slots follow panel logic — installer authorization is a separate concept, not a user role.	Les emplacements utilisateur suivent la logique du panneau — l'autorisation d'installateur est un concept distinct, pas un rôle utilisateur.
+configurators.settings.sections.users.messages.noUsersFound	No users found	Aucun utilisateur trouvé
+configurators.settings.sections.users.messages.noGroupsFound	No groups found	Aucun groupe trouvé
+configurators.settings.sections.users.messages.noBlacklistFound	No entries found	Aucune entrée trouvée
+configurators.settings.sections.users.messages.readFailed	Could not read users from the panel.	Impossible de lire les utilisateurs depuis le panneau.
+configurators.settings.sections.users.messages.blacklistLimitReached	Black list is full	La liste noire est pleine.
+configurators.settings.sections.users.messages.userSlotsFull	All :total user slots are in use.	Les :total emplacements utilisateur sont tous utilisés.
+configurators.settings.sections.users.messages.areasHint	Arm/disarm permissions by area	Autorisations d'armement/désarmement par partition
+configurators.settings.sections.users.messages.outputsHint	Output control permissions	Autorisations de contrôle des sorties
+configurators.settings.sections.users.messages.validityOptional	optional — for temporary groups	facultatif — pour les groupes temporaires
+configurators.settings.sections.users.messages.deleteUserQ	Delete user :user? All authorization methods will be cleared, the user will be removed from other settings that use it, such as scenes, and from the panel when the configuration is written.	Supprimer l'utilisateur :user ? Toutes les méthodes d'autorisation seront effacées et l'utilisateur sera retiré du panneau lors de l'écriture de la configuration.
+configurators.settings.sections.users.messages.groupBanner	Permissions are inherited from the assigned group(s), combined so any group that allows an action wins · Individual editing is locked while in a group	Membre du groupe :group · Les autorisations du groupe constituent la base — l'onglet Autorisations affiche les ajouts individuels qui étendent le groupe pour cet utilisateur uniquement.
+configurators.settings.sections.users.messages.numberRangeHint	Any free number :min–:max	Tout numéro libre entre :min et :max
+configurators.settings.sections.users.messages.numberRangeError	Enter a number between :min and :max.	Saisissez un numéro entre :min et :max.
+configurators.settings.sections.users.messages.numberTakenError	Number :no is already used — choose a free number.	Le numéro :no est déjà utilisé — choisissez un numéro libre.
+configurators.settings.sections.users.messages.entryLimitHint	Leave empty for unlimited access	Laisser vide pour un accès illimité.
+configurators.settings.sections.users.messages.supervisorLimitHint	Maximum of :total supervisors reached.	Nombre maximal de :total superviseurs atteint.
+configurators.settings.sections.users.messages.allowControlUserHint	Enable door and output control for this user	Activer le contrôle de la porte et des sorties pour cet utilisateur.
+configurators.settings.sections.users.messages.allowControlGroupHint	Enable door and output control for this group	Activer le contrôle de la porte et des sorties pour ce groupe.
+configurators.settings.sections.users.messages.dialUserHint	Control by call requires the user's phone number in their profile. When they call, the set outputs/doors will be automatically controlled. If there is no selected, device will wait for a DTMF code to control the Area, PGM or Door.	Si des cibles d'appel sont configurées, le panneau les exécute automatiquement lorsque cet utilisateur appelle. Si aucune n'est définie, le panneau répond et attend une commande DTMF.
+configurators.settings.sections.users.messages.dialGroupHint	If dial targets are configured, the panel performs them automatically when a group member calls. If no targets are set, the panel answers and waits for a DTMF command.	Si des cibles d'appel sont configurées, le panneau les exécute automatiquement lorsqu'un membre du groupe appelle. Si aucune cible n'est définie, le panneau répond et attend une commande DTMF.
+configurators.settings.sections.users.messages.groupHint	Permissions from all assigned groups combine (any group that allows an action wins). While a user belongs to a group, individual permission editing is locked — remove the user from all groups to set permissions individually.	Le groupe définit les autorisations de base pour cet utilisateur. Les ajouts individuels dans l'onglet Autorisations étendent le groupe pour cet utilisateur uniquement — ils n'affectent pas les autres membres du groupe.
+configurators.settings.sections.users.messages.forwardSmsHint	Any SMS the panel receives from an unrecognized number is forwarded to this supervisor. Available only on the 8 supervisor slots.	Le panneau envoie les notifications d'alarme et d'événement au numéro de téléphone de cet utilisateur.
+configurators.settings.sections.users.messages.receiveAckSmsHint	Reply SMS confirming the action, sent to the user who controlled — if enabled for them	L'utilisateur peut accuser réception des alarmes en répondant au SMS de notification.
+configurators.settings.sections.users.messages.noAdditions	No individual additions — this user has exactly the group base.	Aucun ajout individuel — cet utilisateur possède exactement la base du groupe.
+configurators.settings.sections.users.profiles.supervisor	Supervisor	Superviseur
+configurators.settings.sections.users.profiles.temporary	Temporary	Temporaire
+configurators.settings.sections.users.statuses.needsSetup	Needs setup	Configuration requise
+configurators.settings.sections.users.identifiers.app	App	Application
+configurators.settings.sections.users.systemProfileHints.supervisor	SMS/call control & user management	Peut gérer les utilisateurs et les paramètres.
+configurators.settings.sections.users.systemProfileHints.standard	Regular user — access follows assigned permissions	Accès limité aux autorisations attribuées.
+configurators.settings.sections.panelEvents.cms	Report to CMS	Envoyer le rapport au TLS
+configurators.settings.sections.panelEvents.protegus	Report to Protegus2	Envoyer le rapport à Protegus2
+configurators.settings.sections.panelEvents.name	Event name	Nom de l’événement
+configurators.settings.sections.panelEvents.enable	Enable event	Activer l’événement
+configurators.settings.sections.panelEvents.noEventsFound	No events found	Aucun événement trouvé
+configurators.settings.sections.panelEvents.names.lowBattery	Low battery	Batterie faible
+configurators.settings.sections.panelEvents.names.batteryMissing	Missing battery	Batterie manquante
+configurators.settings.sections.panelEvents.names.aacFault	AC fault	Défaut secteur
+configurators.settings.sections.panelEvents.names.periodicTest	Periodic test	Test périodique
+configurators.settings.sections.panelEvents.names.auxOverCurrent	AUX+ overcurrent	Surintensité AUX+
+configurators.settings.sections.panelEvents.names.bellOverCurrent	BELL+ overcurrent	Surintensité BELL+
+configurators.settings.sections.panelEvents.names.bellMissing	Bell missing	Sirène absente
+configurators.settings.sections.panelEvents.names.tamper	Tamper alarm	Alarme d’autoprotection
+configurators.settings.sections.panelEvents.names.zoneBypass	Zone bypassed	Zone exclue
+configurators.settings.sections.panelEvents.names.rs485fault	RS485 device fault	Défaut de l'appareil RS485
+configurators.settings.sections.panelEvents.names.comPathTrouble	Communication path lost	Chemin de communication perdu
+configurators.settings.sections.panelEvents.names.fireLoopTrouble	Fire loop trouble	Problème sur la boucle de détection d'incendie
+configurators.settings.sections.panelEvents.names.fireAlarm	Fire alarm	Alarme incendie
+configurators.settings.sections.panelEvents.names.medicalAlarm	Medical alarm	Alarme médicale
+configurators.settings.sections.panelEvents.names.panicAlarm	Panic alarm	Alarme de panique
+configurators.settings.sections.panelEvents.names.antimaskAlarm	Antimasking alarm	Alarme anti-masque
+configurators.settings.sections.panelEvents.names.keyswArm	Keyswitch arm/disarm	Armement/désarmement par interrupteur à clé
+configurators.settings.sections.panelEvents.names.keyswStay	Keyswitch Stay	Mode STAY par interrupteur à clé
+configurators.settings.sections.panelEvents.names.keyswSleep	Keyswitch Sleep	Mode SLEEP par interrupteur à clé
+configurators.settings.sections.panelEvents.names.armDisarm	Arm/disarm	Armement/désarmement
+configurators.settings.sections.panelEvents.names.partialArm	Partial Arm	Armement partiel
+configurators.settings.sections.panelEvents.names.automaticArm	Automatic Arm	Armement automatique
+configurators.settings.sections.panelEvents.names.stayArm	STAY arm	Armement STAY
+configurators.settings.sections.panelEvents.names.sleepArm	SLEEP arm	Armement SLEEP
+configurators.settings.sections.panelEvents.names.remoteArm	Remote arm/disarm	Armement/désarmement à distance
+configurators.settings.sections.panelEvents.names.duressAlarm	Duress alarm	Alarme sous contrainte
+configurators.settings.sections.panelEvents.names.wlLowBat	Wireless low battery	Batterie faible sans fil
+configurators.settings.sections.panelEvents.names.wlDeviceLost	Wireless device lost	Appareil sans fil perdu
+configurators.settings.sections.panelEvents.names.highTemp	High temperature	Température élevée
+configurators.settings.sections.panelEvents.names.lowTemp	Low temperature	Température basse
+configurators.settings.sections.panelEvents.names.sensorFault	Sensor fault	Défaut du capteur
+configurators.settings.sections.panelEvents.names.lowVolt	Low voltage	Tension faible
+configurators.settings.sections.panelEvents.names.highVolt	High voltage	Tension élevée
+configurators.settings.sections.panelEvents.names.lowHumidity	Low humidity	Humidité faible
+configurators.settings.sections.panelEvents.names.highHumidity	High humidity	Humidité élevée
+configurators.settings.sections.panelEvents.names.autoArmFailed	Auto arm failed	Échec de l’armement automatique
+configurators.settings.sections.panelEvents.names.zoneOpened	Zone/door opened	Zone/porte ouverte
+config_sp3.navigation.systemOptions	System options	Options système
+config_sp3.navigation.systemOptionsSub	General, Areas, Schedulers, Holidays	Général, Zones, Planificateurs, Jours fériés
+config_sp3.navigation.systemOptionsTree.systemGeneral	System general	Paramètres système généraux
+config_sp3.navigation.systemOptionsTree.partitions	Areas	Partitions
+config_sp3.navigation.systemOptionsTree.scheduler	Schedulers	Planificateurs
+config_sp3.navigation.systemOptionsTree.holidays	Holidays	Jours fériés
+config_sp3.navigation.systemOptionsTree.systemTroubles	System troubles	Problèmes système
+config_sp3.navigation.systemOptionsTree.access	Access	Accès
+config_sp3.navigation.reportingCms	Reporting to CMS	Rapports au TLS
+config_sp3.navigation.reportingCmsSub	Reporting, Settings	Paramètres de rapport
+config_sp3.navigation.reportingCmsTree.reporting	Reporting	Rapports
+config_sp3.navigation.reportingCmsTree.settings	Settings	Paramètres
+config_sp3.navigation.reportingCmsTree.lanSettings	LAN settings	Paramètres LAN
+config_sp3.navigation.reportingCmsTree.simSettings	SIM settings	Paramètres SIM
+config_sp3.navigation.usersRep	Users & Reporting	Utilisateurs & Rapportage
+config_sp3.navigation.usersRepSub	Users, Protegus2	Utilisateurs, Protegus2
+config_sp3.navigation.usersRepTree.users	Users	Utilisateurs
+config_sp3.navigation.usersRepTree.sms	SMS answer texts	Messages SMS de réponse
+config_sp3.navigation.modulesSub	Keypads, RS485 modules	Claviers, modules RS485
+config_sp3.navigation.modulesTree.keypads	Keypads	Claviers
+config_sp3.navigation.modulesTree.rs485	RS485 modules	Modules RS485
+config_sp3.navigation.wireless	Wireless	Sans fil
+config_sp3.navigation.wirelessSub	Sensors	Capteurs
+config_sp3.navigation.zonesSub	Settings	Paramètres
+config_sp3.navigation.zonesTree.settings	Zones settings	Paramètres de zones
+config_sp3.navigation.zonesTree.smsReporting	SMS & Call reporting	Rapports SMS et appels
+config_sp3.navigation.outputsSub	Outputs, Set action, Control	Sorties, Définir l'action, Contrôle
+config_sp3.navigation.outputsTree.outSettings	Outputs	Sorties
+config_sp3.navigation.outputsTree.actions	Set action	Définir l'action
+config_sp3.navigation.outputsTree.control	Control	Contrôle
+config_sp3.navigation.outputsTree.scheduler	Schedulers	Planificateurs
+config_sp3.navigation.outputsTree.smsReporting	SMS & Call reporting	Rapports SMS et appels
+config_sp3.navigation.sensors	Sensors	Capteurs
+config_sp3.navigation.sensorsSub	Settings	Paramètres
+config_sp3.navigation.events	System events	Événements système
+config_sp3.navigation.eventsSub	Events	Événements
+config_sp3.navigation.eventsTree.settings	Events	Événements
+config_sp3.navigation.eventsTree.smsReporting	SMS & Call reporting	Rapports SMS et appels
+config_sp3.navigation.eventLog	Events log	Journal d'événements
+config_sp3.navigation.eventLogSub	Log	Journal
+config_sp3.navigation.firmwareSub	Update	Mettre à jour
+config_sp3.troubles.1	AC Fault	Défaut secteur
+config_sp3.troubles.2	Battery Trouble	Problème de batterie
+config_sp3.troubles.3	Aux Trouble	Défaut auxiliaire
+config_sp3.troubles.4	Bell Missing	Sirène manquante
+config_sp3.troubles.5	Bell Overcurrent	Surintensité de la sirène
+config_sp3.troubles.6	CMS Communication Trouble	Problème de communication TLS
+config_sp3.troubles.7	RS485 Module Fault	Défaut du module RS485
+config_sp3.troubles.8	Wireless Device Lost	Appareil sans fil perdu
+config_sp3.troubles.9	Wireless Device Low Battery	Batterie de l'appareil sans fil faible
+config_sp3.troubles.10	Fire Loop Trouble	Problème boucle d'incendie
+config_sp3.troubles.11	Tamper Fault	Défaut d'autoprotection
+config_sp3.troubles.12	2-Wire Fire Sensors in Alarm	Détecteurs d'incendie 2-Wire en alarme
+config_sp3.troubles.13	Antimasking fault	Problème d'anti-masque
+config_sp3.smsAnswerTexts.commandDone	Command done	Commande exécutée
+config_sp3.smsAnswerTexts.wrongCode	Wrong password	Mot de passe incorrect
+config_sp3.smsAnswerTexts.wrongData	Wrong data	Données incorrectes
+config_sp3.smsAnswerTexts.wrongCommand	Wrong command	Commande incorrecte
+config_sp3.smsAnswerTexts.zoneAlarm	Zone alarm	Alarme de zone
+config_sp3.smsAnswerTexts.zoneRestore	Zone restore	Rétablissement de zone
+config_sp3.smsAnswerTexts.outputON	Output ON	Sortie MARCHE
+config_sp3.smsAnswerTexts.outputOFF	Output OFF	Sortie ARRÊT
+config_sp3.sections.systemOptionsSystemGeneralGeneral.title	General	Général
+config_sp3.sections.systemOptionsSystemGeneralGeneral.objectId	Account No.	N° de compte
+config_sp3.sections.systemOptionsSystemGeneralGeneral.objectName	System name	Nom du compte
+config_sp3.sections.systemOptionsSystemGeneralGeneral.testPeriod	Test period	Période de test
+config_sp3.sections.systemOptionsSystemGeneralGeneral.startTestAt	Start test at	Commencer le test à
+config_sp3.sections.systemOptionsSystemGeneralGeneral.clearEvents	Clear events after reset	Supprimer les événements après la réinitialisation
+config_sp3.sections.systemOptionsSystemGeneralGeneral.language	Text language	Langue du texte
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.0	English	Anglais
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.1	Baltic	Balte
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.2	Cyrillic alphabet	Alphabet cyrillique
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.3	Central European	Europe centrale
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.4	Greek	Grec
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.5	Turkish	Turc
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.6	Hebrew	Hébreux
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.7	Arabic	Arabe
+config_sp3.sections.systemOptionsSystemGeneralGeneral.languageList.8	Vietnamese	Vietnamien
+config_sp3.sections.systemOptionsSystemGeneralGeneral.suspendEvents	Suspend event reporting	Suspendre les rapports d'événements
+config_sp3.sections.systemOptionsSystemGeneralGeneral.sameEventsPer	same events per	mêmes événements par
+config_sp3.sections.systemOptionsSystemGeneralGeneral.restoreEvents	Restore event reporting	Reprendre les rapports d'événements
+config_sp3.sections.systemOptionsSystemGeneralGeneral.eolType	EOL type	Type d'EOL
+config_sp3.sections.systemOptionsSystemGeneralGeneral.commPathTest	Communication path test	Test du chemin de communication
+config_sp3.sections.systemOptionsSystemGeneralGeneral.ledOut	LED out for 2Wire fire sensor	Sortie LED pour détecteur d'incendie 2Wire
+config_sp3.sections.systemOptionsSystemGeneralGeneral.acDelay	AC failure delay	Temps de latence après panne AC
+config_sp3.sections.systemOptionsSystemGeneralGeneral.ioTo2wire	4 I/O as 2-Wire fire	4 E/S comme incendie 2 fils
+config_sp3.sections.systemOptionsSystemGeneralGeneral.smsAreas	Areas in test SMS	Partitions en test SMS
+config_sp3.sections.systemOptionsSystemGeneralGeneral.area	Area	Partition
+config_sp3.sections.systemOptionsSystemGeneralGeneral.callTimes	Call	Appeler
+config_sp3.sections.systemOptionsSystemGeneralTime.title	Time settings	Paramètres d'horloge
+config_sp3.sections.systemOptionsSystemGeneralTime.readTime	Read time	Heure de lecture
+config_sp3.sections.systemOptionsSystemGeneralTime.writeTime	Set time	Régler l'heure
+config_sp3.sections.systemOptionsSystemGeneralTime.deviceTime	Module time	Heure du module
+config_sp3.sections.systemOptionsSystemGeneralTime.timeZone	Time zone	Fuseau horaire
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSync	Update time through	Actualiser l'heure
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSyncServers.0	Disabled	Désactivé
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSyncServers.1	CMS server	Serveur TLS
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSyncServers.2	GSM modem	Modem GSM
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSyncServers.3	Cloud application	Application Cloud
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSyncServers.4	CMS1	TLS1
+config_sp3.sections.systemOptionsSystemGeneralTime.timeSyncServers.5	CMS2	TLS2
+config_sp3.sections.systemOptionsSystemGeneralTime.daylightSaving	Daylight saving time	Passage à l'heure d'été
+config_sp3.sections.systemOptionsPartitions.partitionsEnabled	Areas enabled	Partitions activées
+config_sp3.sections.systemOptionsPartitions.singlePartition	Area	Partition
+config_sp3.sections.systemOptionsPartitions.partitionName	Area name	Nom de la partition
+config_sp3.sections.systemOptionsPartitions.entryDelay	Entry delay	Temporisation d'entrée
+config_sp3.sections.systemOptionsPartitions.exitDelay	Exit delay	Temporisation de sortie
+config_sp3.sections.systemOptionsPartitions.bellTime	Bell time	Durée de la sirène
+config_sp3.sections.systemOptionsPartitions.squack	Squawk	Bip de confirmation
+config_sp3.sections.systemOptionsPartitions.keyswitch	Keyswitch mode	Mode interrupteur à clé
+config_sp3.sections.systemOptionsPartitions.keyswitchModes.level	Level	Niveau
+config_sp3.sections.systemOptionsPartitions.keyswitchModes.pulse	Pulse	Impulsion
+config_sp3.sections.systemOptionsPartitions.tamper	Tamper action	Action en cas d'autoprotection
+config_sp3.sections.systemOptionsPartitions.tamperActions.silent	Silent	Silencieux
+config_sp3.sections.systemOptionsPartitions.tamperActions.audibleArmed	Audible when armed	Sonore lorsque armé
+config_sp3.sections.systemOptionsPartitions.tamperActions.audible	Always audible	Toujours sonore
+config_sp3.sections.systemOptionsPartitions.armAfter	Arm after	Activer après
+config_sp3.sections.systemOptionsScheduler.actions.disarm	Disarm	Désactiver
+config_sp3.sections.systemOptionsScheduler.actions.arm	Arm	Activer
+config_sp3.sections.systemOptionsScheduler.actions.sleep	Sleep	Veille
+config_sp3.sections.systemOptionsScheduler.actions.stay	Stay	Rester
+config_sp3.sections.systemOptionsScheduler.holiday	Holiday	Vacances
+config_sp3.sections.systemOptionsScheduler.holidayOptions.ignore	Ignore on holidays	Ignorer les jours fériés
+config_sp3.sections.systemOptionsScheduler.holidayOptions.add	Additional when holidays	Supplémentaire lors des jours fériés
+config_sp3.sections.systemOptionsScheduler.holidayOptions.only	Only on holidays	Uniquement les jours fériés
+config_sp3.sections.systemOptionsScheduler.holidayGroup	Holiday group	Groupe de jours fériés
+config_sp3.sections.systemOptionsScheduler.anyGroup	Any	Tous
+config_sp3.sections.systemOptionsScheduler.time	Time	Heure
+config_sp3.sections.systemOptionsScheduler.notArmed	Enabled only when not armed	Autorisé seulement quand non-activé
+config_sp3.sections.systemOptionsHolidays.group	Group:	Groupe :
+config_sp3.sections.systemOptionsHolidays.startDate	Start date	Date de début
+config_sp3.sections.systemOptionsHolidays.stopDate	Stop date	Date d'arrêt
+config_sp3.sections.systemOptionsTroubles.restrictArm	Restrict ARM	Restreindre l'armement
+config_sp3.sections.systemOptionsAccess.accessCodes	Access codes	Codes d'accès
+config_sp3.sections.systemOptionsAccess.installerPermissions	Installer permissions	Permissions d'installateur
+config_sp3.sections.systemOptionsAccess.administratorCode	Administrator code	Code administrateur
+config_sp3.sections.systemOptionsAccess.installerCode	Installer code	Code installateur
+config_sp3.sections.systemOptionsAccess.canChangeOid	Can change Account No.	Peut modifier le n° de compte
+config_sp3.sections.systemOptionsAccess.areaSettings	Area settings	Paramètres de partition
+config_sp3.sections.systemOptionsAccess.userSettings	Menu 'Users & Reporting'	Menu 'Utilisateurs et rapports'
+config_sp3.sections.systemOptionsAccess.moduleSettings	Menu 'Modules'	Menu « Modules »
+config_sp3.sections.systemOptionsAccess.zoneSettings	Menu 'Zones'	Menu « Zones »
+config_sp3.sections.systemOptionsAccess.pgmSettings	Menu 'PGM'	Menu « PGM »
+config_sp3.sections.systemOptionsAccess.reportingSettings	Menu 'Reporting to CMS'	Menu 'Rapports au TLS'
+config_sp3.sections.systemOptionsAccess.eventSettings	Menu 'System events'	Menu 'Evénements système'
+config_sp3.sections.systemOptionsAccess.permissions.edit	Editable	Modifiable
+config_sp3.sections.systemOptionsAccess.permissions.hidden	Hidden	Masqué
+config_sp3.sections.systemOptionsAccess.smsCode	SMS code	Code SMS
+config_sp3.sections.systemOptionsAccess.canChangeSim	Can change SIM card	Peut modifier la carte SIM
+config_sp3.sections.systemOptionsAccess.canChangeSimLan	Can change SIM/LAN settings	Peut modifier les paramètres SIM/LAN
+config_sp3.sections.reportingCmsReporting.primaryChannel	Primary channel	Canal principal
+config_sp3.sections.reportingCmsReporting.backupChannel	Backup channel	Canal de secours
+config_sp3.sections.reportingCmsReporting.backupChannel2	Backup channel 2	Canal de secours 2
+config_sp3.sections.reportingCmsReporting.parallelChannel	Parallel channel	Canal parallèle
+config_sp3.sections.reportingCmsReporting.parallelBackupChannel	Parallel backup channel	Canal parallèle de secours
+config_sp3.sections.reportingCmsReporting.parallelBackupChannel2	Parallel backup channel 2	Canal parallèle de secours 2
+config_sp3.sections.reportingCmsReporting.commType	Communication type	Type de communication
+config_sp3.sections.reportingCmsReporting.host	Domain or IP	Domaine ou IP
+config_sp3.sections.reportingCmsReporting.protocol	Protocol	Protocole
+config_sp3.sections.reportingCmsReporting.enableEncryption	Enable encryption	Activer le chiffrage
+config_sp3.sections.reportingCmsReporting.encryptionKey	Encryption key	Clé de chiffrage
+config_sp3.sections.reportingCmsReporting.keyIsHex	Key is HEX	La clé est HEX
+config_sp3.sections.reportingCmsReporting.phone	Phone number	Numéro de téléphone
+config_sp3.sections.reportingCmsSettings.settings	Settings	Paramètres
+config_sp3.sections.reportingCmsSettings.reportingMode	Reporting mode	Mode de rapport
+config_sp3.sections.reportingCmsSettings.wifiParams	WiFi network parameters	Paramètres du réseau WiFi
+config_sp3.sections.reportingCmsSettings.lanParams	LAN parameters	Paramètres LAN
+config_sp3.sections.reportingCmsSettings.returnToPrimary	Return to primary after	Retourner au canal principal après
+config_sp3.sections.reportingCmsSettings.ipPingEnabled	IP Ping enabled	Ping IP activé
+config_sp3.sections.reportingCmsSettings.ipPingTime	IP Ping period	Période de Ping IP
+config_sp3.sections.reportingCmsSettings.backupReportingAfter	Backup reporting after	Bascule vers la transmission de secours après
+config_sp3.sections.reportingCmsSettings.objectIdForSia	Account No. in SIA DC-09	N° de compte dans SIA DC-09
+config_sp3.sections.reportingCmsSettings.receiverForSia	SIA DC-09 receiver No.	No. de récepteur SIA DC-09
+config_sp3.sections.reportingCmsSettings.lineForSia	SIA DC-09 line No.	No. de ligne SIA DC-09
+config_sp3.sections.reportingCmsSettings.cms	CMS	TLS
+config_sp3.sections.reportingCmsSettings.mainType	Main type	Type principal
+config_sp3.sections.reportingCmsSettings.backupType	Backup type	Type de secours
+config_sp3.sections.reportingCmsSettings.backupType2	Backup type 2	Type de secours 2
+config_sp3.sections.reportingCmsSettings.returnToMainBoth	Return to main (both channels)	Retourner au canal principal (deux canaux)
+config_sp3.sections.reportingCmsSettings.dhcpMode	DHCP mode	Mode DHCP
+config_sp3.sections.reportingCmsSettings.ssid	WiFi SSID name	Nom du SSID WiFi
+config_sp3.sections.reportingCmsSettings.wifiPass	WiFi SSID pasword	Mot de passe du SSID WiFi
+config_sp3.sections.reportingCmsSettings.staticIp	Static IP	IP statique
+config_sp3.sections.reportingCmsSettings.subnetMask	Subnet mask	Masque de sous-réseau
+config_sp3.sections.reportingCmsSettings.gateway	Default gateway	Passerelle par défaut
+config_sp3.sections.reportingCmsSettings.lanTrouble	LAN trouble indication	Indicateur de problèmes LAN
+config_sp3.sections.reportingCmsSettings.smsPingEnabled	SMS Ping enabled	Ping SMS activé
+config_sp3.sections.reportingCmsSettings.smsPingTime	SMS Ping period	Période de ping SMS
+config_sp3.sections.reportingCmsSettings.localTimeInSia	Local time in SIA	Heure locale dans SIA
+config_sp3.sections.reportingCmsSettings.simCard	SIM card	Carte SIM
+config_sp3.sections.reportingCmsSettings.simParams	SIM parameters	Paramètres SIM
+config_sp3.sections.reportingCmsSettings.disableSimAbsence	Disable indication of the absence of a SIM card	Désactiver l'indication d'absence de carte SIM
+config_sp3.sections.reportingCmsSettings.useDialWithNet	Use dial and SMS when working over internet module	Utiliser l'appel et le SMS en fonctionnement via le module internet
+config_sp3.sections.reportingCmsSettings.disableMobileData	Disable mobile data	Désactiver les données mobiles
+config_sp3.sections.usersRepUsers.nameUser	Name	Nom
+config_sp3.sections.usersRepUsers.email	Email	E-mail
+config_sp3.sections.usersRepUsers.code	Keypad code	Code du clavier
+config_sp3.sections.usersRepUsers.tagCode	Tag code	Code du badge
+config_sp3.sections.usersRepUsers.canControlAreas	Can control areas	Peut contrôler les partitions
+config_sp3.sections.usersRepUsers.canArm	Can ARM system	Peut ACTIVER le système
+config_sp3.sections.usersRepUsers.canDisarm	Can DISARM system	Peut DESACTIVER le système
+config_sp3.sections.usersRepUsers.canControlPgm	Can remotely control PGM	Peut contrôler le PGM à distance
+config_sp3.sections.usersRepUsers.user	User	Utilisateur
+config_sp3.sections.usersRepUsers.none	None	Aucun
+config_sp3.sections.usersRepUsers.deleteUser	Delete	Supprimer
+config_sp3.sections.usersRepUsers.canGetResponse	User get response messages from module	L'utilisateur obtient des messages de réponse du module
+config_sp3.sections.usersRepUsers.readdressSms	Readdress SMS messages from unknown sender	Réacheminer les SMS provenant d'un expéditeur inconnu
+config_sp3.sections.usersRepUsers.phone	Phone number	Numéro de téléphone
+config_sp3.sections.usersRepCloud.enableCloud	Enable Protegus2 cloud service	Activer le service cloud Protegus2
+config_sp3.sections.usersRepCloud.parallel	Enable parallel reporting	Activer les rapports en parallèle
+config_sp3.sections.usersRepCloud.cloudCode	Protegus2 cloud access code	Code d'accès cloud Protegus2
+config_sp3.sections.modulesKeypads.settings	Keypad settings	Paramètres du clavier
+config_sp3.sections.modulesKeypads.keypads	Keypads	Claviers
+config_sp3.sections.modulesKeypads.type	Keypad type	Type de clavier
+config_sp3.sections.modulesKeypads.wiegandAddition	Additional Wiegand on 1IO/2IO	Wiegand supplémentaire sur 1IO/2IO
+config_sp3.sections.modulesKeypads.duressType	Duress code type	Type de code de contrainte
+config_sp3.sections.modulesKeypads.quickArm	Quick ARM	Armement rapide
+config_sp3.sections.modulesKeypads.lockoutTimes	Incorrect codes until lockout	Codes incorrects avant verrouillage
+config_sp3.sections.modulesKeypads.lockoutTimer	Lockout timer	Délai de verrouillage
+config_sp3.sections.modulesKeypads.panicType	Panic alarm type	Type d'alarme panique
+config_sp3.sections.modulesKeypads.medicalType	Medical alarm type	Type d'alarme médicale
+config_sp3.sections.modulesKeypads.fireType	Fire alarm type	Type d'alarme incendie
+config_sp3.sections.modulesKeypads.keypadTypes.wiegand	Wiegand reader	Lecteur Wiegand
+config_sp3.sections.modulesKeypads.duressTypes.lastDigit	Higher last digit	Dernier chiffre supérieur
+config_sp3.sections.modulesKeypads.duressTypes.firstDigit	0 instead of first digit	0 à la place du premier chiffre
+config_sp3.sections.modulesKeypads.alarmTypes.audible	Audible	Sonore
+config_sp3.sections.modulesKeypads.alarmTypes.silent	Silent	Silencieux
+config_sp3.sections.modulesKeypads.serial	Serial	Série
+config_sp3.sections.modulesKeypads.snCopied	Serial number copied	Numéro de série copié
+config_sp3.sections.modulesKeypads.keypad	Keypad	Clavier
+config_sp3.sections.modulesKeypads.transceiver	transceiver	émetteur-récepteur
+config_sp3.sections.modulesKeypads.rtxPgmId	RTX3 Output :id	Sortie RTX3 :id
+config_sp3.sections.modulesKeypads.lowVoltageReader	Low voltage reader (1IO/2IO)	Lecteur bas voltage (1IO/2IO)
+config_sp3.sections.modulesKeypads.fingerprintEnabled	Use fingerprint	Utiliser l'empreinte digitale
+config_sp3.sections.modulesKeypads.constCharset	Do not change charset	Ne pas changer le charset
+config_sp3.sections.modulesKeypads.customEntryBeep	Custom entry beep	Bip d'entrée personnalisé
+config_sp3.sections.modulesKeypads.sixDigitCode	6-digit user code	Code utilisateur à 6 chiffres
+config_sp3.sections.modulesKeypads.sixDigitCodePromptON	User codes will be six digits long. If the set codes are shorter, you will need to additionally enter the first two digits of the user code, for example, for code 1234 you will need to enter 123412. All shorter user codes will be changed according to the method described. Do you want to continue?	Les codes utilisateur comporteront six chiffres. Si les codes définis sont plus courts, vous devrez saisir en plus les deux premiers chiffres du code utilisateur ; par exemple, pour le code 1234, vous devrez saisir 123412. Tous les codes utilisateur plus courts seront modifiés selon la méthode décrite. Voulez-vous continuer ?
+config_sp3.sections.modulesKeypads.sixDigitCodePromptOFF	User codes will be four digits long. If the defined codes are longer, only the first four digits will be used. All longer codes will be shortened to the first four digits. Do you want to continue?	Les codes utilisateur comporteront quatre chiffres. Si les codes définis sont plus longs, seuls les quatre premiers chiffres seront utilisés. Tous les codes plus longs seront raccourcis aux quatre premiers chiffres. Voulez-vous continuer ?
+config_sp3.sections.modulesRs485.addModule	<Add module>	<Ajouter un module>
+config_sp3.sections.modulesRs485.selectModule	Select module	Choisir un module
+config_sp3.sections.modulesRs485.fwVersion	Firmware version	Version du firmware
+config_sp3.sections.modulesRs485.sn	Serial number	Numéro de série
+config_sp3.sections.modulesRs485.expanderName	Expander name	Nom de l'extension
+config_sp3.sections.modulesRs485.assignedArea	Assigned area	Partition assignée
+config_sp3.sections.modulesRs485.modules.0	None	Aucun
+config_sp3.sections.modulesRs485.modules.1	iO expander	Extenseur iO
+config_sp3.sections.modulesRs485.modules.2	iO-WL radio expander	Extenseur radio iO-WL
+config_sp3.sections.modulesRs485.modules.3	TM17 reader	Lecteur TM17
+config_sp3.sections.modulesRs485.modules.4	iO-8 expander	Extenseur iO-8
+config_sp3.sections.modulesRs485.modules.5	RF-SH wireless transceiver	Émetteur-récepteur sans fil RF-SH
+config_sp3.sections.modulesRs485.modules.6	E485 communicator	Communicateur E485
+config_sp3.sections.modulesRs485.modules.7	T16 communicator	Communicateur T16
+config_sp3.sections.modulesRs485.modules.8	SF485 communicator	Communicateur SF485
+config_sp3.sections.modulesRs485.modules.16	T16_U5 communicator	Communicateur T16_U5
+config_sp3.sections.modulesRs485.modules.17	RF-S8/S9	RF-S8
+config_sp3.sections.modulesRs485.modules.18	PSTN communicator	Communicateur PSTN
+config_sp3.sections.modulesRs485.pstnParams	PSTN communicator parameters	Paramètres du communicateur PSTN
+config_sp3.sections.modulesRs485.callAttempts	Call attempts	Tentatives d'appel
+config_sp3.sections.wireless.learnSensors	Learn	Apprendre
+config_sp3.sections.wireless.updateSensors	Update	Mettre à jour
+config_sp3.sections.wireless.learningMode	Learning mode	Mode apprentissage
+config_sp3.sections.wireless.learningDescription	Insert the batteries into the new sensor and wait for it to complete initialization	Insérez les batteries dans le nouveau capteur et attendez qu'il finalise l'initialisation
+config_sp3.sections.wireless.learningFail1	The operation is aborted. Check that all Areas are disarmed and the System has no faults.	L'opération a été annulée. Vérifiez que toutes les Partitions sont désactivées et que le Système n'a pas de défauts.
+config_sp3.sections.wireless.learningFail2	Learning mode was terminated due to timeout or internal error	Le mode apprentissage a été annulé suite à une expiration de délai ou à une erreur interne
+config_sp3.sections.wireless.learningDeviceExists	Device is already registered	L'appareil a déjà été enregistré
+config_sp3.sections.wireless.learningNewDevice	New device was found	Un nouvel appareil a été trouvé
+config_sp3.sections.wireless.learningUnknown	Unknown device was found, UID:	Un appareil inconnu a été trouvé, UID:
+config_sp3.sections.wireless.selectType	Please select device type	Sélectionnez le type de l'appareil
+config_sp3.sections.wireless.selectZone	Select zone	Sélectionnez la zone
+config_sp3.sections.wireless.selectDefinition	Select zone definition	Sélectionnez la définition de la zone
+config_sp3.sections.wireless.selectLearnType	Select device type to learn	Sélectionnez le type d'appareil à étudier
+config_sp3.sections.wireless.wasFound	was found	a été trouvé
+config_sp3.sections.wireless.selectArea	Select area	Sélectionnez la partition
+config_sp3.sections.wireless.selectUser	Select user	Sélectionnez l'utilisateur
+config_sp3.sections.wireless.type	Device	Appareil
+config_sp3.sections.wireless.serial	Serial number	Numéro de série
+config_sp3.sections.wireless.battery	Battery	Batterie
+config_sp3.sections.wireless.assignedAreas	Assigned areas	Partitions assignées
+config_sp3.sections.wireless.temperature	Temperature	Température
+config_sp3.sections.wireless.assignedSingleArea	Assigned area	Partition assignée
+config_sp3.sections.wireless.assignedUser	Assigned user	Utilisateur assigné
+config_sp3.sections.wireless.key3	Key 3 action	Action de la touche 3
+config_sp3.sections.wireless.key4	Key 4 action	Action de la touche 4
+config_sp3.sections.wireless.types.2	Magnetic contact	Contact magnétique
+config_sp3.sections.wireless.types.3	Flood detector	Détecteur d'inondation
+config_sp3.sections.wireless.types.4	Smoke detector	Détecteur de fumée
+config_sp3.sections.wireless.types.5	Glass break detector	Détecteur de vitre cassée
+config_sp3.sections.wireless.types.6	Vibration sensor	Détecteur de vibration
+config_sp3.sections.wireless.types.7	Temperature, Flood and Magnet	Température, inondation et aimant
+config_sp3.sections.wireless.types.8	Siren	Sirène
+config_sp3.sections.wireless.types.9	Keyfob	Porte-clés
+config_sp3.sections.wireless.types.10	SH Siren	Sirène SH
+config_sp3.sections.wireless.types.11	Keypad	Clavier
+config_sp3.sections.wireless.types.12	Camera PIR	PIR à caméra
+config_sp3.sections.wireless.types.14	2WPGM or RPT1 zone	Zone 2WPGM ou RPT1
+config_sp3.sections.wireless.types.15	Repeater	Répéteur
+config_sp3.sections.wireless.types.16	Smoke-S FW2 detector	Détecteur de fumée Smoke-S FW2
+config_sp3.sections.wireless.types.17	Magnetic contact (Square)	Contact magnétique (carré)
+config_sp3.sections.wireless.types.18	Panic button	Bouton panique
+config_sp3.sections.wireless.keyDisarm	Disarm	Désactiver
+config_sp3.sections.wireless.keyArm	Arm	Activer
+config_sp3.sections.wireless.keyStay	Stay	Rester
+config_sp3.sections.wireless.keySleep	Sleep	Veille
+config_sp3.sections.wireless.keyPanic	Panic	Panique
+config_sp3.sections.wireless.keySilentPanic	Silent panic	Panique silencieuse
+config_sp3.sections.wireless.keyLevel	Level PGM	Niveau PGM
+config_sp3.sections.wireless.keyPulse	Pulse PGM	PGM impulsionnelle
+config_sp3.sections.wireless.stop	Stop learning	Arrêter l'apprentissage
+config_sp3.sections.wireless.learningTypes.0	Sensors	Capteurs
+config_sp3.sections.wireless.learningTypes.1	PGM devices	Appareils PGM
+config_sp3.sections.wireless.learningTypes.2	Keypads	Claviers
+config_sp3.sections.wireless.learningTypes.3	Repeaters	Répéteurs
+config_sp3.sections.wireless.learningTypes.4	Pendants	Pendentifs
+config_sp3.sections.wireless.learningTypes.5	Sirens	Sirènes
+config_sp3.sections.wireless.houseId	House ID	ID de la maison
+config_sp3.sections.wireless.selectPgm	Select pgm	Sélectionner la PGM
+config_sp3.sections.wireless.noWirelessReceiver	There is no wireless sensor receiver in the system	Il n'y a aucun récepteur de capteurs sans fil dans le système
+config_sp3.sections.wireless.supervisionTime	Supervision time (min)	Temps de supervision (min)
+config_sp3.sections.zones.zone	Zone settings	Paramètres de zone
+config_sp3.sections.zones.zoneName	Zone name	Nom de la zone
+config_sp3.sections.zones.input	Input	Entrée
+config_sp3.sections.zones.assignedAreas	Assigned areas	Partitions assignées
+config_sp3.sections.zones.definition	Definition	Définition
+config_sp3.sections.zones.enableChime	Enable chime	Activer la sonnerie
+config_sp3.sections.zones.canBypass	Can be bypassed	Peut être exclue
+config_sp3.sections.zones.forceArm	Force ARM	Activation forcée
+config_sp3.sections.zones.cms	Report to CMS	Envoyer le rapport au TLS
+config_sp3.sections.zones.cloud	Report to Protegus2 cloud	Envoyer le rapport au cloud Protegus2
+config_sp3.sections.zones.delay	Reaction time	Temps de réaction
+config_sp3.sections.zones.cid	Zone event CID code	Code CID de l'événement de zone
+config_sp3.sections.zones.internalZones.sp3.0	SP3 1 I/O	SP3 1 E/S
+config_sp3.sections.zones.internalZones.sp3.1	SP3 2 I/O	SP3 2 E/S
+config_sp3.sections.zones.internalZones.sp3.2	SP3 3 I/O	SP3 3 E/S
+config_sp3.sections.zones.internalZones.sp3.3	SP3 4 I/O	SP3 4 E/S
+config_sp3.sections.zones.internalZones.sp3.4	SP3 5 I/O	SP3 5 E/S
+config_sp3.sections.zones.internalZones.sp3.5	SP3 6 I/O	SP3 6 E/S
+config_sp3.sections.zones.internalZones.sp3.6	SP3 7 I/O	SP3 7 E/S
+config_sp3.sections.zones.internalZones.sp3.7	SP3 8 I/O	SP3 8 E/S
+config_sp3.sections.zones.internalZones.sp3.8	SP3 9 I/O	SP3 9 E/S
+config_sp3.sections.zones.internalZones.sp3.9	SP3 10 I/O	SP3 10 E/S
+config_sp3.sections.zones.internalZones.sp4.0	SP4 1 I/O	SP4 1 E/S
+config_sp3.sections.zones.internalZones.sp4.1	SP4 2 I/O	SP4 2 E/S
+config_sp3.sections.zones.internalZones.sp4.2	SP4 3 I/O	SP4 3 E/S
+config_sp3.sections.zones.internalZones.sp4.3	SP4 4 I/O	SP4 4 E/S
+config_sp3.sections.zones.wirelessDeviceId	Wireless :device ID	Identifiant du :device sans fil
+config_sp3.sections.zones.wlSirenTamperId	Wireless siren tamper ID	Identifiant de l'altération de la sirène
+config_sp3.sections.zones.keyfobId	Keyfob ID	ID de la télécommande
+config_sp3.sections.zones.wlShSirenTamperId	Wireless SH siren tamper ID	Identifiant de l'altération de la sirène SH
+config_sp3.sections.zones.wkKeypadTamperId	Wireless keypad tamper ID	Identifiant de l'altération du clavier sans fil
+config_sp3.sections.zones.keypadId	Keypad ID:id input	Entrée de l'identifiant du clavier :id
+config_sp3.sections.zones.atzName	ATZ zone	Zone ATZ
+config_sp3.sections.zones.fireSensor	Fire sensor (2Wire-LED)	Détecteur d'incendie (2Wire-LED)
+config_sp3.sections.zones.zoneTypes.0	NO	NON
+config_sp3.sections.zones.definitions.0	24 hours	24 heures
+config_sp3.sections.zones.definitions.1	Keyswitch	Interrupteur à clé
+config_sp3.sections.zones.definitions.3	Fire	Incendie
+config_sp3.sections.zones.definitions.4	Delay	Retard
+config_sp3.sections.zones.definitions.5	Interior	Intérieur
+config_sp3.sections.zones.definitions.6	Silent	Silencieux
+config_sp3.sections.zones.definitions.7	Silent 24h	Silencieux 24h
+config_sp3.sections.zones.definitions.8	Interior stay	Intérieure Présence
+config_sp3.sections.zones.definitions.9	Instant stay	Instantanée Présence
+config_sp3.sections.zones.4ioAsFire	4 I/O as Fire input	4 E/S comme entrée incendie
+config_sp3.sections.zones.vibrationSensor	Vibration sensor	Capteur de vibration
+config_sp3.sections.outputsOutputs.pgmName	Name	Nom
+config_sp3.sections.outputsOutputs.output	Output	Sortie
+config_sp3.sections.outputsOutputs.assignedArea	Assigned area	Partition assignée
+config_sp3.sections.outputsOutputs.definition	Definition	Définition
+config_sp3.sections.outputsOutputs.pulseTime	Pulse time	Durée du pulse
+config_sp3.sections.outputsOutputs.cms	Report to CMS	Envoyer le rapport au TLS
+config_sp3.sections.outputsOutputs.cloud	Report to Protegus2 cloud	Envoyer le rapport au cloud Protegus2
+config_sp3.sections.outputsOutputs.bell	BELL	SIRÈNE
+config_sp3.sections.outputsOutputs.definitions.siren	Siren	Sirène
+config_sp3.sections.outputsOutputs.definitions.remote	Remote control	Contrôle à distance
+config_sp3.sections.outputsOutputs.definitions.fireReset	Fire sensor reset	Réinitialisation du détecteur d'incendie
+config_sp3.sections.outputsOutputs.definitions.systemState	System state	Etat du système
+config_sp3.sections.outputsOutputs.definitions.flash	Flash	Clignotant
+config_sp3.sections.outputsOutputs.definitions.fireResetInverted	Fire reset (inverted)	Réinitialisation incendie (inversée)
+config_sp3.sections.outputsOutputs.assignedAreas	Assigned areas	Partitions assignées
+config_sp3.sections.outputsSetAction.if	If	Si
+config_sp3.sections.outputsSetAction.then	Then	Alors
+config_sp3.sections.outputsSetAction.reset	Reset	Réinitialiser
+config_sp3.sections.outputsSetAction.chooseCondition	Choose condition	Choisir la condition
+config_sp3.sections.outputsSetAction.chooseAction	Choose action	Choisir l'action
+config_sp3.sections.outputsSetAction.conditions.0	Zone (alarmed)	Zone (en alarme)
+config_sp3.sections.outputsSetAction.conditions.1	Sensor	Capteur
+config_sp3.sections.outputsSetAction.conditions.2	Schedule	Planification
+config_sp3.sections.outputsSetAction.conditions.3	Jamming	Bourrage
+config_sp3.sections.outputsSetAction.conditions.4	Sensor lost	Capteur perdu
+config_sp3.sections.outputsSetAction.conditions.6	Arm	Activer
+config_sp3.sections.outputsSetAction.conditions.7	Disarm	Désactiver
+config_sp3.sections.outputsSetAction.conditions.8	SMS received	SMS reçu
+config_sp3.sections.outputsSetAction.conditions.10	Stay	Rester
+config_sp3.sections.outputsSetAction.conditions.11	Sleep	Veille
+config_sp3.sections.outputsSetAction.conditions.5SP4	Key tag	Badge
+config_sp3.sections.outputsSetAction.conditions.9SP4	Zone (follow)	Zone (suiveuse)
+config_sp3.sections.outputsSetAction.conditions.12	AC lost	Perte du secteur
+config_sp3.sections.outputsSetAction.conditions.13	Low battery	Batterie faible
+config_sp3.sections.outputsSetAction.conditions.14	Zone tamper	Autoprotection de zone
+config_sp3.sections.outputsSetAction.zoneRestore	Zone restore	Restauration de la zone
+config_sp3.sections.outputsSetAction.zoneAlarm	Zone alarm	Alarme Zone
+config_sp3.sections.outputsSetAction.sensorValueConditions.0	> Max or < Min	> Max ou < Min
+config_sp3.sections.outputsSetAction.sensorValueConditions.1	> Max and < Min	> Max et < Min
+config_sp3.sections.outputsSetAction.sensorValueConditions.2	Higher than	Supérieur à
+config_sp3.sections.outputsSetAction.sensorValueConditions.3	Lower than	Inférieur à
+config_sp3.sections.outputsSetAction.value	Value	Valeur
+config_sp3.sections.outputsSetAction.smsText	SMS text	SMS
+config_sp3.sections.outputsSetAction.pulseTime	Pulse time	Durée du pulse
+config_sp3.sections.outputsSetAction.pulseOn	Pulse ON	Pulse ACTIVE
+config_sp3.sections.outputsSetAction.pulseOff	Pulse OFF	Pulse DESACTIVE
+config_sp3.sections.outputsSetAction.scheduleBegin	Schedule begin	Début du planning
+config_sp3.sections.outputsSetAction.scheduleEnd	Schedule end	Fin du planning
+config_sp3.sections.outputsSetAction.schedule	Schedule	Planning
+config_sp3.sections.outputsSetAction.jammingStart	Jamming start	Début du bourrage
+config_sp3.sections.outputsSetAction.jammingStop	Jamming stop	Arrêt du bourrage
+config_sp3.sections.outputsSetAction.sensorLostStart	Sensor lost start	Début de la perte du capteur
+config_sp3.sections.outputsSetAction.sensorLostEnd	Sensor lost stop	Arrêt de la perte du capteur
+config_sp3.sections.outputsSetAction.noGoodUser	No compatible user found	Aucun utilisateur compatible trouvé
+config_sp3.sections.outputsSetAction.toggle	Toggle	Bascule
+config_sp3.sections.outputsSetAction.acLost	AC lost	Perte du secteur
+config_sp3.sections.outputsSetAction.acRestore	AC restore	Rétablissement du secteur
+config_sp3.sections.outputsSetAction.batteryLow	Battery low	Batterie faible
+config_sp3.sections.outputsSetAction.batteryRestore	Battery restore	Rétablissement de la batterie
+config_sp3.sections.outputsSetAction.tamperRestore	Tamper restore	Rétablissement de l'autoprotection
+config_sp3.sections.outputsSetAction.tamperAlarm	Tamper alarm	Alarme d'autoprotection
+config_sp3.sections.outputsControl.entryExit	Entry/Exit control	Contrôle entrée/sortie
+config_sp3.sections.outputsControl.paradoxControl	Paradox keypad control	Contrôle par clavier Paradox
+config_sp3.sections.outputsControl.crowControl	Crow keypad output control	Contrôle de sortie par clavier Crow
+config_sp3.sections.outputsControl.pgmMode	PGM mode	Mode PGM
+config_sp3.sections.outputsControl.areaAction	Area action	Action sur la partition
+config_sp3.sections.outputsControl.pgmModes.pulse	Pulse	Impulsion
+config_sp3.sections.outputsControl.pgmModes.level	Level	Niveau
+config_sp3.sections.outputsControl.areaActions.arm	Arm	Activer
+config_sp3.sections.outputsControl.areaActions.disarm	Disarm	Désactiver
+config_sp3.sections.outputsControl.areaActions.both	Arm/Disarm	Activer/désactiver
+config_sp3.sections.outputsControl.areaStatuses	Area statuses	États des partitions
+config_sp3.sections.outputsControl.utilityKey	Utility key	Touche utilitaire
+config_sp3.sections.outputsControl.utilityKeys.0	Utility key 1 (2)	Touche utilitaire 1 (2)
+config_sp3.sections.outputsControl.utilityKeys.1	Utility key 2 (5)	Touche utilitaire 2 (5)
+config_sp3.sections.outputsControl.utilityKeys.2	Utility key 3 (8)	Touche utilitaire 3 (8)
+config_sp3.sections.outputsControl.utilityKeys.3	Utility key 4 (3)	Touche utilitaire 4 (3)
+config_sp3.sections.outputsControl.utilityKeys.4	Utility key 5 (6)	Touche utilitaire 5 (6)
+config_sp3.sections.outputsControl.utilityKeys.5	Utility key 6 (9)	Touche utilitaire 6 (9)
+config_sp3.sections.outputsScheduler.start	Start time	Heure de début
+config_sp3.sections.outputsScheduler.stop	Stop time	Heure d'arrêt
+config_sp3.sections.outputsThermostat.active	Active	Actif
+config_sp3.sections.outputsThermostat.assignedOutput	Assigned output	Sortie assignée
+config_sp3.sections.outputsThermostat.assignedSensor	Assigned sensor	Capteur assigné
+config_sp3.sections.outputsThermostat.temperature	Temperature	Température
+config_sp3.sections.outputsThermostat.heat	Heat	Chaleur
+config_sp3.sections.outputsThermostat.cool	Cool	Froid
+config_sp3.sections.outputsThermostat.notSet	Not set	Non défini
+config_sp3.sections.sensors.sensorType	Sensor type	Type de capteur
+config_sp3.sections.sensors.sensorTypes.am23	Humidity and temperature (AM23xx series)	Humidité et température (séries AM23xx)
+config_sp3.sections.sensors.serialNumber	Serial No.	No. de série
+config_sp3.sections.sensors.nameSensor	Name	Nom
+config_sp3.sections.sensors.moduleType	Module type	Type de module
+config_sp3.sections.sensors.eventOnMax	Send event when max reached	Envoyer un événement quand le maximum est atteint
+config_sp3.sections.sensors.eventOnMin	Send event when min reached	Envoyer un événement quand le minimum est atteint
+config_sp3.sections.sensors.temp	temperature	température
+config_sp3.sections.sensors.volts	voltage	tension
+config_sp3.sections.sensors.humidity	humidity	humidité
+config_sp3.sections.sensors.moduleTypes.volt	Voltage on IO1	Voltage sur IO1
+config_sp3.sections.sensors.moduleTypes.internal	Sensor on 1W input	Capteur sur une entrée d'1W
+config_sp3.sections.sensors.moduleTypes.temp	Temperature sensor	Capteur de température
+config_sp3.sections.sensors.moduleTypes.humidity	Humidity sensor	Capteur d'humidité
+config_sp3.sections.sensors.sensor	Sensor	Capteur
+config_sp3.sections.sensors.minTemp	Min. temp.	Temp. min.
+config_sp3.sections.sensors.maxTemp	Max. temp.	Temp. max.
+config_sp3.sections.sensors.delay	Delay	Délai
+config_sp3.sections.events.lowBattery	Low battery	Batterie faible
+config_sp3.sections.events.periodicTest	Periodic test	Test périodique
+config_sp3.sections.events.armDisarm	Arm/Disarm	Activer/désactiver
+config_sp3.sections.events.rs485fault	RS485 fault	Panne RS485
+config_sp3.sections.events.highTemp	High temperature	Température élevée
+config_sp3.sections.events.lowTemp	Low temperature	Température basse
+config_sp3.sections.events.sensorLost	Temperature sensor lost	Capteur de température perdu
+config_sp3.sections.events.gsmJam	GSM jamming	Brouillage GSM
+config_sp3.sections.events.aacFault	AC fault	Défaut secteur
+config_sp3.sections.events.partialArm	Partial ARM	Activation partielle
+config_sp3.sections.events.zoneBypass	Zone bypass	Exclusion de zone
+config_sp3.sections.events.wlLowBat	Wireless low battery	Batterie faible sans fil
+config_sp3.sections.events.wlDeviceLost	Wireless device lost	Appareil sans fil perdu
+config_sp3.sections.events.auxOverCurrent	AUX overcurrent	Surcharge AUX
+config_sp3.sections.events.bellMissing	Bell missing	Cloche absente
+config_sp3.sections.events.bellOverCurrent	Bell overcurrent	Surcharge de la cloche
+config_sp3.sections.events.lowVolt	Low voltage	Voltage bas
+config_sp3.sections.events.highVolt	High voltage	Voltage élevé
+config_sp3.sections.events.remoteArm	Remote arm	Activer à distance
+config_sp3.sections.events.automaticArm	Automatic arm	Activation automatique
+config_sp3.sections.events.stayArm	Stay arm	Rester activé
+config_sp3.sections.events.sleepArm	Sleep arm	Activer la veille
+config_sp3.sections.events.tamper	Tamper	Autoprotection
+config_sp3.sections.events.duressAlarm	Duress alarm	Alarme de contrainte
+config_sp3.sections.events.lowHumidity	Low humidity	Humidité faible
+config_sp3.sections.events.highHumidity	High humidity	Humidité élevée
+config_sp3.sections.events.comPathTrouble	Communication path trouble	Problème sur le chemin de communication
+config_sp3.sections.events.fireLoopTrouble	Fire loop trouble	Problème sur la boucle de détection d'incendie
+config_sp3.sections.events.fireAlarm	Fire alarm	Alarme incendie
+config_sp3.sections.events.startIp	Start IP event	Début de l'événement IP
+config_sp3.sections.events.cms	Report to CMS	Envoyer un rapport au TLS
+config_sp3.sections.events.cloud	Report to cloud	Envoyer un rapport vers le cloud
+config_sp3.sections.events.code	CID code	Code CID
+config_sp3.sections.events.antimaskAlarm	Antimasking alarm	Alarme anti-masque
+config_sp3.sections.events.keyswArm	Keyswitch arm	Activer l'interrupteur à clé
+config_sp3.sections.events.keyswStay	Keyswitch stay	Armement partiel par interrupteur à clé
+config_sp3.sections.events.pbLora	PB-Lora event	Evénement PB-Lora
+config_sp3.sections.events.batteryMissing	Battery missing	Batterie absente
+config_sp3.sections.eventsLog.read	Read log	Lire le journal
+config_sp3.sections.eventsLog.clear	Clear log	Effacer le journal
+config_sp3.sections.eventsLog.reading	Reading log…	Lecture du journal…
+config_sp3.sections.eventsLog.clearing	Clearing log…	Suppression du journal…
+config_sp3.sections.eventsLog.event	Event	Evénement
+config_sp3.sections.eventsLog.code	CID code	Code CID
+config_sp3.sections.eventsLog.time	Time	Heure
+config_sp3.sections.eventsLog.events.01	Alarm in input IN{z}	Alarme en entrée IN{z}
+config_sp3.sections.eventsLog.events.02	Input restore. IN{z}	Restauration de l'entrée. IN{z}
+config_sp3.sections.eventsLog.events.03	Isolate	Isoler
+config_sp3.sections.eventsLog.events.04	BMS connection lost	Connexion BMS perdue
+config_sp3.sections.eventsLog.events.05	Gateway lost	Passerelle perdue
+config_sp3.sections.eventsLog.events.06	Communication unstable	Communication instable
+config_sp3.sections.eventsLog.events.07	Lost backup reporting channel	Canal de secours d'envoi des rapports perdu
+config_sp3.sections.eventsLog.events.08	Lost primary reporting channel	Canal principal d'envoi des rapports perdu
+config_sp3.sections.eventsLog.events.09	GPS movement alarm	Alarme de mouvement GPS
+config_sp3.sections.eventsLog.events.0A	RF sensor ID{z} low battery	Capteur RF ID{z} batterie faible
+config_sp3.sections.eventsLog.events.0B	RF sensor ID{z} battery restore	Restauration de la batterie du capteur RF ID{z}
+config_sp3.sections.eventsLog.events.0C	RF sensor ID{z} lost	Capteur RF ID{z} perdu
+config_sp3.sections.eventsLog.events.0D	RF sensor ID{z} restored	Capteur RF ID{z} perdu
+config_sp3.sections.eventsLog.events.0E	Panic alarm, User {z}	Alarme panique, Utilisateur {z}
+config_sp3.sections.eventsLog.events.0F	Fuel loss detection	Perte de carburant détectée
+config_sp3.sections.eventsLog.events.10	GPS movement stopped	Mouvement GPS arrêté
+config_sp3.sections.eventsLog.events.13	Firmware updated	Firmware mis à jour
+config_sp3.sections.eventsLog.events.14	Swinger bypass	Désactivation de la zone
+config_sp3.sections.eventsLog.events.15	AC restore	Restauration AC
+config_sp3.sections.eventsLog.events.16	AC fault	Défaut secteur
+config_sp3.sections.eventsLog.events.17	Configuration changed	Configuration modifiée
+config_sp3.sections.eventsLog.events.18	System start	Démarrage du système
+config_sp3.sections.eventsLog.events.19	Low Battery	Batterie faible
+config_sp3.sections.eventsLog.events.1A	Battery restore	Restauration de la batterie
+config_sp3.sections.eventsLog.events.1B	Periodic test	Test périodique
+config_sp3.sections.eventsLog.events.1C	RS485 device fault. Device ID {z}	Défaut sur l'appareil RS485. Identifiant de l'appareil {z}
+config_sp3.sections.eventsLog.events.1D	RS485 device restore. Device ID {z}	Restauration de l'appareil RS485. Identifiant de l'appareil {z}
+config_sp3.sections.eventsLog.events.1F	Isolate restore	Isoler les restaurations
+config_sp3.sections.eventsLog.events.20	System {a} armed. User No.{z}	Système {a} activé. No. d'utilisateur {z}
+config_sp3.sections.eventsLog.events.21	System {a} disarmed. User No.{z}	Système {a} désactivé. No. d'utilisateur {z}
+config_sp3.sections.eventsLog.events.22	System {a} armed. Keyswitch ZN No.{z}	Système {a} activé. Keyswitch ZN No.{z}
+config_sp3.sections.eventsLog.events.23	System {a} disarmed. Keyswitch ZN No.{z}	Système {a} désactivé. Keyswitch ZN No.{z}
+config_sp3.sections.eventsLog.events.24	Got event from BMS	Evénement reçu de BMS
+config_sp3.sections.eventsLog.events.25	Partial ARM System {a}	Armement partiel système {a}
+config_sp3.sections.eventsLog.events.26	Zone Bypassed {z}	Zone exclue {z}
+config_sp3.sections.eventsLog.events.27	Zone Unbypassed {z}	Zone non exclue {z}
+config_sp3.sections.eventsLog.events.28	Fire alarm, User {z}	Alarme incendie, Utilisateur {z}
+config_sp3.sections.eventsLog.events.29	Low voltage IN1	Voltage faible IN1
+config_sp3.sections.eventsLog.events.2A	Voltage restore IN1	Restauration du Voltage IN1
+config_sp3.sections.eventsLog.events.2B	High voltage IN1	Voltage élevé IN1
+config_sp3.sections.eventsLog.events.2C	Voltage restore IN1	Restauration du Voltage IN1
+config_sp3.sections.eventsLog.events.2D	Fuel low value	Niveau de carburant faible
+config_sp3.sections.eventsLog.events.2E	Fuel value restored	Niveau de carburant restauré
+config_sp3.sections.eventsLog.events.2F	Fuel high value	Niveau de carburant élevé
+config_sp3.sections.eventsLog.events.30	Fuel value restored	Niveau de carburant restauré
+config_sp3.sections.eventsLog.events.31	Medic alarm, User {z}	Medic alarm, User{z}
+config_sp3.sections.eventsLog.events.32	Event from security panel	Evénement provenant du panneau de sécurité
+config_sp3.sections.eventsLog.events.37	Aux fault	Défaut Aux
+config_sp3.sections.eventsLog.events.38	Aux fault restore	Restauration du défaut Aux
+config_sp3.sections.eventsLog.events.39	Bell overcurrent	Surcharge de la cloche
+config_sp3.sections.eventsLog.events.3A	Bell overcurrent restore	Restauration de la surcharge de la cloche
+config_sp3.sections.eventsLog.events.3B	Bell missing	Cloche absente
+config_sp3.sections.eventsLog.events.3C	Bell restore	Restauration de la cloche
+config_sp3.sections.eventsLog.events.3D	Auto arm	Activation automatique
+config_sp3.sections.eventsLog.events.3E	Remote Arm	Activation à distance
+config_sp3.sections.eventsLog.events.3F	Remote disarm	Désactivation à distance
+config_sp3.sections.eventsLog.events.40	Temperature sensor fault. Sensor ID{z}	Défaut du capteur de température. Identifiant du capteur {z}
+config_sp3.sections.eventsLog.events.41	Keyswitch Stay Arm	Activation par interrupteur à clé en mode Présence
+config_sp3.sections.eventsLog.events.42	Keyswitch Sleep Arm	Armement nuit par interrupteur à clé
+config_sp3.sections.eventsLog.events.43	Auto Stay Arm, System {a}	Activation en mode Stay automatique, Système {a}
+config_sp3.sections.eventsLog.events.44	Auto Sleep Arm, System {a}	Activation en mode Veille automatique, Système {a}
+config_sp3.sections.eventsLog.events.45	Keypad lock	Verrouillage du clavier
+config_sp3.sections.eventsLog.events.46	Duress alarm	Alarme de contrainte
+config_sp3.sections.eventsLog.events.48	Temperature sensor restore. Sensor ID{z}	Restauration du capteur de température. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.50	High temperature alarm. Sensor ID{z}	Alarme température élevée. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.58	High temperature restore. Sensor ID{z}	Restauration suite à la température élevée. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.60	Low temperature alarm. Sensor ID{z}	Alarme température basse. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.61	Low temperature restore. Sensor ID{z}	Restauration suite à la température basse. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.62	Jamming alarm	Alarme bourrage
+config_sp3.sections.eventsLog.events.63	No more jamming alarm	Plus d'alarme bourrage
+config_sp3.sections.eventsLog.events.64	Output ON. OUT{a}	Sortie ON. OUT{a}
+config_sp3.sections.eventsLog.events.65	Output OFF. OUT{a}	Sortie OFF. OUT{a}
+config_sp3.sections.eventsLog.events.66	Sleep Arm, System {a}	Activation Veille, Système {a}
+config_sp3.sections.eventsLog.events.67	Stay Arm, System {a}	Activation Stay, Système {a}
+config_sp3.sections.eventsLog.events.68	Tamper alarm	Alarme d'autoprotection
+config_sp3.sections.eventsLog.events.69	Tamper restore	Restauration de l'autoprotection
+config_sp3.sections.eventsLog.events.6B	Low humidity alarm. Sensor ID{z}	Alarme faible humidité. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.6C	Low humidity restore. Sensor ID{z}	Restauration faible humidité. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.6D	High humidity alarm. Sensor ID{z}	Alarme humidité élevée. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.6E	High humidity restore. Sensor ID{z}	Restauration humidité élevée. Identifiant du capteur{z}
+config_sp3.sections.eventsLog.events.6F	SIM trouble	Problème SIM
+config_sp3.sections.eventsLog.events.70	SIM restore	Restauration SIM
+config_sp3.sections.eventsLog.events.71	WiFi trouble	Problème WiFi
+config_sp3.sections.eventsLog.events.72	WiFi restore	Restauration WiFi
+config_sp3.sections.eventsLog.events.73	E485 trouble	Problème E485
+config_sp3.sections.eventsLog.events.74	E485 restore	Restauration E485
+config_sp3.sections.eventsLog.events.75	Ethernet trouble	Problème Ethernet
+config_sp3.sections.eventsLog.events.76	Ethernet restore	Restauration Ethernet
+config_sp3.sections.eventsLog.events.77	Fire loop trouble	Problème boucle d'incendie
+config_sp3.sections.eventsLog.events.78	Fire loop restore	Restauration boucle d'incendie
+config_sp3.sections.eventsLog.events.79	Alarm canceled, System {a}	Alarme annulée. Système {a}
+config_sp3.sections.eventsLog.events.6A	Automatic disarm, System {a}	Désactivation automatique, Système {a}
+config_sp3.sections.eventsLog.events.7A	Fire alarm restore	Restauration alarme incendie
+config_sp3.sections.eventsLog.events.7B	Antimasking in zone {z}	Anti-masquage dans la zone {z}
+config_sp3.sections.eventsLog.events.7C	Antimasking restore in zone {z}	Restauration anti-masquage dans la zone {z}
+config_sp3.sections.eventsLog.events.7D	Failed to auto arm	Echec de l'activation automatique
+config_sp3.sections.eventsLog.events.7E	Modem rebooted	Modem redémarré
+config_sp3.sections.eventsLog.events.7F	Panic button alarm ID{z}	Alarme bouton panique {z}
+config_sp3.sections.eventsLog.events.80	Panic button released ID{z}	Bouton panique relâché {z}
+config_sp3.sections.eventsLog.events.81	Zone forced ID:{z}	Identifiant de la zone forcée :{z}
+config_sp3.sections.eventsLog.events.82	Zone force canceled ID:{z}	Identifiant de la zone forcée annulée:{z}
+config_sp3.sections.eventsLog.events.83	Missing battery	Batterie manquante
+config_sp3.sections.systemOptionsSystemGeneralSim.simPin	SIM card PIN	PIN de la carte SIM
+config_sp3.sections.systemOptionsSystemGeneralSim.apnLogin	Login	Identifiant
+config_sp3.sections.systemOptionsSystemGeneralSim.apnPassword	Password	Mot de passe
+config_sp3.sections.systemOptionsSystemGeneralSim.iccidLock	Locked ICCID	ICCID verrouillé
+config_sp3.sections.systemOptionsSystemGeneralSim.preferredOperator	Preferred carrier	Opérateur préféré
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.title	Input settings	Paramètres d'entrée
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.dMode	D0/D1 mode	Mode D0/D1
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.vibrationSensor	Vibration sensor	Capteur de vibration
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.vibSensorSensitivity.level1	Very low	Très faible
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.vibSensorSensitivity.level2	Low	Faible
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.vibSensorSensitivity.level3	Medium	Moyenne
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.vibSensorSensitivity.level4	Sensitive	Sensible
+config_sp3.sections.systemOptionsSystemGeneralInputSettings.vibSensorSensitivity.level5	Very sensitive	Très sensible

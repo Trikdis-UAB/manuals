@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
-# Swedish is in review until a native speaker has checked it; remove at launch.
+# Swedish and French are in review until a native speaker has checked them; remove at launch.
 Disallow: /sv/
+Disallow: /fr/
 
 Sitemap: https://docs.trikdis.com/sitemap.xml
