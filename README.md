@@ -206,7 +206,7 @@ Production builds disable the hook-based auto-indexer with `MKDOCS_PAGEFIND_AUTO
   - `TRIKDOCS_CHAT_PREVIEW_ONLY` defaults to `1`; set it to `0` to show the chat to every visitor
   - `TRIKDOCS_CHAT_PREVIEW_QUERY` defaults to `chat_preview`
   - `TRIKDOCS_CHAT_HOSTS` is a comma-separated host list
-- The widget's look, greeting and allowed domains are set in Chatwoot (Settings → Inboxes → Docs site). Chatwoot only lets `docs.trikdis.com` frame the widget, so a local build or a Netlify preview shows our buttons and loads the SDK, but the chat window itself only works on the live site (elsewhere the "didn't load" line appears after 20 s).
+- The widget's look, greeting and allowed domains are set in Chatwoot (Settings → Inboxes → Docs site). Chatwoot only lets `docs.trikdis.com` frame the widget, so a local build or a Netlify preview (which adds its own address to the host list; open it with `?chat_preview=1`) shows our buttons and loads the SDK, but the chat window itself only works on the live site (elsewhere the "didn't load" line appears after 20 s).
 
 ## AI Readiness
 - `docs/robots.txt` is published at the site root and points crawlers to `https://docs.trikdis.com/sitemap.xml`.
