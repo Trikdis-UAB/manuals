@@ -180,7 +180,7 @@ def compare(en_path: Path, sv_path: Path) -> tuple[list[str], list[str]]:
     if hard_diff:
         fails.append(f"HTML tags differ; missing {dict(en_tags - sv_tags)} extra {dict(sv_tags - en_tags)}")
     elif en_tags != sv_tags:
-        warns.append("only <sup>/<sub> tags differ (fine if an English ordinal became "entrée 1")")
+        warns.append("only <sup>/<sub> tags differ (fine if an English ordinal became entrée 1)")
 
     en_n, sv_n = numbers(en), numbers(sv)
     lost = en_n - sv_n

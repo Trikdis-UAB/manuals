@@ -168,3 +168,18 @@ uses it too, so the installer finds in the app what the manual says.
 | specifications | **caractéristiques techniques** | spécifications | |
 | compatible control panels | **centrales compatibles** | | |
 | user manual / installation manual | **manuel d'utilisation** / **manuel d'installation** | | |
+
+## 6. Added from translated pages
+
+| EN | FR — use | Do not use | Evidence / note |
+|---|---|---|---|
+| momentary keyswitch zone | **zone à clé, impulsionnelle** | | DSC quick setup. ⚠ |
+| PSTN | **RTC** (réseau téléphonique commuté) | PSTN | standard French |
+| walk test | **test de marche** | | GET annex |
+| pull station (fire) | **déclencheur manuel** | | GET annex. Standard French fire term |
+| foil break | **rupture de feuillard** | | GET annex. ⚠ |
+| kiss-off (tone) | « kiss-off » (kept in quotes) | | GET. ⚠ no French term found |
+| EOL / DEOL | **RFL** / **DRFL** (résistance de fin de ligne / double) | | GET. ⚠ DRFL coined by the translator; write in full where space allows |
+| handshake tone | **tonalité de prise de contact** (handshake) | | GET. App label *Premier ton* |
+| hardware version | **version matérielle** | | GET |
+| Caution / Tip / Note titles | **Attention** / **Conseil** / **Remarque** | | quick setups |

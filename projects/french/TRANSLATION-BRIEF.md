@@ -43,8 +43,8 @@ writer at a security manufacturer wrote it: not a translation, and not Canadian 
 - The Protegus app does have French, and a French installer sees it in French. For a Protegus
   app label, write the French label the app shows (look it up in
   `projects/french/protegus-strings/*.tsv`, column `fr`, by the English text), in bold, with the
-  English label in parentheses on its first occurrence in a section, because the screenshots are
-  English: **Ajouter un système** (**Add new system**). If no exact string exists, keep the
+  English label in plain (not bold) parentheses on its first occurrence in a section, because the screenshots are
+  English: **Ajouter un système** (Add new system). If no exact string exists, keep the
   English label and list it in your report.
 - Numbers: keep every value. Decimal comma in prose (5,6 kΩ, 0,5 A) with a no-break space
   before the unit; IP addresses, version numbers (v1.37, 2.03) and codes keep their dots.

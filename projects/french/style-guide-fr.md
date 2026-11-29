@@ -54,9 +54,9 @@ the label. Inside, write a full sentence. Bold lead-ins in the English (**Note:*
 ## 5. Software labels
 
 - **TrikdisConfig** has no French: labels stay English and bold, as on screen.
-- **Protegus app** has French: write the French label in bold, with the English label in
+- **Protegus app** has French: write the French label in bold, with the English label in plain
   parentheses the first time in a section, because the screenshots are English:
-  **Ajouter un système** (**Add new system**). Labels come from `protegus-strings/*.tsv`.
+  **Ajouter un système** (Add new system). Labels come from `protegus-strings/*.tsv`.
 - Menu paths: **Paramètres** → **Paramètres avancés**.
 
 ## 6. Keypad sequences

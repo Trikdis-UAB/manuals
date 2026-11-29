@@ -29,7 +29,7 @@ class: language-home
 
 ### Bon à savoir
 
-- Installation rapide avec l’application : ajoutez et configurez un appareil en quelques minutes (code QR).
+- Installation rapide avec l’application : ajoutez et configurez un appareil en quelques minutes (code QR).
 
 ### Liens utiles
 

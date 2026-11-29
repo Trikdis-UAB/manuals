@@ -6,9 +6,9 @@ same lead products (GT, GET, GT+, GATOR, G16T). Word counts exclude markup.
 
 | Pri | Page (docs/en/…) | Words | Status | Notes |
 |---|---|---|---|---|
-| P1 | `alarm-communicators/cellular/quick-setup/dsc neo hs/GT+ NEO HS2016 2026 01 07.md` | 445 | todo |  |
-| P1 | `alarm-communicators/cellular/quick-setup/dsc pc/GT+ DSC PC585 2026 01 06.md` | 430 | todo |  |
-| P1 | `alarm-communicators/cellular/get/index.md` | 13047 | todo |  |
+| P1 | `alarm-communicators/cellular/quick-setup/dsc neo hs/GT+ NEO HS2016 2026 01 07.md` | 445 | checked |  |
+| P1 | `alarm-communicators/cellular/quick-setup/dsc pc/GT+ DSC PC585 2026 01 06.md` | 430 | checked | GT/GT+ links point to /en/ and say « en anglais pour l’instant »: rewrite the sentence when GT/GT+ are French |
+| P1 | `alarm-communicators/cellular/get/index.md` | 13047 | checked |  |
 | P1 | `alarm-communicators/cellular/gt-plus/index.md` | 11484 | todo |  |
 | P1 | `alarm-communicators/cellular/gt/index.md` | 11490 | todo |  |
 | P1 | `gate-controllers/gator/index.md` | 8935 | todo |  |
