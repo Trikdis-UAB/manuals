@@ -9,7 +9,7 @@
 L’émetteur-récepteur **RF-LORA**, associé aux modules d’extension sans fil iO-LORA et iO-8-LORA, augmente le nombre d’entrées et de sorties de la centrale d’alarme « FLEXi » SP3 grâce à une liaison radio bidirectionnelle.
 
 
-Compatible avec la centrale d’alarme [SP3](/en/control-panels/sp3/) et avec les contrôleurs de portail et d’accès [GATOR Cellular](../../gate-controllers/gator/index.md) et [GATOR WiFi](../../gate-controllers/gator-wifi/index.md).
+Compatible avec la centrale d’alarme [SP3](../../control-panels/sp3/index.md) et avec les contrôleurs de portail et d’accès [GATOR Cellular](../../gate-controllers/gator/index.md) et [GATOR WiFi](../../gate-controllers/gator-wifi/index.md).
 Jusqu’à 8 modules LORA (iO-LORA, iO-8-LORA, PB-LORA) peuvent être raccordés à la centrale d’alarme « FLEXi » SP3 par l’intermédiaire de l’émetteur-récepteur RF-LORA.
 
 ### Caractéristiques

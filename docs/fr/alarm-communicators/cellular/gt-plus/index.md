@@ -462,7 +462,7 @@ Raccordez l’entrée selon le type d’entrée choisi (NO, NF, NO/RFL, NF/RFL, 
 !!! note
     Si vous devez raccorder davantage d’entrées ou de sorties au transmetteur,
     raccordez le module d’extension TRIKDIS iO-8. Le mode de raccordement est décrit
-    dans le [manuel de l’iO-8](/en/expanders/io-8/) et au chapitre 3.6 « Schémas de raccordement des
+    dans le [manuel de l’iO-8](../../../expanders/io-8/index.md) et au chapitre 3.6 « Schémas de raccordement des
     modules d’extension iO-8 ».
 ### Schémas de raccordement d’un relais
 

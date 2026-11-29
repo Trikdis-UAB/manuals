@@ -10,7 +10,7 @@ L’iO-8 dispose de 8 contacts, configurables chacun en entrée ou en sortie.
 
 Les caractéristiques techniques et la liste à jour des appareils TRIKDIS compatibles se trouvent sur la [page iO-8 de *trikdis.com*](http://www.trikdis.com/).
 
-Compatible avec [SP3](/en/control-panels/sp3/), [CG17](/en/control-panels/cg17/), [GT+](/en/alarm-communicators/cellular/gt-plus/), [GT](/en/alarm-communicators/cellular/gt/), [G16](/en/alarm-communicators/cellular/g16/), [G16T](/en/alarm-communicators/cellular/g16t/), [G17F](/en/alarm-communicators/fire-panels/g17f/), [E16](/en/alarm-communicators/e16/), [E16T](/en/alarm-communicators/e16t/), [GATOR Cellular](/en/gate-controllers/gator/) et [GATOR WiFi](/en/gate-controllers/gator-wifi/).
+Compatible avec [SP3](../../control-panels/sp3/index.md), [CG17](../../control-panels/cg17/index.md), [GT+](../../alarm-communicators/cellular/gt-plus/index.md), [GT](../../alarm-communicators/cellular/gt/index.md), [G16](../../alarm-communicators/cellular/g16/index.md), [G16T](../../alarm-communicators/cellular/g16t/index.md), [G17F](../../alarm-communicators/fire-panels/g17f/index.md), [E16](../../alarm-communicators/e16/index.md), [E16T](../../alarm-communicators/e16t/index.md), [GATOR Cellular](../../gate-controllers/gator/index.md) et [GATOR WiFi](../../gate-controllers/gator-wifi/index.md).
 
 **Pour installer l’iO-8, procédez comme suit :**
 

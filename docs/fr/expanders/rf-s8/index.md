@@ -8,7 +8,7 @@
 
 En raccordant l’émetteur-récepteur RF-S8, la centrale *« **FLEXi » SP3 peut fonctionner avec les détecteurs, sirènes et télécommandes sans fil « S8***».
 
-Compatible avec la centrale d’alarme [SP3](/en/control-panels/sp3/).
+Compatible avec la centrale d’alarme [SP3](../../control-panels/sp3/index.md).
 
 ### Caractéristiques
 

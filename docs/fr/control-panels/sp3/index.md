@@ -454,7 +454,7 @@ Le schéma montre le raccordement et les réglages de la sirène extérieure **M
 
 Jusqu’à 8 dispositifs peuvent être raccordés au bus de données des claviers. Le type du clavier raccordé doit être indiqué avec le logiciel TrikdisConfig (voir le chapitre 5.5, fenêtre **Modules**). La centrale reconnaît et associe automatiquement les dispositifs raccordés.
 
-Pour utiliser l’alarme avec les claviers Protegus ou Paradox (codes utilisateur, exclusion, iButton/RFID, appels, SMS et sorties PGM), voir le [guide utilisateur de la SP3 pour les claviers Protegus et Paradox](/en/control-panels/sp3/paradox-user-guide/).
+Pour utiliser l’alarme avec les claviers Protegus ou Paradox (codes utilisateur, exclusion, iButton/RFID, appels, SMS et sorties PGM), voir le [guide utilisateur de la SP3 pour les claviers Protegus et Paradox](paradox-user-guide/index.md).
 
 <img alt="Deux schémas de raccordement. SP3 vers clavier : AUX+ (+12V) à RED, AUX- à BLK, GRN à GRN, YEL à YEL ; la borne ZONE du clavier est reliée à AUX- par un contact de zone du clavier. Claviers listés : SK-LED TouchPad, SK-LCD TouchPad, SK LCD Button, SK LED Button, Paradox K636, K10H(V), K32 LED, K32+ LED, K32LCD+, K35, TM50 et TM70. SP3 vers clavier Crow CR16 ou CR-LCD : AUX+ (+12V) à POS, AUX- à NEG, GRN à DATA, YEL à CLOCK." src="./image23.webp" style="width:7.016680883639545in;height:1.7333366141732283in" />
 
@@ -521,7 +521,7 @@ La version de firmware de la centrale *« FLEXi » SP3* doit être SP3_xxx0_01
 
 La version de firmware de la centrale *« FLEXi » SP3* doit être SP3_xxx1_0112.fw (version de firmware 1.12 ou supérieure). Raccordée au récepteur de détecteurs sans fil RTX3, la *« FLEXi » SP3* peut gérer des dispositifs sans fil « Paradox » (contacts magnétiques, détecteurs PIR, détecteurs de bris de vitre (G550), détecteurs de fumée (SD360), télécommandes (REM2, REM25), sirènes (SR230, SR250), claviers (K37), module d’extension PGM et zones (2WPGM), répéteur (RPT1)).
 
-Pour le firmware du RTX3, le raccordement et l’enregistrement ou la suppression des dispositifs sans fil Paradox, voir [Utilisation des dispositifs sans fil Paradox avec la FLEXi SP3 (RTX3)](/en/control-panels/sp3/paradox-rtx3/).
+Pour le firmware du RTX3, le raccordement et l’enregistrement ou la suppression des dispositifs sans fil Paradox, voir [Utilisation des dispositifs sans fil Paradox avec la FLEXi SP3 (RTX3)](paradox-rtx3/index.md).
 
 <img alt="Schéma de raccordement : SP3 vers le RTX3. AUX+ (+12V) de la SP3 à RED du RTX3, AUX- à BLK, GRN à GRN et YEL à YEL." src="./image35.webp" style="width:2.233337707786527in;height:1.23333552055993in" />
 

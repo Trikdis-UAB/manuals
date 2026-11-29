@@ -9,7 +9,7 @@
 Les modules d’extension sans fil iO-8-LORA, associés à l’émetteur-récepteur RF-LORA, augmentent le nombre d’entrées et de sorties de la centrale d’alarme « FLEXi » SP3 grâce à une liaison radio bidirectionnelle.
 
 
-Compatible avec la centrale d’alarme [SP3](/en/control-panels/sp3/) et avec le contrôleur de portail et d’accès [GATOR Cellular](../../gate-controllers/gator/index.md).
+Compatible avec la centrale d’alarme [SP3](../../control-panels/sp3/index.md) et avec le contrôleur de portail et d’accès [GATOR Cellular](../../gate-controllers/gator/index.md).
 Le module d’extension sans fil iO-8-LORA dispose de 8 bornes E/S, chacune configurable en entrée (IN) ou en sortie (OUT).
 
 ### Caractéristiques
