@@ -183,3 +183,8 @@ uses it too, so the installer finds in the app what the manual says.
 | handshake tone | **tonalité de prise de contact** (handshake) | | GET. App label *Premier ton* |
 | hardware version | **version matérielle** | | GET |
 | Caution / Tip / Note titles | **Attention** / **Conseil** / **Remarque** | | quick setups |
+| violated / open zone | **zone ouverte** | zone violée | keypads. *Violée* is a calque |
+| Warning / Important titles | **Avertissement** / **Important** | | quick setups |
+| direct control (of the panel from Protegus) | **commande directe** | | E16 quick setups |
+| fire alarm (event) | **alarme feu** | | FireCom; *alarme incendie* for the category |
+| fault on a fire panel (trouble signal) | **dérangement** | | FireCom (EN 54-21 French title). The communicator's own faults stay *défaut* |
