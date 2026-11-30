@@ -30,6 +30,9 @@ If the system's owner invited you, use the link in the invitation email instead;
 
 1. On the log-in screen, tap **Register user**.
 2. Enter your email, tick **I agree to the End User License Agreement** and tap **Next**. You can also sign up with **Sign in with Google**, or **Sign in with Apple** in the iPhone app.
+
+    ![Protegus app 'Register user' page: 'Enter your email address', the note 'If you do not have a Protegus2 account, we will create one immediately', an empty Email field, the 'I agree to the End User License Agreement' checkbox, a 'Sign in with Google' button and a greyed-out Next button.](./protegus-app/protegus-register-phone.webp){ .trik-mob-img }
+
 3. On **Confirm Your email address**, enter the 3-digit code from the email. If it doesn't arrive, check the spam folder. The code is valid for 24 hours.
 4. **Create a password**: at least 8 characters, with a digit, an uppercase and a lowercase letter.
 5. **Enter your name**. It is shown in the system's event and user lists.
@@ -39,6 +42,9 @@ If the system's owner invited you, use the link in the invitation email instead;
 ### Log in
 
 1. Under **Your region**, choose the region where your account was created. Enter your **Email** and tap **Next**.
+
+    ![Protegus app log-in page: 'Log in', 'Enter your account email address to log in.', Your region set to Europe v2, an empty Email field, the Next button and Back; below them Sign in with Google, Forgot password, Register user, Register company account and Help.](./protegus-app/protegus-login-email-phone.webp){ .trik-mob-img }
+
 2. Enter your **Password** and tap **Log in**. If you registered with Google or Apple, use **Sign in with Google** or **Sign in with Apple** instead.
 3. If two-factor authentication is on, enter the 6-digit code from your authenticator app. Tick **Remember this device for 30 days** to skip this step on this phone.
 
@@ -67,6 +73,8 @@ A password reset turns off Face ID or fingerprint log-in on all your devices; tu
 ### Several accounts on one phone
 
 The phone remembers every account that has logged in on it. **Choose account** lists them: tap one to switch, **Add account** to add another, or **Forget accounts** to remove one from the list. In the app's menu, **Change account** and **Log out** do the same.
+
+![Protegus app 'Choose account' page: one saved account, Sample Installer, installer@example.com, role Installer, region Europe, ticked; buttons Add account and Forget accounts; below them Sign in with Google, Register user, Register company account and Help.](./protegus-app/protegus-login-accounts-phone.webp){ .trik-mob-img }
 
 <span id="biometric"></span>
 
@@ -137,6 +145,19 @@ In some cases the installer sees **Finish without transferring** instead: the sy
 ### Add a new system
 
 Before you start, make sure the device is powered and connected to the internet, and find its **Unique ID/IMEI**. It is printed on the device and on its packaging, often as a QR code; see the device's manual. The pictures below show a GET communicator.
+
+If the device isn't installed yet, start with its short setup guide. It covers the wiring, the first settings and adding the system to the app:
+
+| Device | Short setup guide |
+|---|---|
+| GT, GT+, GET communicators | By panel: [Paradox SP/MG](../alarm-communicators/cellular/quick-setup/paradox/index.md), [DSC PowerSeries Neo](<../alarm-communicators/cellular/quick-setup/dsc neo hs/GT+ NEO HS2016 2026 01 07.md>), [DSC PowerSeries](<../alarm-communicators/cellular/quick-setup/dsc pc/GT+ DSC PC585 2026 01 06.md>), [Honeywell Vista](<../alarm-communicators/cellular/quick-setup/honeywell vista/GT+ Honeywell vista 48 ENG 2026 01 07.md>), [Interlogix NX-4v2 / NX-6v2](<../alarm-communicators/cellular/quick-setup/interlogix nx-4v2 nx-6v2/GT+ Interlogix NX-4V2 NX-6V2 ENG 2026 01 07.md>), [Interlogix NX-8v2](<../alarm-communicators/cellular/quick-setup/interlogix nx-8v2/GT+ Interlogix NX-8V2 2026 01 07.md>), [Texecom](<../alarm-communicators/cellular/quick-setup/texecom/GT+ Texecom ENG 2026 03 24.md>), [Inner Range Inception](<../alarm-communicators/cellular/quick-setup/innerrange inception/GT+ Innerrange Inception ENG 2026 03 24.md>), [Inner Range Integriti](<../alarm-communicators/cellular/quick-setup/innerrange integriti/GT+ Innerrange Integriti ENG 2026 03 24.md>). Any other panel: [Universal TIP/RING connection](../alarm-communicators/cellular/quick-setup/generic-dial-capture/index.md) |
+| E16 communicator | By panel: [Paradox SP/MG](../alarm-communicators/ethernet/quick-setup/e16/paradox/index.md), [DSC PowerSeries](../alarm-communicators/ethernet/quick-setup/e16/dsc-pc585/index.md), [Honeywell Vista](../alarm-communicators/ethernet/quick-setup/e16/honeywell-vista/index.md), [Interlogix NX-4v2 / NX-6v2](../alarm-communicators/ethernet/quick-setup/e16/interlogix-nx-4v2-nx-6v2/index.md), [Interlogix NX-8v2](../alarm-communicators/ethernet/quick-setup/e16/interlogix-nx-8v2/index.md), [Texecom](../alarm-communicators/ethernet/quick-setup/e16/texecom/index.md), [Inner Range Inception](../alarm-communicators/ethernet/quick-setup/e16/innerrange-inception/index.md), [Inner Range Integriti](../alarm-communicators/ethernet/quick-setup/e16/innerrange-integriti/index.md) |
+| E16T communicator | [E16T quick setup](../alarm-communicators/ethernet/quick-setup/e16t/index.md) |
+| FLEXi SP3 control panel | [Recommended order of installation](../control-panels/sp3/index.md#31-recommended-order-of-installation), then [Linking the FLEXi SP3 to a Protegus2 account](../control-panels/sp3/index.md#41-linking-the-flexi-sp3-to-a-users-protegus2-account) |
+| GATOR gate controller | [Quick set up of the controller](../gate-controllers/gator/index.md#3-quick-set-up-of-the-controller) |
+| GATOR LTE, GATOR WiFi with iO4R | [Quick setup](../gate-controllers/gator-io4r/index.md) |
+
+For other devices, see the device's manual.
 
 1. On the home screen, tap **+** (with no systems yet: **Click plus to add a system**), or choose **Add new system** in the menu.
 2. Tap **Scan QR code** and scan the code, or type the **Unique ID/IMEI** (an IMEI has 15 or 16 digits, a MAC address 12 characters). Tap **Next**.
@@ -284,6 +305,8 @@ Outputs (PGM) switch whatever is wired to the device: a gate, a garage door, lig
 
 Tap the output's button. While the command is on its way, loading dots replace the icon, and further taps wait their turn.
 
+![Protegus app home screen of 'Sample system': the latest events, areas Home (Armed) and Garage (Disarmed), and below them two output buttons, Gate with a gate icon and Garden lights with a lit bulb icon.](./protegus-app/protegus-home-outputs-phone.webp){ .trik-mob-img }
+
 - **Level** output: each tap switches it on or off. The icon then shows the state the device reported.
 - **Pulse** output: a tap switches it on for its pulse time, and it switches off by itself. A circle counts down the seconds left. Tapping again during the countdown switches it off early.
 
@@ -295,10 +318,12 @@ An output that arms and disarms an area is not shown as a button. You arm that a
 
 ### Output settings
 
-Open **Settings → Outputs** and tap the output:
+Open the menu, tap **Settings → Outputs** and tap the output:
 
 - **Output name** and its icon: tap the icon to **Choose an icon**.
 - **Pulse**, with **Pulse interval in seconds** (a new output starts at 3 seconds), or **Level**.
+
+![Protegus app output page 'Gate': Output number 1, Output name Gate with a gate icon on the right, Pulse selected with Pulse interval in seconds 3, Level not selected; Cancel and Save at the bottom.](./protegus-app/protegus-output-settings-phone.webp){ .trik-mob-img }
 
 Tap **Save**. Only users allowed to edit outputs can change them. On GATOR gate controllers you can also add and delete outputs here, and their schedules are in **Advanced settings**.
 
@@ -317,3 +342,76 @@ On a GATOR with advanced gate monitoring, switching the gate while a safety inpu
 | Failed to change status. Make sure device is online or try again later. | The device didn't answer. | Try again in a moment. |
 | There is no such user in the device, or This user does not have permission to control the device | The device itself refused the command for your user. | Ask the system's owner or installer to check your user in the device. |
 | No internet connection, or Connection is unstable. Request sent 3 times but still failed. Please try again. | Your phone can't reach Protegus. | Check the phone's internet connection. |
+
+<span id="advanced-settings"></span>
+
+## Advanced settings
+
+**Advanced settings** is the device's own configuration, the same settings as in TrikdisConfig, changed over the internet. It is meant for installers. Each device's manual describes its settings; see [Settings in each device's manual](#device-settings-manuals).
+
+### Open Advanced settings
+
+The device must be online and added to the app.
+
+1. Open the system, open the menu (☰ at the top left) and tap **Settings**. On a computer, **Advanced settings** is in the system's menu on the left.
+
+    ![Protegus app side menu inside a system: the user Sample Installer with the Installer role, Dashboard, Add new system, Exit the system, the system card 'Sample system, Online, Address: Sample street 1', then Events, Users, Outputs, Settings and Cameras, and at the bottom Device configuration, Help and App settings.](./protegus-app/protegus-menu-phone.webp){ .trik-mob-img }
+
+2. Tap **Advanced settings**. If it isn't in the list, see [Who can open Advanced settings](#who-can-configure).
+
+    ![Protegus app 'Configure Sample system' settings list: System information, Notifications, Areas, Zones, Outputs, Users, Cameras, Advanced settings, then Transfer system, System out of sync? and Delete system.](./protegus-app/protegus-system-settings-phone.webp){ .trik-mob-img }
+
+3. The first time, the app shows **Proceed with Caution**. Tap **Accept the risk and continue**. Tick **Do not show this again.** to skip it next time on this phone or browser.
+
+    ![Protegus app, Advanced settings: 'Proceed with Caution' warning that these settings are for professionals only, with a 'Do not show this again.' checkbox and the 'Accept the risk and continue' button.](../alarm-communicators/cellular/get/protegus-app/get-advanced-intro-phone.webp){ .trik-mob-img }
+
+4. If the system has related systems, the app asks "Your system has related systems. Please choose which one you would like to configure." Tap **Main**, or the **Related** system with its IMEI.
+5. If the app asks for the **Service Access code**, enter the device's Protegus cloud access code (6 digits, 123456 by default).
+6. The device's settings menu opens. Tap **Read** to load the settings from the device, if the app hasn't read them already.
+
+    ![Protegus app, Advanced settings menu for a GET communicator: device card with Unique ID, serial number, boot and firmware versions; Read and Write buttons; menu items System options, Panel settings, Reporting to CMS, User reporting, Network settings, IN/OUT and System events.](../alarm-communicators/cellular/get/protegus-app/get-menu-phone.webp){ .trik-mob-img }
+
+7. The app first tries the device's default administrator code. If the device doesn't accept it, the app asks for the **Configuration access code**: enter the administrator code or the installer code.
+8. Change the settings, then tap **Write** to save them to the device. The app confirms "Device configuration was written successfully."
+
+If you leave with changes that aren't written, the app asks **Leave configuration?** Tap **Write and leave** to save them, or **Leave without saving**.
+
+**Without a system in the app.** **Device configuration**, at the bottom of the menu, opens a device's settings by its Unique ID without adding it to your account. Enter the IMEI or MAC address under **Enter the Unique ID for remote configuration** and tap **Read**; the app asks for the codes as above. In a computer browser that supports it, a device connected by USB can be configured there too (**USB Device Configuration**).
+
+### Administrator code and installer code
+
+The **administrator code** gives full access. The **installer code** gives limited access: the settings the administrator didn't allow the installer to change are read-only. The default administrator code is 123456 (on VideoHub, 12345678). Change it, so that only you have full access; see the device's manual.
+
+--8<-- "en/faq/index.md:protegus-installer-restrictions"
+
+<span id="who-can-configure"></span>
+
+### Who can open Advanced settings
+
+**Advanced settings** is shown when all of these are true:
+
+- The device supports it. For a device the app can't configure, it says "Not supported".
+- Your user in this system has the **Advanced settings** permission: **View** opens it, **Edit** lets you change settings.
+- If you work for a company in Protegus, the company's account is active.
+
+If you don't see it, ask the system's owner or your installer.
+
+### Messages in Advanced settings
+
+| Message | What it means | What to do |
+|---|---|---|
+| Incorrect access code | The device didn't accept the configuration access code. | Enter the administrator or installer code set in the device. |
+| Invalid Protegus2 service access code. Please change it in 'System information'. | The Protegus cloud access code saved for this system doesn't match the device. | Enter the device's cloud access code under **Settings → System information**. |
+| Not supported | The app can't configure this device. | Use TrikdisConfig. |
+
+<span id="device-settings-manuals"></span>
+
+### Settings in each device's manual
+
+| Device | Where its settings are described |
+|---|---|
+| GET communicator | [Quick configuration](../alarm-communicators/cellular/get/index.md#2-quick-configuration) and the "Protegus app" tabs further on |
+| FLEXi SP3 control panel | [Setting parameters](../control-panels/sp3/index.md#5-setting-parameters) |
+| VideoHub | [Settings in the Protegus app](../video-verification/videohub/index.md#13-settings-in-the-protegus-app) |
+
+Other devices' manuals describe the settings in TrikdisConfig. The app shows the same settings under the same names.

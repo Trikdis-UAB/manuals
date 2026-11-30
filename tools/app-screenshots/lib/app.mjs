@@ -18,7 +18,7 @@ export const LAYOUTS = {
   phone: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true },
 };
 
-export async function openApp({ lang, model, layout, log = () => {}, skipAdvancedIntro = true, configPatch = null, storage = {}, timezoneId = 'Europe/Vilnius', frontend = FRONTENDS.released, scenario = {} }) {
+export async function openApp({ lang, model, layout, log = () => {}, skipAdvancedIntro = true, configPatch = null, storage = {}, timezoneId = 'Europe/Vilnius', frontend = FRONTENDS.released, scenario = {}, nativeApp = false }) {
   const browser = await chromium.launch({ channel: 'chrome', headless: true });
   const context = await browser.newContext({
     ...LAYOUTS[layout],
@@ -44,6 +44,14 @@ export async function openApp({ lang, model, layout, log = () => {}, skipAdvance
     for (const [k, v] of Object.entries(storage)) localStorage.setItem(k, JSON.stringify(v));
   }, { origin: frontend.origin, token: fakeToken(), lang, userId: SAMPLE.userId, systemId: SAMPLE.systemId, skipAdvancedIntro, storage, labels: pack.translations, labelsVersion: pack.version });
 
+  // nativeApp: look like the Android phone app, which runs this web app with a native bridge (window.jsi).
+  // The app then hides web-only parts (the log-in page's Google Play / App Store buttons). Every bridge
+  // call is a no-op; `then` and symbols stay undefined so the bridge is not taken for a promise.
+  if (nativeApp) {
+    await context.addInitScript(() => {
+      window.jsi = new Proxy({}, { get: (t, p) => (p === 'then' || typeof p === 'symbol') ? undefined : () => undefined });
+    });
+  }
   const page = await context.newPage();
   trackRequests(page);
   const errors = [];

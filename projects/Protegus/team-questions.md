@@ -63,6 +63,8 @@ New questions (Lithuanian, for the next message to Igoris):
 
 2. „Device could not process request, it may have been malformed“ (centralė atmetė komandą) gauna daug naudotojų. Kodėl taip būna dažniausiai ir ką naudotojui daryti?
 
+Moved to Aleksejus on 2026-11-30 (Andrius: Igoris can't answer it). Drafted from joy@ for Andrius to send, with the manual's current advice ("try again; if it repeats, contact your installer") to confirm. In the API docs it is set-area-status code 3: the panel rejected the command.
+
 ## Manual page: "Controlling outputs" (drafted 2026-11-28)
 
 Sources: released front-end `origin/master_eu` at 634717bf (2026-11-17; the output screens are the same
@@ -95,3 +97,36 @@ the private Workspace note `Products/Protegus-app-manual-private.md` (this repo 
 ## Bugs found while reading the code
 
 Listed in the private Workspace note `Products/Protegus-app-manual-private.md` (this repo is public), for the developers. Not in this repo.
+
+## Manual page: "Advanced settings" and the short setup guides (drafted 2026-11-30)
+
+Sources: released front-end `origin/master_eu` 634717bf (advanced-settings component, system settings list,
+configuration page, communication service read flow, device registry, side menu), the label pack of 2026-11-18,
+and the GET, SP3 and VideoHub manuals' own Advanced settings steps (wording kept consistent with them).
+Andrius asked for it after reading the draft: how to get to the configuration.
+
+Read from source:
+- Path: menu → Settings → Advanced settings (phone); the system's left menu (desktop). Shown when the device
+  is supported, the user's permission in that system has Advanced settings View, and a company user's company
+  is active.
+- Proceed with Caution; Do not show this again is kept per user and system in that browser or phone.
+- Related systems: "Main" / "Related (IMEI)" choice. Service Access code prompt (6 digits) when the cloud access
+  code doesn't match.
+- Read with the device's default administrator code (123456; VideoHub 12345678); on rejection the
+  "Configuration access code" prompt. Write; Leave configuration? with Write and leave / Leave without saving.
+- Device configuration in the phone menu: by Unique ID, Read; USB in a browser that supports it.
+
+Not read from source, so Igoris must confirm:
+- "If you don't see it, ask the system's owner or your installer." Who can give a user the Advanced settings
+  permission is decided on the server (default roles are not in the front-end).
+- The "What to do" column of the Advanced settings messages table.
+
+Short setup guides: section 2.3 now links the existing quick-setup pages (GT, GT+, GET by panel; E16, E16T;
+SP3 recommended order of installation; GATOR quick set up; GATOR LTE/WiFi with iO4R). Andrius asked whether
+we point to them (2026-11-30). No quick-setup page exists for GATOR WiFi, G16, G16T, FireCom or G17F.
+
+Screenshots added 2026-11-30 with `tools/app-screenshots` (`--flow protegus`, walks login, register, outputs; the
+log-in walks run as the Android app so the web page's store buttons are hidden): log-in, register, choose
+account, home with outputs, side menu, system settings list, output settings. Advanced settings reuses the GET
+manual's two images. Not captured yet: the Configuration access code prompt (needs a sample answer that
+rejects the default code), a user's "Allow to control outputs" switches, and the long-press Edit/Resize menu.

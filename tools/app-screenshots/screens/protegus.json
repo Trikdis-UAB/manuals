@@ -6,7 +6,7 @@
   "filePrefix": "protegus",
   "sampleSystem": "areas",
   "sampleNote": "GET wired to a Paradox SP-series panel (code 0x21) it controls directly; areas Home (armed) and Garage (disarmed, ready to arm); zones 1-2 in Home, 3-6 in Garage; Garage armed 07:42 and disarmed 17:18 today by Sample user. Invented data.",
-  "_fields": "The Protegus app as a user uses it, for the Protegus app manual: screens that do not depend on the device, so files are named protegus-<shot>-<layout>.png (filePrefix). Step types as in new-system.json, plus click {css, text}: the match containing that text from the sample data. The sample system is sampleSystem 'areas' (lib/sample.mjs, sampleAreaSystem); a walk changes it with system (a patch; index keys change single areas or zones), zoneStatus (zone number -> alarm/failure/bypass) and openZones (zone numbers the panel names when it refuses to arm). Nothing a walk does is sent: arming is answered in the browser.",
+  "_fields": "The Protegus app as a user uses it, for the Protegus app manual: screens that do not depend on the device, so files are named protegus-<shot>-<layout>.png (filePrefix). Step types as in new-system.json, plus click {css, text}: the match containing that text from the sample data. The sample system is sampleSystem 'areas' (lib/sample.mjs, sampleAreaSystem); a walk changes it with system (a patch; index keys change single areas or zones), zoneStatus (zone number -> alarm/failure/bypass) and openZones (zone numbers the panel names when it refuses to arm). nativeApp: true runs the walk as the Android phone app does (a no-op window.jsi bridge), which hides web-only parts such as the log-in page's store buttons. Nothing a walk does is sent: arming is answered in the browser.",
   "walks": [
     {
       "id": "arming",
@@ -59,6 +59,43 @@
         { "click": { "text": "Sample system" }, "waitUrl": "/900101" },
         { "eval": "history.pushState(null, '', location.pathname + '/settings/transfer-type'); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/settings/system-transfer" },
         { "shot": "system-transfer", "title": "systems.menu.transferSystem", "fullScreen": true, "note": "Opened as Transfer system; the sample system has no device transfer, so the app goes straight to this screen. Names appear under Email only while typing." }
+      ]
+    },
+    {
+      "id": "login",
+      "nativeApp": true,
+      "steps": [
+        {"eval": "localStorage.clear(); sessionStorage.clear(); setTimeout(() => { location.href = '/login'; }, 0)", "waitUrl": "/login/accounts"},
+        {"shot": "login-accounts", "fullScreen": true, "note": "The log-in start with one saved account (the sample installer). nativeApp: the web app runs as in the Android app, so the web page's store buttons are hidden."},
+        {"click": {"label": "auth.addAccount"}, "waitUrl": "/login/email"},
+        {"shot": "login-email", "fullScreen": true, "note": "Log in, email step: Your region (the server's region list) and Email."}
+      ]
+    },
+    {
+      "id": "register",
+      "nativeApp": true,
+      "steps": [
+        {"eval": "localStorage.clear(); sessionStorage.clear(); setTimeout(() => { location.href = '/login'; }, 0)", "waitUrl": "/login/accounts"},
+        {"click": {"label": "auth.labels.register"}, "waitUrl": "/login/register"},
+        {"shot": "register", "fullScreen": true, "note": "Register user, first step: email and the licence agreement."}
+      ]
+    },
+    {
+      "id": "outputs",
+      "system": { "pgms": [
+        {"id": 900301, "queue_no": 1, "name": "Gate", "enabled": 1, "on": 0, "pgm_as_area_ck": 0, "area_to_arm": 0, "type": "pulse", "pulse_time_in_seconds": 3, "pulse_start_time": null, "icon_number": 6, "hw_assigned": false, "io_type": 0, "io_ability": "", "schedule_no": 0, "cycles_total": 0, "cycles_period": 0, "cycles_remaining": null, "cycles_reset_timestamp": null, "bypass_inputs": [], "last_event": null},
+        {"id": 900302, "queue_no": 2, "name": "Garden lights", "enabled": 1, "on": 1, "pgm_as_area_ck": 0, "area_to_arm": 0, "type": "level", "pulse_time_in_seconds": 3, "pulse_start_time": null, "icon_number": 4, "hw_assigned": false, "io_type": 0, "io_ability": "", "schedule_no": 0, "cycles_total": 0, "cycles_period": 0, "cycles_remaining": null, "cycles_reset_timestamp": null, "bypass_inputs": [], "last_event": null}
+      ] },
+      "steps": [
+        {"click": {"text": "Sample system"}, "waitUrl": "/900101"},
+        {"shot": "home-outputs", "note": "Two sample outputs on the home screen below the areas: Gate (pulse, closed) and Garden lights (level, on)."},
+        {"click": {"css": ".menu-hamburger"}},
+        {"shot": "menu", "fullScreen": true, "note": "The side menu inside the system, as the sample installer sees it."},
+        {"click": {"label": "systems.menu.settings"}, "waitUrl": "/settings"},
+        {"shot": "system-settings", "title": "systems.menu.settings", "note": "The system's Settings list as the sample installer sees it; Advanced settings is there because the installer role has the Advanced settings permission."},
+        {"click": {"label": "systems.menu.outputs"}, "waitUrl": "/settings/outputs"},
+        {"click": {"text": "Gate"}, "waitUrl": "/system-pgm"},
+        {"shot": "output-settings", "note": "Output Gate: pulse output, 3 s."}
       ]
     }
   ]
