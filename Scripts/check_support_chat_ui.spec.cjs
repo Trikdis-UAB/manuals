@@ -9,6 +9,7 @@ const HOST_RULE = "MAP docs.trikdis.com 127.0.0.1";
 const CHATWOOT_SDK_URL = "https://chat.trikdis.com/packs/js/sdk.js";
 // The stub's stand-in for Chatwoot's frame in "slow-frame" mode: answered after a delay.
 const STUB_FRAME_URL = "https://chat.trikdis.com/stub-frame";
+const STUB_FRAME_HTML = "<!doctype html><title>stub</title><script>parent.postMessage('stub-frame-loaded', '*')</script>";
 const LAUNCHER = "#trikdocs-chat-launcher";
 
 function ensureArtifactsDir() {
@@ -19,7 +20,9 @@ function ensureArtifactsDir() {
 // real widget, announces "chatwoot:ready" a moment after run().
 // mode: "ready" (announces chatwoot:ready 300 ms after run), "never" (never does), "reload" (draws
 // a frame like Chatwoot's and announces ready only when that frame loads a second time) or
-// "slow-frame" (draws a frame that loads slowly, STUB_FRAME_URL, and announces ready when it has).
+// "slow-frame" (draws a frame from STUB_FRAME_URL and announces ready when it has loaded; withPage
+// holds the first answer back: options.sdk "slow-frame" 3 s, "hung-frame" 6 s). Like Chatwoot's,
+// the frame tells the page it has loaded by a message, so a fresh copy of it counts too.
 function chatwootStubScript({ mode = "ready" } = {}) {
   return `
     (function () {
@@ -65,12 +68,14 @@ function chatwootStubScript({ mode = "ready" } = {}) {
             frame.id = "chatwoot_live_chat_widget";
             var loads = 0;
             var readyAt = "${mode}" === "reload" ? 2 : 1;
-            frame.addEventListener("load", function () {
+            window.addEventListener("message", function (event) {
+              if (event.data !== "stub-frame-loaded") { return; }
               loads += 1;
               window.__CHATWOOT_STUB__.frameLoads = loads;
               if (loads >= readyAt) { window.dispatchEvent(new Event("chatwoot:ready")); }
             });
-            frame.src = "${mode}" === "reload" ? "data:text/html,stub" : "${STUB_FRAME_URL}";
+            frame.src = "${mode}" === "reload" ? "data:text/html," + encodeURIComponent(${JSON.stringify(STUB_FRAME_HTML)})
+                                              : "${STUB_FRAME_URL}";
             document.body.appendChild(frame);
           }
         }
@@ -106,6 +111,7 @@ async function withPage(run, teaserTiming = { dwellMs: 0, returnGapMs: 300, quie
     });
   }
   let sdkRequests = 0;
+  let frameRequests = 0;
   const page = await context.newPage();
   const requests = [];
 
@@ -128,15 +134,24 @@ async function withPage(run, teaserTiming = { dwellMs: 0, returnGapMs: 300, quie
         await route.abort();
         return;
       }
-      const mode = { "never-ready": "never", "ready-on-reload": "reload", "slow-frame": "slow-frame" }[options.sdk] || "ready";
+      const mode = { "never-ready": "never", "ready-on-reload": "reload", "slow-frame": "slow-frame",
+                     "hung-frame": "slow-frame" }[options.sdk] || "ready";
       await route.fulfill({ body: chatwootStubScript({ mode }),
                             contentType: "application/javascript", status: 200 });
       return;
     }
-    if (url === STUB_FRAME_URL && options.sdk === "slow-frame") {
-      // after the first (shortened) timeout, before the one a second click starts
-      await new Promise((resolve) => setTimeout(resolve, 3000));
-      await route.fulfill({ body: "<!doctype html><title>stub</title>", contentType: "text/html", status: 200 });
+    if (url === STUB_FRAME_URL && (options.sdk === "slow-frame" || options.sdk === "hung-frame")) {
+      requests.push(url);
+      frameRequests += 1;
+      // slow: after the first (shortened) timeout, before the one a second click starts;
+      // hung: past two timeouts, so a later click reloads it. Later requests: at once.
+      const hold = frameRequests > 1 ? 0 : (options.sdk === "slow-frame" ? 3000 : 6000);
+      await new Promise((resolve) => setTimeout(resolve, hold));
+      try {
+        await route.fulfill({ body: STUB_FRAME_HTML, contentType: "text/html", status: 200 });
+      } catch (error) {
+        // the frame was reloaded (or the page closed) meanwhile
+      }
       return;
     }
     requests.push(`UNEXPECTED ${url}`);
@@ -592,10 +607,17 @@ test.describe("Support chat rollout", () => {
 
       await page.goto(`${BASE_URL}/lt/alarm-communicators/cellular/g16/?chat_preview=1`, { waitUntil: "domcontentloaded" });
       const led = page.locator(".trikdocs-chat-ask").first();
+      const wiring = page.locator(".trikdocs-chat-ask").nth(1);
       await led.waitFor({ state: "attached" });
+      const wiringWords = await wiring.textContent();
+      await wiring.scrollIntoViewIfNeeded();
+      await wiring.click();
+      expect(await wiring.textContent()).toBe("Atidaromas pokalbis…");
+      // Another button while it loads takes over.
       await led.scrollIntoViewIfNeeded();
       const words = await led.textContent();
       await led.click();
+      expect(await wiring.textContent()).toBe(wiringWords);
       expect(await led.textContent()).toBe("Atidaromas pokalbis…");
       await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
       expect(await page.evaluate(() =>
@@ -604,23 +626,67 @@ test.describe("Support chat rollout", () => {
       expect(await page.textContent("#trikdocs-chat-failed")).toContain("Pokalbio įkelti nepavyko.");
       expect(await led.textContent()).toBe(words);
       await page.screenshot({ path: path.join(ARTIFACT_DIR, "section-ask-failed-lt.png"), fullPage: false });
+      const clicks = (await sentEvents(page)).filter(([name]) => name === "joy_cta_click").map(([, props]) => props.section);
+      expect(clicks.slice(-2)).toEqual(["wiring", "led"]);
+      const sectionFailed = (await sentEvents(page)).filter(([name]) => name === "joy_widget_failed").slice(-1)[0][1];
+      expect(sectionFailed).toMatchObject({ placement: "section", section: "led" });
+
+      // Offline, the section buttons go, and the note under one goes with them.
+      await page.context().setOffline(true);
+      await expect.poll(async () => page.evaluate(() => !!document.getElementById("trikdocs-chat-failed"))).toBe(false);
+      expect(await led.isHidden()).toBe(true);
+      await page.context().setOffline(false);
     }, undefined, { record: true, sdk: "never-ready", chatTiming: { readyTimeoutMs: 1500 } });
   });
 
   test("a second click doesn't restart a chat that is still loading; it opens once it has", async () => {
-    await withPage(async ({ page }) => {
+    const frameRequests = (requests) => requests.filter((url) => url === STUB_FRAME_URL).length;
+    await withPage(async ({ page, requests }) => {
       await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
       await answerConsent(page);
       await page.waitForSelector(LAUNCHER, { state: "visible" });
       await page.click(LAUNCHER);
       await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
-      await page.click(LAUNCHER);  // the frame is still on its way
+      expect(await page.evaluate(() => window.__CHATWOOT_STUB__.frameLoads)).toBeUndefined();  // still on its way
+      await page.click(LAUNCHER);
       await expect.poll(async () => (await chatState(page)).chatwoot.calls.slice(-1)[0], { timeout: 8000 })
         .toBe("toggle:open");
+      expect(frameRequests(requests)).toBe(1);
       expect(await page.evaluate(() => window.__CHATWOOT_STUB__.frameLoads)).toBe(1);
       expect((await chatState(page)).launcher).toBe(false);
       expect(await page.$("#trikdocs-chat-failed")).toBeNull();
     }, undefined, { record: true, sdk: "slow-frame", chatTiming: { readyTimeoutMs: 2000 } });
+
+    // A chat that comes after the note, without a second click: it takes over, closed.
+    await withPage(async ({ page }) => {
+      await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      await answerConsent(page);
+      const button = page.locator(".trikdocs-chat-invite__button");
+      await button.waitFor({ state: "visible" });
+      await button.click();
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      await expect.poll(async () => (await chatState(page)).chat.widgetReady, { timeout: 8000 }).toBe(true);
+      expect(await page.$("#trikdocs-chat-failed")).toBeNull();
+      expect((await chatState(page)).launcher).toBe(false);
+      expect((await chatState(page)).chatwoot.calls).not.toContain("toggle:open");
+      expect(await button.textContent()).toBe("Ask the AI assistant");
+    }, undefined, { record: true, sdk: "slow-frame", chatTiming: { readyTimeoutMs: 2000 } });
+
+    // A frame still not loaded when it was already left alone once is reloaded by the next click.
+    await withPage(async ({ page, requests }) => {
+      await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      await answerConsent(page);
+      await page.waitForSelector(LAUNCHER, { state: "visible" });
+      await page.click(LAUNCHER);
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      await page.click(LAUNCHER);  // within the grace: left alone
+      expect(frameRequests(requests)).toBe(1);
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      await page.click(LAUNCHER);  // still nothing: reloaded, and it answers
+      await expect.poll(async () => (await chatState(page)).chatwoot.calls.slice(-1)[0], { timeout: 5000 })
+        .toBe("toggle:open");
+      expect(frameRequests(requests)).toBe(2);
+    }, undefined, { record: true, sdk: "hung-frame", chatTiming: { readyTimeoutMs: 1000 } });
   });
 
   // Codex review 2026-11-29: the transitions.

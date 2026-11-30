@@ -391,6 +391,8 @@
     }
     watchedFrame = frame;
     state.frameLoaded = false;
+    state.frameWaits = 0;
+    state.frameSince = Date.now();
     frame.addEventListener("load", function () {
       state.frameLoaded = true;
     });
@@ -593,7 +595,11 @@
   // invitation's or a section's button, which shows the loading and, if it fails, the note.
   function openChat(placement, context, button) {
     if (state.openRequested) {
-      return;  // already on its way
+      if (!button || button === clickedButton) {
+        return;  // already on its way
+      }
+      // Another button while the chat loads takes the request over: its section, its feedback.
+      setLoading(false);
     }
     clickedButton = button || null;
     context = context || {};
@@ -626,14 +632,25 @@
 
   // After a failure: a script that never ran is requested again; a widget whose SDK ran but whose
   // frame loaded and never answered gets its frame reloaded (running the SDK twice would double
-  // its handlers); a frame still loading, on a slow connection, is left to finish.
+  // its handlers). A frame still loading, on a slow connection, is left to finish for one more
+  // timeout; if it still hasn't loaded by the next click (or has been loading for two timeouts),
+  // it is taken as stuck and reloaded too. Reloading puts a fresh copy of the frame in its place:
+  // Chrome ignores src = src while that address is still loading, and the SDK always finds its
+  // frame by id (IFrameHelper.getAppFrame, v4.18).
   function retryWidget() {
     if (window.$chatwoot) {
       watchFrame();
       var frame = document.getElementById("chatwoot_live_chat_widget");
-      if (frame && frame.src && state.frameLoaded) {
-        state.frameLoaded = false;
-        frame.src = frame.src;
+      if (!frame || !frame.src) {
+        return;
+      }
+      var stuck = state.frameWaits >= 1 || (!!state.frameSince &&
+        Date.now() - state.frameSince >= 2 * chatTiming("readyTimeoutMs", READY_TIMEOUT_MS));
+      if (state.frameLoaded || stuck) {
+        frame.parentNode.replaceChild(frame.cloneNode(false), frame);
+        watchFrame();  // the new frame: not loaded yet
+      } else {
+        state.frameWaits = (state.frameWaits || 0) + 1;
       }
       return;
     }
@@ -1139,6 +1156,10 @@
   }
 
   function hidePlacements() {
+    var note = document.getElementById(FAILED_ID);
+    if (note && note.classList.contains("trikdocs-chat-failed--inline")) {
+      removeFailedNote();  // it goes with the button it is under
+    }
     var slot = document.querySelector(INVITE_SELECTOR);
     if (slot) {
       slot.hidden = true;
