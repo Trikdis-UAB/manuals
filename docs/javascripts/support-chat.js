@@ -36,7 +36,9 @@
   var SUPPORT_EMAIL = "support@trikdis.lt";
   // A chat that hasn't announced itself ready by then didn't load: the visitor is told and
   // gets the button back. Tests shorten it with window.__trikdocsChatTiming = { readyTimeoutMs }.
-  var READY_TIMEOUT_MS = 20000;
+  // 12 s, not 20 (2026-11-30: Andrius clicked on the preview and saw "nothing happen"); a chat
+  // that comes later still takes over, and a second click doesn't restart one still loading.
+  var READY_TIMEOUT_MS = 12000;
   // Right at "ready" the widget may not yet know a returning visitor's conversation, and then it
   // keeps the page attributes for a new one and never sends them (Chatwoot v4.18 widget,
   // setCustomAttributes): they are sent again this long after "ready", and when the visitor opens
@@ -188,6 +190,11 @@
     subscribed: false
   };
   window.__TRIKDOCS_CHAT__ = state;
+  // Page elements stay out of state, which tests read as JSON: the button under the home
+  // invitation or a section that asked for the chat (null for the corner button), and the
+  // Chatwoot frame whose loading is followed.
+  var clickedButton = null;
+  var watchedFrame = null;
 
   function storageGet(storage, key) {
     try {
@@ -360,6 +367,7 @@
       state.scriptLoaded = true;
       if (window.chatwootSDK && typeof window.chatwootSDK.run === "function") {
         window.chatwootSDK.run({ websiteToken: chatwoot.websiteToken, baseUrl: base });
+        watchFrame();
       } else {
         widgetFailed("sdk-missing");
       }
@@ -372,6 +380,20 @@
     document.head.appendChild(script);
     state.scriptRequested = true;
     armReadyTimeout();
+  }
+
+  // run() draws Chatwoot's frame at once (IFrameHelper.createFrame, v4.18). Whether it has loaded
+  // tells a frame that answered nothing (worth reloading) from one still on its way (left alone).
+  function watchFrame() {
+    var frame = document.getElementById("chatwoot_live_chat_widget");
+    if (!frame || frame === watchedFrame) {
+      return;
+    }
+    watchedFrame = frame;
+    state.frameLoaded = false;
+    frame.addEventListener("load", function () {
+      state.frameLoaded = true;
+    });
   }
 
   function chatTiming(name, fallback) {
@@ -408,6 +430,7 @@
       }, retagMs);
     }
     // Chatwoot's own button (Joy's face, base.user.v2.css) takes over the corner.
+    setLoading(false);
     removeLauncher();
     removeFailedNote();
   }
@@ -475,7 +498,7 @@
     if (state.config && state.permitted && state.online) {
       renderLauncher(state.config);
     }
-    setLauncherLoading(false);
+    setLoading(false);
     if (requested) {
       showFailedNote();
     }
@@ -566,11 +589,13 @@
   }
 
   // Every button opens the chat through here. placement: launcher, teaser, home or section;
-  // context: { product, section, heading } for a button under a section.
-  function openChat(placement, context) {
+  // context: { product, section, heading } for a button under a section; button: the home
+  // invitation's or a section's button, which shows the loading and, if it fails, the note.
+  function openChat(placement, context, button) {
     if (state.openRequested) {
       return;  // already on its way
     }
+    clickedButton = button || null;
     context = context || {};
     state.openedVia = placement;
     state.openContext = { placement: placement, page: window.location.pathname, product: context.product || null,
@@ -594,17 +619,20 @@
       retryWidget();
     }
     state.failed = false;
-    setLauncherLoading(true);
+    setLoading(true);
     loadWidget(state.config);
     armReadyTimeout();
   }
 
   // After a failure: a script that never ran is requested again; a widget whose SDK ran but whose
-  // frame never answered gets its frame reloaded (running the SDK twice would double its handlers).
+  // frame loaded and never answered gets its frame reloaded (running the SDK twice would double
+  // its handlers); a frame still loading, on a slow connection, is left to finish.
   function retryWidget() {
     if (window.$chatwoot) {
+      watchFrame();
       var frame = document.getElementById("chatwoot_live_chat_widget");
-      if (frame && frame.src) {
+      if (frame && frame.src && state.frameLoaded) {
+        state.frameLoaded = false;
         frame.src = frame.src;
       }
       return;
@@ -862,14 +890,14 @@
     state.teaserShown = true;
   }
 
-  // "The chat didn't load", next to the corner button, with the support address.
+  // "The chat didn't load", with the support address: under the button that was clicked, or next
+  // to the corner button.
   function showFailedNote() {
     removeTeaser();
     removeFailedNote();
     var text = labels();
     var note = document.createElement("div");
     note.id = FAILED_ID;
-    note.className = "trikdocs-chat-teaser trikdocs-chat-failed";
     note.setAttribute("role", "alert");
     var body = document.createElement("span");
     var parts = text.failed.split("{email}");
@@ -879,28 +907,51 @@
     link.textContent = SUPPORT_EMAIL;
     body.appendChild(link);
     body.appendChild(document.createTextNode(parts[1] || ""));
+    note.appendChild(body);
+    if (clickedButton && clickedButton.isConnected && !clickedButton.hidden) {
+      note.className = "trikdocs-chat-failed trikdocs-chat-failed--inline";
+      note.setAttribute("data-pagefind-ignore", "");
+      clickedButton.parentNode.insertBefore(note, clickedButton.nextSibling);
+      return;
+    }
+    note.className = "trikdocs-chat-teaser trikdocs-chat-failed";
     var close = document.createElement("button");
     close.type = "button";
     close.className = "trikdocs-chat-teaser-close";
     close.setAttribute("aria-label", text.close);
     close.textContent = "×";
     close.addEventListener("click", removeFailedNote);
-    note.appendChild(body);
     note.appendChild(close);
     document.body.appendChild(note);
   }
 
-  function setLauncherLoading(loading) {
-    var button = document.getElementById(LAUNCHER_ID);
-    if (!button) {
+  // "Opening the chat…" on the corner button and on the button that was clicked, right away
+  // (before 2026-11-30 a click on the home invitation changed only the corner button's small line).
+  function setLoading(loading) {
+    var launcher = document.getElementById(LAUNCHER_ID);
+    if (launcher) {
+      var sub = launcher.querySelector(".trikdocs-chat-launcher__sub");
+      launcher.classList.toggle("is-loading", loading);
+      launcher.setAttribute("aria-busy", loading ? "true" : "false");
+      if (sub) {
+        sub.textContent = loading ? labels().loading : labels().launcherSub;
+      }
+    }
+    if (!clickedButton) {
       return;
     }
-    var sub = button.querySelector(".trikdocs-chat-launcher__sub");
-    button.classList.toggle("is-loading", loading);
-    button.setAttribute("aria-busy", loading ? "true" : "false");
-    if (sub) {
-      sub.textContent = loading ? labels().loading : labels().launcherSub;
+    var label = clickedButton.querySelector(".trikdocs-chat-label") || clickedButton;
+    if (loading) {
+      if (!clickedButton.hasAttribute("data-label")) {
+        clickedButton.setAttribute("data-label", label.textContent);
+      }
+      label.textContent = labels().loading;
+    } else if (clickedButton.hasAttribute("data-label")) {
+      label.textContent = clickedButton.getAttribute("data-label");
+      clickedButton.removeAttribute("data-label");
     }
+    clickedButton.classList.toggle("is-loading", loading);
+    clickedButton.setAttribute("aria-busy", loading ? "true" : "false");
   }
 
   // Counts a way in once it has been on screen (half of it, for a moment's look), once per page.
@@ -1013,7 +1064,7 @@
       button.className = "md-button md-button--primary trikdocs-chat-invite__button";
       button.textContent = text.inviteButton;
       button.addEventListener("click", function () {
-        openChat(placement);
+        openChat(placement, null, button);
       });
       body.appendChild(title);
       body.appendChild(intro);
@@ -1076,10 +1127,11 @@
       button.setAttribute("data-pagefind-ignore", "");
       button.appendChild(face(22));
       var label = document.createElement("span");
+      label.className = "trikdocs-chat-label";
       label.textContent = entry[2].replace("{p}", product);
       button.appendChild(label);
       button.addEventListener("click", function () {
-        openChat("section", context);
+        openChat("section", context, button);
       });
       heading.parentNode.insertBefore(button, heading.nextSibling);
       countShown(button, "section", context);

@@ -7,6 +7,8 @@ const ARTIFACT_DIR =
   process.env.SUPPORT_CHAT_ARTIFACT_DIR || path.join(process.cwd(), "artifacts/ui/support-chat");
 const HOST_RULE = "MAP docs.trikdis.com 127.0.0.1";
 const CHATWOOT_SDK_URL = "https://chat.trikdis.com/packs/js/sdk.js";
+// The stub's stand-in for Chatwoot's frame in "slow-frame" mode: answered after a delay.
+const STUB_FRAME_URL = "https://chat.trikdis.com/stub-frame";
 const LAUNCHER = "#trikdocs-chat-launcher";
 
 function ensureArtifactsDir() {
@@ -15,8 +17,9 @@ function ensureArtifactsDir() {
 
 // Stands in for Chatwoot's sdk.js: records calls, draws a fake bubble and, like the
 // real widget, announces "chatwoot:ready" a moment after run().
-// mode: "ready" (announces chatwoot:ready 300 ms after run), "never" (never does) or "reload" (draws
-// a frame like Chatwoot's and announces ready only when that frame loads a second time).
+// mode: "ready" (announces chatwoot:ready 300 ms after run), "never" (never does), "reload" (draws
+// a frame like Chatwoot's and announces ready only when that frame loads a second time) or
+// "slow-frame" (draws a frame that loads slowly, STUB_FRAME_URL, and announces ready when it has).
 function chatwootStubScript({ mode = "ready" } = {}) {
   return `
     (function () {
@@ -57,16 +60,17 @@ function chatwootStubScript({ mode = "ready" } = {}) {
           };
           if ("${mode}" === "ready") {
             setTimeout(function () { window.dispatchEvent(new Event("chatwoot:ready")); }, 300);
-          } else if ("${mode}" === "reload") {
+          } else if ("${mode}" === "reload" || "${mode}" === "slow-frame") {
             var frame = document.createElement("iframe");
             frame.id = "chatwoot_live_chat_widget";
             var loads = 0;
+            var readyAt = "${mode}" === "reload" ? 2 : 1;
             frame.addEventListener("load", function () {
               loads += 1;
               window.__CHATWOOT_STUB__.frameLoads = loads;
-              if (loads >= 2) { window.dispatchEvent(new Event("chatwoot:ready")); }
+              if (loads >= readyAt) { window.dispatchEvent(new Event("chatwoot:ready")); }
             });
-            frame.src = "data:text/html,stub";
+            frame.src = "${mode}" === "reload" ? "data:text/html,stub" : "${STUB_FRAME_URL}";
             document.body.appendChild(frame);
           }
         }
@@ -124,9 +128,15 @@ async function withPage(run, teaserTiming = { dwellMs: 0, returnGapMs: 300, quie
         await route.abort();
         return;
       }
-      const mode = options.sdk === "never-ready" ? "never" : (options.sdk === "ready-on-reload" ? "reload" : "ready");
+      const mode = { "never-ready": "never", "ready-on-reload": "reload", "slow-frame": "slow-frame" }[options.sdk] || "ready";
       await route.fulfill({ body: chatwootStubScript({ mode }),
                             contentType: "application/javascript", status: 200 });
+      return;
+    }
+    if (url === STUB_FRAME_URL && options.sdk === "slow-frame") {
+      // after the first (shortened) timeout, before the one a second click starts
+      await new Promise((resolve) => setTimeout(resolve, 3000));
+      await route.fulfill({ body: "<!doctype html><title>stub</title>", contentType: "text/html", status: 200 });
       return;
     }
     requests.push(`UNEXPECTED ${url}`);
@@ -475,6 +485,8 @@ test.describe("Support chat rollout", () => {
       await page.screenshot({ path: path.join(ARTIFACT_DIR, "section-ask-g16.png"), fullPage: false });
       await led.click();
       await expect.poll(async () => ((await chatState(page)).chatwoot || { calls: [] }).calls.length).toBe(4);
+      expect(await led.textContent()).toBe("Ask the AI assistant what the G16 LEDs show");
+      expect(await led.getAttribute("aria-busy")).toBe("false");
       const calls = (await chatState(page)).chatwoot.calls;
       expect(calls[2]).toMatch(/^attrs:\/en\/alarm-communicators\/cellular\/g16\/:en:section:.*LED indication of operation$/);
       expect(calls[3]).toBe("toggle:open");
@@ -547,6 +559,70 @@ test.describe("Support chat rollout", () => {
       await page.screenshot({ path: path.join(ARTIFACT_DIR, "launcher-mobile-ru.png"), fullPage: false });
     });
   });
+  // 2026-11-30: Andrius clicked the home invitation on the preview and saw nothing happen.
+  test("the clicked button says the chat is opening, and a failure is told under it", async () => {
+    await withPage(async ({ page }) => {
+      await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      await answerConsent(page);
+      const button = page.locator(".trikdocs-chat-invite__button");
+      await button.waitFor({ state: "visible" });
+      await button.click();
+      expect(await button.textContent()).toBe("Opening the chat…");
+      expect(await button.getAttribute("aria-busy")).toBe("true");
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      const note = await page.evaluate(() => {
+        const failed = document.getElementById("trikdocs-chat-failed");
+        return { afterButton: failed.previousElementSibling.classList.contains("trikdocs-chat-invite__button"),
+                 inline: failed.classList.contains("trikdocs-chat-failed--inline"),
+                 corner: failed.classList.contains("trikdocs-chat-teaser"),
+                 mail: failed.querySelector("a").getAttribute("href") };
+      });
+      expect(note).toEqual({ afterButton: true, inline: true, corner: false, mail: "mailto:support@trikdis.lt" });
+      expect(await button.textContent()).toBe("Ask the AI assistant");
+      expect(await button.getAttribute("aria-busy")).toBe("false");
+      ensureArtifactsDir();
+      await page.screenshot({ path: path.join(ARTIFACT_DIR, "home-invite-failed-en.png"), fullPage: false });
+      const failed = (await sentEvents(page)).find(([name]) => name === "joy_widget_failed")[1];
+      expect(failed).toMatchObject({ placement: "home", reason: "timeout" });
+
+      // The note goes with a new try.
+      await button.click();
+      expect(await page.$("#trikdocs-chat-failed")).toBeNull();
+      expect(await button.textContent()).toBe("Opening the chat…");
+
+      await page.goto(`${BASE_URL}/lt/alarm-communicators/cellular/g16/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      const led = page.locator(".trikdocs-chat-ask").first();
+      await led.waitFor({ state: "attached" });
+      await led.scrollIntoViewIfNeeded();
+      const words = await led.textContent();
+      await led.click();
+      expect(await led.textContent()).toBe("Atidaromas pokalbis…");
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      expect(await page.evaluate(() =>
+        document.getElementById("trikdocs-chat-failed").previousElementSibling.classList.contains("trikdocs-chat-ask")))
+        .toBe(true);
+      expect(await page.textContent("#trikdocs-chat-failed")).toContain("Pokalbio įkelti nepavyko.");
+      expect(await led.textContent()).toBe(words);
+      await page.screenshot({ path: path.join(ARTIFACT_DIR, "section-ask-failed-lt.png"), fullPage: false });
+    }, undefined, { record: true, sdk: "never-ready", chatTiming: { readyTimeoutMs: 1500 } });
+  });
+
+  test("a second click doesn't restart a chat that is still loading; it opens once it has", async () => {
+    await withPage(async ({ page }) => {
+      await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      await answerConsent(page);
+      await page.waitForSelector(LAUNCHER, { state: "visible" });
+      await page.click(LAUNCHER);
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      await page.click(LAUNCHER);  // the frame is still on its way
+      await expect.poll(async () => (await chatState(page)).chatwoot.calls.slice(-1)[0], { timeout: 8000 })
+        .toBe("toggle:open");
+      expect(await page.evaluate(() => window.__CHATWOOT_STUB__.frameLoads)).toBe(1);
+      expect((await chatState(page)).launcher).toBe(false);
+      expect(await page.$("#trikdocs-chat-failed")).toBeNull();
+    }, undefined, { record: true, sdk: "slow-frame", chatTiming: { readyTimeoutMs: 2000 } });
+  });
+
   // Codex review 2026-11-29: the transitions.
   test("a retry after a timeout works, also when the script's error comes after the timeout", async () => {
     await withPage(async ({ page }) => {

@@ -1635,6 +1635,50 @@ body[data-md-color-scheme="slate"] .md-typeset .tabbed-set.tabbed-alternate > in
   cursor: pointer;
 }
 
+/* Material turns a primary button the accent blue on hover; this one stays TRIKDIS red, as the PDF
+   button does. */
+.md-typeset .trikdocs-chat-invite__button:hover,
+.md-typeset .trikdocs-chat-invite__button:focus,
+.md-typeset .trikdocs-chat-invite__button:focus-visible {
+  color: #fff;
+  background-color: var(--md-primary-fg-color--light);
+  border-color: var(--md-primary-fg-color--light);
+}
+
+.md-typeset .trikdocs-chat-invite__button:active {
+  color: #fff;
+  background-color: var(--md-primary-fg-color--dark);
+  border-color: var(--md-primary-fg-color--dark);
+}
+
+/* "Opening the chat…" on the button that was clicked. */
+.md-typeset .trikdocs-chat-invite__button.is-loading,
+.md-typeset .trikdocs-chat-ask.is-loading {
+  cursor: progress;
+}
+
+.md-typeset .trikdocs-chat-invite__button.is-loading {
+  opacity: 0.85;
+}
+
+.md-typeset .trikdocs-chat-ask.is-loading img {
+  animation: trikdocs-chat-pulse 1s ease-in-out infinite alternate;
+}
+
+/* "The chat didn't load" under the button that was clicked. */
+.md-typeset .trikdocs-chat-failed--inline {
+  margin: 0.6rem 0 0.9rem;
+  padding: 0.45rem 0.7rem;
+  border-left: 3px solid #cb2215;
+  background: var(--md-code-bg-color, #f5f5f5);
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
+
+.md-typeset .trikdocs-chat-ask + .trikdocs-chat-failed--inline {
+  margin-top: -0.4rem;
+}
+
 @media screen and (max-width: 600px) {
   .md-typeset .trikdocs-chat-invite {
     gap: 0.7rem;
@@ -1781,6 +1825,7 @@ body[data-md-color-scheme="slate"] .md-typeset .tabbed-set.tabbed-alternate > in
   .trikdocs-chat-teaser,
   .trikdocs-chat-invite,
   .trikdocs-chat-ask,
+  .trikdocs-chat-failed,
   .woot-widget-bubble,
   .woot-widget-holder {
     display: none !important;
