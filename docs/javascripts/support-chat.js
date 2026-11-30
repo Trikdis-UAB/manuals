@@ -391,8 +391,6 @@
     }
     watchedFrame = frame;
     state.frameLoaded = false;
-    state.frameWaits = 0;
-    state.frameSince = Date.now();
     frame.addEventListener("load", function () {
       state.frameLoaded = true;
     });
@@ -594,12 +592,15 @@
   // context: { product, section, heading } for a button under a section; button: the home
   // invitation's or a section's button, which shows the loading and, if it fails, the note.
   function openChat(placement, context, button) {
+    var takeover = false;
     if (state.openRequested) {
       if (!button || button === clickedButton) {
         return;  // already on its way
       }
-      // Another button while the chat loads takes the request over: its section, its feedback.
+      // Another button while the chat loads takes the request over: its section, its feedback,
+      // but not a new wait (the note comes when the first click's would have).
       setLoading(false);
+      takeover = true;
     }
     clickedButton = button || null;
     context = context || {};
@@ -627,30 +628,25 @@
     state.failed = false;
     setLoading(true);
     loadWidget(state.config);
-    armReadyTimeout();
+    if (!takeover) {
+      armReadyTimeout();
+    }
   }
 
   // After a failure: a script that never ran is requested again; a widget whose SDK ran but whose
   // frame loaded and never answered gets its frame reloaded (running the SDK twice would double
-  // its handlers). A frame still loading, on a slow connection, is left to finish for one more
-  // timeout; if it still hasn't loaded by the next click (or has been loading for two timeouts),
-  // it is taken as stuck and reloaded too. Reloading puts a fresh copy of the frame in its place:
-  // Chrome ignores src = src while that address is still loading, and the SDK always finds its
-  // frame by id (IFrameHelper.getAppFrame, v4.18).
+  // its handlers). A frame still loading is left alone: on a slow connection it may yet come, and
+  // Chrome ignores src = src while that address is still loading anyway (seen 2026-11-30). One that
+  // never finishes recovers only with a page reload; each try still ends in the note with the
+  // support address. (Replacing the frame was tried and dropped: a late message from the old one
+  // could pass for the new one's, Codex review 2026-11-30.)
   function retryWidget() {
     if (window.$chatwoot) {
       watchFrame();
       var frame = document.getElementById("chatwoot_live_chat_widget");
-      if (!frame || !frame.src) {
-        return;
-      }
-      var stuck = state.frameWaits >= 1 || (!!state.frameSince &&
-        Date.now() - state.frameSince >= 2 * chatTiming("readyTimeoutMs", READY_TIMEOUT_MS));
-      if (state.frameLoaded || stuck) {
-        frame.parentNode.replaceChild(frame.cloneNode(false), frame);
-        watchFrame();  // the new frame: not loaded yet
-      } else {
-        state.frameWaits = (state.frameWaits || 0) + 1;
+      if (frame && frame.src && state.frameLoaded) {
+        state.frameLoaded = false;
+        frame.src = frame.src;
       }
       return;
     }
@@ -925,7 +921,8 @@
     body.appendChild(link);
     body.appendChild(document.createTextNode(parts[1] || ""));
     note.appendChild(body);
-    if (clickedButton && clickedButton.isConnected && !clickedButton.hidden) {
+    // Not into a hidden placement (offline meanwhile): the corner then.
+    if (clickedButton && clickedButton.isConnected && !clickedButton.closest("[hidden]")) {
       note.className = "trikdocs-chat-failed trikdocs-chat-failed--inline";
       note.setAttribute("data-pagefind-ignore", "");
       clickedButton.parentNode.insertBefore(note, clickedButton.nextSibling);

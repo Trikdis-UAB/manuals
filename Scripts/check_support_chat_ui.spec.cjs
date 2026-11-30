@@ -22,7 +22,7 @@ function ensureArtifactsDir() {
 // a frame like Chatwoot's and announces ready only when that frame loads a second time) or
 // "slow-frame" (draws a frame from STUB_FRAME_URL and announces ready when it has loaded; withPage
 // holds the first answer back: options.sdk "slow-frame" 3 s, "hung-frame" 6 s). Like Chatwoot's,
-// the frame tells the page it has loaded by a message, so a fresh copy of it counts too.
+// the frame tells the page it has loaded by a message.
 function chatwootStubScript({ mode = "ready" } = {}) {
   return `
     (function () {
@@ -144,7 +144,7 @@ async function withPage(run, teaserTiming = { dwellMs: 0, returnGapMs: 300, quie
       requests.push(url);
       frameRequests += 1;
       // slow: after the first (shortened) timeout, before the one a second click starts;
-      // hung: past two timeouts, so a later click reloads it. Later requests: at once.
+      // hung: past the test's three timeouts. Later requests: at once.
       const hold = frameRequests > 1 ? 0 : (options.sdk === "slow-frame" ? 3000 : 6000);
       await new Promise((resolve) => setTimeout(resolve, hold));
       try {
@@ -612,14 +612,17 @@ test.describe("Support chat rollout", () => {
       const wiringWords = await wiring.textContent();
       await wiring.scrollIntoViewIfNeeded();
       await wiring.click();
+      const firstClick = Date.now();
       expect(await wiring.textContent()).toBe("Atidaromas pokalbis…");
-      // Another button while it loads takes over.
+      // Another button while it loads takes over, without a new wait.
+      await page.waitForTimeout(900);
       await led.scrollIntoViewIfNeeded();
       const words = await led.textContent();
       await led.click();
       expect(await wiring.textContent()).toBe(wiringWords);
       expect(await led.textContent()).toBe("Atidaromas pokalbis…");
       await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      expect(Date.now() - firstClick).toBeLessThan(1500 + 600);  // 2400+ if the LED click restarted it
       expect(await page.evaluate(() =>
         document.getElementById("trikdocs-chat-failed").previousElementSibling.classList.contains("trikdocs-chat-ask")))
         .toBe(true);
@@ -636,6 +639,22 @@ test.describe("Support chat rollout", () => {
       await expect.poll(async () => page.evaluate(() => !!document.getElementById("trikdocs-chat-failed"))).toBe(false);
       expect(await led.isHidden()).toBe(true);
       await page.context().setOffline(false);
+    }, undefined, { record: true, sdk: "never-ready", chatTiming: { readyTimeoutMs: 1500 } });
+
+    // Offline before the wait ends: the note doesn't go into the hidden invitation (to show up on
+    // reconnect), it goes by the corner.
+    await withPage(async ({ page }) => {
+      await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      await answerConsent(page);
+      const button = page.locator(".trikdocs-chat-invite__button");
+      await button.waitFor({ state: "visible" });
+      await button.click();
+      await page.context().setOffline(true);
+      await page.waitForSelector("#trikdocs-chat-failed", { state: "attached", timeout: 5000 });
+      expect(await page.evaluate(() => !!document.querySelector(".trikdocs-chat-invite #trikdocs-chat-failed"))).toBe(false);
+      await page.context().setOffline(false);
+      await page.locator(".trikdocs-chat-invite").waitFor({ state: "visible" });
+      expect(await page.evaluate(() => !!document.querySelector(".trikdocs-chat-invite #trikdocs-chat-failed"))).toBe(false);
     }, undefined, { record: true, sdk: "never-ready", chatTiming: { readyTimeoutMs: 1500 } });
   });
 
@@ -672,20 +691,17 @@ test.describe("Support chat rollout", () => {
       expect(await button.textContent()).toBe("Ask the AI assistant");
     }, undefined, { record: true, sdk: "slow-frame", chatTiming: { readyTimeoutMs: 2000 } });
 
-    // A frame still not loaded when it was already left alone once is reloaded by the next click.
+    // A frame that never finishes is left alone; every try still ends in the note.
     await withPage(async ({ page, requests }) => {
       await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
       await answerConsent(page);
       await page.waitForSelector(LAUNCHER, { state: "visible" });
-      await page.click(LAUNCHER);
-      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
-      await page.click(LAUNCHER);  // within the grace: left alone
+      for (let i = 0; i < 3; i += 1) {
+        await page.click(LAUNCHER);
+        await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
+      }
       expect(frameRequests(requests)).toBe(1);
-      await page.waitForSelector("#trikdocs-chat-failed", { state: "visible", timeout: 5000 });
-      await page.click(LAUNCHER);  // still nothing: reloaded, and it answers
-      await expect.poll(async () => (await chatState(page)).chatwoot.calls.slice(-1)[0], { timeout: 5000 })
-        .toBe("toggle:open");
-      expect(frameRequests(requests)).toBe(2);
+      expect(await page.getAttribute(LAUNCHER, "aria-busy")).toBe("false");
     }, undefined, { record: true, sdk: "hung-frame", chatTiming: { readyTimeoutMs: 1000 } });
   });
 
