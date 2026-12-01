@@ -356,6 +356,13 @@ def _chat_config_payload(config) -> Dict[str, object]:
         for host in os.environ.get("TRIKDOCS_CHAT_HOSTS", default_host).split(",")
         if host.strip()
     ]
+    # A Netlify deploy preview or branch build adds its own address, so the chat's buttons can be
+    # looked at there (still behind ?chat_preview=1). Chatwoot frames only docs.trikdis.com, so
+    # there a click ends in the "didn't load" line.
+    if os.environ.get("CONTEXT") in ("deploy-preview", "branch-deploy"):
+        preview_host = urlparse(os.environ.get("DEPLOY_PRIME_URL", "")).hostname
+        if preview_host and preview_host not in hosts:
+            hosts.append(preview_host)
 
     chatwoot = {
         "baseUrl": os.environ.get("TRIKDOCS_CHATWOOT_BASE_URL", DEFAULT_CHATWOOT_BASE_URL).strip(),
