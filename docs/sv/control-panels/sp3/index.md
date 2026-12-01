@@ -663,7 +663,7 @@ Med Protegus2 kan användarna styra larmsystemet på distans. De kan också se s
 
     2.  Molntjänsten Protegus Cloud måste vara aktiverad. Se avsnitt 5.4 ”Users & Reporting” (fliken **Protegus**);
 
-    3.  Matningen måste vara påslagen (lysdioden ”POWER” ska lysa fast grönt);
+    3.  Matningen måste vara påslagen (lysdioden ”PWR” ska blinka grönt);
 
     4.  Centralapparaten måste vara ansluten till nätverket (lysdioden ”NET” ska lysa fast grönt vid anslutning till mobilnätet och/eller lysdioden ”MOD” ska lysa fast grönt vid anslutning till WiFi-nätverket).
 5. Klicka på ”Add new system” och ange numret ”*Unique ID/IMEI*” för *FLEXi SP3*. Du hittar det på etiketten på förpackningen. När du har angett ID:t klickar du på ”Next”.

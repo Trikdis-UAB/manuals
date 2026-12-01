@@ -670,7 +670,7 @@ With Protegus2, users can control the alarm system remotely. They can also see t
     2.  Protegus cloud service must be enabled. See chapter 5.4 "Users
         & Reporting" (**Protegus** tab);
 
-    3.  The power must be switched on ("POWER" LED must be green solid);
+    3.  The power must be switched on ("PWR" LED must be blinking green);
 
     4.  Must be connected to network ("NET" LED must be green solid when
         connected to Cellular network; and/or "MOD" LED must be green solid when
