@@ -57,6 +57,10 @@ For the support chat preview gate, click-to-load and launcher checks (set `PLAYW
 npm run build:docs
 Scripts/check_support_chat_site.sh 8013
 ```
+For the real chat window before a merge (the local build served as docs.trikdis.com to a test browser; it opens the chat in each language and from each kind of button, never sends):
+```bash
+node Scripts/check_support_chat_real.cjs
+```
 
 ### SP3 S8/S9 guide localizations
 
@@ -206,7 +210,7 @@ Production builds disable the hook-based auto-indexer with `MKDOCS_PAGEFIND_AUTO
   - `TRIKDOCS_CHAT_PREVIEW_ONLY` defaults to `1`; set it to `0` to show the chat to every visitor
   - `TRIKDOCS_CHAT_PREVIEW_QUERY` defaults to `chat_preview`
   - `TRIKDOCS_CHAT_HOSTS` is a comma-separated host list
-- The widget's look, greeting and allowed domains are set in Chatwoot (Settings → Inboxes → Docs site). Chatwoot only lets `docs.trikdis.com` frame the widget, so a local build or a Netlify preview (which adds its own address to the host list; open it with `?chat_preview=1`) shows our buttons and loads the SDK, but the chat window itself only works on the live site (elsewhere the "didn't load" line appears after 12 s).
+- The widget's look, greeting and allowed domains are set in Chatwoot (Settings → Inboxes → Docs site). Chatwoot only lets `docs.trikdis.com` frame the widget, so a local build or a Netlify preview (which adds its own address to the host list; open it with `?chat_preview=1`) shows our buttons and loads the SDK, but the chat window itself only opens on docs.trikdis.com (elsewhere the "didn't load" line appears after 12 s). `Scripts/check_support_chat_real.cjs` shows the real window before a merge.
 
 ## AI Readiness
 - `docs/robots.txt` is published at the site root and points crawlers to `https://docs.trikdis.com/sitemap.xml`.
