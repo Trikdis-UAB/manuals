@@ -61,9 +61,11 @@ Not read from source, so Igoris must confirm (they are advice or wording, not co
 
 New questions (Lithuanian, for the next message to Igoris):
 
-2. „Device could not process request, it may have been malformed“ (centralė atmetė komandą) gauna daug naudotojų. Kodėl taip būna dažniausiai ir ką naudotojui daryti?
+2. ~~„Device could not process request, it may have been malformed“ (centralė atmetė komandą) gauna daug naudotojų. Kodėl taip būna dažniausiai ir ką naudotojui daryti?~~
 
 Moved to Aleksejus on 2026-11-30 (Andrius: Igoris can't answer it). Drafted from joy@ for Andrius to send, with the manual's current advice ("try again; if it repeats, contact your installer") to confirm. In the API docs it is set-area-status code 3: the panel rejected the command.
+
+Withdrawn 2026-12-01. "Many users" was wrong: it came from the app's analytics category for failed arming, which covers almost every failure (device not answering, a wrong code at the second try, status not changed, the panel refusing) and doesn't record the message text. Aleksejus found no real case of this message. The manual keeps the row (the message exists in the API docs) with the general advice; Igoris checks the 3.6 "What to do" column anyway.
 
 ## Manual page: "Controlling outputs" (drafted 2026-11-28)
 
