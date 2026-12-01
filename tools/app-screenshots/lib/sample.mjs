@@ -101,6 +101,17 @@ function permissionGrid() {
   return grid;
 }
 
+// A system user's own permissions (personal_permissions): full rights on the listed areas, none elsewhere.
+// A walk gives them as `grants` on a protegus_users entry; the mock turns them into this grid.
+export function grantGrid(areas) {
+  const grid = {};
+  for (const a of PERMISSION_AREAS) {
+    const on = areas.includes(a);
+    grid[a] = { view: on, create: on, edit: on, delete: on, execute: on };
+  }
+  return grid;
+}
+
 export function installerRule() {
   return {
     id: 3, name: 'Installer', description: '', role: 3, company_id: 0, parent_id: null,

@@ -6,7 +6,7 @@
   "filePrefix": "protegus",
   "sampleSystem": "areas",
   "sampleNote": "GET wired to a Paradox SP-series panel (code 0x21) it controls directly; areas Home (armed) and Garage (disarmed, ready to arm); zones 1-2 in Home, 3-6 in Garage; Garage armed 07:42 and disarmed 17:18 today by Sample user. Invented data.",
-  "_fields": "The Protegus app as a user uses it, for the Protegus app manual: screens that do not depend on the device, so files are named protegus-<shot>-<layout>.png (filePrefix). Step types as in new-system.json, plus click {css, text}: the match containing that text from the sample data. The sample system is sampleSystem 'areas' (lib/sample.mjs, sampleAreaSystem); a walk changes it with system (a patch; index keys change single areas or zones), zoneStatus (zone number -> alarm/failure/bypass) and openZones (zone numbers the panel names when it refuses to arm). nativeApp: true runs the walk as the Android phone app does (a no-op window.jsi bridge), which hides web-only parts such as the log-in page's store buttons. Nothing a walk does is sent: arming is answered in the browser.",
+  "_fields": "The Protegus app as a user uses it, for the Protegus app manual: screens that do not depend on the device, so files are named protegus-<shot>-<layout>.png (filePrefix). Step types as in new-system.json, plus click {css, text}; a shot with footer (CSS of the Cancel/Save bar fixed to the bottom, app-footer) grows the window until the page ends above the bar: the match containing that text from the sample data. The sample system is sampleSystem 'areas' (lib/sample.mjs, sampleAreaSystem); a walk changes it with system (a patch; index keys change single areas or zones), zoneStatus (zone number -> alarm/failure/bypass) and openZones (zone numbers the panel names when it refuses to arm). nativeApp: true runs the walk as the Android phone app does (a no-op window.jsi bridge), which hides web-only parts such as the log-in page's store buttons. Nothing a walk does is sent: arming is answered in the browser.",
   "walks": [
     {
       "id": "arming",
@@ -96,6 +96,32 @@
         {"click": {"label": "systems.menu.outputs"}, "waitUrl": "/settings/outputs"},
         {"click": {"text": "Gate"}, "waitUrl": "/system-pgm"},
         {"shot": "output-settings", "note": "Output Gate: pulse output, 3 s."}
+      ]
+    },
+    {
+      "id": "users",
+      "_note": "Settings -> Users of the sample system: owner Sample owner, users 1-3 in the device. Sample user may see events, bypass zones and control area Home and output Gate (one output, so the page fits above the Save bar); Sample guest has no app account (phone only). amIMaster makes the signed-in user act as the owner, so every switch is enabled.",
+      "system": { "amIMaster": true,
+        "pgms": [
+          {"id": 900301, "queue_no": 1, "name": "Gate", "enabled": 1, "on": 0, "pgm_as_area_ck": 0, "area_to_arm": 0, "type": "pulse", "pulse_time_in_seconds": 3, "pulse_start_time": null, "icon_number": 6, "hw_assigned": false, "io_type": 0, "io_ability": "", "schedule_no": 0, "cycles_total": 0, "cycles_period": 0, "cycles_remaining": null, "cycles_reset_timestamp": null, "bypass_inputs": [], "last_event": null}
+        ],
+        "protegus_users": [
+          {"id": 900601, "name": "Sample owner", "email": "owner@example.com", "active": 1, "created_at": "2026-01-01 00:00:00", "phone_number": null, "company": null, "country": "LT", "dashboard_order": "", "privacy_policy_accepted": true, "soc_account": false, "social_id": "", "soc_type": "", "company_id": 0, "access_permission_id": 0, "phone": null, "device_setup_templates": [], "logo": null, "logo_url": null, "master": true, "system_permissions_id": 0, "grants": []},
+          {"id": 900602, "name": "Sample user", "email": "user@example.com", "active": 1, "created_at": "2026-01-01 00:00:00", "phone_number": null, "company": null, "country": "LT", "dashboard_order": "", "privacy_policy_accepted": true, "soc_account": false, "social_id": "", "soc_type": "", "company_id": 0, "access_permission_id": 0, "phone": null, "device_setup_templates": [], "logo": null, "logo_url": null, "master": false, "system_permissions_id": 0, "grants": ["sys_events", "sys_zones", "sys_areas", "sys_outputs"]}
+        ],
+        "device_users": [
+          {"id": 900701, "name": "Sample owner", "email": "owner@example.com", "phone": "", "address": "", "key": "", "queue_no": 1, "system_code_no": 1, "area_id": 0, "keyboard_code": "", "protegus_user_id": 900601, "system_id": 900101, "areas": "011", "can_see_events": true, "canEditUsers": false, "pgms": 24, "attributes_in_panel": 0, "monas_id": 0, "monas_person_id": 0, "note": null},
+          {"id": 900702, "name": "Sample user", "email": "user@example.com", "phone": "", "address": "", "key": "", "queue_no": 2, "system_code_no": 2, "area_id": 0, "keyboard_code": "", "protegus_user_id": 900602, "system_id": 900101, "areas": "010", "can_see_events": true, "canEditUsers": false, "pgms": 8, "attributes_in_panel": 0, "monas_id": 0, "monas_person_id": 0, "note": null},
+          {"id": 900703, "name": "Sample guest", "email": "", "phone": "+44 7700 900123", "address": "", "key": "", "queue_no": 3, "system_code_no": 3, "area_id": 0, "keyboard_code": "", "protegus_user_id": 0, "system_id": 900101, "areas": "010", "can_see_events": true, "canEditUsers": false, "pgms": 0, "attributes_in_panel": 0, "monas_id": 0, "monas_person_id": 0, "note": null}
+        ] },
+      "steps": [
+        {"click": {"text": "Sample system"}, "waitUrl": "/900101"},
+        {"click": {"css": ".menu-hamburger"}},
+        {"click": {"label": "systems.menu.settings"}, "waitUrl": "/settings"},
+        {"click": {"label": "systems.titles.users"}, "waitUrl": "/settings/users"},
+        {"shot": "users-list", "title": "systems.titles.users", "note": "The system's users: the owner, then the users with their numbers in the device, and + to add one."},
+        {"click": {"text": "Sample user"}, "waitUrl": "/settings/user"},
+        {"shot": "user-edit", "title": "systems.titles.editUser", "footer": "app-footer", "note": "Edit user for Sample user: can see events and bypass zones; area Home and output Gate."}
       ]
     }
   ]

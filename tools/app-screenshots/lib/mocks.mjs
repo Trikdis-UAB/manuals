@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJson } from './guard.mjs';
 import { FRONTENDS, configFixture } from './frontends.mjs';
-import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem } from './sample.mjs';
+import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem, grantGrid } from './sample.mjs';
 import { configuratorMocks } from './mocks-configurators.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -37,7 +37,7 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     if (MODELS[model].hwType === 'VH') return vhSystem(model, readJson(FIX, 'config', fixture));
     return sampleSystem(model);
   };
-  const system = () => deepMerge(baseSystem(), structuredClone(scenario.system ?? {}));
+  const system = () => withGrants(deepMerge(baseSystem(), structuredClone(scenario.system ?? {})));
 
   // Public, auth-free reference data (saved copies; see README).
   on('*', '/translations', ({ query, body }) => {
@@ -77,6 +77,9 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     system: Number(body?.system_id) === NEW_SYSTEM_ID && state.system ? state.system : system(),
     relatedSystems: [],
   }));
+
+  // The system's users as the server keeps them (Settings -> Users reads them again on opening).
+  on('GET', '/system-users', () => ({ success: true, list: system().device_users }));
 
   // An area's zones and their live state (zone status list).
   on('GET', '/area-zones', ({ query }) => {
@@ -121,6 +124,12 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
       return r?.fn;
     },
   };
+}
+
+// A protegus_users entry with `grants` (permission areas) gets personal_permissions built from them.
+function withGrants(sys) {
+  sys.protegus_users = (sys.protegus_users ?? []).map(({ grants, ...u }) => (grants ? { ...u, personal_permissions: grantGrid(grants) } : u));
+  return sys;
 }
 
 // Objects merge key by key; arrays and values in the patch replace what is there, except that an

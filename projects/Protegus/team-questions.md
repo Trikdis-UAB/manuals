@@ -132,3 +132,32 @@ log-in walks run as the Android app so the web page's store buttons are hidden):
 account, home with outputs, side menu, system settings list, output settings. Advanced settings reuses the GET
 manual's two images. Not captured yet: the Configuration access code prompt (needs a sample answer that
 rejects the default code), a user's "Allow to control outputs" switches, and the long-press Edit/Resize menu.
+
+## Manual page: "Users and permissions" (drafted 2026-12-01)
+
+Sources: released front-end `origin/master_eu` 634717bf (user list, edit user, owner privacy, delete system, the
+system's capability checks), the label pack of 2026-11-18, and the API docs (`systems/user.md`: create, update and
+delete a device user, who may change which switch; `systems/systems-delete.md`: owner deletes, others leave).
+Screenshots: the new `users` walk in `tools/app-screenshots` (user list; edit user with one output so the page ends
+above the Cancel/Save bar, using the new `footer` shot option).
+
+Read from source:
+- Menu → Users and Settings → Users open the same list: Owner, the device's users with their numbers, and on some
+  devices Device administrators or (FLEXi) Supervisors. **+** adds a user; **Add user** saves.
+- The four rights switches are disabled without a valid email. Nobody changes their own switches, the owner included;
+  you can give only rights, areas and outputs you hold yourself (API: owners count as holding every area and output).
+- With **Program panel code**, the app asks for the panel's **Master code**, and saving needs the system disarmed.
+- **Delete** on a user deletes at once, without a confirmation.
+- Owner privacy: tap your own name under Owner → Privacy settings (hide email, name, phone, for administrators and
+  for users).
+- A non-owner's **Delete system** asks "Are you sure you want to be removed from this system?" and removes only them.
+
+Not read from source, so Igoris must confirm:
+- "The owner has them all" for the four rights switches (the owner's default rights are set on the server).
+- "Is device administrator / Is supervisor makes the user an administrator of the device itself; see the device's
+  manual" (our wording).
+- The "What to do" column of the messages table (6.7).
+
+New question (Lithuanian, for the next message to Igoris):
+
+3. Kai savininkas ištrina naudotoją iš sąrašo (**Delete**), ar tas žmogus nebemato sistemos savo programėlėje? Instrukcija kol kas to nesako.

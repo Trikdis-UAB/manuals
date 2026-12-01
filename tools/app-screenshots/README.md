@@ -77,7 +77,10 @@ node capture.mjs --model GET --flow new-system --lang en,lt,es,ru --layout phone
 ```
 
 The **Protegus app manual** flow uses the app as a user does: the home screen with two areas, an area,
-the keypad, the "Bypass failed zones" dialog, Forget PIN and the zone status list. The sample is a GET
+the keypad, the "Bypass failed zones" dialog, Forget PIN, the zone status list, log-in and register, outputs,
+Settings, and Settings → Users with one user's permissions (walk `users`; a `protegus_users` entry's `grants`
+become its own permissions). A shot with `"footer": "app-footer"` makes the window taller until the page ends
+above the fixed Cancel/Save bar, which otherwise covers the last rows. The sample is a GET
 that controls a Paradox SP panel directly (`sampleAreaSystem` in `lib/sample.mjs`). The screens do not
 depend on the device, so the files are named `protegus-<screen>-phone.png`:
 

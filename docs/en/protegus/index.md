@@ -329,7 +329,7 @@ Tap **Save**. Only users allowed to edit outputs can change them. On GATOR gate 
 
 ### Who can control which outputs
 
-The system's owner can control every output. For each other user, the owner chooses in that user's settings: under **Allow to control outputs** (on FLEXi panels, **Can control outputs**) there is a switch for every output.
+The system's owner can control every output. For each other user, the owner chooses in that user's settings: under **Allow to control outputs** (on FLEXi panels, **Can control outputs**) there is a switch for every output. See [What a user may do](#user-permissions).
 
 On a GATOR with advanced gate monitoring, switching the gate while a safety input is bypassed asks for **Safety Confirmation Required**: confirm that you have checked the gate area is clear.
 
@@ -415,3 +415,81 @@ If you don't see it, ask the system's owner or your installer.
 | VideoHub | [Settings in the Protegus app](../video-verification/videohub/index.md#13-settings-in-the-protegus-app) |
 
 Other devices' manuals describe the settings in TrikdisConfig. The app shows the same settings under the same names.
+
+<span id="users"></span>
+
+## Users and permissions
+
+The **Users** list holds everyone who uses the system: the owner, and the users stored in the device. A user with an email address has the system in their own Protegus app. A user without one is a user of the device only, with a keypad code or a phone number.
+
+### Open the user list
+
+Open the menu (☰) and tap **Users**, or open **Settings → Users**.
+
+![Protegus app 'Users' page: under Owner, Sample owner, owner@example.com; under Users, with sort and search icons, 1 Sample owner owner@example.com, 2 Sample user user@example.com and 3 Sample guest <no email>; a round + button at the bottom right.](./protegus-app/protegus-users-list-phone.webp){ .trik-mob-img }
+
+- **Owner** is the system's owner in Protegus.
+- **Users** lists the users stored in the device. The number before a name is the user's number in the device. **Inactive** marks a user who is switched off; **&lt;no email&gt;**, a user without a Protegus account.
+- Some devices list **Device administrators**, or on FLEXi panels **Supervisors**, separately.
+
+### Add a user
+
+1. On the user list, tap **+**.
+2. Enter the person's **Email**, so that the system appears in their app, and their **Name**. **Phone number** is optional.
+3. Depending on the device, the page also asks for the user's **Code** (the keypad code, 4 or 6 digits) and their **User number in the list of users of the security panel**.
+4. Choose what the user may do, and which areas and outputs they control (see the next section).
+5. Tap **Add user**.
+
+![Protegus app 'Edit user' page with Delete at the top: Email user@example.com, Name Sample user, an empty Phone number, User number in the list of users of the security panel 2; switches Can edit user list off, Can see events on, Can bypass zones on, Can access adv. settings off; under Allow to control areas, Home on and Garage off; under Allow to control outputs, Gate on; Cancel and Save at the bottom.](./protegus-app/protegus-user-edit-phone.webp){ .trik-mob-img }
+
+On most devices the app writes the user to the device itself, so the device must be online. If the app writes the code to the control panel (**Program panel code**), it first asks for the panel's **Master code**, and the system must be disarmed.
+
+If the email isn't registered in Protegus yet, the person receives an invitation; see [You were invited to a system](#invited).
+
+<span id="user-permissions"></span>
+
+### What a user may do
+
+| Setting | What it allows |
+|---|---|
+| **Can edit user list** | Add, change and delete the system's users. |
+| **Can see events** | See the system's events. |
+| **Can bypass zones** | Bypass zones. Shown if the panel supports bypass. |
+| **Can access adv. settings** | Open **Advanced settings**; see [Who can open Advanced settings](#who-can-configure). |
+| **Is device administrator**, or on FLEXi panels **Is supervisor** | Makes the user an administrator of the device itself. Shown on some devices; see the device's manual. |
+| **Allow to control areas** | Arm and disarm each area that is switched on. |
+| **Allow to control outputs** | Switch each output that is switched on. On FLEXi panels, **Can control outputs** must be on first. |
+
+The first four settings need an email address: without one, the user has no Protegus account to give them to.
+
+You can give another user only the rights, areas and outputs you have yourself. The owner has them all. Nobody can change their own switches, the owner included. Taking a right away is always possible for whoever may edit the user list.
+
+On FLEXi panels, a user in a user group gets the group's permissions; the app then says so, and the user's areas and outputs can be changed only in **Advanced settings**.
+
+### Change or delete a user
+
+Tap the user, make the changes and tap **Save**.
+
+To delete the user, open them and tap **Delete** at the top. The app deletes the user at once, without asking again.
+
+### Hide your details from other users
+
+As the owner, tap your own name under **Owner** to open **Privacy settings**. **Hide my email**, **Hide my name** and **Hide my phone** each have a switch **for Administrators** and **for Users**. Tap **Save**. Other users then see "&lt;hidden&gt;" instead.
+
+### Leave a system
+
+If you aren't the owner and **Delete system** is in the system's **Settings**, it removes only you: the app asks "Are you sure you want to be removed from this system?". Tap **Yes, remove me**. The system stays for everyone else. If the owner uses **Delete system**, the system is deleted for all its users.
+
+### Messages about users
+
+| Message | What it means | What to do |
+|---|---|---|
+| Must enter at least one of these fields: email, phone or code. | The user has no details. | Enter an email, a phone number or a code. |
+| There is already a user with the same e-mail address. | That email belongs to another user of this system. | Edit that user instead. |
+| This position is already assigned to another user. | The user number is taken. | Choose a free number. |
+| Invalid user code | The code isn't 4 or 6 digits. | Enter a 4- or 6-digit code. |
+| Code has not been assigned. User will not be able to arm/disarm system unless you assign him a code. Continue anyway? | The user has no keypad code. | Tap **Yes** to add them anyway, or enter a code. |
+| Users list is full, or Maximum of 8 supervisors reached. | The device has no free place. | Delete a user first. |
+| System must be disarmed before changes can be made | The app writes the change to the panel. | Disarm the system, then save. |
+| Access denied. You do not have permission to perform this operation. | You tried to give a right, area or output you don't have, or to change your own. | Ask the system's owner. |
+| System is Offline, please try again or check connection | The device isn't connected, so the user can't be written to it. | Check the device's power and connection. |

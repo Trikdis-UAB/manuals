@@ -91,9 +91,14 @@ export async function routerGo(page, path) {
 
 // Bottom edge (CSS px) of the last painted content: cards, text, icons. Ignores the empty page
 // background, so a short page can be cropped instead of shipping a mostly grey image.
-export async function contentBottom(page) {
-  return page.evaluate(() => {
+// footerCss: a bar fixed to the bottom of the window (the app's Cancel/Save footer). Its contents are
+// not counted, and the page overflows when the content reaches under the bar.
+export async function contentBottom(page, footerCss = null) {
+  return page.evaluate((footerCss) => {
     const vh = innerHeight;
+    const host = footerCss ? document.querySelector(footerCss) : null;
+    const boxes = host ? [host, ...host.querySelectorAll('*')].map((e) => e.getBoundingClientRect()).filter((r) => r.height > 0 && r.width > 0) : [];
+    const footerTop = boxes.length ? Math.floor(Math.min(...boxes.map((r) => r.top))) : vh;
     const transparent = (c) => c === 'transparent' || /rgba\(.*,\s*0\)$/.test(c);
     // Colour of the empty area at the bottom of the screen = the page background.
     let emptyBg = getComputedStyle(document.body).backgroundColor;
@@ -105,6 +110,7 @@ export async function contentBottom(page) {
     for (const el of document.querySelectorAll('body *')) {
       const cs = getComputedStyle(el);
       if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) === 0) continue;
+      if (host && host.contains(el)) continue;
       const r = el.getBoundingClientRect();
       if (r.width < 2 || r.height < 2 || r.height >= vh * 0.9 || r.bottom <= 0) continue;
       const ownText = [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim());
@@ -113,8 +119,8 @@ export async function contentBottom(page) {
       const media = ['IMG', 'svg', 'CANVAS', 'INPUT', 'VIDEO'].includes(el.tagName);
       if (ownText || paintsBox || media) bottom = Math.max(bottom, r.bottom);
     }
-    return { bottom: Math.ceil(bottom), viewportHeight: vh, overflows: bottom > vh };
-  });
+    return { bottom: Math.ceil(bottom), viewportHeight: vh, overflows: bottom > footerTop, footerHeight: vh - footerTop };
+  }, footerCss);
 }
 
 // Waits until the page has loaded what it asked for, then lets enter animations finish. Playwright's
