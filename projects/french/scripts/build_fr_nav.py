@@ -25,6 +25,7 @@ LABELS = {
     'For Fire Panels': 'Pour centrales incendie',
     'E16 quick setup': 'Configuration rapide E16',
     'E16T quick setup': 'Configuration rapide E16T',
+    'Video Verification': 'Vérification vidéo',
     'Control Panels': 'Centrales d’alarme',
     'FLEXi SP3 manual': 'Manuel FLEXi SP3',
     'Using Protegus and Paradox keypads': 'Utiliser Protegus et les claviers Paradox',
@@ -60,7 +61,7 @@ LABELS = {
 }
 # Labels that are names and stay as they are.
 KEEP = {
-    "Home", "Ethernet", "Radio", "Status", "IPcom", "FLEXi SP3", "CG17", "GATOR", "GATOR WiFi",
+    "Home", "VideoHub", "Ethernet", "Radio", "Status", "IPcom", "FLEXi SP3", "CG17", "GATOR", "GATOR WiFi",
     "GT", "GT+", "GET", "G16", "G16T", "FireCom", "G17F", "E16", "E16T", "T16", "iO-8", "iO-LORA",
     "iO8-LoRa", "PB-LoRa", "RF-LoRa", "RF-S8", "RFH11", "R11", "RR-IP12", "Paradox SP(+)/MG(+)",
     "DSC PowerSeries Neo", "DSC PowerSeries", "Honeywell Vista", "Interlogix NX-4v2 / NX-6v2",

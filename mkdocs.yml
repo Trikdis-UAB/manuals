@@ -575,6 +575,8 @@ plugins:
           - E16T: alarm-communicators/e16t/index.md
         - Radio:
           - T16: alarm-communicators/t16/index.md
+      - Vérification vidéo:
+        - VideoHub: video-verification/videohub/index.md
       - Centrales d’alarme:
         - FLEXi SP3:
           - Manuel FLEXi SP3: control-panels/sp3/index.md

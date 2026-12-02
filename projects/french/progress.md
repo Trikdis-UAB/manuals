@@ -2,7 +2,6 @@
 
 Status: todo → translated (Sonnet) → checked (scripts + Opus read) → reviewed (native French) → live.
 As of 2026-11-29 every published page is translated and checked; none is native-reviewed yet.
-Not yet in French (nor Swedish): `video-verification/videohub/index.md`, added to the English site after the list was made.
 Same page list and order as Swedish (`../swedish/progress.md`); French-speaking customers buy the
 same lead products (GT, GET, GT+, GATOR, G16T). Word counts exclude markup.
 
@@ -19,6 +18,7 @@ same lead products (GT, GET, GT+, GATOR, G16T). Word counts exclude markup.
 | P1 | `alarm-communicators/cellular/quick-setup/generic-dial-capture/index.md` | 922 | checked |  |
 | P1 | `alarm-communicators/cellular/quick-setup/paradox/index.md` | 487 | checked |  |
 | P1 | `expanders/io-8/index.md` | 252 | checked |  |
+| P1 | `video-verification/videohub/index.md` | 4492 | checked | added after the list was made; 2026-12-02 |
 | P2 | `control-panels/sp3/index.md` | 18389 | checked |  |
 | P2 | `control-panels/cg17/index.md` | 14546 | checked |  |
 | P2 | `alarm-communicators/cellular/g16/index.md` | 10565 | checked |  |
