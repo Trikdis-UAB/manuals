@@ -161,3 +161,5 @@ Not read from source, so Igoris must confirm:
 New question (Lithuanian, for the next message to Igoris):
 
 3. Kai savininkas ištrina naudotoją iš sąrašo (**Delete**), ar tas žmogus nebemato sistemos savo programėlėje? Instrukcija kol kas to nesako.
+
+Added 2026-12-02 to the review draft to Igoris (joy@, not sent yet), with the 6.3 and 6.7 checks above; Andrius asked to include section 6 in this review.
