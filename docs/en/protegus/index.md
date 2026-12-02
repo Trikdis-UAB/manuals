@@ -470,7 +470,7 @@ On FLEXi panels, a user in a user group gets the group's permissions; the app th
 
 Tap the user, make the changes and tap **Save**.
 
-To delete the user, open them and tap **Delete** at the top. The app doesn't ask for confirmation. If the page shows **Program panel code**, switch it on before you tap **Delete**: the app then asks for the panel's **Master code** and removes the user from the control panel too. Without it, the user and their code stay in the control panel.
+To delete the user, open them and tap **Delete** at the top. The person then no longer sees the system in their app. The app doesn't ask for confirmation. If the page shows **Program panel code**, switch it on before you tap **Delete**: the app then asks for the panel's **Master code** and removes the user from the control panel too. Without it, the user and their code stay in the control panel.
 
 ### Hide your details from other users
 

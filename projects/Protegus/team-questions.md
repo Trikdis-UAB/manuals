@@ -189,5 +189,6 @@ were settled, so the email now asks Igoris to read the page and asks one questio
 
 The review draft to Igoris was replaced with the short version on 2026-12-02 (Andrius's yes; joy@, not sent yet).
 
-Still open, for Igoris: question 3 above (does a deleted user lose the system in their app). Neither the front-end
-nor the API docs say whether deleting the device user also removes the person's access to the system.
+Question 3 (does a deleted user lose the system in their app): answered by Andrius on 2026-12-02, "logiška": yes, they
+no longer see it. Neither the front-end nor the API docs say it outright. Page 6.4 now says so, and the question was taken
+out of the review email, which now only asks Igoris to read the page.
