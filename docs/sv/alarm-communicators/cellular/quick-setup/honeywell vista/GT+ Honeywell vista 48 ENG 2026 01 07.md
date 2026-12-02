@@ -19,7 +19,7 @@ Anslut larmsändaren till centralapparaten enligt kopplingsschemat nedan:
 | **Plint på GT/GT+/GET** | **Honeywell-centralapparat** | **Anmärkning**         |
 | ----------------------- | ------------------- | ---------------------- |
 | +12V DC/-12V DC         | 5/4                 | Matar larmsändaren     |
-| CLK/DATA                | 7/8                 | KeyBus                 |
+| CLK/DATA                | 7/6                 | KeyBus                 |
 
 
 <img src="../GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05.webp" alt="Kopplingsschema: larmsändarens plintar +12/24 VDC, –12/24 VDC, CLK och DATA kopplade till plintarna 5, 4, 7 och 6 på Honeywell Ademco Vista-48" class="GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05">

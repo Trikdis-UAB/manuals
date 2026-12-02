@@ -19,7 +19,7 @@ Follow the schematic below to connect the communicator to the panel:
 | **GT/GT+/GET terminal** | **Honeywell panel** | **Notes**              |
 | ----------------------- | ------------------- | ---------------------- |
 | +12V DC/-12V DC         | 5/4                 | Power the communicator |
-| CLK/DATA                | 7/8                 | KeyBus                 |
+| CLK/DATA                | 7/6                 | KeyBus                 |
 
 
 <img src="../GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05.webp" alt="GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05" class="GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05">
