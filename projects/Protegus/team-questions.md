@@ -163,3 +163,29 @@ New question (Lithuanian, for the next message to Igoris):
 3. Kai savininkas ištrina naudotoją iš sąrašo (**Delete**), ar tas žmogus nebemato sistemos savo programėlėje? Instrukcija kol kas to nesako.
 
 Added 2026-12-02 to the review draft to Igoris (joy@, not sent yet), with the 6.3 and 6.7 checks above; Andrius asked to include section 6 in this review.
+
+## Settled from source before sending the review (2026-12-02)
+
+Andrius found the review email unclear and asked whether we could answer the questions ourselves. All but one
+were settled, so the email now asks Igoris to read the page and asks one question.
+
+- **Finish without transferring** (2.x): API docs `create-system` (an installer or company administrator who adds a
+  system gets an installer-access record, `transferred: 0`; the app shows the button only then) and `transfer`
+  (`transfer_to_nobody` leaves the system with its company and no owner). The page now says so.
+- **The owner has all four rights** (6.3): the built-in "System owner" permission rule, read from the live server
+  (`GET /permission-rule?id=5`): users view/create/edit/delete, events view, zone bypass, Advanced settings view and
+  edit. The built-in "System User" rule (id 6) has none of the four except events view.
+- **Who can switch on Advanced settings** (5.3): follows from the two rules above; the page now says to ask the
+  owner and links 6.3.
+- **Is device administrator** (6.3): API docs `user.md` (an administrator position on the device: GV numbers below 10,
+  CG 1–8, FLEXi/SP5 a supervisor number). Reworded; what an administrator does on the device stays in each manual.
+- **Two corrections found while checking:** the owner *can* change their own areas, outputs and device administrator
+  setting (API `user.md`, app `user.component.ts`); only the four rights are locked for everyone. And on panels where
+  the app writes codes (**Program panel code**), Delete removes the user from the panel only with that switch on and
+  the Master code; otherwise the user stays in the panel (API `user.md`, delete notes).
+- **4.1 icon**: the app knows only the output state the device reports; no check needed.
+- **"What to do" columns** (1.2, 2.3.2, 3.6, 4.4, 5.4, 6.7): each follows from what the message means. Not asked
+  one by one; Igoris reads the page as a whole.
+
+Still open, for Igoris: question 3 above (does a deleted user lose the system in their app). Neither the front-end
+nor the API docs say whether deleting the device user also removes the person's access to the system.

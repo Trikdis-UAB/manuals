@@ -138,7 +138,7 @@ The transfer is immediate. You don't have to accept it, and you receive an email
 
 Your email should already be registered in Protegus. An installer can also transfer to an email that isn't registered yet: the app asks to confirm, and you then receive an email to activate your new account.
 
-In some cases the installer sees **Finish without transferring** instead: the system then stays accessible to the installer's company.
+An installer or company administrator who added the system can tap **Finish without transferring** instead. The system then has no owner and stays with their company.
 
 <span id="add-system"></span>
 
@@ -394,7 +394,7 @@ The **administrator code** gives full access. The **installer code** gives limit
 - Your user in this system has the **Advanced settings** permission: **View** opens it, **Edit** lets you change settings.
 - If you work for a company in Protegus, the company's account is active.
 
-If you don't see it, ask the system's owner or your installer.
+If you don't see it, ask the system's owner to switch on **Can access adv. settings** for you; see [What a user may do](#user-permissions).
 
 ### Messages in Advanced settings
 
@@ -456,13 +456,13 @@ If the email isn't registered in Protegus yet, the person receives an invitation
 | **Can see events** | See the system's events. |
 | **Can bypass zones** | Bypass zones. Shown if the panel supports bypass. |
 | **Can access adv. settings** | Open **Advanced settings**; see [Who can open Advanced settings](#who-can-configure). |
-| **Is device administrator**, or on FLEXi panels **Is supervisor** | Makes the user an administrator of the device itself. Shown on some devices; see the device's manual. |
+| **Is device administrator**, or on FLEXi panels **Is supervisor** | Makes the user one of the device's own administrators (on FLEXi panels, a supervisor). What an administrator may do on the device is in the device's manual. Shown on some devices. |
 | **Allow to control areas** | Arm and disarm each area that is switched on. |
 | **Allow to control outputs** | Switch each output that is switched on. On FLEXi panels, **Can control outputs** must be on first. |
 
 The first four settings need an email address: without one, the user has no Protegus account to give them to.
 
-You can give another user only the rights, areas and outputs you have yourself. The owner has them all. Nobody can change their own switches, the owner included. Taking a right away is always possible for whoever may edit the user list.
+You can give another user only the rights, areas and outputs you have yourself; the owner has them all. Nobody can change their own first four settings, the owner included. The owner can change their own areas, outputs and device administrator setting; other users can't. Whoever may edit the user list can always take a right, area or output away from another user.
 
 On FLEXi panels, a user in a user group gets the group's permissions; the app then says so, and the user's areas and outputs can be changed only in **Advanced settings**.
 
@@ -470,7 +470,7 @@ On FLEXi panels, a user in a user group gets the group's permissions; the app th
 
 Tap the user, make the changes and tap **Save**.
 
-To delete the user, open them and tap **Delete** at the top. The app deletes the user at once, without asking again.
+To delete the user, open them and tap **Delete** at the top. The app doesn't ask for confirmation. If the page shows **Program panel code**, switch it on before you tap **Delete**: the app then asks for the panel's **Master code** and removes the user from the control panel too. Without it, the user and their code stay in the control panel.
 
 ### Hide your details from other users
 
