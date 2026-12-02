@@ -6,8 +6,9 @@
 
 **VideoHub** connects a site's existing IP cameras to the Protegus cloud and to a monitoring station.
 It watches the camera streams on the device itself, recognises **people** and **cars**, and sends an
-alarm only when one of them appears where it should not. Each alarm carries a picture and a short
-clip, so the operator can decide from the event itself, without opening the site's NVR.
+alarm only when one of them appears where it should not. In the Protegus app each alarm carries
+pictures and a short clip; the monitoring station receives a link to a picture of the detected
+object. Either way the operator can judge the alarm without opening the site's NVR.
 
 > [!IMPORTANT]
 > VideoHub is in its pilot ("early bird") phase. This page describes firmware **1.04** and the
@@ -23,7 +24,8 @@ clip, so the operator can decide from the event itself, without opening the site
 3. An alarm is sent to the Protegus cloud with a cropped picture of the object, the full camera
    picture, a short preview and a video clip.
 4. In parallel, the alarm can be sent to the monitoring station's receiver over SIA DC-09, with a
-   link to the picture and clip in the event's extra data.
+   link to the cropped picture of the detected object in the event's extra data. The clip is
+   viewed in the Protegus app.
 
 Video is analysed on the device. Only alarms with their pictures and clips leave the site; the
 camera streams do not. Live view, when someone opens it in the app, is a direct connection
@@ -52,7 +54,9 @@ After the cloud copy of the video is deleted, the app fetches it from VideoHub w
 it, which takes a few seconds. After the retention period only the pictures and the preview
 remain.
 
-The monitoring station receives a link to a 304 × 304 cropped picture in the DC-09 extra data.
+The monitoring station receives a link to the 300 × 300 cropped picture in the DC-09 extra data,
+not the full picture or the clip. For a very short detection the link can be missing; this is
+normal and not a fault.
 
 ## Planning the installation
 
@@ -368,7 +372,7 @@ Before leaving the site:
 2. Every camera shows a picture in live view.
 3. Every camera has masks for static objects and, where useful, an alarm area.
 4. Walk through each camera's view, by day and, for infrared cameras, in the dark. An alarm arrives
-   in the app and at the monitoring station, with its picture and clip.
+   in the app with its pictures and clip, and at the monitoring station with its picture link.
 5. Arm and disarm the area: alarms come only when they should (**Follow video area state**).
 6. The monitoring station received the test event and opened the picture link.
 
