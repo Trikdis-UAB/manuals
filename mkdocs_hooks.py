@@ -37,6 +37,7 @@ PDF_DOWNLOAD_LABELS = {
     "es": "Descargar PDF",
     "ru": "Скачать PDF",
     "sv": "Ladda ner PDF",
+    "fr": "Télécharger le PDF",
 }
 PDF_DOWNLOAD_ORIGINAL_LABELS = {
     "en": "Download original PDF",
@@ -44,6 +45,7 @@ PDF_DOWNLOAD_ORIGINAL_LABELS = {
     "es": "Descargar PDF original",
     "ru": "Скачать оригинальный PDF",
     "sv": "Ladda ner original-PDF",
+    "fr": "Télécharger le PDF original",
 }
 INVALID_FILENAME_CHARS_RE = re.compile(r'[\\/:*?"<>|]+')
 NON_ALNUM_RE = re.compile(r"[^a-z0-9]+")
