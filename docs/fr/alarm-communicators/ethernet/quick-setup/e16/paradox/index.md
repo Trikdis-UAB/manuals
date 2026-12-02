@@ -97,7 +97,7 @@ Les centrales Paradox n’ont pas besoin de programmation supplémentaire pour l
 1. Ouvrez [Protegus2](https://www.protegus.app) et cliquez sur **Ajouter un système** (Add new system).
 2. Saisissez le **MAC / Unique ID** de l’E16.
 3. Saisissez le nom du système et terminez l’assistant.
-4. Si vous préférez la commande par zone à clé plutôt que la commande directe, laissez **Remote Arm/Disarm** décoché et configurez `PGM1` dans Protegus2 après avoir raccordé la sortie de l’E16 à la zone à clé de la centrale.
+4. Si vous préférez la commande par zone clé plutôt que la commande directe, laissez **Remote Arm/Disarm** décoché et configurez `PGM1` dans Protegus2 après avoir raccordé la sortie de l’E16 à la zone clé de la centrale.
 5. Attendez que le système apparaisse en ligne.
 
 ## Vérification du système

@@ -86,7 +86,7 @@ Raccordez l’E16T à l’alimentation de la centrale, aux bornes `TIP` / `RING`
 
 ![Schéma de raccordement de l’E16T à la centrale : alimentation, bornes TIP et RING, réseau local, et sortie OUT](../../../e16t/image11.webp)
 
-Si la centrale est armée ou désarmée par la commande d’une zone à clé, raccordez la zone à clé de la centrale à `OUT`, comme le montre le même schéma.
+Si la centrale est armée ou désarmée par la commande d’une zone clé, raccordez la zone clé de la centrale à `OUT`, comme le montre le même schéma.
 
 ## Programmation de la centrale
 
@@ -121,8 +121,8 @@ Quittez la programmation avec `*99`.
 1. Ouvrez [Protegus](https://www.protegus.app) et cliquez sur **Ajouter un système** (Add new system).
 2. Saisissez le **MAC / Unique ID** de l’E16T.
 3. Saisissez le nom du système et terminez l’assistant.
-4. Si vous avez raccordé `OUT` à une zone à clé, ouvrez **Paramètres** (Settings) dans Protegus et activez **Activer/désactiver avec la sortie PGM** (Arm/Disarm with PGM Output 1).
-5. Sélectionnez le mode **Impulsion** (Pulse) ou **Niveau** (Level) selon le type de la zone à clé de la centrale.
+4. Si vous avez raccordé `OUT` à une zone clé, ouvrez **Paramètres** (Settings) dans Protegus et activez **Activer/désactiver avec la sortie PGM** (Arm/Disarm with PGM Output 1).
+5. Sélectionnez le mode **Impulsion** (Pulse) ou **Bistable** (Level) selon le type de la zone clé de la centrale.
 
 ![Protegus, saisie de l’identifiant unique : le champ Unique ID/IMEI et le bouton Next sont mis en évidence](../../../cellular/quick-setup/paradox/protegus-enter-imei.webp)
 
