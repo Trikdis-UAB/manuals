@@ -6,7 +6,7 @@
   "filePrefix": "protegus",
   "sampleSystem": "areas",
   "sampleNote": "GET wired to a Paradox SP-series panel (code 0x21) it controls directly; areas Home (armed) and Garage (disarmed, ready to arm); zones 1-2 in Home, 3-6 in Garage; Garage armed 07:42 and disarmed 17:18 today by Sample user. Invented data.",
-  "_fields": "The Protegus app as a user uses it, for the Protegus app manual: screens that do not depend on the device, so files are named protegus-<shot>-<layout>.png (filePrefix). Step types as in new-system.json, plus click {css, text}; a shot with footer (CSS of the Cancel/Save bar fixed to the bottom, app-footer) grows the window until the page ends above the bar: the match containing that text from the sample data. The sample system is sampleSystem 'areas' (lib/sample.mjs, sampleAreaSystem); a walk changes it with system (a patch; index keys change single areas or zones), zoneStatus (zone number -> alarm/failure/bypass) and openZones (zone numbers the panel names when it refuses to arm). nativeApp: true runs the walk as the Android phone app does (a no-op window.jsi bridge), which hides web-only parts such as the log-in page's store buttons. Nothing a walk does is sent: arming is answered in the browser.",
+  "_fields": "The Protegus app as a user uses it, for the Protegus app manual: screens that do not depend on the device, so files are named protegus-<shot>-<layout>.png (filePrefix). Step types as in new-system.json, plus click {css, text}; a shot with footer (CSS of the Cancel/Save bar fixed to the bottom, app-footer) grows the window until the page ends above the bar: the match containing that text from the sample data. The sample system is sampleSystem 'areas' (lib/sample.mjs, sampleAreaSystem); a walk changes it with system (a patch; index keys change single areas or zones), zoneStatus (zone number -> alarm/failure/bypass) and openZones (zone numbers the panel names when it refuses to arm). nativeApp: true runs the walk as the Android phone app does (a no-op window.jsi bridge), which hides web-only parts such as the log-in page's store buttons. cacheReactions: true starts with the event-type icons already saved, as a returning user's app has them (needed when events load before the app fetches the list, as for a General user, me.permissions.role 4). Nothing a walk does is sent: arming is answered in the browser.",
   "walks": [
     {
       "id": "arming",
@@ -122,6 +122,45 @@
         {"shot": "users-list", "title": "systems.titles.users", "note": "The system's users: the owner, then the users with their numbers in the device, and + to add one."},
         {"click": {"text": "Sample user"}, "waitUrl": "/settings/user"},
         {"shot": "user-edit", "title": "systems.titles.editUser", "footer": "app-footer", "note": "Edit user for Sample user: can see events and bypass zones; area Home and output Gate."}
+      ]
+    },
+    {
+      "id": "events",
+      "_note": "Events and notifications of the sample system, as an ordinary user account (role 4, General user: only it gets the Events page's Hide/Show events menu; without the systems-list right the app opens the system at once). Two days of arming in areas Home and Garage, with one alarm; events are in short form, timed relative to today (sample.mjs, fullEvent). Notification settings: alarms alerting, arming and power standard, restores and tests off. Event titles follow the API docs' examples ('Area armed', 'Zone Front Door alarm').",
+      "cacheReactions": true,
+      "me": {"permissions": {"role": 4, "permissions": {"systems": {"view": false}, "unassigned_devices": {"view": false}}}},
+      "system": { "amIMaster": true,
+        "events": {"events": [
+          {"id": 900520, "at": [0, "08:05"], "title": "Area armed", "subTitle": "Home", "area": 900201, "reaction": 5, "user_name": "Sample user"},
+          {"id": 900519, "at": [0, "07:42"], "title": "Area armed", "subTitle": "Garage", "area": 900202, "reaction": 5, "user_name": "Sample user"},
+          {"id": 900518, "at": [0, "06:50"], "title": "Area disarmed", "subTitle": "Home", "area": 900201, "reaction": 6, "user_name": "Sample user"},
+          {"id": 900517, "at": [1, "22:30"], "title": "Area armed", "subTitle": "Home", "area": 900201, "reaction": 5, "user_name": "Sample user"},
+          {"id": 900516, "at": [1, "18:06"], "title": "Area disarmed", "subTitle": "Home", "area": 900201, "reaction": 6, "user_name": "Sample user"},
+          {"id": 900515, "at": [1, "18:05"], "title": "Zone Front door alarm", "subTitle": "Home", "area": 900201, "reaction": 1, "user_name": ""},
+          {"id": 900514, "at": [1, "17:18"], "title": "Area disarmed", "subTitle": "Garage", "area": 900202, "reaction": 6, "user_name": "Sample user"},
+          {"id": 900513, "at": [1, "08:10"], "title": "Area armed", "subTitle": "Home", "area": 900201, "reaction": 5, "user_name": "Sample user"},
+          {"id": 900512, "at": [1, "07:45"], "title": "Area armed", "subTitle": "Garage", "area": 900202, "reaction": 5, "user_name": "Sample user"}
+        ]},
+        "notifications": {"global_value": true, "sounds_on": true, "is_critical": false, "notifications": [
+          {"id": 1, "name": "alarm", "on": true, "alert_sound_on": true},
+          {"id": 2, "name": "panic", "on": true, "alert_sound_on": true},
+          {"id": 3, "name": "fire", "on": true, "alert_sound_on": true},
+          {"id": 5, "name": "arm", "on": true, "alert_sound_on": false},
+          {"id": 6, "name": "disarm", "on": true, "alert_sound_on": false},
+          {"id": 7, "name": "low_power", "on": true, "alert_sound_on": false},
+          {"id": 9, "name": "service", "on": true, "alert_sound_on": false},
+          {"id": 4, "name": "restore", "on": false, "alert_sound_on": false},
+          {"id": 11, "name": "test", "on": false, "alert_sound_on": false}
+        ]} },
+      "steps": [
+        {"eval": "0", "waitUrl": "/900101"},
+        {"eval": "history.pushState(null, '', location.pathname + '/events'); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/events"},
+        {"shot": "events", "title": "events.titles.eventList", "note": "The system's event list: this morning's arming, then yesterday's with the alarm at 18:05. Today's events end at 08:05 so they come before the 'Window last refresh' time of a daytime run."},
+        {"click": {"css": ".header-dot-menu"}},
+        {"click": {"label": "systems.menu.eventsHideUnhide"}, "waitUrl": "/event-control"},
+        {"shot": "event-control", "title": "systems.menu.eventsHideUnhide", "footer": "app-footer", "note": "Hide/Show events: event types by group, all shown."},
+        {"eval": "history.pushState(null, '', location.pathname.replace(/\\/event-control$/, '/settings/system-notifications')); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/system-notifications"},
+        {"shot": "notifications", "title": "systems.menu.notifications", "note": "Notifications of the sample system: all switches but DND on; alarms alerting, restores and tests off."}
       ]
     }
   ]

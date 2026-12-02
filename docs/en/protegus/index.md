@@ -493,3 +493,74 @@ If you aren't the owner and **Delete system** is in the system's **Settings**, i
 | System must be disarmed before changes can be made | The app writes the change to the panel. | Disarm the system, then save. |
 | Access denied. You do not have permission to perform this operation. | You tried to give a right, area or output you don't have, or to change your own. | Ask the system's owner. |
 | System is Offline, please try again or check connection | The device isn't connected, so the user can't be written to it. | Check the device's power and connection. |
+
+<span id="events"></span>
+
+## Events and notifications
+
+The app keeps a list of what happened in the system: arming and disarming, alarms, faults and other events. It can also notify you about them on your phone.
+
+### See the events
+
+The home screen shows the newest events under **Events**. Tap **View more**, or open the menu (☰) and tap **Events**, for the full list.
+
+![Protegus app 'Events' page: Window last refresh with the date and time; under Today, Area armed Home 08:05, Area armed Garage 07:42 and Area disarmed Home 06:50; under Yesterday, Area armed Home 22:30, Area disarmed Home 18:06, Zone Front door alarm Home 18:05 with a red bell icon, Area disarmed Garage 17:18, Area armed Home 08:10 and Area armed Garage 07:45; a three-dot menu at the top right.](./protegus-app/protegus-events-phone.webp){ .trik-mob-img }
+
+- Events are grouped by day (**Today**, **Yesterday**, then the date), newest first.
+- Each row shows the event, the area it belongs to, and the time. Times are in your phone's time zone.
+- If a camera took a snapshot for the event, the snapshot replaces the icon. A pin icon means the event has a location: tap it to open the map.
+- Scroll down to load older events. The list goes back about a month.
+- Pull the list down to refresh it. New events also appear by themselves while the list is open.
+
+An area's page and a GATOR output's page show their own latest events. Tap **More** there for the full list.
+
+### Open an event
+
+- **Video alarm** (from a camera): opens **Event view** with the pictures and the clip the camera recorded, on tabs such as **Snapshot**, **Preview** and **Video**. "No visual data available" means the camera sent nothing for this event.
+- **Alarm in a zone that has a camera**: opens that camera's live view.
+- Other events have no further details.
+
+### Hide or show event types
+
+On the event list, tap **⋮** → **Hide/Show events**. Tick the event types to show (grouped under **Alarms**, **Faults**, **Power**, **Status** and **Other**) and tap **Save**.
+
+This changes only what you see, in this system's lists and on its home screen. Other users' lists and all notifications stay the same. Installer and company accounts don't have this menu.
+
+To change how many events the home screen shows, open **Edit home screen** in the menu: under **Events**, set **Events to show** (1 to 20), or untick **Events** to hide the block. This setting is kept on this phone or browser only.
+
+### Who can see events
+
+The owner and the system's installer see all its events. Other users see them if **Can see events** is switched on for them; see [What a user may do](#user-permissions). A user who may control only some areas sees the events of those areas, plus events that belong to no area.
+
+Without the right, the home screen has no **Events** block and the menu has no **Events** item. The app shows no message about it.
+
+<span id="notifications"></span>
+
+### Set up notifications
+
+Open the menu (☰), tap **Settings**, then **Notifications**.
+
+![Protegus app 'Notifications' page: Allow notifications on, Notifications with sound on, Play alerts in DND mode off; below, event types with sliders: Alarm, Panic and Fire at Alerting notification, Arm, Disarm, Low power and Service at Standard notification, Restores and Test at Notification disabled.](./protegus-app/protegus-notifications-phone.webp){ .trik-mob-img }
+
+| Switch | What it does |
+|---|---|
+| **Allow notifications** | Turns all notifications from this system on or off. |
+| **Notifications with sound** | Notifications play a sound. Needs **Allow notifications**. |
+| **Play alerts in DND mode** | Alerts play even when the phone is in Do Not Disturb mode. Needs both switches above. |
+
+Below the switches, each event type has a slider with three positions:
+
+- **Notification disabled**: no notification for this type.
+- **Standard notification**: a notification with the normal sound.
+- **Alerting notification**: a notification with the alert sound.
+
+Changes are saved at once; there is no **Save** button. The settings are yours, for this system only: every user of the system sets their own, and they follow your account to any phone you log in on.
+
+### Not getting notifications?
+
+- Check that **Allow notifications** is on for that system and that the event type isn't set to **Notification disabled**.
+- Check that the phone allows notifications from the Protegus app. On Android, the app warns "Notifications might be disabled for this app in your phone settings." Tap the phone icon next to it to open the phone's settings for the app. In the phone app, the menu (☰) → **App settings** opens them too.
+- **Hide/Show events** doesn't change notifications, so an event type hidden from the list still sends them.
+- In a web browser, the app shows the browser's own notifications only while its page is open, after you allow them in the browser.
+
+Tapping a notification opens the system in the app.

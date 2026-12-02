@@ -229,6 +229,19 @@ export function sampleAreaSystem(modelName) {
   };
 }
 
+// A walk's event in short form ({ id, title, subTitle, reaction, area, at: [daysAgo, 'hh:mm'], ... }), filled out to
+// the documented shape of GET /v3/api/events and timed at that hour of the system's day, so the list's day titles
+// (Today, Yesterday) hold whenever the walk runs.
+export function fullEvent(sys, { at = [0, '12:00'], ...e }) {
+  const [hh, mm] = at[1].split(':').map(Number);
+  return {
+    event_id: 0, zone_id: 0, qualifier: 'E', type: '', area_info: '', pgm_info: null, user_id: null, user_name: '',
+    tags: [], latitude: null, longitude: null, alarm_type: 0, related_event_id: null, parent_system_id: null,
+    verification_url: null, area: 0, subTitle: '', system_id: sys.id, ...e,
+    area_event: (e.area ?? 0) > 0, time: todayAt(hh, mm, sys.timeZone) - at[0] * 86400,
+  };
+}
+
 // Unix time of hh:mm today in a time zone. Events at fixed times of today keep the app's day title
 // ("Today") and the times the same whatever day the capture runs.
 function todayAt(hh, mm, timeZone) {

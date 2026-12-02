@@ -80,7 +80,12 @@ The **Protegus app manual** flow uses the app as a user does: the home screen wi
 the keypad, the "Bypass failed zones" dialog, Forget PIN, the zone status list, log-in and register, outputs,
 Settings, and Settings → Users with one user's permissions (walk `users`; a `protegus_users` entry's `grants`
 become its own permissions). A shot with `"footer": "app-footer"` makes the window taller until the page ends
-above the fixed Cancel/Save bar, which otherwise covers the last rows. The sample is a GET
+above the fixed Cancel/Save bar, which otherwise covers the last rows. The walk `events` shows the event list,
+Hide/Show events and Notifications as an ordinary user account (`me.permissions.role` 4, General user, whose
+systems come from `GET /systems`). Its events are written short, with `at: [daysAgo, "hh:mm"]`, and get the full
+shape and a time relative to today (`fullEvent` in `lib/sample.mjs`). `"cacheReactions": true` starts with the
+event-type icons saved, as a returning user's app has them; without it, events that load before the app fetches
+the list are drawn with no icon. The sample is a GET
 that controls a Paradox SP panel directly (`sampleAreaSystem` in `lib/sample.mjs`). The screens do not
 depend on the device, so the files are named `protegus-<screen>-phone.png`:
 

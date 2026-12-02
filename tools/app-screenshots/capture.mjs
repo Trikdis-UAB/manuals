@@ -184,7 +184,7 @@ async function runWalks(lang, t) {
       const label = `${lang} ${layout} ${model} ${walk.id}`;
       // The sample state this walk needs (lib/mocks.mjs, createMocks): the flow's system plus the walk's changes.
       const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company };
-      const app = await openOrFail(label, { lang, model, layout, timezoneId: def.timezones?.[lang], frontend: fe, scenario, nativeApp: walk.nativeApp ?? def.nativeApp ?? false });
+      const app = await openOrFail(label, { lang, model, layout, timezoneId: def.timezones?.[lang], frontend: fe, scenario, nativeApp: walk.nativeApp ?? def.nativeApp ?? false, storage: walk.cacheReactions ? cachedReactions() : {} });
       if (!app) continue;
       const { page, browser, guard, errors, mocks } = app;
       const files = [];
@@ -439,6 +439,13 @@ async function pageText(page) {
 }
 
 // A browser on the app, or null when the app would not load (counted as a problem; the run goes on).
+// The event types' icons as a returning user's app keeps them (localStorage basicReactions). Without them, events
+// loaded before the app fetches the list are drawn with no icon (a General user's systems load that early).
+function cachedReactions() {
+  const r = readJson(ROOT, 'fixtures', 'public', 'reactions.json');
+  return { basicReactions: r.icons, reactionsIconsVersion: r.version };
+}
+
 async function openOrFail(label, opts) {
   try {
     return await openApp(opts);

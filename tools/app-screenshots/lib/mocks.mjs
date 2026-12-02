@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJson } from './guard.mjs';
 import { FRONTENDS, configFixture } from './frontends.mjs';
-import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem, grantGrid } from './sample.mjs';
+import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem, grantGrid, fullEvent } from './sample.mjs';
 import { configuratorMocks } from './mocks-configurators.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -37,7 +37,7 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     if (MODELS[model].hwType === 'VH') return vhSystem(model, readJson(FIX, 'config', fixture));
     return sampleSystem(model);
   };
-  const system = () => withGrants(deepMerge(baseSystem(), structuredClone(scenario.system ?? {})));
+  const system = () => withEvents(withGrants(deepMerge(baseSystem(), structuredClone(scenario.system ?? {}))));
 
   // Public, auth-free reference data (saved copies; see README).
   on('*', '/translations', ({ query, body }) => {
@@ -72,6 +72,8 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     success: true,
     list: Number(query.get('systemOffset') || 0) === 0 ? [sampleListRow(model)] : [],
   }));
+  // An ordinary user's (General user's) own systems: the sample system; a next page (offsetName) is empty.
+  on('GET', '/systems', ({ query }) => ({ success: true, systems: query.get('offsetName') ? [] : [system()], totalSystems: 1 }));
   on('*', '/get-system', ({ body }) => ({
     success: true,
     system: Number(body?.system_id) === NEW_SYSTEM_ID && state.system ? state.system : system(),
@@ -80,6 +82,13 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
 
   // The system's users as the server keeps them (Settings -> Users reads them again on opening).
   on('GET', '/system-users', () => ({ success: true, list: system().device_users }));
+
+  // The system's event history, newest first; a later page (offsetEvents = the oldest id shown) gets the older ones.
+  on('GET', '/events', ({ query }) => {
+    const before = Number(query.get('offsetEvents') || 0);
+    const events = system().events.events.filter((e) => !before || e.id < before);
+    return { success: true, events, eventTypes: {}, companies: {} };
+  });
 
   // An area's zones and their live state (zone status list).
   on('GET', '/area-zones', ({ query }) => {
@@ -124,6 +133,12 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
       return r?.fn;
     },
   };
+}
+
+// Events given in short form (with `at`) get the full shape and a time relative to today (sample.mjs, fullEvent).
+function withEvents(sys) {
+  if (sys.events?.events) sys.events.events = sys.events.events.map((e) => (e.at ? fullEvent(sys, e) : e));
+  return sys;
 }
 
 // A protegus_users entry with `grants` (permission areas) gets personal_permissions built from them.

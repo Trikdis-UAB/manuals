@@ -192,3 +192,31 @@ The review draft to Igoris was replaced with the short version on 2026-12-02 (An
 Question 3 (does a deleted user lose the system in their app): answered by Andrius on 2026-12-02, "logiška": yes, they
 no longer see it. Neither the front-end nor the API docs say it outright. Page 6.4 now says so, and the question was taken
 out of the review email, which now only asks Igoris to read the page.
+
+## Manual page: "Events and notifications" (drafted 2026-12-02)
+
+Sources: released front-end `origin/master_eu` 634717bf (event list, home and area event blocks, Hide/Show events,
+event view for video alarms, system notifications page and its event-type sliders, push and browser notifications,
+the "Can see events" switch), the label pack of 2026-11-18, the API docs (`events/events.md`: about a month back,
+newest first, area-limited users see only their areas' events; `systems/event-configuration.md`: Hide/Show events is
+the caller's own display choice; `systems/notification-toggle*.md`: per user and per system, not per phone), and the
+built-in permission rules read from the live server (owner and system user both have Notifications view and edit,
+and Events view). Andrius asked for this section next (2026-12-02) and to send the review only when every section is
+written. Screenshots: the new `events` walk in `tools/app-screenshots` (event list; Notifications).
+
+Read from source:
+- Events: home block (View more), menu → Events; grouped Today / Yesterday / date; times in the phone's time zone;
+  scroll for older, pull to refresh, live updates; snapshot instead of icon; pin opens the map.
+- Tapping: a video alarm opens Event view (Cropped, Snapshot, Preview, Video tabs as available); an alarm in a zone
+  with a camera opens its live view; other events open nothing.
+- Hide/Show events (⋮, General user accounts only): groups Alarms, Faults, Power, Status, Other; changes lists only,
+  not notifications. Edit home screen → Events: Events to show 1–20, kept in that browser or phone.
+- Notifications: Settings → Notifications; Allow notifications, Notifications with sound, Play alerts in DND mode, each
+  needing the one above; per event type Notification disabled / Standard notification / Alerting notification; saved
+  at once. Android warns when the phone blocks the app's notifications; App settings opens the phone's settings.
+  In a browser, notifications come only while the page is open. A tapped notification opens the system.
+
+Not claimed on the page (could not be settled from source): whether a user without "Can see events" still gets
+push notifications, and how each phone treats "Play alerts in DND mode" beyond what the label says.
+
+Bugs seen: added to the private Workspace note `Products/Protegus-app-manual-private.md` (this repo is public).
