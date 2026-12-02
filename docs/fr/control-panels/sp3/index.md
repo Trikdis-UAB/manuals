@@ -660,7 +660,7 @@ Avec Protegus2, les utilisateurs peuvent commander le système d’alarme à dis
 
     2.  Le service cloud Protegus doit être activé. Voir le chapitre 5.4 « Users & Reporting » (onglet **Protegus**) ;
 
-    3.  L’alimentation doit être sous tension (le voyant « POWER » doit être vert fixe) ;
+    3.  L’alimentation doit être sous tension (le voyant « PWR » doit clignoter en vert) ;
 
     4.  La centrale doit être connectée au réseau (le voyant « NET » doit être vert fixe lorsqu’elle est connectée au réseau mobile ; et (ou) le voyant « MOD » doit être vert fixe lorsqu’elle est connectée au réseau Wi-Fi).
 5. Touchez **Ajouter un système** (Add new system) et saisissez le numéro « *Unique ID/IMEI* » de la *« FLEXi » SP3* (**ID/IMEI unique**). Vous le trouverez sur l’étiquette de l’emballage. Après avoir saisi l’identifiant, touchez **Suivant** (Next).

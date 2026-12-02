@@ -19,7 +19,7 @@ Raccordez le transmetteur à la centrale d’après le schéma ci-dessous :
 | **Borne du GT/GT+/GET** | **Centrale Honeywell** | **Remarques** |
 | --- | --- | --- |
 | +12V DC/-12V DC | 5/4 | Alimentation du transmetteur |
-| CLK/DATA | 7/8 | KeyBus |
+| CLK/DATA | 7/6 | KeyBus |
 
 
 <img src="../GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05.webp" alt="Schéma de raccordement : les bornes +12 VDC, -12 VDC, CLK et DATA du transmetteur sont reliées aux bornes 5, 4, 7 et 6 de l’Ademco Vista-48" class="GT+ honeywell vista 48 prijungimo schema ENG 2026 01 05">

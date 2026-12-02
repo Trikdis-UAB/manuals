@@ -85,8 +85,8 @@ Raccordez la centrale à l’E16 d’après le schéma ci-dessous :
 | --- | --- | --- |
 | `+DC` | `5` | Alimentation de la centrale |
 | `-DC` | `4` | Masse de la centrale |
-| `CLK` | `6` | Bus clavier |
-| `DATA` | `7` | Bus clavier |
+| `CLK` | `7` | Bus clavier |
+| `DATA` | `6` | Bus clavier |
 
 <img alt="Schéma de raccordement de l’E16 à une centrale Honeywell Vista : les bornes +DC, -DC, CLK et DATA de l’E16 sont reliées au bus clavier de la centrale" src="../images/honeywell.webp" style="width:5.2in;max-width:100%;height:auto;" />
 
