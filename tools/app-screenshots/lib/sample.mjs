@@ -103,12 +103,12 @@ function permissionGrid() {
 
 // A system user's own permissions (personal_permissions): full rights on the listed areas, none elsewhere.
 // A walk gives them as `grants` on a protegus_users entry; the mock turns them into this grid.
-export function grantGrid(areas) {
+// `grants` is a list of areas (every action on) or { area: [actions] } for exact rights.
+export function grantGrid(grants) {
+  const ALL = ['view', 'create', 'edit', 'delete', 'execute'];
+  const acts = Array.isArray(grants) ? Object.fromEntries(grants.map((a) => [a, ALL])) : grants;
   const grid = {};
-  for (const a of PERMISSION_AREAS) {
-    const on = areas.includes(a);
-    grid[a] = { view: on, create: on, edit: on, delete: on, execute: on };
-  }
+  for (const a of PERMISSION_AREAS) grid[a] = Object.fromEntries(ALL.map((x) => [x, (acts[a] ?? []).includes(x)]));
   return grid;
 }
 
@@ -116,6 +116,16 @@ export function installerRule() {
   return {
     id: 3, name: 'Installer', description: '', role: 3, company_id: 0, parent_id: null,
     default: true, companyName: null, tags: [], permissions: permissionGrid(),
+  };
+}
+
+// An ordinary user (General user, the server's built-in rule 4): nothing account-wide but adding a system.
+// What they may do in a system comes from their entry in it (protegus_users: master, grants).
+export function generalUserRule() {
+  const permissions = grantGrid({ system: ['create'] });
+  return {
+    id: 4, name: 'General user', description: '', role: 4, company_id: 0, parent_id: null,
+    default: true, companyName: null, tags: [], permissions,
   };
 }
 

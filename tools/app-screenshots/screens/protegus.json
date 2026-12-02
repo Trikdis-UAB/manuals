@@ -125,11 +125,16 @@
       ]
     },
     {
-      "id": "events",
-      "_note": "Events and notifications of the sample system, as an ordinary user account (role 4, General user: only it gets the Events page's Hide/Show events menu; without the systems-list right the app opens the system at once). Two days of arming in areas Home and Garage, with one alarm; events are in short form, timed relative to today (sample.mjs, fullEvent). Notification settings: alarms alerting, arming and power standard, restores and tests off. Event titles follow the API docs' examples ('Area armed', 'Zone Front Door alarm').",
+      "id": "general-user",
+      "_note": "The home screen, Edit home screen, the side menu, events and notifications of the sample system, as an ordinary user account (role 4, General user: only it gets the three-dot menus on the home and Events pages; without the systems-list right the app opens the system at once). The signed-in user is the system's owner with an ordinary account (account 'general-user'); their rights in the system are the server's built-in System owner rule (grants). A second system, Summer house, with one disarmed area, shows in the side menu's system list. Two days of arming in areas Home and Garage, with one alarm; events are in short form, timed relative to today (sample.mjs, fullEvent). Notification settings: alarms alerting, arming and power standard, restores and tests off. Event titles follow the API docs' examples ('Area armed', 'Zone Front Door alarm').",
       "cacheReactions": true,
-      "me": {"permissions": {"role": 4, "permissions": {"systems": {"view": false}, "unassigned_devices": {"view": false}}}},
+      "account": "general-user",
+      "otherSystems": [{"id": 900102, "name": "Summer house", "address": "Sample road 2", "imei": "123456789012346", "amIMaster": true, "direct": 1, "centralPanel": 33, "supported_commands": ".3.9.",
+        "theme": {"background_start": "#2E7D32", "background_end": "#66BB6A", "full_background": ""},
+        "areas": [{"id": 900203, "system_id": 900102, "name": "Summer house", "queue_no": 1, "status": 7, "status_time": null, "alarm_in_memory": false, "last_person_name": "", "alarm_time": null, "alarm_type": 0, "monas_id": null, "autoarm_with_area_id": null, "disarm_when_autoarmed": false, "showKeypad": true, "canBypass": true, "zones": []}]}],
       "system": { "amIMaster": true,
+        "protegus_users": [{"id": 900001, "name": "Sample owner", "email": "owner@example.com", "active": 1, "created_at": "2026-01-01 00:00:00", "phone_number": null, "company": null, "country": "LT", "dashboard_order": "", "privacy_policy_accepted": true, "soc_account": false, "social_id": "", "soc_type": "", "company_id": 0, "access_permission_id": 0, "phone": null, "device_setup_templates": [], "logo": null, "logo_url": null, "master": true, "system_permissions_id": 5,
+          "grants": {"panic_settings": ["execute"], "sys_advanced_settings": ["view", "edit"], "sys_information": ["view", "edit"], "sys_areas": ["view", "create", "edit", "delete", "execute"], "sys_zones": ["view", "create", "edit", "delete", "execute"], "sys_outputs": ["view", "create", "edit", "delete", "execute"], "sys_sensors": ["view", "edit"], "sys_thermostats": ["view", "edit", "execute"], "sys_users": ["view", "create", "edit", "delete"], "sys_synchronisation": ["execute"], "sys_transfer": ["execute"], "sys_device_transfer": ["execute"], "sys_reset_sensors": ["execute"], "sys_assistance": ["execute"], "sys_personal_permissions": ["view", "edit"], "sys_transfer_to_company": ["execute"], "sys_notifications": ["view", "edit"], "sys_cameras": ["view", "create", "edit", "delete"], "sys_events": ["view"], "system": ["delete"], "pending_systems": ["execute"]}}],
         "events": {"events": [
           {"id": 900520, "at": [0, "08:05"], "title": "Area armed", "subTitle": "Home", "area": 900201, "reaction": 5, "user_name": "Sample user"},
           {"id": 900519, "at": [0, "07:42"], "title": "Area armed", "subTitle": "Garage", "area": 900202, "reaction": 5, "user_name": "Sample user"},
@@ -154,13 +159,21 @@
         ]} },
       "steps": [
         {"eval": "0", "waitUrl": "/900101"},
+        {"shot": "home-general", "note": "The system's home screen as an ordinary user (General user) sees it: the menu at the top left and the three-dot menu at the top right, no home button."},
+        {"click": {"css": ".header-dot-menu"}},
+        {"click": {"label": "systems.menu.editHomeScreen"}, "waitUrl": "/home-configuration"},
+        {"shot": "edit-home", "title": "systems.menu.editHomeScreen", "footer": "app-footer", "note": "Edit home screen: the blocks this system has, each with a tick box and a drag handle. The page is shorter than the screen; the manual's copy has the empty middle cut out (magick: rows 0-1320 and 2370-2532 of the phone image, appended)."},
+        {"eval": "history.pushState(null, '', location.pathname.replace(/\\/home-configuration$/, '')); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/900101"},
         {"eval": "history.pushState(null, '', location.pathname + '/events'); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/events"},
         {"shot": "events", "title": "events.titles.eventList", "note": "The system's event list: this morning's arming, then yesterday's with the alarm at 18:05. Today's events end at 08:05 so they come before the 'Window last refresh' time of a daytime run."},
         {"click": {"css": ".header-dot-menu"}},
         {"click": {"label": "systems.menu.eventsHideUnhide"}, "waitUrl": "/event-control"},
         {"shot": "event-control", "title": "systems.menu.eventsHideUnhide", "footer": "app-footer", "note": "Hide/Show events: event types by group, all shown."},
         {"eval": "history.pushState(null, '', location.pathname.replace(/\\/event-control$/, '/settings/system-notifications')); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/system-notifications"},
-        {"shot": "notifications", "title": "systems.menu.notifications", "note": "Notifications of the sample system: all switches but DND on; alarms alerting, restores and tests off."}
+        {"shot": "notifications", "title": "systems.menu.notifications", "note": "Notifications of the sample system: all switches but DND on; alarms alerting, restores and tests off."},
+        {"eval": "history.pushState(null, '', location.pathname.replace(/\\/settings\\/system-notifications$/, '')); dispatchEvent(new PopStateEvent('popstate', { state: null }))", "waitUrl": "/900101"},
+        {"click": {"css": ".menu-hamburger"}},
+        {"shot": "menu-general", "fullScreen": true, "note": "The side menu as an ordinary user sees it, with two systems: the open one as a card and the other below it."}
       ]
     }
   ]

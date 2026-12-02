@@ -220,3 +220,44 @@ Not claimed on the page (could not be settled from source): whether a user witho
 push notifications, and how each phone treats "Play alerts in DND mode" beyond what the label says.
 
 Bugs seen: added to the private Workspace note `Products/Protegus-app-manual-private.md` (this repo is public).
+
+## Manual pages: home screen, system settings, codes, account and help, troubleshooting (drafted 2026-12-02)
+
+Andrius asked to write every remaining section before the review goes out (2026-12-02, "Galim juk viską aprašyti ir
+tada jiems siųsti"). Sources: released front-end `origin/master_eu` 634717bf (home and its blocks, the side menu,
+Edit home screen, the Settings page and each item on it, profile, Help, the support ticket, installer assistance,
+every code prompt), the label pack of 2026-11-18, the API docs (`systems/edit-home-configuration.md`,
+`config/reread-start.md`, `systems/systems-delete.md`, `systems/installer-assistance.md`, `core/help.md`,
+`auth/login.md`, `auth/login-2fa-verify.md`, `auth/activate.md`, `config/read.md`), and the built-in General user
+and System owner rules read from the live server. Screenshots: the `general-user` walk (an ordinary account that owns
+the sample system, rights = the built-in System owner rule; a second system for the side menu's list). The Edit home
+screen image has its empty middle cut out by hand (see the walk's note).
+
+Read from source and written:
+- Home: an ordinary user lands in the last used system; Online/Offline opens Connection; Trouble line; blocks shown
+  by capability and permission; pull to refresh ("Release to refresh."); systems switched in the side menu, a
+  one-area system armed from its icon there.
+- Edit home screen (⋮, ordinary accounts only): show/hide and order are saved with the account per system; Events to
+  show and Compact view (VideoHub systems) only on that phone or browser; no reset; Confirm.
+- Settings: what each item holds and who sees it (owner and installer edit; other users read-only, no sync, no fire
+  reset); System information fields; areas (rename, linked areas, Control with Protegus2; direct-control panels can't
+  add or delete); zones (areas, one camera, bypass button, delete without asking, hidden native zones come back via +);
+  cameras (manual fields, paste a link, VideoHub detection); fire reset without confirmation; System out of sync?
+  (re-read, 3-minute message); Delete system (owner: everyone, permanently; subscription question; others: leave).
+- Codes: password, email verification (3 digits), two-factor (6 digits or a recovery code), keypad code, Master code,
+  Service Access code (6 digits, 123456 by default), configuration access code, with each error text.
+- Account: Account settings fields, Language, Request account data, Log out (this device only), App settings opens
+  the phone's settings. Help: Support ticket, Setup & Installation Resources, Version and Build. A ticket goes to the
+  support address of the system's company, else the default one; the app adds no version, so the page says what to
+  include. Installer assistance: access period, the installer gets the owner's rights for it, Revoke access.
+
+For Igoris to check (from source but not seen in a running app): the one-line **Dashboard** description; that the
+Edit home screen layout follows the account to another phone; **Devices** named only; the temperature limits on SP3
+and FC; that an offline system can't be armed or its outputs switched.
+
+For Vytautas (commercial, outline open decision 3): installer assistance and **Change installer** are described
+because their icon is on every owner's home screen; is the assistance charged anywhere? Subscriptions appear only in
+the Delete system question.
+
+Not claimed: whether the language follows the account to another phone; the text of a wrong Master code (the table
+shows a dash).

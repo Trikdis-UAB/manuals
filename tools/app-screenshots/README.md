@@ -79,10 +79,14 @@ node capture.mjs --model GET --flow new-system --lang en,lt,es,ru --layout phone
 The **Protegus app manual** flow uses the app as a user does: the home screen with two areas, an area,
 the keypad, the "Bypass failed zones" dialog, Forget PIN, the zone status list, log-in and register, outputs,
 Settings, and Settings → Users with one user's permissions (walk `users`; a `protegus_users` entry's `grants`
-become its own permissions). A shot with `"footer": "app-footer"` makes the window taller until the page ends
-above the fixed Cancel/Save bar, which otherwise covers the last rows. The walk `events` shows the event list,
-Hide/Show events and Notifications as an ordinary user account (`me.permissions.role` 4, General user, whose
-systems come from `GET /systems`). Its events are written short, with `at: [daysAgo, "hh:mm"]`, and get the full
+become its own permissions: a list of areas with every action, or `{ area: [actions] }` for exact rights). A shot
+with `"footer": "app-footer"` makes the window taller until the page ends above the fixed Cancel/Save bar, which
+otherwise covers the last rows. The walk `general-user` shows the home screen, Edit home screen, the side menu,
+the event list, Hide/Show events and Notifications as an ordinary user who owns the system: `"account":
+"general-user"` signs in with the server's built-in General user rule (`generalUserRule` in `lib/sample.mjs`)
+instead of the sample installer, and the user's `protegus_users` entry carries the built-in System owner rule as
+`grants`. A General user's systems come from `GET /systems`; `otherSystems` adds more to it (patches on the plain
+sample system), so the side menu shows its system list. Its events are written short, with `at: [daysAgo, "hh:mm"]`, and get the full
 shape and a time relative to today (`fullEvent` in `lib/sample.mjs`). `"cacheReactions": true` starts with the
 event-type icons saved, as a returning user's app has them; without it, events that load before the app fetches
 the list are drawn with no icon. The sample is a GET

@@ -70,6 +70,8 @@ The app then opens the system you used last.
 
 A password reset turns off Face ID or fingerprint log-in on all your devices; turn it on again afterwards.
 
+<span id="several-accounts"></span>
+
 ### Several accounts on one phone
 
 The phone remembers every account that has logged in on it. **Choose account** lists them: tap one to switch, **Add account** to add another, or **Forget accounts** to remove one from the list. In the app's menu, **Change account** and **Log out** do the same.
@@ -204,6 +206,65 @@ Then tap **Retry**. On a phone, a Wi-Fi device such as the FLEXi SP3 can be conn
 | Device has no areas, please contact your installer. | The panel reported no areas. |
 | Some data could not be read. Your "PC Download" code may be incorrect. | The communicator couldn't read the panel; check the PC download code in the device settings. |
 
+<span id="home-screen"></span>
+
+## The home screen
+
+When you log in, the app opens your system's home screen. If you have more than one system, it opens the one you used last.
+
+![Protegus app home screen of 'Sample system' as the owner sees it: the menu icon at the top left, a tool icon and a three-dot menu at the top right; 'Online' with a network icon; the five latest events with View more; area Home, Armed, and area Garage, Ready to arm, Disarmed, each with the buttons Sleep, Arm, Disarm and Stay.](./protegus-app/protegus-home-general-phone.webp){ .trik-mob-img }
+
+From the top:
+
+- **☰** opens the menu; see [Switch between systems](#switch-systems).
+- **⋮** opens **Edit home screen** and **System configuration** (the system's **Settings**). If the system has an installer, a tool icon beside it asks them for help; see [Ask your installer for help](#installer-assistance).
+- Under the system's name, **Online** or **Offline**. Tap it to see the connection type and signal strength.
+- **Trouble:** appears when the system reports a trouble. Tap it to see the troubles and the open zones.
+- Then the blocks: **Events** (see [Events and notifications](#events)), the areas (see [Arming and disarming](#arming)), **PGM Outputs** (see [Controlling outputs](#outputs)), **Temperature sensors**, **Video** (the cameras' live view), **Thermostats**, and on some communicators **Device status**. A block appears only if the system has it and you may see it.
+
+To refresh the screen, pull it down until "Release to refresh." appears, then let go. Changes of state, such as an area being armed at the keypad, also appear by themselves.
+
+<span id="switch-systems"></span>
+
+### Switch between systems
+
+Open the menu (☰). Your systems are listed under the open one; tap another to open it. If the list is hidden, tap the open system's name.
+
+![Protegus app side menu of an ordinary user: Sample owner, General user; Dashboard; Add new system; the system list with Sample system (open) and Summer house, which shows an unlocked padlock; then Events, Users, Settings and Cameras; at the bottom Device configuration, Help and App settings.](./protegus-app/protegus-menu-general-phone.webp){ .trik-mob-img }
+
+A system with one area shows its state on its icon. Tap the icon for its **Arm** and **Disarm** buttons (and **Stay** and **Sleep**, where the panel has them).
+
+Below the list are the open system's pages: **Events**, **Users**, **Outputs**, **Temperature sensors**, **Settings** and **Cameras**, each if the system has it and you may see it. **Dashboard** is a page you arrange yourself from widgets (areas, outputs, cameras, sensors, events). Tap your name at the top for **Account settings**, **Change account** and **Log out**; see [Account, help and support](#account-help).
+
+<span id="edit-home-screen"></span>
+
+### Change what the home screen shows
+
+1. Tap **⋮** → **Edit home screen**.
+
+    ![Protegus app 'Edit home screen': ticked blocks Events (5), Areas (2/2), PGM Outputs (0/0) and Video (0/0), each with up and down arrows on the right; Cancel and Confirm at the bottom.](./protegus-app/protegus-edit-home-phone.webp){ .trik-mob-img }
+
+2. Untick a block to hide it. To move a block, drag it by the arrows on its right.
+3. Tap a block's name to choose which areas, outputs, sensors, cameras or thermostats it shows. Under **Events**, set **Events to show** (1 to 20); on systems with a VideoHub, **Compact view (no snapshots)** leaves out the pictures.
+4. Tap **Confirm**.
+
+The layout is saved with your account for this system, so your other phones show it too. **Events to show** and **Compact view** are kept on this phone or browser only. There is no reset button: to undo, tick the blocks again.
+
+Only ordinary user accounts have **Edit home screen**. Installer and company accounts always see every block.
+
+<span id="offline"></span>
+
+### When the system is offline
+
+**Offline** under the system's name means the device isn't connected to Protegus. Until it is back, the app can't arm, disarm or switch outputs, and says "System is Offline, please try again or check connection". Check the device's power and internet connection, or ask your installer.
+
+Two other messages can appear above the blocks:
+
+| Message | What it means | What to do |
+|---|---|---|
+| No response from security panel. Please check that PC download password matches on both, panel and the transmitter. | The device is online, but the control panel doesn't answer it. | Ask your installer to check the connection between the device and the panel. |
+| Invalid Protegus2 service access code. Please change it in 'System information'. | The service access code saved in the app doesn't match the device's. | Enter the right code in [System information](#system-information). |
+
 <span id="arming"></span>
 
 ## Arming and disarming
@@ -275,9 +336,13 @@ For up to five minutes after an alarm, the area shows **Take action**, if the pa
 - **Cancel alarm**: clears the alarm in the panel and in the app;
 - **Reset fire detectors** (fire alarms only, if the panel supports it).
 
+<span id="linked-areas"></span>
+
 ### Linked areas
 
 An area can arm or disarm other areas with it: **Autoarm this area when arming area** and **Autodisarm when disarming area** are set in the area's settings. An area with linked areas shows a chain icon. If a linked area can't change state, the app lists it under **Failed areas** with the reason.
+
+<span id="arming-fails"></span>
 
 ### Why does arming or disarming fail?
 
@@ -312,9 +377,11 @@ Tap the output's button. While the command is on its way, loading dots replace t
 
 The icon shows the output's state as the device reports it, not whether the gate or door really moved.
 
-Press and hold a button for **Edit** (the output's settings) and **Resize** (the button's size on the home screen). To choose which outputs the home screen shows, open **Edit home screen** in the menu: **Select outputs you wish to see on Home screen**.
+Press and hold a button for **Edit** (the output's settings) and **Resize** (the button's size on the home screen). To choose which outputs the home screen shows, tap **⋮** → **Edit home screen** and then **PGM Outputs**; see [Change what the home screen shows](#edit-home-screen).
 
 An output that arms and disarms an area is not shown as a button. You arm that area with its own buttons; see [Arming and disarming](#arming).
+
+<span id="output-settings"></span>
 
 ### Output settings
 
@@ -333,6 +400,8 @@ The system's owner can control every output. For each other user, the owner choo
 
 On a GATOR with advanced gate monitoring, switching the gate while a safety input is bypassed asks for **Safety Confirmation Required**: confirm that you have checked the gate area is clear.
 
+<span id="outputs-fail"></span>
+
 ### Why does switching an output fail?
 
 | Message | What it means | What to do |
@@ -342,6 +411,96 @@ On a GATOR with advanced gate monitoring, switching the gate while a safety inpu
 | Failed to change status. Make sure device is online or try again later. | The device didn't answer. | Try again in a moment. |
 | There is no such user in the device, or This user does not have permission to control the device | The device itself refused the command for your user. | Ask the system's owner or installer to check your user in the device. |
 | No internet connection, or Connection is unstable. Request sent 3 times but still failed. Please try again. | Your phone can't reach Protegus. | Check the phone's internet connection. |
+
+<span id="system-settings"></span>
+
+## System settings
+
+Open the menu (☰) and tap **Settings**, or on the home screen tap **⋮** → **System configuration**. The page shows only what the system has and what you may see.
+
+![Protegus app 'Configure Sample system' settings list: System information, Notifications, Areas, Zones, Outputs, Users, Cameras, Advanced settings, then Transfer system, System out of sync? and Delete system.](./protegus-app/protegus-system-settings-phone.webp){ .trik-mob-img }
+
+| Item | What it is for |
+|---|---|
+| **System information** | The system's name, address, time zone and service access code; see below. |
+| **Notifications** | See [Set up notifications](#notifications). |
+| **Areas** (on FC, **Groups**) | Area names and linked areas; see below. |
+| **Zones** (on GV17 and WP17, **Inputs**) | Zone names, their areas and cameras; see below. |
+| **Outputs** | See [Output settings](#output-settings). |
+| **Devices** | The panel's wireless devices. Shown on panels with wireless devices. |
+| **Temperature sensors** | Sensor names and limits, and thermostats; see below. |
+| **Reset fire sensors** | See below. |
+| **Users** | See [Users and permissions](#users). |
+| **Cameras** | See below. |
+| **Advanced settings** | See [Advanced settings](#advanced-settings). |
+| **Transfer system** | Hands the system over to another person; see [The system was handed over to you](#ownership-transfer). |
+| **System out of sync?** | See below. |
+| **Delete system** | See below. |
+
+Only the owner and the installer can change areas, zones, cameras, sensors and the system information. Other users see these pages read-only and don't have **System out of sync?** or **Reset fire sensors**. Each user sets their own **Notifications**. For **Users** and **Advanced settings**, see [What a user may do](#user-permissions).
+
+<span id="system-information"></span>
+
+### System information
+
+- **Name**, **Address** and **Time zone**: change them and tap **Save**.
+- **Service Access code**: the device's Protegus service access code, 6 digits. If the app says "Invalid Protegus2 service access code. Please change it in 'System information'.", enter the code that is set in the device.
+- **Unique ID/IMEI**: the device's identifier. Tap it to copy it. It can't be changed.
+- **Ownership**: the company the system belongs to, if any. If you can't open the user list, the owner's name, email and phone are shown here.
+
+Other users don't see the service access code and the Unique ID.
+
+### Areas
+
+Tap an area to change its **Area name**, then tap **Save**. Two more settings link areas together (see [Linked areas](#linked-areas)):
+
+- **Autoarm this area when arming area**: choose another area. When it is armed, this area is armed too.
+- **Autodisarm when disarming area**: this area is also disarmed with it.
+
+If the device arms the panel through one of its outputs, **Control with Protegus2** sets which: choose the **Assigned Output** and whether it gives a **Pulse** (for **Pulse interval in seconds**) or a **Level**.
+
+On most panels the app controls directly, the areas come from the panel, so you can rename them but not add or delete them. On other systems, **+** adds an area and the bin icon deletes one; the app asks "Are you sure you want to delete this area?" first.
+
+### Zones
+
+Tap a zone to change its **Zone name** and, under **Select Areas this zone belongs to**, its areas (at least one). Under **Assign cameras to** and the zone's name, you can link one camera to the zone: an alarm in the zone then opens that camera's live view.
+
+If you may bypass zones, the zone's page also has **Bypass** or **Cancel zone bypass**.
+
+Zone types and delays are set in the panel itself, in **Advanced settings** or TrikdisConfig; see the device's manual.
+
+The bin icon removes a zone at once, without asking. On panels the app controls directly, it only hides the zone in the app: tap **+** and pick the zone to show it again.
+
+### Cameras
+
+Tap **+**, then:
+
+- **Add camera** to enter a camera yourself: **Camera name**, **Protocol** (https://, http:// or rtsp://), **Camera IP address**, **Port**, **Camera user name**, **Camera user password** and **Live stream path**. You can paste the camera's full link instead; the fields then fill in by themselves.
+- **Detect local cameras** or **Pair VideoHub to system**, to add cameras through a TRIKDIS VideoHub; see the [VideoHub manual](../video-verification/videohub/index.md).
+
+On the camera's page you can also link it to zones. HTTP and HTTPS streams open in a separate window (in a browser, in a new tab). The live view is in the home screen's **Video** block. To delete a camera, open it and tap **Delete** at the top; the app doesn't ask first.
+
+### Temperature sensors and fire sensors
+
+**Temperature sensors** lists the system's sensors, and its thermostats where the panel has them. Tap a sensor to rename it; on FLEXi SP3 and FC panels you can also set its high and low temperature limits for notifications.
+
+**Reset fire sensors** resets the fire detectors after a fire alarm. First check all the sensors and make sure there is no fire, then tap **Reset fire detectors**. The app sends the command at once, without asking.
+
+<span id="out-of-sync"></span>
+
+### System out of sync?
+
+Protegus keeps the app in step with the device by itself. If names, states or values in the app still differ from the device, tap **System out of sync?** → **Sync**. The app reads them from the device again, which can take a few minutes. If it hasn't finished after 3 minutes, the app says "Synchronization is taking longer than expected."
+
+<span id="delete-system"></span>
+
+### Delete system
+
+As the owner, tap **Delete system** → **Yes delete**. The system is deleted for good, for everyone: its areas, zones, outputs and events are removed, and all its users lose it from their app.
+
+If the system has an active subscription, the app first asks whether to cancel it. **Yes** cancels the subscription and then deletes the system. **No** deletes the system and leaves the subscription running.
+
+If you aren't the owner, **Delete system** removes only you; see [Leave a system](#leave-system).
 
 <span id="advanced-settings"></span>
 
@@ -358,8 +517,6 @@ The device must be online and added to the app.
     ![Protegus app side menu inside a system: the user Sample Installer with the Installer role, Dashboard, Add new system, Exit the system, the system card 'Sample system, Online, Address: Sample street 1', then Events, Users, Outputs, Settings and Cameras, and at the bottom Device configuration, Help and App settings.](./protegus-app/protegus-menu-phone.webp){ .trik-mob-img }
 
 2. Tap **Advanced settings**. If it isn't in the list, see [Who can open Advanced settings](#who-can-configure).
-
-    ![Protegus app 'Configure Sample system' settings list: System information, Notifications, Areas, Zones, Outputs, Users, Cameras, Advanced settings, then Transfer system, System out of sync? and Delete system.](./protegus-app/protegus-system-settings-phone.webp){ .trik-mob-img }
 
 3. The first time, the app shows **Proceed with Caution**. Tap **Accept the risk and continue**. Tick **Do not show this again.** to skip it next time on this phone or browser.
 
@@ -395,6 +552,8 @@ The **administrator code** gives full access. The **installer code** gives limit
 - If you work for a company in Protegus, the company's account is active.
 
 If you don't see it, ask the system's owner to switch on **Can access adv. settings** for you; see [What a user may do](#user-permissions).
+
+<span id="advanced-messages"></span>
 
 ### Messages in Advanced settings
 
@@ -476,9 +635,13 @@ To delete the user, open them and tap **Delete** at the top. The person then no 
 
 As the owner, tap your own name under **Owner** to open **Privacy settings**. **Hide my email**, **Hide my name** and **Hide my phone** each have a switch **for Administrators** and **for Users**. Tap **Save**. Other users then see "&lt;hidden&gt;" instead.
 
+<span id="leave-system"></span>
+
 ### Leave a system
 
 If you aren't the owner and **Delete system** is in the system's **Settings**, it removes only you: the app asks "Are you sure you want to be removed from this system?". Tap **Yes, remove me**. The system stays for everyone else. If the owner uses **Delete system**, the system is deleted for all its users.
+
+<span id="user-messages"></span>
 
 ### Messages about users
 
@@ -526,7 +689,7 @@ On the event list, tap **⋮** → **Hide/Show events**. Tick the event types to
 
 This changes only what you see, in this system's lists and on its home screen. Other users' lists and all notifications stay the same. Installer and company accounts don't have this menu.
 
-To change how many events the home screen shows, open **Edit home screen** in the menu: under **Events**, set **Events to show** (1 to 20), or untick **Events** to hide the block. This setting is kept on this phone or browser only.
+To change how many events the home screen shows, tap **⋮** → **Edit home screen** on the home screen and, under **Events**, set **Events to show** (1 to 20); see [Change what the home screen shows](#edit-home-screen).
 
 ### Who can see events
 
@@ -556,6 +719,8 @@ Below the switches, each event type has a slider with three positions:
 
 Changes are saved at once; there is no **Save** button. The settings are yours, for this system only: every user of the system sets their own, and they follow your account to any phone you log in on.
 
+<span id="no-notifications"></span>
+
 ### Not getting notifications?
 
 - Check that **Allow notifications** is on for that system and that the event type isn't set to **Notification disabled**.
@@ -564,3 +729,97 @@ Changes are saved at once; there is no **Save** button. The settings are yours, 
 - In a web browser, the app shows the browser's own notifications only while its page is open, after you allow them in the browser.
 
 Tapping a notification opens the system in the app.
+
+<span id="codes"></span>
+
+## Which code is which
+
+The app asks for several different codes, and none can stand in for another: your Protegus password never arms the system, and a keypad code never logs you in.
+
+| Code | What it is | Where the app asks for it | If it's wrong |
+|---|---|---|---|
+| **Password** | Your Protegus account's password. | [Log in](#log-in) | "Wrong password." |
+| **Email address verification code** | 3 digits from the email Protegus sends when you register. | [Create an account](#register) | "Activation code is incorrect. Please correct it, alternatively you can click the link we have sent you by email." |
+| **Verification code** | 6 digits from your authenticator app, or one of your recovery codes. | Logging in with [two-factor authentication](#two-factor) | "The code you entered is incorrect. Please try again." |
+| **Keypad code** | One of the control panel's user codes, the code you type at the keypad. | Arming and disarming; see [The keypad code](#arming-keypad-code) | "Incorrect keypad code. Please try again." |
+| **Master code** | The control panel's Master code. | Adding or deleting a user with **Program panel code**; see [Add a user](#users) | — |
+| **Service Access code** | The device's Protegus service access code, 6 digits (123456 by default). Protegus needs it to reach the device. | [Add a new system](#add-system), [System information](#system-information) and [Advanced settings](#advanced-settings) | "Invalid Protegus2 service access code. Please change it in 'System information'." |
+| **Configuration access code** | The device's administrator code or installer code. | [Advanced settings](#advanced-settings) and **Device configuration** | "Incorrect access code" |
+
+<span id="account-help"></span>
+
+## Account, help and support
+
+### Account settings
+
+Open the menu (☰), tap your name at the top, then **Account settings**.
+
+- **Name**, **Phone number**, **Country** and **Date and time format**: change them and tap **Save**. The email address can't be changed here.
+- **Language**: tap it, choose a language and tap **Save**.
+- **Request account data**: prepares a copy of your account's data. When it is ready, the button becomes **Download**.
+- **Change password**, **Two-factor authentication**, Face ID or fingerprint, and **Delete profile**: see [Getting started](#getting-started).
+
+### Log out or switch accounts
+
+Open the menu (☰), tap your name, then **Log out**. This logs out only this phone or browser; your other phones stay logged in. **Change account** and **Add account** are described in [Several accounts on one phone](#several-accounts).
+
+On a phone, **App settings** at the bottom of the menu opens the phone's own settings for the Protegus app, for example to allow its notifications.
+
+### Get help
+
+Open the menu (☰) and tap **Help**:
+
+- **Support ticket**: write to support; see below.
+- **Setup & Installation Resources**: wiring schematics and installation guides on the TRIKDIS website.
+- The app's **Version** and **Build**, and **What's new?**. When a newer version of the phone app is out, the page says "New version is available!"; restart the app to update it.
+- The support contacts: those of the company your system belongs to, usually your installer's, or else TRIKDIS (support@trikdis.lt).
+
+<span id="support-ticket"></span>
+
+### Write to support
+
+1. Open the menu (☰), tap **Help** → **Support ticket**.
+2. Describe the problem under **Please describe your issue** and tap **Submit**.
+
+The message goes to the support of the company your system belongs to, usually your installer; if it belongs to none, to the general Protegus support. The answer comes to your email.
+
+The app sends only your text and which system is open. So that support can help at once, write:
+
+- the system's name;
+- when it happened, and what you did;
+- the exact message the app showed;
+- the app's **Version** and **Build**, from the **Help** page.
+
+<span id="installer-assistance"></span>
+
+### Ask your installer for help
+
+As the owner of a system that has an installer, you can give the installer temporary access to it:
+
+1. On the home screen, tap the tool icon at the top. **Request Installer Assistance** opens with your installer. To ask a different installer, tap **Change installer**.
+2. Choose **Set access period for installer (in hours)**.
+3. Describe the problem under **Please describe your issue** and tap **Request**. The app confirms "Access is provided to installer".
+
+For that period the installer can see and change the whole system, as you can. The page then shows **Assistance in progress** with **Time left for assistance**; tap **Revoke access** to end it early.
+
+<span id="troubleshooting"></span>
+
+## Troubleshooting
+
+| Problem | Where to look |
+|---|---|
+| Can't log in, or "Wrong password." | [Log in](#log-in), [Forgot your password](#reset-password) |
+| Lost the phone with the authenticator app | [Two-factor authentication](#two-factor) |
+| The system isn't in my app | [Getting a system into the app](#get-a-system) |
+| "Incorrect keypad code" | [The keypad code](#arming-keypad-code) |
+| An area won't arm or disarm | [Why does arming or disarming fail?](#arming-fails) |
+| An output doesn't switch | [Why does switching an output fail?](#outputs-fail) |
+| The system shows **Offline** | [When the system is offline](#offline) |
+| "Invalid Protegus2 service access code" | [System information](#system-information) |
+| Names or states in the app differ from the device | [System out of sync?](#out-of-sync) |
+| Notifications don't arrive | [Not getting notifications?](#no-notifications) |
+| **Advanced settings** is missing | [Who can open Advanced settings](#who-can-configure) |
+| "Incorrect access code" | [Messages in Advanced settings](#advanced-messages) |
+| A user can't be added or changed | [Messages about users](#user-messages) |
+| Which code does the app want? | [Which code is which](#codes) |
+| Still stuck | [Write to support](#support-ticket) |

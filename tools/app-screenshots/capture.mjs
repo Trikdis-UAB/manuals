@@ -183,7 +183,7 @@ async function runWalks(lang, t) {
       if (walk.layouts && !walk.layouts.includes(layout)) continue; // a walk that exists in some layouts only
       const label = `${lang} ${layout} ${model} ${walk.id}`;
       // The sample state this walk needs (lib/mocks.mjs, createMocks): the flow's system plus the walk's changes.
-      const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company };
+      const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company, otherSystems: walk.otherSystems, account: walk.account };
       const app = await openOrFail(label, { lang, model, layout, timezoneId: def.timezones?.[lang], frontend: fe, scenario, nativeApp: walk.nativeApp ?? def.nativeApp ?? false, storage: walk.cacheReactions ? cachedReactions() : {} });
       if (!app) continue;
       const { page, browser, guard, errors, mocks } = app;

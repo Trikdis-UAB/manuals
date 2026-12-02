@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJson } from './guard.mjs';
 import { FRONTENDS, configFixture } from './frontends.mjs';
-import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem, grantGrid, fullEvent } from './sample.mjs';
+import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, generalUserRule, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem, grantGrid, fullEvent } from './sample.mjs';
 import { configuratorMocks } from './mocks-configurators.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -24,6 +24,9 @@ export function fakeToken() {
 // zones; system patches it (deepMerge below); zoneStatus sets zones' live state by number
 // ({ "4": { "alarm": true } }); openZones are the zones the panel names when it refuses to arm;
 // deviceOffline makes the add-system wizard find the device offline; me patches the signed-in user;
+// account 'general-user' signs in as the sample owner with an ordinary account (the server's General user
+// rule) instead of the sample installer; otherSystems are that user's further systems (patches on the plain
+// sample system);
 // company ({id, name}) is the monitoring company the VideoHub's detections belong to.
 export function createMocks({ lang, model, configPatch = null, timezoneId = null, frontend = FRONTENDS.released, scenario = {} }) {
   const routes = [];
@@ -38,6 +41,8 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     return sampleSystem(model);
   };
   const system = () => withEvents(withGrants(deepMerge(baseSystem(), structuredClone(scenario.system ?? {}))));
+  // Further systems of a General user (the side menu's system list): each a patch on the plain sample system.
+  const otherSystems = () => (scenario.otherSystems ?? []).map((p) => withGrants(deepMerge(sampleSystem(model), structuredClone(p))));
 
   // Public, auth-free reference data (saved copies; see README).
   on('*', '/translations', ({ query, body }) => {
@@ -62,6 +67,7 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     const me = sampleMe({ regions, modelName: model, withSystem: sid === SAMPLE.systemId, system: system() });
     me.token = token;
     me.language = lang;
+    if (scenario.account === 'general-user') Object.assign(me, { name: 'Sample owner', email: 'owner@example.com', permissions: generalUserRule() });
     return scenario.me ? deepMerge(me, structuredClone(scenario.me)) : me;
   });
 
@@ -72,8 +78,12 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     success: true,
     list: Number(query.get('systemOffset') || 0) === 0 ? [sampleListRow(model)] : [],
   }));
-  // An ordinary user's (General user's) own systems: the sample system; a next page (offsetName) is empty.
-  on('GET', '/systems', ({ query }) => ({ success: true, systems: query.get('offsetName') ? [] : [system()], totalSystems: 1 }));
+  // An ordinary user's (General user's) own systems: the sample system and any otherSystems; a next page
+  // (offsetName) is empty.
+  on('GET', '/systems', ({ query }) => {
+    const all = [system(), ...otherSystems()];
+    return { success: true, systems: query.get('offsetName') ? [] : all, totalSystems: all.length };
+  });
   on('*', '/get-system', ({ body }) => ({
     success: true,
     system: Number(body?.system_id) === NEW_SYSTEM_ID && state.system ? state.system : system(),
