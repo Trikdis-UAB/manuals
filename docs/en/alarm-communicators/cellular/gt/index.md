@@ -856,7 +856,7 @@ When the communicator is connected to keypad bus or serial bus of the control pa
 
 ### “CMS reporting” window
 
-<!-- DRAFT (PR #28), not for merge until the 2.xx release. Source: Jira TPPR3I05-67: from firmware 2.00, GT works like GET in Fallback mode but without a choice of network type, with the IP ping period set for each channel (18 Sep), and the Object ID entered with the channels (15 Oct). The first official firmware is 2.05. To confirm with Igoris's screenshots: the layout, and which channel groups carry the Object ID. -->
+<!-- DRAFT (PR #28), not for merge until the 2.xx release. Source: Jira TPPR3I05-67: from firmware 2.00, GT works like GET in Fallback mode but without a choice of network type, with the IP ping period set for each channel (18 Sep), and the Object ID entered with the channels (15 Oct). The first official firmware is 2.05. Confirmed by Igoris's screenshots of 2 Dec (TrikdisConfig 1.66.70 beta build, FW 2.06; IMEI blanked out): the layout, per-channel IP ping, Object ID in the Primary and Parallel channel groups. -->
 
 **“CMS settings” tab**
 
@@ -866,9 +866,9 @@ When the communicator is connected to keypad bus or serial bus of the control pa
 
 === "Firmware 2.xx"
 
-    On firmware 2.xx, each channel group (**Primary channel**, **Primary channel Backup**, **Parallel channel** and **Parallel channel Backup**) also has its own **IP ping period**, and the **Object ID** is entered with the channels.
+    On firmware 2.xx, each channel group (**Primary channel**, **Primary channel Backup**, **Parallel channel** and **Parallel channel Backup**) also has its own **IP ping period**, and the **Object ID** is entered with the channels: **Primary object ID** in the **Primary channel** group and **Parallel object ID** in the **Parallel channel** group.
 
-    <!-- Screenshot (Igoris): CMS settings tab on GT 2.xx, channels with example values. -->
+    <img alt="TrikdisConfig 'CMS reporting' window, CMS settings tab, GT firmware 2.06. Primary channel: Communication type IP, Primary object ID 561222, Protocol TRK8, Domain or IP cms.test.com, Port 53000, TCP, IP ping period 5 min 0 s. Parallel channel: IP, Parallel object ID 551234, TRK8, cmsp1.test.com, Port 54000, TCP, IP ping period 5 min 0 s. Primary channel Backup: IP, TRK8, cms2.test.com, Port 52000, IP ping period 5 min 0 s. Parallel channel Backup: IP, TRK8, cmsp2.test.com, Port 51000, IP ping period 5 min 0 s." src="./trikdisconfig-fw2-cms-settings.webp" style="width:7.086614173228346in;height:4.3287in" />
 
 The communicator sends events to the monitoring station via cellular internet (IP).
 
@@ -910,7 +910,7 @@ Enable the backup channel mode to send events via backup channel if connection v
 
     On firmware 2.xx, the **IP ping period** is not on this tab: it is set for each channel on the **CMS settings** tab. The other settings below are the same.
 
-    <!-- Screenshot (Igoris): Settings tab on GT 2.xx. -->
+    <img alt="TrikdisConfig 'CMS reporting' window, Settings tab, GT firmware 2.06: Test period on, 24 h 0 min; Backup reporting after 2 fails; Return from Backup after 5 min 0 s; Receiver No. 1; Line No. empty. There is no IP ping period field." src="./trikdisconfig-fw2-settings.webp" style="width:7.086614173228346in;height:2.3681in" />
 
 **“Settings” settings group**
 
@@ -1178,7 +1178,7 @@ When the configuration and installation is complete, perform a system check:
 !!! note
     When the communicator is connected to TrikdisConfig, the program will automatically offer to update the device’s firmware if updates are present. Updates require an internet connection. Antivirus software, firewall or strict access to internet settings can block the automatic firmware updates. In this case, you will need to reconfigure your antivirus program. The communicator’s firmware can also be updated or changed manually. After an update, all previously set settings will remain unchanged. When writing firmware manually, it can be changed to a newer or older version. To update:
 
-<!-- DRAFT (PR #28): Jaroslav in DLPR3I05-264, 9 Nov, said this for GET 2.06; assumed the same for this model, confirm. 1.66.71 is the first build with the later fixes (6 Nov, not public yet). Confirm the TrikdisConfig version at release. -->
+<!-- DRAFT (PR #28): Jaroslav in DLPR3I05-264, 9 Nov, said this for GET 2.06; on 2 Dec Igoris passed on from Alvydas that GET, GT and GT+ all need the restore after the update to 2.06. 1.66.71 is the first build with the later fixes (6 Nov, not public yet). Confirm the TrikdisConfig version at release. -->
 
 > [!IMPORTANT]
 > **Updating from firmware 1.xx to 2.xx:** use TrikdisConfig 1.66.71 or later. After the update, restore the factory settings (see [Restoring factory settings](#610-restoring-factory-settings)) and configure the communicator again.

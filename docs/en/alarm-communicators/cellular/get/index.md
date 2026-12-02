@@ -1047,9 +1047,9 @@ Communication is encoded and password protected. With the TRK protocols, a TRIKD
 
     === "Firmware 2.xx"
 
-        On firmware 2.xx, this tab also holds the **Reporting mode** group (see [Test, ping and reporting mode](#test-ping-and-reporting-mode)), each channel group has its own **IP ping period**, and the **Object ID** is entered with the channels on both hardware versions. In Dual Path, enter it in the first field: the second gets the same value and cannot be changed.
+        On firmware 2.xx, this tab also holds the **Reporting mode** group (see [Test, ping and reporting mode](#test-ping-and-reporting-mode)), each channel group has its own **IP ping period**, and the **Object ID** is entered with the channels on both hardware versions: **Primary object ID** in the **Primary channel** group and **Parallel object ID** in the **Parallel channel** group. In Dual Path, enter it in the first field: the second gets the same value and cannot be changed.
 
-        <!-- Screenshot (Igoris): CMS settings tab, Fallback mode, all four channels with example values. -->
+        <!-- Screenshot (Igoris): CMS settings tab, Fallback mode, all four channels with example values. The EN shot of 2 Dec showed the Dual Path panel with the checkbox off; retake needed. -->
 
 **“Primary channel” settings group**
 
@@ -1075,7 +1075,7 @@ Events are transmitted in parallel with the primary channel through this channel
 
 #### Test, ping and reporting mode
 
-<!-- DRAFT (PR #28), not for merge until the 2.xx release. Sources: Jira TPPR3I05-67 (TrikdisConfig spec and agreed rules; 15 Oct: Object ID with the channels, and in Dual Path the second copies the first) and AGPR3I05-80 (firmware design document, FW 2.05 test report). Written as "2.xx" on purpose; the first official firmware is 2.05 (Jira, 15 Oct), for both hardware versions. To confirm: TrikdisConfig version, Protegus reporting path and swap button, Communication path test units, Object ID fields. Event codes and EN 50136 categories are left out on purpose. The span below keeps the old 6.4.3 links in the 9 Oct team emails working; remove it before merge. -->
+<!-- DRAFT (PR #28), not for merge until the 2.xx release. Sources: Jira TPPR3I05-67 (TrikdisConfig spec and agreed rules; 15 Oct: Object ID with the channels, and in Dual Path the second copies the first) and AGPR3I05-80 (firmware design document, FW 2.05 test report). Written as "2.xx" on purpose; the first official firmware is 2.05 (Jira, 15 Oct), for both hardware versions. Igoris's screenshots of 2 Dec (TrikdisConfig 1.66.70 beta build, FW 2.06; the IMEI is blanked out) confirm the Object ID fields, Protegus reporting path and the Path group names; no swap button is shown. Still to confirm: the released TrikdisConfig version, and the Communication path test units (the field has a units list next to the number; the EN Fallback retake will show it). Event codes and EN 50136 categories are left out on purpose. The span below keeps the old 6.4.3 links in the 9 Oct team emails working; remove it before merge. -->
 <span id="643-reporting-modes-on-firmware-200-and-later"></span>
 
 === "Protegus app"
@@ -1104,11 +1104,7 @@ Events are transmitted in parallel with the primary channel through this channel
     === "Firmware 2.xx"
 
 
-        In TrikdisConfig 1.66.70 or later, open the **CMS reporting** window, **CMS settings** tab. The **Reporting mode** group is at the top of the tab, and the panel next to it shows the current mode.
-
-        <!-- Screenshot (Igoris): CMS settings tab, Fallback mode, all four channels with example values. -->
-        <!-- Screenshot (Igoris): CMS settings tab, Dual Path mode, Path 1 LAN, Path 2 SIM1. -->
-        <!-- Screenshot (Igoris): Settings tab. -->
+        In TrikdisConfig, open the **CMS reporting** window, **CMS settings** tab. The **Reporting mode** group is at the top of the tab, and the panel next to it shows the current mode.
 
         On firmware 2.xx, GET sends events to the monitoring station in one of two reporting modes: **Fallback** or **Dual Path**. The mode decides which network types (LAN, SIM1, SIM2) carry the messages. Which receivers get them is still set by the channels described above: **Primary channel**, **Parallel channel** and their backups.
 
@@ -1120,9 +1116,13 @@ Events are transmitted in parallel with the primary channel through this channel
         - When the main type works again, the communicator returns to it after the time set in **Return from Backup after**.
         - **Communication path test** - how often, in hours, the communicator checks the network types it is not using at the moment (up to 720 hours). 0 turns the check off.
 
+        <!-- Screenshot (Igoris): CMS settings tab, Fallback mode (EN retake needed, see 6.4.1). -->
+
         **Dual Path** (**Dual path for CMS** turned on)
 
-        The communicator sends every event over two network types at the same time. The fields are named **Path 1** and **Path 2**, and **Backup type 2** is hidden.
+        The communicator sends every event over two network types at the same time. The fields are named **Path 1** and **Path 2**, **Backup type 2** is hidden, and the channel groups become **Path 1 reporting**, **Path 2 reporting** and their backups.
+
+        <img alt="TrikdisConfig 'CMS reporting' window, CMS settings tab, GET firmware 2.06 in Dual Path. Reporting mode: Dual path for CMS on, Path 1 LAN, Path 2 SIM1, Protegus reporting path Disable; the panel on the right reads Current reporting mode: DUAL PATH, LAN and SIM operate as diverse parallel paths (EN 50136-1 DP). Path 1 reporting (LAN): Communication type IP, Primary object ID 566565, Protocol TRK8, Domain or IP cms.test.com, Port 50000, TCP, IP ping period 5 min 0 s. Path 2 reporting (SIM1): IP, Parallel object ID 566565 (greyed, copied from the first), TRK8, cmsp1.test.com, Port 54000, TCP, IP ping period 5 min 0 s. Path 1 backup: IP, TRK8, cms2.test.com, Port 45000, IP ping period 5 min 0 s. Path 2 backup: IP, TRK8, cmsp2.test.com, Port 53000, IP ping period 5 min 0 s." src="./trikdisconfig-fw2-cms-settings-dual-path.webp" style="width:7.086614173228346in;height:5.734251968503937in" />
 
         - Both paths must be set, and they must use different hardware: LAN with SIM1, or LAN with SIM2, in either order. SIM1 and SIM2 cannot be paired, because both SIM cards use the same modem.
         - If one path fails, events keep going over the other one, and the communicator reports the failed path to the monitoring station.
@@ -1133,6 +1133,8 @@ Events are transmitted in parallel with the primary channel through this channel
 
         - **IP ping period** is set separately for each channel, in its group on the **CMS settings** tab: **Primary channel**, **Primary channel Backup**, **Parallel channel** and **Parallel channel Backup**. Ping is also sent to the backup receivers, so a receiver that stops working is noticed before it is needed.
         - The **Settings** tab keeps **Test period**, **Backup reporting after**, **Return from Backup after**, **Receiver No.** and **Line No.** The receiver and line numbers apply to all protocols.
+
+        <img alt="TrikdisConfig 'CMS reporting' window, Settings tab, GET firmware 2.06: Test period on, 24 h 0 min; Backup reporting after 2 fails; Return from Backup after 5 min 0 s; Receiver No. 1; Line No. empty. There is no IP ping period field." src="./trikdisconfig-fw2-settings.webp" style="width:7.086614173228346in;height:2.403543307086614in" />
 
 **“Settings” settings group**
 
