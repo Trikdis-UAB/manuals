@@ -1049,7 +1049,7 @@ Communication is encoded and password protected. With the TRK protocols, a TRIKD
 
         On firmware 2.xx, this tab also holds the **Reporting mode** group (see [Test, ping and reporting mode](#test-ping-and-reporting-mode)), each channel group has its own **IP ping period**, and the **Object ID** is entered with the channels on both hardware versions: **Primary object ID** in the **Primary channel** group and **Parallel object ID** in the **Parallel channel** group. In Dual Path, enter it in the first field: the second gets the same value and cannot be changed.
 
-        <!-- Screenshot (Igoris): CMS settings tab, Fallback mode, all four channels with example values. The EN shot of 2 Dec showed the Dual Path panel with the checkbox off; retake needed. -->
+        <img alt="TrikdisConfig 'CMS reporting' window, CMS settings tab, GET firmware 2.06 in Fallback. Reporting mode: Dual path for CMS off, Main type LAN, Backup type SIM1, Backup type 2 Disable, Communication path test 0 Disabled; the panel on the right reads Current reporting mode: FALLBACK, one network type active at a time, on failure switches to the next path in priority order. Primary channel: Communication type IP, Primary object ID 566565, Protocol TRK8, Domain or IP cms.test.com, Port 50000, TCP, IP ping period 5 min 0 s. Parallel channel: IP, Parallel object ID 566566, TRK8, cmsp1.test.com, Port 54000, TCP, IP ping period 5 min 0 s. Primary channel Backup: IP, TRK8, cms2.test.com, Port 45000, IP ping period 5 min 0 s. Parallel channel Backup: IP, TRK8, cmsp2.test.com, Port 53000, IP ping period 5 min 0 s." src="./trikdisconfig-fw2-cms-settings-fallback.webp" style="width:7.086614173228346in;height:5.722440944881889in" />
 
 **“Primary channel” settings group**
 
@@ -1075,7 +1075,7 @@ Events are transmitted in parallel with the primary channel through this channel
 
 #### Test, ping and reporting mode
 
-<!-- DRAFT (PR #28), not for merge until the 2.xx release. Sources: Jira TPPR3I05-67 (TrikdisConfig spec and agreed rules; 15 Oct: Object ID with the channels, and in Dual Path the second copies the first) and AGPR3I05-80 (firmware design document, FW 2.05 test report). Written as "2.xx" on purpose; the first official firmware is 2.05 (Jira, 15 Oct), for both hardware versions. Igoris's screenshots of 2 Dec (TrikdisConfig 1.66.70 beta build, FW 2.06; the IMEI is blanked out) confirm the Object ID fields, Protegus reporting path and the Path group names; no swap button is shown. Still to confirm: the released TrikdisConfig version, and the Communication path test units (the field has a units list next to the number; the EN Fallback retake will show it). Event codes and EN 50136 categories are left out on purpose. The span below keeps the old 6.4.3 links in the 9 Oct team emails working; remove it before merge. -->
+<!-- DRAFT (PR #28), not for merge until the 2.xx release. Sources: Jira TPPR3I05-67 (TrikdisConfig spec and agreed rules; 15 Oct: Object ID with the channels, and in Dual Path the second copies the first) and AGPR3I05-80 (firmware design document, FW 2.05 test report). Written as "2.xx" on purpose; the first official firmware is 2.05 (Jira, 15 Oct), for both hardware versions. Igoris's screenshots of 2 Dec (TrikdisConfig 1.66.70 beta build, FW 2.06; the IMEI is blanked out) confirm the Object ID fields, Protegus reporting path and the Path group names; no swap button is shown. Still to confirm: the released TrikdisConfig version, and the Communication path test units (the field has a number and a list that shows "Disabled"; the text says hours, from the firmware spec). The Fallback shot is Igoris's third EN take; a tooltip over the Parallel channel Backup row was replaced with the same row from his first take (same values). Event codes and EN 50136 categories are left out on purpose. The span below keeps the old 6.4.3 links in the 9 Oct team emails working; remove it before merge. -->
 <span id="643-reporting-modes-on-firmware-200-and-later"></span>
 
 === "Protegus app"
@@ -1116,7 +1116,7 @@ Events are transmitted in parallel with the primary channel through this channel
         - When the main type works again, the communicator returns to it after the time set in **Return from Backup after**.
         - **Communication path test** - how often, in hours, the communicator checks the network types it is not using at the moment (up to 720 hours). 0 turns the check off.
 
-        <!-- Screenshot (Igoris): CMS settings tab, Fallback mode (EN retake needed, see 6.4.1). -->
+        <img alt="TrikdisConfig CMS settings tab, Reporting mode group in Fallback: Dual path for CMS off, Main type LAN, Backup type SIM1, Backup type 2 Disable, Communication path test 0 Disabled; panel: Current reporting mode FALLBACK, one network type active at a time, on failure switches to the next path in priority order." src="./trikdisconfig-fw2-reporting-mode-fallback.webp" style="width:5.728346456692913in;height:1.4468503937007875in" />
 
         **Dual Path** (**Dual path for CMS** turned on)
 
