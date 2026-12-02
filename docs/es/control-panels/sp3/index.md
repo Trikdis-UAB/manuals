@@ -680,7 +680,7 @@ Con Protegus2, los usuarios pueden controlar el sistema de alarma de forma remot
         **Protegus**);
     
     3.  La alimentación debe estar encendida (el LED "PWR" debe estar
-        verde fijo);
+        parpadeando en verde);
     
     4.  Debe estar conectado a la red (el LED "NET" debe estar verde fijo
         si está conectado a la red GSM; y/o el LED "MOD" debe estar verde
