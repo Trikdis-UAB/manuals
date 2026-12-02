@@ -74,7 +74,7 @@ Si la tension d’alimentation descend sous 10 ±0,2 V, l’émetteur passe en 
 
 **Antenne.** L’antenne est déterminante pour une bonne qualité de liaison. Utilisez uniquement une antenne prévue pour la fréquence et la puissance utilisées. Une antenne 1/4 λ doit être orientée à la verticale et montée le plus haut possible. Évitez de la monter à un endroit où des écrans métalliques ou des cloisons en béton bloquent la réception. La qualité de la liaison est meilleure lorsque les antennes de l’émetteur et du récepteur sont en vue directe l’une de l’autre. En général, on améliore la qualité de la liaison en montant l’antenne le plus haut possible. Raccordez l’antenne à l’émetteur avec un câble coaxial de 50 Ω. Plus le câble est long, plus les pertes de signal sont importantes : utilisez de préférence un câble de 10 mètres au maximum. Pour une longueur inférieure à 5 m, un câble RG-58U ou de meilleure qualité est recommandé. Pour des longueurs plus grandes, utilisez un câble à plus faible atténuation. Après l’installation de l’émetteur, vérifiez la qualité de la liaison : envoyez quelques messages et contrôlez le niveau du signal au récepteur. Un niveau de signal d’au moins 3 est suffisant.
 
-**Câble de données**. Le câble de données entre l’émetteur radio et la centrale ne doit pas dépasser 50 cm. S’il est plus long, utilisez un câble blindé. Raccordez le câble de données au bus clavier, au port série ou au transmetteur téléphonique de la centrale. Évitez de poser le câble parallèlement aux câbles secteur, au câble d’antenne ou à d’autres sources de champ électromagnétique intense.
+**Câble de données**. Le câble de données entre l’émetteur radio et la centrale ne doit pas dépasser 50 cm. S’il est plus long, utilisez un câble blindé. Raccordez le câble de données au Keybus, au port série ou au transmetteur téléphonique de la centrale. Évitez de poser le câble parallèlement aux câbles secteur, au câble d’antenne ou à d’autres sources de champ électromagnétique intense.
 
 **Interface RS485**. Les modules W485 et TM17 peuvent être raccordés à l’interface RS485 de l’émetteur. Lorsque le bus RS485 dépasse 1 m, utilisez un câble à paires torsadées (STP 4x2x0,5). Évitez de poser le câble parallèlement aux câbles secteur, au câble d’antenne ou à d’autres sources de champ électromagnétique intense.
 
@@ -196,11 +196,11 @@ Les zones (entrées IN) des émetteurs ***T16V,** **T16U, T16U5*** peuvent être
 
 **Source d’alimentation DC**. Raccordez l’émetteur avec un fil d’une section d’au moins 1 mm². Évitez les câbles longs (longueur recommandée : 1 m maximum). Évitez de poser le câble parallèlement aux câbles secteur, au câble d’antenne ou à d’autres sources intenses de champ électromagnétique. L’émetteur radio consomme 1,2 A en émission : une source d’énergie stable est donc nécessaire (bornes AUX de la centrale d’alarme, ou raccordement direct aux bornes de la batterie).
 
-**Câble de données**. Le câble de données entre l’émetteur radio et la centrale ne doit pas dépasser 50 cm. S’il est plus long, utilisez un câble blindé. Raccordez le câble de données au bus clavier, au port série ou au transmetteur téléphonique de la centrale. Évitez de poser le câble parallèlement aux câbles secteur, au câble d’antenne ou à d’autres sources intenses de champ électromagnétique.
+**Câble de données**. Le câble de données entre l’émetteur radio et la centrale ne doit pas dépasser 50 cm. S’il est plus long, utilisez un câble blindé. Raccordez le câble de données au Keybus, au port série ou au transmetteur téléphonique de la centrale. Évitez de poser le câble parallèlement aux câbles secteur, au câble d’antenne ou à d’autres sources intenses de champ électromagnétique.
 
 #### DSC
 
-<img class="wiring-diagram" alt="Schéma de raccordement : bus clavier de la centrale DSC vers le T16. RED (+12V) vers + DC, BLK vers - DC, YEL vers Rx/CLK, GRN vers Tx/DATA." src="./wiring-dsc.webp" width="523" height="297" />
+<img class="wiring-diagram" alt="Schéma de raccordement : Keybus de la centrale DSC vers le T16. RED (+12V) vers + DC, BLK vers - DC, YEL vers Rx/CLK, GRN vers Tx/DATA." src="./wiring-dsc.webp" width="523" height="297" />
 
 #### PARADOX
 

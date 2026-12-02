@@ -374,20 +374,20 @@ Avec Protegus2, les utilisateurs peuvent commander leur système d’alarme à d
 
 ![Application Protegus2, page « Add new system » : Name E16T, un cercle Background colour et Time zone Europe/Vilnius. Boutons : Cancel, Next.](./protegus-app/e16t-add-system-details-phone.webp){ .trik-mob-img }
 
-### Paramètres supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale
+### Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale
 
 !!! warning "Important"
     La zone de la centrale à laquelle la sortie OUT de l’E16T est raccordée
-    doit être réglée en mode zone à clé.
+    doit être réglée en mode zone clé.
 
-Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM de l’E16T qui active/désactive la zone à clé de la centrale.
+Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM de l’E16T qui active/désactive la zone clé de la centrale.
 
 1.  Touchez **Continuer** (Continue).
 
 ![Application Protegus2, page « The system is not controlled remotely » : dessin d’un transmetteur à côté d’une personne perplexe, « What do you need to know! » et message indiquant que la sortie doit être raccordée à la borne d’entrée du système de sécurité et Protegus2 configurée pour armer ou désarmer le système. Bouton : Continue.](./protegus-app/e16t-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Saisissez le **Nom de la partition** (Area name). Activez la commande de la sortie PGM par l’application Protegus2.
-3. Sélectionnez **Impulsion** (Pulse) ou **Niveau** (Level), selon la configuration du type de zone à clé. Si nécessaire, vous pouvez modifier l’intervalle d’**impulsion**.
+3. Sélectionnez **Impulsion** (Pulse) ou **Bistable** (Level), selon la configuration du type de zone clé. Si nécessaire, vous pouvez modifier l’intervalle d’**impulsion**.
 
 4.  Touchez **Enregistrer** (Save).
 

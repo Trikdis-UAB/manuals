@@ -268,10 +268,10 @@ Raccordez le transmetteur à la centrale en suivant l’un des schémas ci-desso
 
 #### DSC
 
-<img class="wiring-diagram" alt="Schéma de raccordement : bus clavier de la centrale DSC vers l'E16. RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="546" height="481" />
+<img class="wiring-diagram" alt="Schéma de raccordement : Keybus de la centrale DSC vers l'E16. RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="546" height="481" />
 
 !!! note
-    Par le bus clavier, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. L’E16 n’a pas de bornes TIP/RING. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), utilisez un transmetteur qui se raccorde en même temps au bus clavier et aux bornes TIP/RING de la centrale : GT, GT+ ou GET.
+    Par le Keybus, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. L’E16 n’a pas de bornes TIP/RING. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), utilisez un transmetteur qui se raccorde en même temps au Keybus et aux bornes TIP/RING de la centrale : GT, GT+ ou GET.
 
 #### PARADOX
 
@@ -305,9 +305,9 @@ Raccordez le transmetteur à la centrale en suivant l’un des schémas ci-desso
 
 <img class="wiring-diagram" alt="Schéma de raccordement : bus clavier de la centrale Honeywell Vista-20 ou Vista-48 vers l'E16. Borne 5 (+12V) vers +DC, borne 4 vers -DC, borne 7 vers CLK, borne 6 vers DATA." src="./wiring-honeywell-vista.webp" width="564" height="474" />
 
-### Schéma de raccordement à la zone à clé de la centrale 
+### Schéma de raccordement à la zone clé de la centrale 
 
-Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM de l’E16 qui active/désactive la zone à clé de la centrale.
+Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM de l’E16 qui active/désactive la zone clé de la centrale.
 
 !!! note
     Le transmetteur E16 a 3 bornes universelles d’entrée/sortie qui peuvent
@@ -316,9 +316,9 @@ Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM de l�
     cette façon, dans TrikdisConfig, dans la fenêtre « **System settings** »,
     décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être
     configurées avec les paramètres décrits au chapitre 5.2 « Paramètres
-    supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale ».
+    supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ».
 
-<img alt="Schéma de raccordement : centrale vers l'E16. Bus clavier ou port série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zones (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2, 3e partition vers I/O 3." src="./image16.webp" style="width:3.22250656167979in;height:2.720005468066492in" />
+<img alt="Schéma de raccordement : centrale vers l'E16. Keybus ou port série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zones (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2, 3e partition vers I/O 3." src="./image16.webp" style="width:3.22250656167979in;height:2.720005468066492in" />
 
 ### Schémas de raccordement des entrées 
 
@@ -526,20 +526,20 @@ Avec Protegus2, les utilisateurs peuvent commander leur système d’alarme à d
 
 ![Application Protegus2, page « Add new system » : Name E16, un cercle Background colour et Time zone Europe/Vilnius. Boutons : Cancel, Next.](./protegus-app/e16-add-system-details-phone.webp){ .trik-mob-img }
 
-### Paramètres supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale 
+### Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale 
 
 !!! warning "Important"
     La zone de la centrale à laquelle la sortie OUT de l’E16 est raccordée
-    doit être réglée en mode zone à clé.
+    doit être réglée en mode zone clé.
 
-Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM de l’E16 qui active/désactive la zone à clé de la centrale.
+Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM de l’E16 qui active/désactive la zone clé de la centrale.
 
 1.  Touchez **Continuer** (Continue).
 
 ![Application Protegus2, page « The system is not controlled remotely » : dessin d’un transmetteur à côté d’une personne perplexe, « What do you need to know! » et message indiquant que la sortie doit être raccordée à la borne d’entrée du système de sécurité et Protegus2 configurée pour armer ou désarmer le système. Bouton : Continue.](./protegus-app/e16-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Saisissez le **Nom de la partition** (Area name). Activez la commande de la sortie PGM par l’application Protegus2.
-3. Sélectionnez **Impulsion** (Pulse) ou **Niveau** (Level), selon la configuration du type de zone à clé. Si nécessaire, vous pouvez modifier l’intervalle d’**impulsion**.
+3. Sélectionnez **Impulsion** (Pulse) ou **Bistable** (Level), selon la configuration du type de zone clé. Si nécessaire, vous pouvez modifier l’intervalle d’**impulsion**.
 
 4.  Touchez **Enregistrer** (Save).
 

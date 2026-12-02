@@ -109,7 +109,7 @@ Raccordez la centrale à l’E16 d’après le schéma ci-dessous :
 1. Ouvrez [Protegus2](https://www.protegus.app) et cliquez sur **Ajouter un système** (Add new system).
 2. Saisissez le **MAC / Unique ID** de l’E16.
 3. Saisissez le nom du système et terminez l’assistant.
-4. Si vous utilisez la commande par zone à clé plutôt que la commande directe, raccordez `I/O 1` à la zone à clé de la centrale et configurez la partition dans Protegus2 avec `PGM1` en mode **Impulsion** (Pulse) ou **Niveau** (Level).
+4. Si vous utilisez la commande par zone clé plutôt que la commande directe, raccordez `I/O 1` à la zone clé de la centrale et configurez la partition dans Protegus2 avec `PGM1` en mode **Impulsion** (Pulse) ou **Bistable** (Level).
 5. Attendez que le système apparaisse en ligne.
 
 ## Vérification du système

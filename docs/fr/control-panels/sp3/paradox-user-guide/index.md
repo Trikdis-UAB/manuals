@@ -37,7 +37,7 @@ Le système d’alarme peut être commandé avec les dispositifs suivants :
 
 - cartes *RFID* ;
 
-- interrupteur électrique, en changeant l’état de la zone définie comme zone à clé ;
+- interrupteur électrique, en changeant l’état de la zone définie comme zone clé ;
 
 - téléphone (par appel téléphonique ou par SMS dont le contenu est prédéfini) ;
 

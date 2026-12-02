@@ -16,9 +16,9 @@ Le transmetteur fonctionne aussi avec l’application Protegus2. Avec Protegus2,
 
 ### Caractéristiques
 
-**Se raccorde au bus série ou au bus clavier de la centrale, ou à la ligne téléphonique (TIP/RING).**
+**Se raccorde au bus série ou au Keybus de la centrale, ou à la ligne téléphonique (TIP/RING).**
 
-Les centrales DSC peuvent être raccordées en même temps au bus clavier et aux bornes TIP/RING de la centrale. Le bus clavier sert à la commande et à l’état de la centrale, et les événements sont transmis avec les codes Contact ID propres à la centrale.
+Les centrales DSC peuvent être raccordées en même temps au Keybus et aux bornes TIP/RING de la centrale. Le Keybus sert à la commande et à l’état de la centrale, et les événements sont transmis avec les codes Contact ID propres à la centrale.
 
 Envoie les événements au récepteur du centre de télésurveillance :
 
@@ -83,7 +83,7 @@ Envoie les événements au récepteur du centre de télésurveillance :
 
 **<u>Souligné</u>** : centrales commandées directement par le GT+. Le firmware des centrales de sécurité PARADOX commandées directement doit être en version V.4 ou supérieure.
 
-Les centrales DSC peuvent être raccordées au bus clavier seul, ou au bus clavier et aux bornes TIP/RING en même temps (voir 3.2.1).
+Les centrales DSC peuvent être raccordées au Keybus seul, ou au Keybus et aux bornes TIP/RING en même temps (voir 3.2.1).
 
 \* Les centrales d’autres fabricants se raccordent au transmetteur GT+ par les bornes TIP/RING de la centrale (compatible avec le protocole Contact ID transmis par tonalités DTMF).
 
@@ -95,7 +95,7 @@ Ce manuel concerne les transmetteurs 4G.
 
 | Paramètre | Description |
 |-----------|-------------|
-| Raccordement à la centrale | Bus série, bus clavier ou TIP RING |
+| Raccordement à la centrale | Bus série, Keybus ou TIP RING |
 | Bornes à double usage [IN/​OUT] | 2, configurables en entrées de type NF ; NO ; NF/​RFL ; NO/​RFL ; NF/​DRFL ; NO/​DRFL (2,2 kΩ) ou en sorties de type collecteur ouvert (OC) jusqu’à 0,15 A, 30 VDC max. Extensible avec des modules d’extension iO-8. |
 | Modem EG915U-EU /​ (Europe) | LTE FDD : B1/​B3/​B5/​B7/​B8/​B20/​B28 |
 | Modem EG915U-EU /​ (Europe) | GSM : B2/​B3/​B5/​B8 |
@@ -226,7 +226,7 @@ Les paragraphes ci-dessous décrivent les paramètres à régler pour que le tra
 
 <img alt="Fenêtre « Panel settings » de TrikdisConfig, section Serial Bus : Security panel model est mis en évidence, réglé sur 5. PARADOX SP/MG se... ; la case Remote Arm/Disarm est mise en évidence et cochée ; le champ Security panel PC download password est mis en évidence, réglé sur 1234. Communication protocol (TLC) affiche 1. DISABLED." src="./image8.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-Le transmetteur est raccordé au bus clavier ou au bus série de la centrale.
+Le transmetteur est raccordé au Keybus ou au bus série de la centrale.
 
 2. Sélectionnez le **Security panel model** correspondant à la centrale qui sera raccordée au transmetteur.
 
@@ -234,7 +234,7 @@ Le transmetteur est raccordé au bus clavier ou au bus série de la centrale.
 
 3.  Pour la commande directe des centrales Paradox et Texecom, saisissez le **Security panel PC download password**. Il doit correspondre au mot de passe saisi dans la centrale.
 
-Lorsqu’une centrale DSC est raccordée à la fois au bus clavier et aux bornes TIP/RING, réglez **Communication protocol** sur **AUTO** et sélectionnez le modèle de la centrale DSC dans **Security panel model**. Cochez **Remote Arm/Disarm** pour commander la centrale depuis Protegus2. Voir 3.2.1.2.
+Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/RING, réglez **Communication protocol** sur **AUTO** et sélectionnez le modèle de la centrale DSC dans **Security panel model**. Cochez **Remote Arm/Disarm** pour commander la centrale depuis Protegus2. Voir 3.2.1.2.
 
 !!! note
     Pour que la commande directe de la centrale fonctionne, vous devrez modifier les paramètres de la centrale. La procédure est décrite au chapitre 4 « Programmation de la centrale ». Vous y trouverez la procédure pour modifier le mot de passe de téléchargement PC/UDL.
@@ -277,7 +277,7 @@ Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et dé
 
 <img alt="Fenêtre « Panel settings » de TrikdisConfig, section Serial Bus : le champ Security panel model est mis en évidence, réglé sur 5. PARADOX SP/MG se... Communication protocol (TLC) affiche 1. DISABLED." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. Le transmetteur est raccordé au bus clavier ou au bus série de la centrale. Sélectionnez le **Security panel model** correspondant à la centrale qui sera raccordée au transmetteur.
+2. Le transmetteur est raccordé au Keybus ou au bus série de la centrale. Sélectionnez le **Security panel model** correspondant à la centrale qui sera raccordée au transmetteur.
 
 **Dans la fenêtre CMS reporting, réglages du groupe Primary channel :**
 
@@ -352,24 +352,24 @@ Raccordez le transmetteur à la centrale en suivant l’un des schémas ci-desso
 
 #### DSC
 
-##### Bus clavier
+##### Keybus
 
-<img class="wiring-diagram" alt="Schéma de raccordement : bus clavier de la centrale DSC vers le GT+. RED vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="545" height="480" />
+<img class="wiring-diagram" alt="Schéma de raccordement : Keybus de la centrale DSC vers le GT+. RED vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="545" height="480" />
 
 !!! note
-    Avec le bus clavier seul, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), raccordez aussi les bornes TIP/RING, voir 3.2.1.2.
+    Avec le Keybus seul, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), raccordez aussi les bornes TIP/RING, voir 3.2.1.2.
 
     Un détecteur de fumée 2 fils sur la borne PGM2 de la centrale (option 04 de PGM2) est transmis en Contact ID E140, alarme générale, et non en alarme incendie E111. Pour le transmettre comme incendie, raccordez aussi les bornes TIP/RING.
 
     Un détecteur de fumée 2 fils sur la borne PGM2 de la centrale (option 04 de PGM2) est transmis en Contact ID E140, alarme générale, et non en alarme incendie E111. Pour le transmettre comme incendie, raccordez aussi les bornes TIP/RING.
 
-##### Bus clavier et TIP/RING
+##### Keybus et TIP/RING
 
-<img class="wiring-diagram" alt="Schéma de raccordement : centrale DSC vers le GT+. Bus clavier : RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA. Bornes du transmetteur téléphonique : TIP de la centrale vers TIP du GT+, RING de la centrale vers RING du GT+." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
+<img class="wiring-diagram" alt="Schéma de raccordement : centrale DSC vers le GT+. Keybus : RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA. Bornes du transmetteur téléphonique : TIP de la centrale vers TIP du GT+, RING de la centrale vers RING du GT+." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
 
-Le bus clavier sert à la commande et à l’état de la centrale : armement/désarmement à distance, états des partitions et des zones. Les événements sont transmis par le transmetteur téléphonique de la centrale raccordé aux bornes TIP/RING, donc avec les codes Contact ID propres à la centrale. Les événements du bus clavier ne sont pas envoyés une seconde fois tant que TIP/RING est utilisé.
+Le Keybus sert à la commande et à l’état de la centrale : armement/désarmement à distance, états des partitions et des zones. Les événements sont transmis par le transmetteur téléphonique de la centrale raccordé aux bornes TIP/RING, donc avec les codes Contact ID propres à la centrale. Les événements du Keybus ne sont pas envoyés une seconde fois tant que TIP/RING est utilisé.
 
-Lorsque vous raccordez le transmetteur au bus clavier et aux bornes TIP/RING de la centrale, vous devez définir les paramètres suivants du transmetteur GT+ dans la fenêtre **Panel settings** :
+Lorsque vous raccordez le transmetteur au Keybus et aux bornes TIP/RING de la centrale, vous devez définir les paramètres suivants du transmetteur GT+ dans la fenêtre **Panel settings** :
 
 1.  Réglez **Communication protocol** sur **AUTO**.
 
@@ -432,9 +432,9 @@ La centrale Paradox doit être programmée pour transmettre les événements au 
 
 <img class="wiring-diagram" alt="Schéma de raccordement : centrale quelconque vers le GT+ par son transmetteur téléphonique. +AUX vers +DC (+12V), -AUX vers -DC, TIP vers TIP, RING vers RING (bornes du transmetteur téléphonique)." src="./wiring-control-panel-tip-ring.webp" width="747" height="479" />
 
-### Schéma de raccordement à la zone à clé de la centrale
+### Schéma de raccordement à la zone clé de la centrale
 
-Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du GT+ qui active/désactive la zone à clé de la centrale.
+Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du GT+ qui active/désactive la zone clé de la centrale.
 
 !!! note
     Le transmetteur GT+ a 2 bornes universelles d’entrée/sortie qui peuvent
@@ -443,13 +443,13 @@ Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du GT+
     cette façon, dans TrikdisConfig, dans la fenêtre **System settings**,
     décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être
     configurées avec les paramètres décrits au chapitre 5.2 « Paramètres
-    supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale ».
+    supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ».
 
-<img alt="Schéma de raccordement : bornes de la centrale vers le GT+, armement par les zones à clé. Bus clavier ou port série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zones (à clé) : 1re partition vers 1 I/O, 2e partition vers 2 I/O. Les bornes TIP, RING, A RS485 et B RS485 du GT+ ne sont pas raccordées." src="./image25.webp" style="width:3.813340988626422in;height:2.28667104111986in" />
+<img alt="Schéma de raccordement : bornes de la centrale vers le GT+, armement par les zones clés. Keybus ou port série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zones (à clé) : 1re partition vers 1 I/O, 2e partition vers 2 I/O. Les bornes TIP, RING, A RS485 et B RS485 du GT+ ne sont pas raccordées." src="./image25.webp" style="width:3.813340988626422in;height:2.28667104111986in" />
 
-Le transmetteur est raccordé au transmetteur téléphonique (bornes TIP/RING) de la centrale. / Armement/désarmement de la centrale par la zone à clé.
+Le transmetteur est raccordé au transmetteur téléphonique (bornes TIP/RING) de la centrale. / Armement/désarmement de la centrale par la zone clé.
 
-<img alt="Schéma de raccordement : centrale vers le GT+, armement par les zones à clé. Alimentation : +AUX (+12 V) vers +DC, -AUX vers -DC. Bornes du transmetteur téléphonique : TIP vers TIP, RING vers RING. Zone (à clé) : 1re partition vers 1 I/O, 2e partition vers 2 I/O. Les bornes CLK, DATA, A RS485 et B RS485 du GT+ ne sont pas raccordées." src="./image26.webp" style="width:3.806674321959755in;height:2.533338801399825in" />
+<img alt="Schéma de raccordement : centrale vers le GT+, armement par les zones clés. Alimentation : +AUX (+12 V) vers +DC, -AUX vers -DC. Bornes du transmetteur téléphonique : TIP vers TIP, RING vers RING. Zone (à clé) : 1re partition vers 1 I/O, 2e partition vers 2 I/O. Les bornes CLK, DATA, A RS485 et B RS485 du GT+ ne sont pas raccordées." src="./image26.webp" style="width:3.806674321959755in;height:2.533338801399825in" />
 
 ### Schémas de raccordement des entrées
 
@@ -495,7 +495,7 @@ Pour démarrer le transmetteur, mettez sous tension l’alimentation de la centr
     vérifiez l’alimentation et les raccordements.
 ## Programmation de la centrale
 
-### Programmation des centrales lorsque le transmetteur est raccordé au bus clavier ou au bus série
+### Programmation des centrales lorsque le transmetteur est raccordé au Keybus ou au bus série
 
 Cette section décrit comment programmer la centrale d’alarme pour que le transmetteur GT+ puisse lire les événements de la centrale et la commander à distance.
 
@@ -503,9 +503,9 @@ Pour activer la commande à distance de la centrale, vérifiez que la case **Rem
 
 #### DSC
 
-**Bus clavier.** Les centrales DSC n’ont pas besoin d’être programmées.
+**Keybus.** Les centrales DSC n’ont pas besoin d’être programmées.
 
-**Bus clavier et TIP/RING.** Programmez le transmetteur téléphonique de la centrale pour qu’il envoie les événements. Le tableau concerne la **DSC PowerSeries PC1616** (**PC1832, PC1864**). Avec le clavier raccordé à la centrale, entrez en programmation : [\*][8][code installateur], puis saisissez le numéro de section.
+**Keybus et TIP/RING.** Programmez le transmetteur téléphonique de la centrale pour qu’il envoie les événements. Le tableau concerne la **DSC PowerSeries PC1616** (**PC1832, PC1864**). Avec le clavier raccordé à la centrale, entrez en programmation : [\*][8][code installateur], puis saisissez le numéro de section.
 
 | Section | Valeur |
 |---------|-------|
@@ -632,14 +632,14 @@ Pour que la centrale envoie des événements par son transmetteur téléphonique
 
 5.  Saisissez le numéro de compte à 4 chiffres de la centrale.
 
-La zone de la centrale à laquelle la sortie OUT du GT+ est raccordée doit être réglée en zone à clé pour armer/désarmer la centrale à distance.
+La zone de la centrale à laquelle la sortie OUT du GT+ est raccordée doit être réglée en zone clé pour armer/désarmer la centrale à distance.
 
 !!! note
-    La zone à clé peut être à impulsion (momentanée) ou à niveau. Par défaut,
+    La zone clé peut être à impulsion (momentanée) ou bistable. Par défaut,
     la sortie commandable OUT du GT+ est réglée en mode impulsion de 3 secondes. Vous
-    pouvez modifier la durée de l’impulsion ou passer en mode niveau dans les paramètres de Protegus2.
+    pouvez modifier la durée de l’impulsion ou passer en mode bistable dans les paramètres de Protegus2.
     Voir le chapitre 5.2 « Paramètres supplémentaires pour armer/désarmer le système
-    avec la zone à clé de la centrale ».
+    avec la zone clé de la centrale ».
 
 #### Programmation du transmetteur téléphonique Honeywell Vista
 
@@ -741,18 +741,18 @@ Avec Protegus2, les utilisateurs peuvent commander leur système d’alarme à d
 
 ![Application Protegus2, page « Add new system » : Name GT+, un cercle Background colour et Time zone Europe/Vilnius. Boutons : Cancel, Next.](./protegus-app/gt-plus-add-system-details-phone.webp){ .trik-mob-img }
 
-### Paramètres supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale
+### Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale
 
 !!! warning "Important"
     La zone de la centrale à laquelle la sortie OUT du GT+ est raccordée
-    doit être réglée en mode zone à clé.
+    doit être réglée en mode zone clé.
 
 1.  Touchez **Continuer** (Continue).
 
 ![Application Protegus2, page « The system is not controlled remotely » : dessin d’un transmetteur à côté d’une personne perplexe, « What do you need to know! » et message indiquant que la sortie doit être raccordée à la borne d’entrée du système de sécurité et Protegus2 configurée pour armer ou désarmer le système. Bouton : Continue.](./protegus-app/gt-plus-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Saisissez le **Nom de la partition** (Area name). Activez la commande de la sortie PGM par l’application Protegus2.
-3. Sélectionnez **Impulsion** (Pulse) ou **Niveau** (Level), selon la configuration du type de zone à clé. Si nécessaire, vous pouvez modifier l’intervalle d'**impulsion**.
+3. Sélectionnez **Impulsion** (Pulse) ou **Bistable** (Level), selon la configuration du type de zone clé. Si nécessaire, vous pouvez modifier l’intervalle d'**impulsion**.
 
 4.  Touchez **Enregistrer** (Save).
 
@@ -858,7 +858,7 @@ Lorsque le transmetteur est raccordé aux bornes TIP/RING de la centrale, les pa
 
 <img alt="Fenêtre « Panel settings » de TrikdisConfig (GT+_M150). TLC : Communication protocol 1. DISABLED. Serial Bus : Event coding protocol CID, Security panel model 5. PARADOX SP/MG se... (nom tronqué par la largeur du champ), Remote Arm/Disarm coché, Event coché, Security panel PC download password 1234." src="./image46.webp" style="width:7.086614173228346in;height:1.952755905511811in" />
 
-Lorsque le transmetteur est raccordé au bus clavier ou au bus série de la centrale, les paramètres suivants doivent être définis.
+Lorsque le transmetteur est raccordé au Keybus ou au bus série de la centrale, les paramètres suivants doivent être définis.
 
 - **Event coding protocol** : indiquez le protocole de transmission des données.
 
@@ -1166,7 +1166,7 @@ Une fois la configuration et l’installation terminées, effectuez un contrôle
 
 5.  Si la centrale est commandée à distance, armez/désarmez le système de sécurité à distance avec l’application Protegus2.
 
-6.  Si une centrale DSC est raccordée au bus clavier et aux bornes TIP/RING, armez le système et déclenchez l’alarme d’une zone incendie. Le centre de télésurveillance doit recevoir l’événement avec le code Contact ID du type de zone (par exemple E110), et non comme alarme générale E130.
+6.  Si une centrale DSC est raccordée au Keybus et aux bornes TIP/RING, armez le système et déclenchez l’alarme d’une zone incendie. Le centre de télésurveillance doit recevoir l’événement avec le code Contact ID du type de zone (par exemple E110), et non comme alarme générale E130.
 
 ## Mise à jour du firmware
 

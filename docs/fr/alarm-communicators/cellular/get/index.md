@@ -16,9 +16,9 @@ Le transmetteur fonctionne avec l’application Protegus2. Avec Protegus2, les u
 
 ### Caractéristiques
 
-**Se raccorde au bus série ou au bus clavier de la centrale, ou à la ligne téléphonique (TIP/RING).**
+**Se raccorde au bus série ou au Keybus de la centrale, ou à la ligne téléphonique (TIP/RING).**
 
-Les centrales DSC peuvent être raccordées en même temps au bus clavier et aux bornes TIP/RING de la centrale. Le bus clavier sert à la commande et à l’état de la centrale, et les événements sont transmis avec les codes Contact ID propres à la centrale.
+Les centrales DSC peuvent être raccordées en même temps au Keybus et aux bornes TIP/RING de la centrale. Le Keybus sert à la commande et à l’état de la centrale, et les événements sont transmis avec les codes Contact ID propres à la centrale.
 
 Envoie les événements au récepteur du centre de télésurveillance :
 
@@ -81,7 +81,7 @@ Envoie les événements au récepteur du centre de télésurveillance :
 
 **<u>Souligné</u>** : centrales commandées directement par le transmetteur***.*** Le firmware des centrales PARADOX commandées directement doit être en version V.4 ou supérieure.
 
-Les centrales DSC peuvent être raccordées au bus clavier seul, ou au bus clavier et aux bornes TIP/RING en même temps (voir 3.3.1).
+Les centrales DSC peuvent être raccordées au Keybus seul, ou au Keybus et aux bornes TIP/RING en même temps (voir 3.3.1).
 
 \* Raccordez les centrales d’autres fabricants au transmetteur GET par les bornes TIP RING de la centrale.
 
@@ -94,7 +94,7 @@ Ce manuel concerne les transmetteurs LTE.
 | Paramètre | Description |
 |-----------|-------------|
 | Connectivité réseau | LTE /​ Ethernet |
-| Raccordement à la centrale | Bus série, bus clavier ou TIP RING |
+| Raccordement à la centrale | Bus série, Keybus ou TIP RING |
 | Bornes à double usage [IN/​OUT] | 2, configurables en entrées de type NF ; NO ; NF/RFL ; NO/RFL ; NF/DRFL ; NO/DRFL (2,2 kΩ) ou en sorties de type collecteur ouvert (OC) jusqu’à 0,15 A, 30 VDC max. |
 | Modem EG915U-EU /​ (Europe) | LTE FDD : B1/​B3/​B5/​B7/​B8/​B20/​B28 |
 | Modem EG915U-EU /​ (Europe) | GSM : B2/​B3/​B5/​B8 |
@@ -244,7 +244,7 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     1.  **Paramètres du panneau → TLF** (Panel settings → TLF) (transmetteur raccordé aux bornes TIP/RING de la centrale) : réglez **Modèle de panneau de sécurité** (Security panel model) sur **AUTO**.
 
-    2.  **Paramètres du panneau → Bus Série** (Panel settings → Serial Bus) (transmetteur raccordé au bus clavier ou au bus série) : sélectionnez le **Modèle de panneau de sécurité**.
+    2.  **Paramètres du panneau → Bus Série** (Panel settings → Serial Bus) (transmetteur raccordé au Keybus ou au bus série) : sélectionnez le **Modèle de panneau de sécurité**.
 
     3.  Sur le même écran, activez **Armement/désarmement à distance** (Remote Arm/Disarm) si les utilisateurs doivent commander la centrale dans l’application Protegus avec le code de leur clavier. Ce paramètre n’apparaît que pour les centrales commandées directement.
 
@@ -260,10 +260,10 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     9.  Touchez **Écrire**.
 
-    Lorsqu’une centrale DSC est raccordée à la fois au bus clavier et aux bornes TIP/RING, réglez **Paramètres du panneau → TLF → Modèle de panneau de sécurité** sur **AUTO** et sélectionnez le modèle de centrale DSC sous **Paramètres du panneau → Bus Série**. Activez **Armement/désarmement à distance** pour commander la centrale depuis l’application Protegus. Voir 3.3.1.2.
+    Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/RING, réglez **Paramètres du panneau → TLF → Modèle de panneau de sécurité** sur **AUTO** et sélectionnez le modèle de centrale DSC sous **Paramètres du panneau → Bus Série**. Activez **Armement/désarmement à distance** pour commander la centrale depuis l’application Protegus. Voir 3.3.1.2.
 
     !!! note
-        Pour que la commande directe de la centrale fonctionne, vous devrez modifier les paramètres de la centrale. La procédure est décrite au chapitre 4.1 « Programmation des centrales lorsque le transmetteur est raccordé au bus clavier ou au bus série ».
+        Pour que la commande directe de la centrale fonctionne, vous devrez modifier les paramètres de la centrale. La procédure est décrite au chapitre 4.1 « Programmation des centrales lorsque le transmetteur est raccordé au Keybus ou au bus série ».
 
 === "TrikdisConfig"
 
@@ -277,7 +277,7 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     <img alt="Logiciel TrikdisConfig, fenêtre Panel settings, section Serial Bus, trois champs en surbrillance : Security panel model (2) réglé sur « 6. PARADOX SP+/MG+ », case Remote Arm/Disarm (3) cochée, Security panel PC download password (4) réglé sur 1234." src="./image8.webp" style="width:7.086614173228346in;height:2.0118110236220472in" />
 
-    Le transmetteur est raccordé au bus clavier ou au bus série de la centrale.
+    Le transmetteur est raccordé au Keybus ou au bus série de la centrale.
 
     2. Sélectionnez le **Security panel model** de la centrale qui sera raccordée au transmetteur.
 
@@ -285,12 +285,12 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     3.  Pour la commande directe des centrales Paradox et Texecom, saisissez le **Security panel PC download password**. Il doit correspondre au mot de passe saisi dans la centrale.
 
-    Lorsqu’une centrale DSC est raccordée à la fois au bus clavier et aux bornes TIP/RING, réglez **Communication protocol** sur **AUTO** et sélectionnez le modèle de centrale DSC dans **Security panel model**. Cochez **Remote Arm/Disarm** pour commander la centrale depuis Protegus2. Voir 3.3.1.2.
+    Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/RING, réglez **Communication protocol** sur **AUTO** et sélectionnez le modèle de centrale DSC dans **Security panel model**. Cochez **Remote Arm/Disarm** pour commander la centrale depuis Protegus2. Voir 3.3.1.2.
 
     !!! note
         Pour que la commande directe de la centrale fonctionne, vous devrez modifier les paramètres
         de la centrale. La procédure est décrite au chapitre 4.1 « Programmation des
-        centrales lorsque le transmetteur est raccordé au bus clavier ou au bus
+        centrales lorsque le transmetteur est raccordé au Keybus ou au bus
         série ». Vous y trouverez aussi comment modifier le
         **PC download/UDL password**.
     **Dans la fenêtre User reporting, onglet PROTEGUS Cloud :**
@@ -338,7 +338,7 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     1.  **Options système → Paramètres système généraux** (System options → System general) : saisissez le **N° de compte** (Account No.) fourni par le centre de télésurveillance (0-9, A-F ; **n’utilisez pas FFFE ni FFFF**). Sur la version matérielle x1x1 avec le firmware 1.31 ou supérieur, le numéro de compte se règle par canal : **Transmission vers la télésurveillance → CMS settings → Canal principal → N° de compte principal** (Reporting to CMS → CMS settings → Primary channel → Primary Account no.). Vous le reconnaissez à l’écran : si **Paramètres système généraux** n’affiche que **Heure définie** (Time set), utilisez le réglage du canal.
 
-    2.  **Paramètres du panneau → TLF** (raccordement TIP/RING) : réglez **Modèle de panneau de sécurité** sur **AUTO**. Ou **Paramètres du panneau → Bus Série** (raccordement au bus clavier ou au bus série) : sélectionnez le **Modèle de panneau de sécurité**.
+    2.  **Paramètres du panneau → TLF** (raccordement TIP/RING) : réglez **Modèle de panneau de sécurité** sur **AUTO**. Ou **Paramètres du panneau → Bus Série** (raccordement au Keybus ou au bus série) : sélectionnez le **Modèle de panneau de sécurité**.
 
     3.  **Transmission vers la télésurveillance → CMS settings → Canal principal** : activez **Activé**, puis définissez :
         - **Type de communication** (Communication type) : **IP**.
@@ -469,20 +469,20 @@ Raccordez le transmetteur à la centrale en suivant l’un des schémas ci-desso
 
 #### DSC
 
-##### Bus clavier
+##### Keybus
 
-<img class="wiring-diagram" alt="Schéma de raccordement : bus clavier de la centrale DSC vers le GET. RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="503" height="516" />
+<img class="wiring-diagram" alt="Schéma de raccordement : Keybus de la centrale DSC vers le GET. RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note
-    Avec le bus clavier seul, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), raccordez aussi les bornes TIP/RING, voir 3.3.1.2.
+    Avec le Keybus seul, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), raccordez aussi les bornes TIP/RING, voir 3.3.1.2.
 
-##### Bus clavier et TIP/RING
+##### Keybus et TIP/RING
 
-<img class="wiring-diagram" alt="Schéma de raccordement : centrale DSC vers le GET. Bus clavier : RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA. Bornes du transmetteur téléphonique : TIP de la centrale vers TIP du GET, RING de la centrale vers RING du GET." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
+<img class="wiring-diagram" alt="Schéma de raccordement : centrale DSC vers le GET. Keybus : RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA. Bornes du transmetteur téléphonique : TIP de la centrale vers TIP du GET, RING de la centrale vers RING du GET." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-Le bus clavier sert à la commande et à l’état de la centrale : armement/désarmement à distance, états des partitions et des zones. Les événements sont transmis par le transmetteur téléphonique de la centrale raccordé aux bornes TIP/RING, donc avec les codes Contact ID propres à la centrale. Les événements du bus clavier ne sont pas envoyés une seconde fois tant que TIP/RING est utilisé.
+Le Keybus sert à la commande et à l’état de la centrale : armement/désarmement à distance, états des partitions et des zones. Les événements sont transmis par le transmetteur téléphonique de la centrale raccordé aux bornes TIP/RING, donc avec les codes Contact ID propres à la centrale. Les événements du Keybus ne sont pas envoyés une seconde fois tant que TIP/RING est utilisé.
 
-Lorsque vous raccordez le transmetteur au bus clavier et aux bornes TIP/RING de la centrale, vous devez définir les paramètres suivants du transmetteur GET dans la fenêtre **Panel settings** :
+Lorsque vous raccordez le transmetteur au Keybus et aux bornes TIP/RING de la centrale, vous devez définir les paramètres suivants du transmetteur GET dans la fenêtre **Panel settings** :
 
 1.  Réglez **Communication protocol** sur **AUTO**.
 
@@ -546,9 +546,9 @@ La centrale Paradox doit être programmée pour transmettre les événements au 
 
 <img class="wiring-diagram" alt="Schéma de raccordement : centrale vers le GET par son transmetteur téléphonique. +AUX vers +DC (+12 V), -AUX vers -DC ; bornes du transmetteur téléphonique : TIP de la centrale vers TIP du GET, RING de la centrale vers RING du GET." src="./wiring-control-panel-tip-ring.webp" width="572" height="566" />
 
-### Schéma de raccordement du transmetteur à la zone à clé de la centrale 
+### Schéma de raccordement du transmetteur à la zone clé de la centrale 
 
-Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du transmetteur qui active/désactive la zone à clé de la centrale.
+Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du transmetteur qui active/désactive la zone clé de la centrale.
 
 !!! note
     Le transmetteur GET a 2 bornes universelles d’entrée/sortie qui peuvent
@@ -557,14 +557,14 @@ Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du tra
     cette façon, dans TrikdisConfig, dans la fenêtre **Panel settings**,
     décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être
     configurées avec les paramètres décrits au chapitre 5.2 « Paramètres
-    supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale ».
-Le transmetteur est raccordé au bus clavier ou au bus série de la centrale. / Armement/désarmement de la centrale par la zone à clé.
+    supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ».
+Le transmetteur est raccordé au Keybus ou au bus série de la centrale. / Armement/désarmement de la centrale par la zone clé.
 
-<img alt="Schéma de raccordement : centrale vers le GET, armement par les zones à clé. Bus clavier ou port série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zone (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2. Les bornes COM, RS485, TIP et RING du GET ne sont pas raccordées." src="./image28.webp" style="width:3.313339895013123in;height:2.4466721347331584in" />
+<img alt="Schéma de raccordement : centrale vers le GET, armement par les zones clés. Keybus ou port série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zone (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2. Les bornes COM, RS485, TIP et RING du GET ne sont pas raccordées." src="./image28.webp" style="width:3.313339895013123in;height:2.4466721347331584in" />
 
-Le transmetteur est raccordé au transmetteur téléphonique (bornes TIP/RING) de la centrale. / Armement/désarmement de la centrale par la zone à clé.
+Le transmetteur est raccordé au transmetteur téléphonique (bornes TIP/RING) de la centrale. / Armement/désarmement de la centrale par la zone clé.
 
-<img alt="Schéma de raccordement : centrale vers le GET, armement par les zones à clé. Alimentation : +AUX (+12 V) vers +DC, -AUX vers -DC. Bornes du transmetteur téléphonique : TIP vers TIP, RING vers RING. Zone (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2. Les bornes CLK, DATA, COM et RS485 du GET ne sont pas raccordées." src="./image29.webp" style="width:3.46000656167979in;height:2.903338801399825in" />
+<img alt="Schéma de raccordement : centrale vers le GET, armement par les zones clés. Alimentation : +AUX (+12 V) vers +DC, -AUX vers -DC. Bornes du transmetteur téléphonique : TIP vers TIP, RING vers RING. Zone (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2. Les bornes CLK, DATA, COM et RS485 du GET ne sont pas raccordées." src="./image29.webp" style="width:3.46000656167979in;height:2.903338801399825in" />
 
 ### Schémas de raccordement des entrées 
 
@@ -600,7 +600,7 @@ Pour démarrer le transmetteur, mettez sous tension l’alimentation de la centr
     vérifiez l’alimentation et les raccordements.
 ## Programmation de la centrale 
 
-### Programmation des centrales lorsque le transmetteur est raccordé au bus clavier ou au bus série 
+### Programmation des centrales lorsque le transmetteur est raccordé au Keybus ou au bus série 
 
 Cette section décrit comment programmer la centrale d’alarme pour que le transmetteur GET puisse lire les événements de la centrale et la commander à distance.
 
@@ -608,9 +608,9 @@ Pour activer la commande à distance de la centrale, vérifiez que la case **Rem
 
 #### DSC
 
-**Bus clavier.** Les centrales DSC n’ont pas besoin d’être programmées.
+**Keybus.** Les centrales DSC n’ont pas besoin d’être programmées.
 
-**Bus clavier et TIP/RING.** Programmez le transmetteur téléphonique de la centrale pour qu’il envoie les événements. Le tableau concerne la **DSC PowerSeries PC1616** (**PC1832, PC1864**). Avec le clavier raccordé à la centrale, entrez en programmation : [\*][8][code installateur], puis saisissez le numéro de section.
+**Keybus et TIP/RING.** Programmez le transmetteur téléphonique de la centrale pour qu’il envoie les événements. Le tableau concerne la **DSC PowerSeries PC1616** (**PC1832, PC1864**). Avec le clavier raccordé à la centrale, entrez en programmation : [\*][8][code installateur], puis saisissez le numéro de section.
 
 | Section | Valeur |
 |---------|-------|
@@ -737,14 +737,14 @@ Pour que la centrale envoie des événements par son transmetteur téléphonique
 
 5.  Saisissez le numéro de compte à 4 chiffres de la centrale.
 
-La zone de la centrale à laquelle la sortie OUT du GET est raccordée doit être réglée en zone à clé pour armer/désarmer la centrale à distance.
+La zone de la centrale à laquelle la sortie OUT du GET est raccordée doit être réglée en zone clé pour armer/désarmer la centrale à distance.
 
 !!! note
-    La zone à clé peut être à impulsion (momentanée) ou à niveau. Par défaut,
+    La zone clé peut être à impulsion (momentanée) ou bistable. Par défaut,
     la sortie commandable OUT du GET est réglée en mode impulsion de 3 secondes. Vous
-    pouvez modifier la durée de l’impulsion ou passer en mode niveau dans les paramètres de Protegus2.
+    pouvez modifier la durée de l’impulsion ou passer en mode bistable dans les paramètres de Protegus2.
     Voir le chapitre **5**.2 « Paramètres supplémentaires pour armer/désarmer le
-    système avec la zone à clé de la centrale ».
+    système avec la zone clé de la centrale ».
 #### PROGRAMMATION DU TRANSMETTEUR TÉLÉPHONIQUE HONEYWELL VISTA 
 
 Avec le clavier de la centrale, saisissez ces sections et réglez-les comme décrit :
@@ -849,19 +849,19 @@ Avec Protegus2, les utilisateurs peuvent commander leur système d’alarme à d
 
 ![Application Protegus2, page « Add new system » : Name GET, un cercle Background colour et Time zone Europe/Vilnius. Boutons : Cancel, Next.](./protegus-app/get-add-system-details-phone.webp){ .trik-mob-img }
 
-### Paramètres supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale 
+### Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale 
 
 !!! warning "Important"
     La zone de la centrale à laquelle la sortie OUT du GET est raccordée
-    doit être réglée en mode zone à clé.
-Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM du GET qui active/désactive la zone à clé de la centrale.
+    doit être réglée en mode zone clé.
+Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM du GET qui active/désactive la zone clé de la centrale.
 
 1.  Touchez **Continuer** (Continue).
 
 ![Application Protegus2, page « The system is not controlled remotely » : dessin d’un transmetteur à côté d’une personne perplexe, « What do you need to know! » et message indiquant que la sortie doit être raccordée à la borne d’entrée du système de sécurité et Protegus2 configurée pour armer ou désarmer le système. Bouton : Continue.](./protegus-app/get-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Saisissez le **Nom de la partition** (Area name). Activez la commande de la sortie PGM par l’application Protegus2.
-3. Sélectionnez **Impulsion** (Pulse) ou **Niveau** (Level), selon la configuration du type de zone à clé. Si nécessaire, vous pouvez modifier l’intervalle d'**impulsion**.
+3. Sélectionnez **Impulsion** (Pulse) ou **Bistable** (Level), selon la configuration du type de zone clé. Si nécessaire, vous pouvez modifier l’intervalle d'**impulsion**.
 
 4.  Touchez **Enregistrer** (Save).
 
@@ -963,7 +963,7 @@ Lors de la configuration du transmetteur GET, il existe deux niveaux d’accès�
 
 === "Protegus app"
 
-    Dans l’application Protegus : **Paramètres avancés → Paramètres du panneau → TLF** (Advanced settings → Panel settings → TLF) (raccordement TIP/RING) et **Paramètres du panneau → Bus Série** (Panel settings → Serial Bus) (raccordement au bus clavier ou au bus série).
+    Dans l’application Protegus : **Paramètres avancés → Paramètres du panneau → TLF** (Advanced settings → Panel settings → TLF) (raccordement TIP/RING) et **Paramètres du panneau → Bus Série** (Panel settings → Serial Bus) (raccordement au Keybus ou au bus série).
 
     ![Application Protegus, Paramètres du panneau, TLF : Security panel model 2. AUTO, First HSK tone Dual Tone, Second HSK tone SIA FSK, Use security panel account ID désactivé, Wait acknowledgment from CMS désactivé, Dial tone enabled activé, Dial tone frequency 425 Hz.](./protegus-app/get-panel-tlf-phone.webp){ .trik-mob-img }
 
@@ -1001,7 +1001,7 @@ Le transmetteur est raccordé à la centrale par un bus série.
 
 - **Security panel model** (application : **Modèle de panneau de sécurité**) : sélectionnez le modèle de centrale qui sera raccordée au transmetteur.
 
-- **Remote Arm/Disarm** (application : **Armement/désarmement à distance**) : lorsque la case est cochée, le GET commande directement la centrale à distance. Ce paramètre n’apparaît que pour les centrales commandées directement. Pour la commande directe des centrales, vous devez modifier les paramètres de la centrale, comme décrit à la section 4.1 « Programmation des centrales lorsque le transmetteur est raccordé au bus clavier ou au bus série ».
+- **Remote Arm/Disarm** (application : **Armement/désarmement à distance**) : lorsque la case est cochée, le GET commande directement la centrale à distance. Ce paramètre n’apparaît que pour les centrales commandées directement. Pour la commande directe des centrales, vous devez modifier les paramètres de la centrale, comme décrit à la section 4.1 « Programmation des centrales lorsque le transmetteur est raccordé au Keybus ou au bus série ».
 
 - **Event** (application : **Événement**) : cochez la case pour que le transmetteur envoie les événements au centre de télésurveillance et à Protegus2. Dans l’application Protegus, ce commutateur est affiché mais ne peut pas être modifié.
 
@@ -1326,7 +1326,7 @@ Une fois la configuration et l’installation terminées, effectuez un contrôle
 
 5.  Si la centrale est commandée à distance, armez/désarmez le système de sécurité à distance avec l’application Protegus2.
 
-6.  Si une centrale DSC est raccordée au bus clavier et aux bornes TIP/RING, armez le système et déclenchez l’alarme d’une zone incendie. Le centre de télésurveillance doit recevoir l’événement avec le code Contact ID du type de zone (par exemple E110), et non comme alarme générale E130.
+6.  Si une centrale DSC est raccordée au Keybus et aux bornes TIP/RING, armez le système et déclenchez l’alarme d’une zone incendie. Le centre de télésurveillance doit recevoir l’événement avec le code Contact ID du type de zone (par exemple E110), et non comme alarme générale E130.
 
 ## Mise à jour du firmware 
 
