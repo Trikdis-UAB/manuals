@@ -187,5 +187,7 @@ were settled, so the email now asks Igoris to read the page and asks one questio
 - **"What to do" columns** (1.2, 2.3.2, 3.6, 4.4, 5.4, 6.7): each follows from what the message means. Not asked
   one by one; Igoris reads the page as a whole.
 
+The review draft to Igoris was replaced with the short version on 2026-12-02 (Andrius's yes; joy@, not sent yet).
+
 Still open, for Igoris: question 3 above (does a deleted user lose the system in their app). Neither the front-end
 nor the API docs say whether deleting the device user also removes the person's access to the system.
