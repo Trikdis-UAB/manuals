@@ -338,17 +338,17 @@ Raccordez le transmetteur à la centrale en suivant l’un des schémas ci-desso
 
 <img class="wiring-diagram" alt="Schéma de raccordement : centrale d’alarme vers G16T avec supervision de la ligne téléphonique. +AUX de la centrale vers +DC du G16T, -AUX vers -DC, TIP vers TIP, RING vers RING, T-1 vers T1/IN1, R-1 vers R1/IN2. Les bornes OUT, COM, A RS485, B RS485 du G16T ne sont pas raccordées." src="./wiring-tip-ring-supervised.webp" width="602" height="600" />
 
-### Schémas de raccordement à la zone à clé de la centrale 
+### Schémas de raccordement à la zone clé de la centrale 
 
 #### Sans supervision de la ligne téléphonique
 
-<img class="wiring-diagram" alt="Schéma de raccordement : armement/désarmement de la centrale par sa zone à clé, sans supervision de la ligne téléphonique. +AUX de la centrale vers +DC du G16T, -AUX vers -DC, TIP vers TIP, RING vers RING, et la zone à clé de la centrale vers OUT du G16T. COM, A RS485, B RS485 ne sont pas raccordées." src="./wiring-keyswitch.webp" width="602" height="599" />
+<img class="wiring-diagram" alt="Schéma de raccordement : armement/désarmement de la centrale par sa zone clé, sans supervision de la ligne téléphonique. +AUX de la centrale vers +DC du G16T, -AUX vers -DC, TIP vers TIP, RING vers RING, et la zone clé de la centrale vers OUT du G16T. COM, A RS485, B RS485 ne sont pas raccordées." src="./wiring-keyswitch.webp" width="602" height="599" />
 
 #### Avec supervision de la ligne téléphonique
 
-<img class="wiring-diagram" alt="Schéma de raccordement : armement/désarmement de la centrale par sa zone à clé, avec supervision de la ligne téléphonique. +AUX de la centrale vers +DC du G16T, -AUX vers -DC, TIP vers TIP, RING vers RING, T-1 vers T1/IN1, R-1 vers R1/IN2, et la zone à clé de la centrale vers OUT du G16T. COM, A RS485, B RS485 ne sont pas raccordées." src="./wiring-keyswitch-supervised.webp" width="603" height="599" />
+<img class="wiring-diagram" alt="Schéma de raccordement : armement/désarmement de la centrale par sa zone clé, avec supervision de la ligne téléphonique. +AUX de la centrale vers +DC du G16T, -AUX vers -DC, TIP vers TIP, RING vers RING, T-1 vers T1/IN1, R-1 vers R1/IN2, et la zone clé de la centrale vers OUT du G16T. COM, A RS485, B RS485 ne sont pas raccordées." src="./wiring-keyswitch-supervised.webp" width="603" height="599" />
 
-Suivez ces schémas si la centrale est armée/désarmée par la sortie PGM du G16T qui active/désactive la zone à clé de la centrale.
+Suivez ces schémas si la centrale est armée/désarmée par la sortie PGM du G16T qui active/désactive la zone clé de la centrale.
 
 !!! note
     Le transmetteur G16T a une sortie programmable OUT, qui peut
@@ -444,14 +444,14 @@ Pour que la centrale envoie les événements par son transmetteur téléphonique
 
 5.  Saisissez le numéro de compte à 4 chiffres de la centrale.
 
-La zone de la centrale à laquelle la sortie OUT du G16T est raccordée doit être réglée en zone à clé pour armer/désarmer la centrale à distance.
+La zone de la centrale à laquelle la sortie OUT du G16T est raccordée doit être réglée en zone clé pour armer/désarmer la centrale à distance.
 
 !!! note
-    La zone à clé peut être impulsionnelle ou à niveau. Par défaut, la
+    La zone clé peut être impulsionnelle ou bistable. Par défaut, la
     sortie commandable OUT du G16T est réglée en mode impulsion de 3 secondes. Vous
-    pouvez modifier la durée de l’impulsion ou passer en mode niveau dans les
+    pouvez modifier la durée de l’impulsion ou passer en mode bistable dans les
     paramètres Protegus. Voir le chapitre **5.2 Paramètres supplémentaires pour
-    armer/désarmer le système avec la zone à clé de la centrale**.
+    armer/désarmer le système avec la zone clé de la centrale**.
 ### Programmation du transmetteur téléphonique Honeywell Vista 
 
 À l’aide du clavier de la centrale, saisissez ces sections et réglez-les comme indiqué :
@@ -529,19 +529,19 @@ Avec Protegus2, les utilisateurs peuvent commander leur système d’alarme à d
 
 ![Application Protegus2, page « Add new system » : Name G16T, un cercle Background colour et Time zone Europe/Vilnius. Boutons : Cancel, Next.](./protegus-app/g16t-add-system-details-phone.webp){ .trik-mob-img }
 
-### Paramètres supplémentaires pour armer/désarmer le système avec la zone à clé de la centrale 
+### Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale 
 
 !!! warning "Important"
     La zone de la centrale à laquelle la sortie OUT du G16T est raccordée
-    doit être réglée en mode zone à clé.
-Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM du G16T qui active/désactive la zone à clé de la centrale.
+    doit être réglée en mode zone clé.
+Suivez les instructions ci-dessous si la centrale d’alarme est commandée par une sortie PGM du G16T qui active/désactive la zone clé de la centrale.
 
 1.  Touchez **Continuer** (Continue).
 
 ![Application Protegus2, page « The system is not controlled remotely » : dessin d’un transmetteur à côté d’une personne perplexe, « What do you need to know! » et message indiquant que la sortie doit être raccordée à la borne d’entrée du système de sécurité et Protegus2 configurée pour armer ou désarmer le système. Bouton : Continue.](./protegus-app/g16t-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Saisissez le **Nom de la partition** (Area name). Activez la commande de la sortie PGM par l’application Protegus2.
-3. Sélectionnez **Impulsion** (Pulse) ou **Niveau** (Level), selon la configuration du type de zone à clé. Si nécessaire, vous pouvez modifier l’intervalle d’**impulsion**.
+3. Sélectionnez **Impulsion** (Pulse) ou **Bistable** (Level), selon la configuration du type de zone clé. Si nécessaire, vous pouvez modifier l’intervalle d’**impulsion**.
 
 4.  Touchez **Enregistrer** (Save).
 

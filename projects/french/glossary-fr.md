@@ -97,7 +97,7 @@ uses it too, so the installer finds in the app what the manual says.
 | tamper | **autoprotection** | sabotage (alone, CA) | GAL · RIS · AJX. GET23 *sabotage*: replace |
 | entry / exit delay | **temporisation d'entrée** / **de sortie** | délai d'entrée (CA) | APP · SPC · GAL · RIS · DAI |
 | end-of-line resistor (EOL) | **résistance de fin de ligne** | extrémité de ligne (CA) | SPC · GAL · RIS |
-| keyswitch zone | **zone à clé** (*zone de mise en service par clé*) | | GET23 *zone clé d'armement*. ⚠ |
+| keyswitch zone | **zone clé** (plural *zones clés*) | ~~zone à clé~~ | Robin Bonneau (Francofa) 2026-12-02 |
 | alarm | **alarme** | | |
 | panic | **panique** | | APP |
 | duress | **contrainte** | | APP |
@@ -126,7 +126,7 @@ uses it too, so the installer finds in the app what the manual says.
 | NC / NO | **NF** / **NO** (*normalement fermé / ouvert*) | NC | standard French; keep *NC/NO* only where the device prints it |
 | wiring diagram | **schéma de raccordement** | diagramme de câblage | SPC *plan câble*. ⚠ *schéma de câblage* also fine |
 | connect (wires) | **raccorder**, **brancher** | connecter (wires) | |
-| keypad bus / serial bus | **bus clavier** / **bus série** | | GET23 *bus clavier* · GAL *bus RS485* |
+| keypad bus (DSC) / serial bus | **Keybus** (untranslated name) / **bus série** | ~~bus clavier~~ for DSC | Robin Bonneau (Francofa) 2026-12-02. Keep *bus clavier* only for other brands (Honeywell Vista, CADDX, Crow, Pyronix, RISCO, Paradox). *Bus série* = the TrikdisConfig/Protegus "Serial Bus" (CLK/DATA), not DSC Corbus |
 | telephone line (TIP/RING) | **ligne téléphonique** (bornes TIP/RING) | | GET23 |
 | dialer capture | **capture du transmetteur téléphonique** | | ⚠ explain on first use |
 | ground | **masse** | terre (unless earth) | standard |
@@ -149,6 +149,8 @@ uses it too, so the installer finds in the app what the manual says.
 | remote configuration | **configuration à distance** | | GET23 |
 | remote control (of the system) | **commande à distance** | | |
 | signal level | **niveau du signal** | | |
+| level (output / keyswitch mode, vs pulse) | **bistable** (app: *Bistable*) | ~~niveau~~ | Robin Bonneau (Francofa) 2026-12-02; app changed in Weblate the same day |
+| DSC NEO HS2016/2032/2064/2128 | **DSC NEO HS2xxx** | | Robin Bonneau (Francofa) 2026-12-02 |
 | APN, IMEI, DNS, DHCP, IP address | **APN**, **IMEI**, **DNS**, **DHCP**, **adresse IP** | | |
 | mobile network | **réseau mobile** | réseau cellulaire (ok in product names) | |
 
@@ -173,7 +175,7 @@ uses it too, so the installer finds in the app what the manual says.
 
 | EN | FR — use | Do not use | Evidence / note |
 |---|---|---|---|
-| momentary keyswitch zone | **zone à clé, impulsionnelle** | | DSC quick setup. ⚠ |
+| momentary keyswitch zone | **zone clé, impulsionnelle** | | DSC quick setup |
 | PSTN | **RTC** (réseau téléphonique commuté) | PSTN | standard French |
 | walk test | **test de marche** | | GET annex |
 | pull station (fire) | **déclencheur manuel** | | GET annex. Standard French fire term |

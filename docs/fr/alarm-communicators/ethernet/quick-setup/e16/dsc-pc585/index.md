@@ -84,24 +84,24 @@ Raccordez la centrale à l’E16 d’après le schéma ci-dessous :
 | --- | --- | --- |
 | `+DC` | `RED` / `+AUX` | Alimentation de la centrale |
 | `-DC` | `BLK` / `-AUX` | Masse de la centrale |
-| `CLK` | `YEL` | Horloge du bus clavier |
-| `DATA` | `GRN` | Données du bus clavier |
+| `CLK` | `YEL` | Horloge du Keybus |
+| `DATA` | `GRN` | Données du Keybus |
 
-<img alt="Schéma de raccordement : les bornes +DC, -DC, CLK et DATA de l’E16 sont reliées aux bornes RED, BLK, YEL et GRN du bus clavier de la centrale DSC" src="../images/dsc.webp" style="width:5.2in;max-width:100%;height:auto;" />
+<img alt="Schéma de raccordement : les bornes +DC, -DC, CLK et DATA de l’E16 sont reliées aux bornes RED, BLK, YEL et GRN du Keybus de la centrale DSC" src="../images/dsc.webp" style="width:5.2in;max-width:100%;height:auto;" />
 
 ## Programmation de la centrale
 
 Les centrales DSC n’ont pas besoin d’une programmation supplémentaire pour l’E16.
 
 !!! note "Remarque"
-    Par le bus clavier, l’E16 reçoit de la centrale les états généraux des zones et ne peut pas en connaître le type : toutes les alarmes arrivent donc au centre de télésurveillance comme une alarme générale, Contact ID E130. L’E16 n’a pas de bornes TIP/RING. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), utilisez un transmetteur qui se raccorde en même temps au bus clavier et aux bornes TIP/RING de la centrale : GT, GT+ ou GET.
+    Par le Keybus, l’E16 reçoit de la centrale les états généraux des zones et ne peut pas en connaître le type : toutes les alarmes arrivent donc au centre de télésurveillance comme une alarme générale, Contact ID E130. L’E16 n’a pas de bornes TIP/RING. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), utilisez un transmetteur qui se raccorde en même temps au Keybus et aux bornes TIP/RING de la centrale : GT, GT+ ou GET.
 
 ## Ajouter le système dans Protegus2
 
 1. Ouvrez [Protegus2](https://www.protegus.app) et cliquez sur **Ajouter un système** (Add new system).
 2. Saisissez le **MAC / Unique ID** de l’E16.
 3. Saisissez le nom du système et terminez l’assistant.
-4. Si vous utilisez la commande par zone à clé plutôt que la commande directe, raccordez `I/O 1` à la zone à clé de la centrale et configurez la partition dans Protegus2 avec `PGM1` en mode **Impulsion** (Pulse) ou **Niveau** (Level).
+4. Si vous utilisez la commande par zone clé plutôt que la commande directe, raccordez `I/O 1` à la zone clé de la centrale et configurez la partition dans Protegus2 avec `PGM1` en mode **Impulsion** (Pulse) ou **Bistable** (Level).
 5. Attendez que le système apparaisse en ligne.
 
 ## Vérification du système

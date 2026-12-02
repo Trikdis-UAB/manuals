@@ -14,7 +14,7 @@ DSC and Paradox French manuals are Canadian French and are not a model.
 - **Describe the product impersonally:** *Le transmetteur envoie ...*, *Il est possible de ...*.
 - Plain and factual: no marketing adjectives, no exclamation marks.
 - **Rewrite, don't mirror.** *The communicator must be connected to the panel's keypad bus* →
-  *Raccordez le transmetteur au bus clavier de la centrale*. Cut noun chains: *effectuer la
+  *Raccordez le transmetteur au Keybus de la centrale*. Cut noun chains: *effectuer la
   configuration de* → *configurer*; *procéder au raccordement* → *raccorder*.
 
 ## 2. Instruction verbs
