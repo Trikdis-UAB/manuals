@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readJson } from './guard.mjs';
 import { FRONTENDS, configFixture } from './frontends.mjs';
-import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem } from './sample.mjs';
+import { SAMPLE, MODELS, NEW_SYSTEM_ID, sampleMe, generalUserRule, sampleSystem, sampleAreaSystem, sampleConfigInfo, sampleListRow, vhSystem, grantGrid, fullEvent } from './sample.mjs';
 import { configuratorMocks } from './mocks-configurators.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -24,6 +24,9 @@ export function fakeToken() {
 // zones; system patches it (deepMerge below); zoneStatus sets zones' live state by number
 // ({ "4": { "alarm": true } }); openZones are the zones the panel names when it refuses to arm;
 // deviceOffline makes the add-system wizard find the device offline; me patches the signed-in user;
+// account 'general-user' signs in as the sample owner with an ordinary account (the server's General user
+// rule) instead of the sample installer; otherSystems are that user's further systems (patches on the plain
+// sample system);
 // company ({id, name}) is the monitoring company the VideoHub's detections belong to.
 export function createMocks({ lang, model, configPatch = null, timezoneId = null, frontend = FRONTENDS.released, scenario = {} }) {
   const routes = [];
@@ -37,7 +40,9 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     if (MODELS[model].hwType === 'VH') return vhSystem(model, readJson(FIX, 'config', fixture));
     return sampleSystem(model);
   };
-  const system = () => deepMerge(baseSystem(), structuredClone(scenario.system ?? {}));
+  const system = () => withEvents(withGrants(deepMerge(baseSystem(), structuredClone(scenario.system ?? {}))));
+  // Further systems of a General user (the side menu's system list): each a patch on the plain sample system.
+  const otherSystems = () => (scenario.otherSystems ?? []).map((p) => withGrants(deepMerge(sampleSystem(model), structuredClone(p))));
 
   // Public, auth-free reference data (saved copies; see README).
   on('*', '/translations', ({ query, body }) => {
@@ -62,6 +67,7 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     const me = sampleMe({ regions, modelName: model, withSystem: sid === SAMPLE.systemId, system: system() });
     me.token = token;
     me.language = lang;
+    if (scenario.account === 'general-user') Object.assign(me, { name: 'Sample owner', email: 'owner@example.com', permissions: generalUserRule() });
     return scenario.me ? deepMerge(me, structuredClone(scenario.me)) : me;
   });
 
@@ -72,11 +78,27 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     success: true,
     list: Number(query.get('systemOffset') || 0) === 0 ? [sampleListRow(model)] : [],
   }));
+  // An ordinary user's (General user's) own systems: the sample system and any otherSystems; a next page
+  // (offsetName) is empty.
+  on('GET', '/systems', ({ query }) => {
+    const all = [system(), ...otherSystems()];
+    return { success: true, systems: query.get('offsetName') ? [] : all, totalSystems: all.length };
+  });
   on('*', '/get-system', ({ body }) => ({
     success: true,
     system: Number(body?.system_id) === NEW_SYSTEM_ID && state.system ? state.system : system(),
     relatedSystems: [],
   }));
+
+  // The system's users as the server keeps them (Settings -> Users reads them again on opening).
+  on('GET', '/system-users', () => ({ success: true, list: system().device_users }));
+
+  // The system's event history, newest first; a later page (offsetEvents = the oldest id shown) gets the older ones.
+  on('GET', '/events', ({ query }) => {
+    const before = Number(query.get('offsetEvents') || 0);
+    const events = system().events.events.filter((e) => !before || e.id < before);
+    return { success: true, events, eventTypes: {}, companies: {} };
+  });
 
   // An area's zones and their live state (zone status list).
   on('GET', '/area-zones', ({ query }) => {
@@ -121,6 +143,18 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
       return r?.fn;
     },
   };
+}
+
+// Events given in short form (with `at`) get the full shape and a time relative to today (sample.mjs, fullEvent).
+function withEvents(sys) {
+  if (sys.events?.events) sys.events.events = sys.events.events.map((e) => (e.at ? fullEvent(sys, e) : e));
+  return sys;
+}
+
+// A protegus_users entry with `grants` (permission areas) gets personal_permissions built from them.
+function withGrants(sys) {
+  sys.protegus_users = (sys.protegus_users ?? []).map(({ grants, ...u }) => (grants ? { ...u, personal_permissions: grantGrid(grants) } : u));
+  return sys;
 }
 
 // Objects merge key by key; arrays and values in the patch replace what is there, except that an
