@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-# French is in review until a native speaker has checked it; remove at launch.
-Disallow: /fr/
 
 Sitemap: https://docs.trikdis.com/sitemap.xml
