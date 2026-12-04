@@ -1832,10 +1832,8 @@ body[data-md-color-scheme="slate"] .md-typeset .tabbed-set.tabbed-alternate > in
   }
 }
 
-/* Swedish is in review: reachable by URL, not offered in the language menu yet.
-   Remove this rule (and the Disallow in robots.txt) when Swedish launches. */
-/* French: same, until a native French reviewer has checked it. */
-.md-select__item:has(> a[hreflang="sv"]),
+/* French is in review: reachable by URL, not offered in the language menu yet.
+   Remove this rule (and the Disallow in robots.txt) when French launches. */
 .md-select__item:has(> a[hreflang="fr"]) {
   display: none;
 }

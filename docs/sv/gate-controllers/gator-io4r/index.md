@@ -4,20 +4,20 @@
   <img src="./io4r-cover.webp" alt="Utbyggnadsmodulen iO4R" style="width: 100%; max-width: 420px;">
 </div>
 
-Korta anvisningar för inkoppling och programmering i Protegus2 när en utbyggnadsmodul iO4R ansluts till en styrenhet för port, GATOR LTE eller GATOR WiFi. Använd anvisningen tillsammans med de fullständiga manualerna för [GATOR](../gator/index.md) och [GATOR WiFi](../gator-wifi/index.md) för alla övriga installations- och konfigurationsinställningar.
+Korta anvisningar för inkoppling och programmering i Protegus2 när en utbyggnadsmodul iO4R ansluts till en styrenhet för grind, GATOR LTE eller GATOR WiFi. Använd anvisningen tillsammans med de fullständiga manualerna för [GATOR](../gator/index.md) och [GATOR WiFi](../gator-wifi/index.md) för alla övriga installations- och konfigurationsinställningar.
 
-iO4R används för avancerad övervakning av porten. Modulen ger övervakade bevakningsingångar för portens säkerhetsgivare och gör det möjligt för behörig personal att tillfälligt förbikoppla en givare när ett fel måste isoleras tills service kan utföras. Protegus2 räknar också hela öppnings- och stängningscykler för porten och varnar när det är dags för underhåll, så att installatörer kan ersätta oplanerade utryckningar med schemalagda servicebesök och återkommande underhållsavtal.
+iO4R används för avancerad övervakning av grinden. Modulen ger övervakade bevakningsingångar för grindens säkerhetsgivare och gör det möjligt för behörig personal att tillfälligt förbikoppla en givare när ett fel måste isoleras tills service kan utföras. Protegus2 räknar också hela öppnings- och stängningscykler för grinden och varnar när det är dags för underhåll, så att installatörer kan ersätta oplanerade utryckningar med schemalagda servicebesök och återkommande underhållsavtal.
 
 !!! caution "Försiktighet"
-    Installation och service får endast utföras av behörig personal. Koppla bort nätspänningen och lågspänningsmatningen innan du drar ledningarna. Följ portautomatikens tillverkares säkerhetsanvisningar och gällande lokala elföreskrifter.
+    Installation och service får endast utföras av behörig personal. Koppla bort nätspänningen och lågspänningsmatningen innan du drar ledningarna. Följ grindautomatikens tillverkares säkerhetsanvisningar och gällande lokala elföreskrifter.
 
 ## Förutsättningar
 
 - Styrenheten GATOR LTE eller GATOR WiFi finns tillgänglig för installation. Håll matningen frånkopplad under inkopplingen.
 - iO4R-modulens serienummer.
 - Protegus2-konto för larmbolag eller installatör samt styrenhetens IMEI / unika ID.
-- Givare för portens läge ansluten till styrenhetens ingång för portläge.
-- Portens säkerhetsgivare anslutna via iO4R, om de ska övervakas eller förbikopplas i Protegus2.
+- Givare för grindens läge ansluten till styrenhetens ingång för grindläge.
+- Grindens säkerhetsgivare anslutna via iO4R, om de ska övervakas eller förbikopplas i Protegus2.
 
 ## Inkoppling
 
@@ -26,20 +26,20 @@ Anslut iO4R till styrenhetens RS485-buss och matningsplintar enligt bilden nedan
 !!! note "Obs!"
     Kopplingsschemat visar plintbeteckningarna på GATOR LTE. För GATOR WiFi använder du motsvarande plintar `+DC`, `-DC`, `A RS485` och `B RS485` enligt manualen för GATOR WiFi.
 
-<img src="./wiring-gator-io4r.webp" alt="Kopplingsschema för GATOR LTE och iO4R: nätaggregat, GATOR-plintarna AC/+DC, AC/-DC, 3 I/O, A RS485 och B RS485, iO4R:s plintar +DC, -DC, RS485A och RS485B samt portautomatikens ingångar, med portens säkerhetsgivare kopplad till iO4R:s ingång och iO4R:s utgång kopplad till portautomatikens säkerhetsingång">
+<img src="./wiring-gator-io4r.webp" alt="Kopplingsschema för GATOR LTE och iO4R: nätaggregat, GATOR-plintarna AC/+DC, AC/-DC, 3 I/O, A RS485 och B RS485, iO4R:s plintar +DC, -DC, RS485A och RS485B samt grindautomatikens ingångar, med grindens säkerhetsgivare kopplad till iO4R:s ingång och iO4R:s utgång kopplad till grindautomatikens säkerhetsingång">
 
-Modulen iO4R används för att förbikoppla felaktiga säkerhetsgivare i portautomatiken. När du förbikopplar defekta givare och aktiverar portmekanismen ska du alltid kontrollera att inga hinder finns inom portens rörelseområde. 
-Portens säkerhetsgivare är kopplade till portautomatikens styrenhet via iO4R-modulen. Modulen har fyra oberoende kanaler med ingång och utgång. Varje ingångskanal hör ihop med motsvarande reläutgångskontakter enligt följande:
+Modulen iO4R används för att förbikoppla felaktiga säkerhetsgivare i grindautomatiken. När du förbikopplar defekta givare och aktiverar grindmekanismen ska du alltid kontrollera att inga hinder finns inom grindens rörelseområde. 
+Grindens säkerhetsgivare är kopplade till grindautomatikens styrenhet via iO4R-modulen. Modulen har fyra oberoende kanaler med ingång och utgång. Varje ingångskanal hör ihop med motsvarande reläutgångskontakter enligt följande:
 
 - Ingång 1 → utgång 1 (1 NO / 1 C / 1 NC).
 - Ingång 2 → utgång 2 (2 NO / 2 C / 2 NC).
 - Ingång 3 → utgång 3 (3 NO / 3 C / 3 NC).
 - Ingång 4 → utgång 4 (4 NO / 4 C / 4 NC).
 
-Använd `3 I/O` som ingång för portläge vid cykelräkning. En cykel räknas först när porten har öppnats helt och stängts helt.
+Använd `3 I/O` som ingång för grindläge vid cykelräkning. En cykel räknas först när grinden har öppnats helt och stängts helt.
 
 !!! important "Viktigt"
-    I övervakningsinställningarna i Protegus2 är `I/O 3` reserverad för portläge och cykelräkning. Tilldela den inte om. Ingångarna `IN1` och `IN2` är reserverade för Wiegand.
+    I övervakningsinställningarna i Protegus2 är `I/O 3` reserverad för grindläge och cykelräkning. Tilldela den inte om. Ingångarna `IN1` och `IN2` är reserverade för Wiegand.
 
 ## Lägg till styrenheten och iO4R i Protegus2
 
@@ -119,12 +119,12 @@ När inställningarna är klara överför du systemet till användarens Protegus
   </div>
 </div>
 
-## Kontrollera övervakning och styrning av porten
+## Kontrollera övervakning och styrning av grinden
 
 Användaren måste logga in i Protegus2 med sitt konto efter överföringen.
 
 !!! warning "Varning"
-    Förbikoppling av en säkerhetsgivare i porten kan sätta skyddet ur funktion. Använd förbikoppling endast som en tillfällig, behörig serviceåtgärd och återställ givarens normala drift innan anläggningen tas i bruk igen.
+    Förbikoppling av en säkerhetsgivare i grinden kan sätta skyddet ur funktion. Använd förbikoppling endast som en tillfällig, behörig serviceåtgärd och återställ givarens normala drift innan anläggningen tas i bruk igen.
 
 <div class="steps-grid">
   <div class="step-card">
@@ -140,13 +140,13 @@ Användaren måste logga in i Protegus2 med sitt konto efter överföringen.
     <img src="./protegus-input-status-bypass.webp" alt="Protegus2, skärmen Input status / bypass med I/O 3 och Input 1 iOx1 till Input 4 iOx4; reglagen för förbikoppling är markerade">
   </div>
   <div class="step-card">
-    <strong>Steg 20.</strong> Tryck på ikonen för portstyrning för att öppna porten.
-    <img src="./protegus-open-gate.webp" alt="Protegus2, systemvyn Gator med ikonen för portstyrning markerad">
+    <strong>Steg 20.</strong> Tryck på ikonen för grindstyrning för att öppna grinden.
+    <img src="./protegus-open-gate.webp" alt="Protegus2, systemvyn Gator med ikonen för grindstyrning markerad">
   </div>
 </div>
 
 ## Systemkontroll
 
-1. Öppna och stäng porten helt och kontrollera att cykelräknaren ändras som förväntat.
+1. Öppna och stäng grinden helt och kontrollera att cykelräknaren ändras som förväntat.
 2. Påverka varje övervakad iO4R-ingång och kontrollera att ingångens status ändras i Protegus2.
-3. Testa ikonen för portstyrning och kontrollera att portautomatiken svarar som den ska.
+3. Testa ikonen för grindstyrning och kontrollera att grindautomatiken svarar som den ska.

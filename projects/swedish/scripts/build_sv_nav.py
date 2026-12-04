@@ -30,7 +30,7 @@ LABELS = {
     "Using Protegus and Paradox keypads": "Använda knappsatser från Protegus och Paradox",
     "Adding S8/S9 wireless sensors": "Lägga till trådlösa detektorer S8/S9",
     "Paradox wireless devices (RTX3)": "Trådlösa enheter från Paradox (RTX3)",
-    "Gate Controllers": "Styrenheter för portar",
+    "Gate Controllers": "Styrenheter för grindar",
     "GATOR LTE / GATOR WiFi with iO4R": "GATOR LTE / GATOR WiFi med iO4R",
     "Keypads": "Knappsatser",
     "Keypad SK-LCD Button": "Knappsats SK-LCD Button",

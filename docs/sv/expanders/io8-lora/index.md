@@ -9,7 +9,7 @@
 Trådlösa utbyggnadsmoduler iO-8-LORA med radiotransceivern RF-LORA ökar antalet ingångar och utgångar i centralapparaten ”FLEXi” SP3 med hjälp av dubbelriktad radiokommunikation.
 
 
-Kompatibel med centralapparaten [SP3](../../control-panels/sp3/index.md) för inbrottslarm och styrenheten för port och dörr [GATOR Cellular](../../gate-controllers/gator/index.md).
+Kompatibel med centralapparaten [SP3](../../control-panels/sp3/index.md) för inbrottslarm och styrenheten för grind och dörr [GATOR Cellular](../../gate-controllers/gator/index.md).
 Den trådlösa utbyggnadsmodulen iO-8-LORA har 8 I/O-plintar som kan ställas in var och en som ingång (IN) eller utgång (OUT).
 
 ### Funktioner

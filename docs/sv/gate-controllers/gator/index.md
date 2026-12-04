@@ -1,4 +1,4 @@
-# GATOR – mobilansluten styrenhet för port
+# GATOR – mobilansluten styrenhet för grind
 
 <div style="text-align: center;">
   <img src="./image1.webp" alt="Styrenheten GATOR med indikeringarna NETWORK, DATA, POWER och TROUBLE på framsidan, en antennanslutning upptill och ett plintblock med skruvplintar längs underkanten." width="400">
@@ -7,7 +7,7 @@
 
 ##  Beskrivning 
 
-Den mobilanslutna styrenheten kan fjärrstyra automatiska portar och annan utrustning.
+Den mobilanslutna styrenheten kan fjärrstyra automatiska grindar och annan utrustning.
 
 Användare kan styra enheten med appen Protegus2, med telefonsamtal och med SMS. Styrenheten kan känna igen upp till 7 administratörer och 1 000 användare via deras telefonnummer. För styrenheten kan man ställa in ett styrschema för användare och en räknare för hur många gånger en viss användare får styra systemet. Styrenheten kan skicka SMS som meddelar när ingångar och utgångar aktiveras och återställs (SMS-texterna kan anpassas). Styrenheten kan skicka händelsemeddelanden till ett larmbolags mottagare. Om en WiFi-modul (W485) eller Ethernet-modul (E485) ansluts till styrenheten kan den skicka händelsemeddelanden och styras över trådlöst eller trådbundet internet, utan mobildata från ett SIM-kort. Genom att ansluta radiotransceivern RF-LORA kan den trådlösa utbyggnadsmodulen iO8-LORA (1 st.) och de trådlösa utbyggnadsmodulerna iO-LORA (upp till 8 st.) anslutas till styrenheten GATOR. RFID-läsare som är anslutna till de trådlösa utbyggnadsmodulerna iO-LORA kan styra upp till 8 PGM-utgångar (styrenhetens programversion från 2.13). En utbyggnadsmodul iO-LORA med RFID-läsare styr bara en PGM-utgång.
 
@@ -146,7 +146,7 @@ Om lysdioderna inte indikerar något, kontrollera matningen och anslutningarna.
     
     5.  Aktiverat nano-SIM-kort (PIN-kodsbegäran kan vara avstängd).
     
-    6.  Instruktionsboken för den automatiska porten som den mobilanslutna styrenheten ska anslutas till.
+    6.  Instruktionsboken för den automatiska grinden som den mobilanslutna styrenheten ska anslutas till.
     
     Beställ de nödvändiga komponenterna separat från din lokala återförsäljare.
 ### Leveransomfattning för den mobilanslutna styrenheten *GATOR* 
@@ -184,7 +184,7 @@ Om lysdioderna inte indikerar något, kontrollera matningen och anslutningarna.
 
 Anslut styrenheten med ledare enligt schemat nedan.
 
-<img alt="Kopplingsschema: matning och portstyrning till GATOR. Matning: ~230 V via säkring FU 125 mA, 250 V till en transformator ~230 V/16 V, 10 VA, 50 Hz; dess sekundärsida ansluts till AC/+ DC och AC/- DC. Ett alternativt DC-nätaggregat anges som 9–32 V, 0,2 A. Portstyrning: kontakterna C och NO på 5 OUT, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image7.webp" style="width:4.0in;height:2.8464566929133857in" />
+<img alt="Kopplingsschema: matning och grindstyrning till GATOR. Matning: ~230 V via säkring FU 125 mA, 250 V till en transformator ~230 V/16 V, 10 VA, 50 Hz; dess sekundärsida ansluts till AC/+ DC och AC/- DC. Ett alternativt DC-nätaggregat anges som 9–32 V, 0,2 A. Grindstyrning: kontakterna C och NO på 5 OUT, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image7.webp" style="width:4.0in;height:2.8464566929133857in" />
 
 ### Anslutning av ingångar 
 
@@ -198,11 +198,11 @@ Ovan visas schemat för anslutning av reläet när styrenheten är ansluten till
 
 <img alt="Kopplingsschema: GATOR till ett externt relä. GATOR AC/+DC och xI/O ansluts till reläspolen; reläet har kontaktplintarna NC, C och NO." src="./image9.webp" style="width:2.4645669291338583in;height:0.8740157480314961in" />
 
-### Anslutning av portautomatik till styrenheten 
+### Anslutning av grindautomatik till styrenheten 
 
-<img alt="Kopplingsschema: portautomatikens styrenhet till GATOR via relä K1. Matning: portens 24 V till GATOR AC/+ DC, 0 V till AC/- DC. Portens läge: portens OUT och N till K1:s spole; K1:s kontakt mellan GATOR 1 IN och COM. Portstyrning: portens COM till GATOR 5 OUT C, portens IN till 5 OUT NO." src="./image10.webp" style="width:3.8858267716535435in;height:2.6692913385826773in" />
+<img alt="Kopplingsschema: grindautomatikens styrenhet till GATOR via relä K1. Matning: grindens 24 V till GATOR AC/+ DC, 0 V till AC/- DC. Grindens läge: grindens OUT och N till K1:s spole; K1:s kontakt mellan GATOR 1 IN och COM. Grindstyrning: grindens COM till GATOR 5 OUT C, grindens IN till 5 OUT NO." src="./image10.webp" style="width:3.8858267716535435in;height:2.6692913385826773in" />
 
-All inkoppling ska göras med matningen frånkopplad. / Portautomatikens plintars funktioner och spänningar beskrivs i detalj i portens instruktionsbok. / Portens plintar IN och COM används för att styra porten. / Portautomatiken har en utgång (OUT) för portens läge som visar när porten är stängd och när den är öppen. Utgången för portens läge kan vara en spänningsutgång eller en reläutgång. I schemat är relä K1 anslutet till portens spänningsutgång. Mellan portautomatikens spänningsutgångar OUT och N finns spänning (~230 V) när porten är öppen. Mellanreläet K1 är påslaget när porten är öppen och aktiverar styrenhetens ingång 1IN. Läget på styrenhetens ingång 1IN ger exakt information om portens läge (när porten är stängd och när den är öppen).
+All inkoppling ska göras med matningen frånkopplad. / Grindautomatikens plintars funktioner och spänningar beskrivs i detalj i grindens instruktionsbok. / Grindens plintar IN och COM används för att styra grinden. / Grindautomatiken har en utgång (OUT) för grindens läge som visar när grinden är stängd och när den är öppen. Utgången för grindens läge kan vara en spänningsutgång eller en reläutgång. I schemat är relä K1 anslutet till grindens spänningsutgång. Mellan grindautomatikens spänningsutgångar OUT och N finns spänning (~230 V) när grinden är öppen. Mellanreläet K1 är påslaget när grinden är öppen och aktiverar styrenhetens ingång 1IN. Läget på styrenhetens ingång 1IN ger exakt information om grindens läge (när grinden är stängd och när den är öppen).
 
 ### Anslutning av RFID-läsare (Wiegand 26/34) 
 
@@ -210,7 +210,7 @@ Hur styrenheten konfigureras med en RFID-läsare beskrivs i avsnitt 5.3 ”Föns
 
 Schema för anslutning av en RFID-läsare till styrenheten GATOR.
 
-<img alt="Kopplingsschema: en RFID-läsare Wiegand 26/34 med knappsats och en utpasseringsknapp (Exit) till GATOR. DC-matning 9–16 V, 0,5 A till AC/+ DC och AC/- DC. Läsare: R röd (+U) till AC/+ DC, G grön (D0) till 1 IN, W vit (D1) till 2 IN, B svart (GND) till COM. Utpasseringsknappen mellan COM och 3 I/O. Portstyrning på 5 OUT C och NO, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image11.webp" style="width:4.590009842519685in;height:3.9033409886264216in" />
+<img alt="Kopplingsschema: en RFID-läsare Wiegand 26/34 med knappsats och en utpasseringsknapp (Exit) till GATOR. DC-matning 9–16 V, 0,5 A till AC/+ DC och AC/- DC. Läsare: R röd (+U) till AC/+ DC, G grön (D0) till 1 IN, W vit (D1) till 2 IN, B svart (GND) till COM. Utpasseringsknappen mellan COM och 3 I/O. Grindstyrning på 5 OUT C och NO, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image11.webp" style="width:4.590009842519685in;height:3.9033409886264216in" />
 
 I programmet TrikdisConfig ska du ange att en RFID-läsare och knappen ”**Exit**” används. När knappen ”**Exit**” trycks in aktiveras styrenhetens utgång 5OUT under den inställda pulstiden. När knappen ”**Exit**” inte är ansluten till styrenheten behöver du inte markera fältet ”**IO3** **as exit button**”.
 
@@ -218,7 +218,7 @@ I programmet TrikdisConfig ska du ange att en RFID-läsare och knappen ”**Exit
 
 Schema för anslutning av två RFID-läsare till styrenheten GATOR.
 
-<img alt="Kopplingsschema: RFID-läsare Wiegand 26/34 för in- och utpassering, med knappsatser, till GATOR. DC-matning 9–16 V, 0,5 A till AC/+ DC och AC/- DC. Båda läsarna: R röd (+U) till AC/+ DC och B svart (GND) till COM. Inpasseringsläsarens G grön (D0) till 1 IN, W vit (D1) till 2 IN; utpasseringsläsarens G till 3 I/O, W till 4 I/O. Portstyrning på 5 OUT C och NO, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image13.webp" style="width:4.830009842519685in;height:3.9000076552930882in" />
+<img alt="Kopplingsschema: RFID-läsare Wiegand 26/34 för in- och utpassering, med knappsatser, till GATOR. DC-matning 9–16 V, 0,5 A till AC/+ DC och AC/- DC. Båda läsarna: R röd (+U) till AC/+ DC och B svart (GND) till COM. Inpasseringsläsarens G grön (D0) till 1 IN, W vit (D1) till 2 IN; utpasseringsläsarens G till 3 I/O, W till 4 I/O. Grindstyrning på 5 OUT C och NO, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image13.webp" style="width:4.830009842519685in;height:3.9000076552930882in" />
 
 När två RFID-läsare ansluts till styrenheten ska du ange i programmet TrikdisConfig att två RFID-läsare används.
 
@@ -242,7 +242,7 @@ Styrenhetens firmwareversion från 2.13.
 
 Anslut radiotransceivern RF-LORA till styrenheten GATOR. Därefter kan du använda utbyggnadsmodulen iO-LORA, som RFID-läsaren (Wiegand 26/34) är ansluten till. RFID-läsaren styr PGM-utgången på den utbyggnadsmodul iO-LORA som den är ansluten till.
 
-<img alt="Kopplingsschema: GATOR till RF-LORA och utbyggnadsmoduler iO-LORA. Gemensam DC-matning 9–16 V, 0,5 A: GATOR AC/+ DC till RF-LORA + DC, AC/- DC till - DC; A RS485 till A RS485, B RS485 till B RS485. Trådlös förbindelse från RF-LORA till iO-LORA, upp till 5 000 m; modulerna 1* till 8* visas, var och en med 9–16 V matning. På iO-LORA 1*: RFID-läsare Wiegand 26/34, R röd (+U) till +DC, B svart (GND) till -DC, G grön (D0) till D0, W vit (D1) till D1. Utpasseringsknapp mellan COM och IN; portstyrning på C och NO, märkdata 2 A / 230 V AC." src="./image17.webp" style="width:7.086805555555555in;height:5.251388888888889in" />
+<img alt="Kopplingsschema: GATOR till RF-LORA och utbyggnadsmoduler iO-LORA. Gemensam DC-matning 9–16 V, 0,5 A: GATOR AC/+ DC till RF-LORA + DC, AC/- DC till - DC; A RS485 till A RS485, B RS485 till B RS485. Trådlös förbindelse från RF-LORA till iO-LORA, upp till 5 000 m; modulerna 1* till 8* visas, var och en med 9–16 V matning. På iO-LORA 1*: RFID-läsare Wiegand 26/34, R röd (+U) till +DC, B svart (GND) till -DC, G grön (D0) till D0, W vit (D1) till D1. Utpasseringsknapp mellan COM och IN; grindstyrning på C och NO, märkdata 2 A / 230 V AC." src="./image17.webp" style="width:7.086805555555555in;height:5.251388888888889in" />
 
 Starta TrikdisConfig. Anslut GATOR till datorn med en USB Mini-B-kabel eller på distans. Klicka på knappen **Read [F4]** så visar TrikdisConfig styrenhetens aktuella inställningar. Ange vid behov administratörskoden eller installatörskoden (6 siffror) i fönstret som öppnas. Välj ”**iO-LORA controller**” i listan ”**Modules**”. Ange enhetens serienummer i fältet ”**Serial No.**”.
 
@@ -376,7 +376,7 @@ Med molntjänsten Protegus2 kan användarna fjärrstyra styrenheten. De kan ocks
 
 ### Lägga till en widget på telefonen 
 
-Widgeten för portstyrning kan läggas på telefonens startskärm. Styrenheten måste vara registrerad i molntjänsten Protegus2. Logga in i appen Protegus2 på telefonen. Stäng fönstret för Protegus2.
+Widgeten för grindstyrning kan läggas på telefonens startskärm. Styrenheten måste vara registrerad i molntjänsten Protegus2. Logga in i appen Protegus2 på telefonen. Stäng fönstret för Protegus2.
 
 Tryck på skärmen med fingret och håll kvar. En inställningsrad visas.
 
@@ -412,7 +412,7 @@ En cirkel som visar när PGM-utgången är påslagen visas på skärmen.
 
 <img alt="Telefonens startskärm med den grå widgeten Output5 bredvid appikonen för Protegus 2. En stor vit cirkel med en grå strömknapp och en liten uppdateringssymbol visas under." src="./image39.webp" style="width:2.7559055118110236in;height:2.8818897637795278in" />
 
-8. När styrenheten är ansluten till portautomatik med indikering av portens läge visar ikonen om porten är öppen eller stängd.
+8. När styrenheten är ansluten till grindautomatik med indikering av grindens läge visar ikonen om grinden är öppen eller stängd.
 
 <img alt="Telefonens startskärm med markering 8 runt widgeten Output5, vars strömknapp är grön." src="./image40.webp" style="width:2.7559055118110236in;height:1.5393700787401574in" />
 
@@ -1030,21 +1030,21 @@ Om du vill återställa styrenhetens förvalda inställningar, klicka på knappe
 
 <img alt="TrikdisConfig, avsnittet Default settings med knappen Restore markerad ovanför fältet IMEI/Unique ID." src="./image71.webp" style="width:7.086614173228346in;height:1.0118110236220472in" />
 
-### Inställningar för indikering av portens läge 
+### Inställningar för indikering av grindens läge 
 
-Appen Protegus2 och widgeten kan visa portens aktuella läge (stängd eller öppen). För att detta ska fungera måste styrenhetens ingång IN1 vara ansluten till portautomatikens utgång för portens läge, som i avsnitt 2.5 ”Anslutning av portautomatik till styrenheten”.
+Appen Protegus2 och widgeten kan visa grindens aktuella läge (stängd eller öppen). För att detta ska fungera måste styrenhetens ingång IN1 vara ansluten till grindautomatikens utgång för grindens läge, som i avsnitt 2.5 ”Anslutning av grindautomatik till styrenheten”.
 
-I TrikdisConfig-fönstret ”**IN/OUT**” tilldelar du den anslutna ingången till den utgång på styrenheten som styr porten:
+I TrikdisConfig-fönstret ”**IN/OUT**” tilldelar du den anslutna ingången till den utgång på styrenheten som styr grinden:
 
 <img alt="TrikdisConfig, fönstret IN/OUT. Den markerade raden 1 IN har Function Input, Name Input1_1, SMS event Open, SMS restore Close, Type NO, Inactive 0 och Delay 400. På raden 5 OUT är Assign I satt till 1 IN." src="./image72.webp" style="width:7.086614173228346in;height:2.0826771653543306in" />
 
-Om du vill ta emot SMS om att porten öppnas/stängs, ange SMS-texter för händelse/återställning på ingång 1IN.
+Om du vill ta emot SMS om att grinden öppnas/stängs, ange SMS-texter för händelse/återställning på ingång 1IN.
 
 Klicka på knappen ”**More settings**” i fönstret ”**Users**”.
 
 <img alt="TrikdisConfig Gator, fliken Users: knappen More Settings är markerad för en användarrad." src="./image73.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
 
-Markera rutan IN1 i fönstret ”User settings” om du vill att användaren ska få SMS om portens läge. Klicka på ”Save”.
+Markera rutan IN1 i fönstret ”User settings” om du vill att användaren ska få SMS om grindens läge. Klicka på ”Save”.
 
 <img alt="TrikdisConfig, fönstret User settings: under SMS notification for är IN1 och OUT5 markerade. Kryssrutan IN1 är markerad och Save finns nedanför." src="./image74.webp" style="width:4.330708661417323in;height:3.4606299212598426in" />
 
