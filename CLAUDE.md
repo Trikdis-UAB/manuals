@@ -21,7 +21,7 @@
 
 **Links to a section** (use the numbered id from the built page; nothing rewrites a link for you, Cyrillic slugs collapse to `3212-tipring`): see `NOTES/agent-lessons/section-anchor-links.md`.
 
-**Swedish manuals (`docs/sv`)** (Sonnet translates page by page, Opus checks; glossary and style from Teletec's Swedish manuals; hidden from the language menu and robots until Erik at Teletec has reviewed): see `projects/swedish/README.md`, then `TRANSLATION-BRIEF.md`.
+**Swedish manuals (`docs/sv`)** (Sonnet translates page by page, Opus checks; glossary and style from Teletec's Swedish manuals; public since 2026-12-04 after Erik at Teletec settled the terms; apply his further comments glossary first): see `projects/swedish/README.md`, then `TRANSLATION-BRIEF.md`.
 
 **French manuals (`docs/fr`)** (same process as Swedish; Protegus app French strings are the term base; hidden until a native reviewer has checked): see `projects/french/README.md`, then `TRANSLATION-BRIEF.md`.
 

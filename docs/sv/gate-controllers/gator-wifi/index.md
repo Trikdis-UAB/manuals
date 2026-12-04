@@ -1,4 +1,4 @@
-# GATOR WiFi – WiFi-styrenhet för port
+# GATOR WiFi – WiFi-styrenhet för grind
 
 <div style="text-align: center;">
   <img src="./image1.webp" alt="Framsidan av styrenheten GATOR WiFi med indikeringarna NETWORK, DATA och STATUS. Kapslingen är märkt 9–32 V DC, 0,15 A max. Plintblocket längst ned har beteckningarna +DC, -DC, 1 I/O, 2 I/O, 3 I/O, 4 I/O, +AUX, NC, C, NO, A RS485 och B RS485; NC, C och NO är märkta 5 OUT." width="400">
@@ -170,7 +170,7 @@ Hur styrenheten konfigureras med en RFID-läsare beskrivs i avsnitt 5.3 ”Föns
 
 Schema för anslutning av en RFID-läsare till styrenheten GATOR WiFi.
 
-<img alt="Kopplingsschema: RFID-läsare med knappsats (Wiegand 26/34) till GATOR WiFi. Matning (9–16 V, 0,5 A) och läsarens R röd (+U) till +DC; matningens minus och B svart (GND) till -DC. G grön (D0) till 1 I/O; W vit (D1) till 2 I/O. Utpasseringsknapp (Exit) mellan -DC och 3 I/O. Portstyrning på 5 OUT C och NO, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image7.webp" style="width:4.362508748906387in;height:3.777507655293088in" />
+<img alt="Kopplingsschema: RFID-läsare med knappsats (Wiegand 26/34) till GATOR WiFi. Matning (9–16 V, 0,5 A) och läsarens R röd (+U) till +DC; matningens minus och B svart (GND) till -DC. G grön (D0) till 1 I/O; W vit (D1) till 2 I/O. Utpasseringsknapp (Exit) mellan -DC och 3 I/O. Grindstyrning på 5 OUT C och NO, märkdata 1 A / 30 V DC eller 0,5 A / 125 V AC." src="./image7.webp" style="width:4.362508748906387in;height:3.777507655293088in" />
 
 I programmet TrikdisConfig måste fältet ”**Wiegand reader mode**” markeras. När knappen ”**Exit**” trycks in aktiveras styrenhetens utgång ”**5OUT**” under den inställda pulstiden.
 
@@ -182,7 +182,7 @@ Styrenhetens firmwareversion från 1.21.
 
 Anslut radiotransceivern RF-LORA till styrenheten GATOR WiFi. Därefter kan du använda utbyggnadsmodulen iO-LORA, som RFID-läsaren (Wiegand 26/34) är ansluten till. RFID-läsaren styr PGM-utgången på den utbyggnadsmodul iO-LORA som den är ansluten till. GATOR WiFi och åtta anslutna utbyggnadsmoduler iO-LORA kan styra nio olika dörrar.
 
-<img alt="Kopplingsschema: GATOR WiFi till RF-LORA. +DC till +DC, -DC till -DC, A RS485 till A RS485, B RS485 till B RS485; gemensam DC-matning 9–16 V, 0,5 A. RF-LORA har trådlös förbindelse upp till 5 000 m med iO-LORA. Den övre modulen iO-LORA 1 och den nedre modulen iO-LORA 8 är var och en ansluten till en matning på 9–16 V vid +DC och -DC; läsare R röd (+U) till +DC, B svart (GND) till -DC, G grön (D0) till D0, W vit (D1) till D1; utpasseringsknapp (Exit) mellan COM och IN; portstyrning på C och NO, märkdata 2 A / 230 V AC." src="./image9.webp" style="width:6.889763779527559in;height:6.409448818897637in" />
+<img alt="Kopplingsschema: GATOR WiFi till RF-LORA. +DC till +DC, -DC till -DC, A RS485 till A RS485, B RS485 till B RS485; gemensam DC-matning 9–16 V, 0,5 A. RF-LORA har trådlös förbindelse upp till 5 000 m med iO-LORA. Den övre modulen iO-LORA 1 och den nedre modulen iO-LORA 8 är var och en ansluten till en matning på 9–16 V vid +DC och -DC; läsare R röd (+U) till +DC, B svart (GND) till -DC, G grön (D0) till D0, W vit (D1) till D1; utpasseringsknapp (Exit) mellan COM och IN; grindstyrning på C och NO, märkdata 2 A / 230 V AC." src="./image9.webp" style="width:6.889763779527559in;height:6.409448818897637in" />
 
 Starta TrikdisConfig. Anslut GATOR WiFi till datorn med en USB Mini-B-kabel eller på distans. Klicka på knappen **Read [F4]** så visar TrikdisConfig styrenhetens aktuella inställningar. Ange vid behov administratörskoden eller installatörskoden (6 siffror) i fönstret som öppnas. Välj ”**iO-LORA controller**” i listan ”**Modules**”. Ange enhetens serienummer i fältet ”**Serial No.**”.
 
@@ -298,7 +298,7 @@ Aktivera PGM-utgången genom att trycka på ikonen ”**Output5**”.
 
 ## Lägga till en widget på telefonen 
 
-Widgeten för portstyrning kan läggas på telefonens startskärm. Styrenheten måste vara registrerad i molntjänsten Protegus2. Logga in i appen Protegus2 på telefonen. Stäng fönstret för Protegus2.
+Widgeten för grindstyrning kan läggas på telefonens startskärm. Styrenheten måste vara registrerad i molntjänsten Protegus2. Logga in i appen Protegus2 på telefonen. Stäng fönstret för Protegus2.
 
 Tryck på skärmen med fingret och håll kvar. En inställningsrad visas.
 
@@ -334,7 +334,7 @@ En cirkel som visar när PGM-utgången är påslagen visas på skärmen.
 
 <img alt="Telefonens startskärm med den grå widgeten Output5 bredvid ikonen för appen Protegus 2. Nedanför visas en stor vit cirkel med en grå strömknapp och en liten uppdateringssymbol." src="./image41.webp" style="width:2.7559055118110236in;height:2.8818897637795278in" />
 
-8. När styrenheten är ansluten till portautomatik med indikering av portens läge visar ikonen om porten är öppen eller stängd.
+8. När styrenheten är ansluten till grindautomatik med indikering av grindens läge visar ikonen om grinden är öppen eller stängd.
 
 <img alt="Telefonens startskärm med markering 8 runt widgeten Output5, vars strömknapp är grön." src="./image42.webp" style="width:2.7559055118110236in;height:1.5393700787401574in" />
 
