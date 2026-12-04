@@ -23,7 +23,7 @@
 
 **Swedish manuals (`docs/sv`)** (Sonnet translates page by page, Opus checks; glossary and style from Teletec's Swedish manuals; public since 2026-12-04 after Erik at Teletec settled the terms; apply his further comments glossary first): see `projects/swedish/README.md`, then `TRANSLATION-BRIEF.md`.
 
-**French manuals (`docs/fr`)** (same process as Swedish; Protegus app French strings are the term base; hidden until a native reviewer has checked): see `projects/french/README.md`, then `TRANSLATION-BRIEF.md`.
+**French manuals (`docs/fr`)** (same process as Swedish; Protegus app French strings are the term base; public since 2026-12-04 after Francofa's review; apply further comments glossary first): see `projects/french/README.md`, then `TRANSLATION-BRIEF.md`.
 
 **Protegus app screenshots** (configurator screens from the released web app with sample data, no device or account; the network guard; adding a screen): see `tools/app-screenshots/README.md`, and the `protegus-app-screenshots` skill (`tools/app-screenshots/skill/SKILL.md`).
 

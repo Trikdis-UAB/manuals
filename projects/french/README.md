@@ -27,8 +27,9 @@ page: `progress.md`.
   Daitem). Only the derived terms are here; DSC and Paradox French is Canadian and only shows what
   to avoid.
 
-## French is hidden until reviewed
+## Launched 2026-12-04
 
-Reachable by URL (`/fr/...`), but hidden from the language menu (rule at the end of
-`docs/stylesheets/base.user.v2.css`) and disallowed in `docs/robots.txt`. **Launch** = remove both
-and check the language switch from an English page with no French twin.
+Robin Bonneau (Francofa technical service) reviewed the pages on 2026-12-02; his four corrections
+(Keybus, zone clé, bistable, DSC NEO HS2xxx) went live the same day (PR #56). Français is in the
+language menu and `/fr/` is open to search engines since 2026-12-04. Charles Berno (IXO) was also
+asked; apply any further comments as they come, glossary first.
