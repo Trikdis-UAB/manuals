@@ -8,7 +8,7 @@
 
 Komunikatorius GET skirtas perduoti įvykių pranešimus iš centralės į CSP ir Protegus2 programėlę.
 
-GET komunikatorių galima tiesiogiai prijungti prie centralės klaviatūros magistralės arba nuosekliosios magistralės (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) arba prie centralės telefono komunikatoriaus (kuris palaiko DTMF tonais perduodamą Contact ID ryšio protokolą).
+GET komunikatorių galima tiesiogiai prijungti prie centralės klaviatūros magistralės arba nuosekliosios magistralės (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) arba prie centralės telefono komunikatoriaus (kuris palaiko DTMF tonais perduodamą Contact ID arba SIA FSK).
 
 Komunikatorius perduoda visą informaciją apie įvykius į saugos tarnybos stebėjimo pulto (CSP) imtuvą.
 
@@ -18,7 +18,7 @@ Komunikatorius GET taip pat veikia su Protegus2 programėle. Su Protegus2 vartot
 
 Prijungiamas prie centralės nuosekliosios arba klaviatūros sąsajos arba telefoninės linijos (TIP/RING).
 
-DSC centrales galima prijungti kartu prie klaviatūros magistralės ir prie centralės TIP/RING gnybtų. Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti, o įvykiai siunčiami su pačios centralės Contact ID kodais.
+DSC centrales galima prijungti kartu prie klaviatūros magistralės ir prie centralės TIP/RING gnybtų. Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti, o įvykiai siunčiami su pačios centralės Contact ID arba SIA kodais.
 
 Siunčia įvykius į stebėjimo pulto imtuvą:
 
@@ -395,13 +395,13 @@ Sujunkite komunikatorių su centrale pagal vieną iš žemiau pateiktų prijungi
 <img class="wiring-diagram" alt="Prijungimo schema: DSC centralės klaviatūros sąsaja prie GET. RED jungiamas prie +DC (+12V), BLK – prie -DC, YEL – prie CLK, GRN – prie DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note "Pastaba"
-    Kai prijungta tik klaviatūros magistralė, komunikatorius gauna iš centralės bendras zonų būsenas ir negali atskirti zonos tipo (gaisro, įsilaužimo, vandens nuotėkio ir kt.). Visi aliarmai perduodami kaip bendras aliarmas, Contact ID E130, o kai kurie stebėjimo pultai tokius įvykius apdoroja kitaip nei iš tikrųjų suveikusios zonos tipo įvykius. Kad įvykiai būtų perduodami su pačios centralės Contact ID kodais (pvz., E110 gaisro aliarmui), prijunkite ir TIP/RING gnybtus, žr. p. 3.2.1.2.
+    Kai prijungta tik klaviatūros magistralė, komunikatorius gauna iš centralės bendras zonų būsenas ir negali atskirti zonos tipo (gaisro, įsilaužimo, vandens nuotėkio ir kt.). Visi aliarmai perduodami kaip bendras aliarmas, Contact ID E130, o kai kurie stebėjimo pultai tokius įvykius apdoroja kitaip nei iš tikrųjų suveikusios zonos tipo įvykius. Kad įvykiai būtų perduodami su pačios centralės Contact ID arba SIA kodais (pvz., E110 gaisro aliarmui), prijunkite ir TIP/RING gnybtus, žr. p. 3.2.1.2.
 
 ##### Klaviatūros magistralė ir TIP/RING
 
 <img class="wiring-diagram" alt="Prijungimo schema: DSC centralė prie GET. Klaviatūros sąsaja: RED jungiamas prie +DC (+12V), BLK – prie -DC, YEL – prie CLK, GRN – prie DATA. Telefoninio komunikatoriaus gnybtai: centralės TIP jungiamas prie GET TIP, centralės RING – prie GET RING." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti: per ją nuotoliniu būdu įjungiama ir išjungiama apsauga, gaunamos sričių ir zonų būsenos. Įvykiai perduodami per centralės telefoninį komunikatorių, prijungtą prie TIP/RING gnybtų, todėl jie siunčiami su pačios centralės Contact ID kodais. Kol naudojami TIP/RING gnybtai, įvykiai iš klaviatūros magistralės antrą kartą nesiunčiami.
+Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti: per ją nuotoliniu būdu įjungiama ir išjungiama apsauga, gaunamos sričių ir zonų būsenos. Įvykiai perduodami per centralės telefoninį komunikatorių, prijungtą prie TIP/RING gnybtų, todėl jie siunčiami su pačios centralės Contact ID arba SIA kodais. Kol naudojami TIP/RING gnybtai, įvykiai iš klaviatūros magistralės antrą kartą nesiunčiami.
 
 Kai komunikatorius prijungtas prie centralės klaviatūros magistralės ir TIP/RING gnybtų, tuomet lange „**Centralės sąsaja**“ GET reikia nustatyti:
 
