@@ -8,7 +8,7 @@
 
 Le transmetteur sert à envoyer les messages d’événements de la centrale d’alarme au centre de télésurveillance (CMS) et à l’application Protegus2.
 
-Le transmetteur cellulaire/Ethernet GET se raccorde directement aux centrales DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange et Honeywell. Il peut aussi se raccorder au transmetteur téléphonique d’une centrale (compatible avec le protocole Contact ID transmis par tonalités DTMF).
+Le transmetteur cellulaire/Ethernet GET se raccorde directement aux centrales DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange et Honeywell. Il peut aussi se raccorder au transmetteur téléphonique d’une centrale (compatible avec le protocole Contact ID transmis par tonalités DTMF ou SIA FSK).
 
 Le transmetteur envoie au centre de télésurveillance les informations complètes sur les événements.
 
@@ -18,7 +18,7 @@ Le transmetteur fonctionne avec l’application Protegus2. Avec Protegus2, les u
 
 **Se raccorde au bus série ou au Keybus de la centrale, ou à la ligne téléphonique (TIP/RING).**
 
-Les centrales DSC peuvent être raccordées en même temps au Keybus et aux bornes TIP/RING de la centrale. Le Keybus sert à la commande et à l’état de la centrale, et les événements sont transmis avec les codes Contact ID propres à la centrale.
+Les centrales DSC peuvent être raccordées en même temps au Keybus et aux bornes TIP/RING de la centrale. Le Keybus sert à la commande et à l’état de la centrale, et les événements sont transmis avec les codes Contact ID ou SIA propres à la centrale.
 
 Envoie les événements au récepteur du centre de télésurveillance :
 
@@ -474,13 +474,13 @@ Raccordez le transmetteur à la centrale en suivant l’un des schémas ci-desso
 <img class="wiring-diagram" alt="Schéma de raccordement : Keybus de la centrale DSC vers le GET. RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note
-    Avec le Keybus seul, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. Pour transmettre les événements avec les codes Contact ID propres à la centrale (par exemple E110 pour une alarme incendie), raccordez aussi les bornes TIP/RING, voir 3.3.1.2.
+    Avec le Keybus seul, le transmetteur reçoit de la centrale l’état général des zones et ne peut pas en connaître le type (incendie, intrusion, fuite d’eau, etc.). Toutes les alarmes sont transmises comme alarme générale, Contact ID E130, et certains centres de télésurveillance traitent ces événements autrement que le type de zone réellement déclenché. Pour transmettre les événements avec les codes Contact ID ou SIA propres à la centrale (par exemple E110 pour une alarme incendie), raccordez aussi les bornes TIP/RING, voir 3.3.1.2.
 
 ##### Keybus et TIP/RING
 
 <img class="wiring-diagram" alt="Schéma de raccordement : centrale DSC vers le GET. Keybus : RED vers +DC (+12V), BLK vers -DC, YEL vers CLK, GRN vers DATA. Bornes du transmetteur téléphonique : TIP de la centrale vers TIP du GET, RING de la centrale vers RING du GET." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-Le Keybus sert à la commande et à l’état de la centrale : armement/désarmement à distance, états des partitions et des zones. Les événements sont transmis par le transmetteur téléphonique de la centrale raccordé aux bornes TIP/RING, donc avec les codes Contact ID propres à la centrale. Les événements du Keybus ne sont pas envoyés une seconde fois tant que TIP/RING est utilisé.
+Le Keybus sert à la commande et à l’état de la centrale : armement/désarmement à distance, états des partitions et des zones. Les événements sont transmis par le transmetteur téléphonique de la centrale raccordé aux bornes TIP/RING, donc avec les codes Contact ID ou SIA propres à la centrale. Les événements du Keybus ne sont pas envoyés une seconde fois tant que TIP/RING est utilisé.
 
 Lorsque vous raccordez le transmetteur au Keybus et aux bornes TIP/RING de la centrale, vous devez définir les paramètres suivants du transmetteur GET dans la fenêtre **Panel settings** :
 
