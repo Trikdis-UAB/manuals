@@ -8,7 +8,7 @@
 
 El comunicador está diseñado para transmitir mensajes sobre eventos del panel de control al Centro de Monitoreo y a la aplicación Protegus2.
 
-El comunicador celular GET se puede conectar directamente a los paneles de control (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) o a un comunicador telefónico (que admite el protocolo de comunicación Contact ID transmitido por tonos DTMF) del panel de control.
+El comunicador celular GET se puede conectar directamente a los paneles de control (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) o a un comunicador telefónico (que admite Contact ID transmitido por tonos DTMF o SIA FSK) del panel de control.
 
 Comunicador funciona con la aplicación Protegus2. Con Protegus2 los usuarios pueden controlar su sistema de alarma de forma remota y recibir notificaciones sobre eventos del sistema de seguridad. La aplicación Protegus2 funciona con todos los paneles de control de seguridad de varios fabricantes a los que está conectado el comunicador GET. El comunicador puede transmitir notificaciones de eventos a la CRA y trabajar con Protegus2 simultáneamente.
 
@@ -16,7 +16,7 @@ Comunicador funciona con la aplicación Protegus2. Con Protegus2 los usuarios pu
 
 El comunicador GET se puede conectar al bus serie (Serial bus) o al bus de teclado (Keypad bus) o al comunicador telefónico (TIP/RING) del panel de control.
 
-Los paneles DSC se pueden conectar al mismo tiempo al bus de teclado y a los terminales TIP/RING del panel. El bus de teclado se utiliza para el control y el estado del panel, y los eventos se envían con los códigos Contact ID propios del panel.
+Los paneles DSC se pueden conectar al mismo tiempo al bus de teclado y a los terminales TIP/RING del panel. El bus de teclado se utiliza para el control y el estado del panel, y los eventos se envían con los códigos Contact ID o SIA propios del panel.
 
 Envía eventos al receptor en una CRA:
 
@@ -394,13 +394,13 @@ Siguiendo uno de estos diagramas provistos a continuación, conecte el comunicad
 <img class="wiring-diagram" alt="Diagrama de conexión: bus de datos del panel DSC a GET. RED a +DC (+12V), BLK a -DC, YEL a CLK y GRN a DATA." src="./wiring-dsc.webp" width="503" height="517" />
 
 !!! note "Nota"
-    Solo con el bus de teclado, el comunicador recibe del panel los estados generales de las zonas y no puede distinguir el tipo de zona (incendio, robo, fuga de agua, etc.). Todas las alarmas se envían como alarma general, Contact ID E130, y algunas CRA gestionan estos eventos de forma distinta a la del tipo de zona que realmente se activó. Para enviar los eventos con los códigos Contact ID propios del panel (por ejemplo, E110 para una alarma de incendio), conecte también los terminales TIP/RING; consulte la sección 3.2.1.2.
+    Solo con el bus de teclado, el comunicador recibe del panel los estados generales de las zonas y no puede distinguir el tipo de zona (incendio, robo, fuga de agua, etc.). Todas las alarmas se envían como alarma general, Contact ID E130, y algunas CRA gestionan estos eventos de forma distinta a la del tipo de zona que realmente se activó. Para enviar los eventos con los códigos Contact ID o SIA propios del panel (por ejemplo, E110 para una alarma de incendio), conecte también los terminales TIP/RING; consulte la sección 3.2.1.2.
 
 ##### Bus de teclado y TIP/RING
 
 <img class="wiring-diagram" alt="Diagrama de conexión: panel DSC a GET. Bus de datos: RED a +DC (+12V), BLK a -DC, YEL a CLK y GRN a DATA. Terminales del comunicador telefónico: TIP del panel a TIP de GET y RING del panel a RING de GET." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-El bus de teclado se utiliza para el control y el estado del panel: armado/desarmado remoto y estados de las particiones y las zonas. Los eventos se envían a través del comunicador telefónico del panel conectado a los terminales TIP/RING, por lo que llegan con los códigos Contact ID propios del panel. Mientras se utiliza TIP/RING, los eventos del bus de teclado no se envían por segunda vez.
+El bus de teclado se utiliza para el control y el estado del panel: armado/desarmado remoto y estados de las particiones y las zonas. Los eventos se envían a través del comunicador telefónico del panel conectado a los terminales TIP/RING, por lo que llegan con los códigos Contact ID o SIA propios del panel. Mientras se utiliza TIP/RING, los eventos del bus de teclado no se envían por segunda vez.
 
 Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del panel de control, debe realizar las siguientes configuraciones para el comunicador GET en la ventana “**Configuración del panel**”:
 
