@@ -9,7 +9,7 @@
 
 Larmsändaren är avsedd att överföra händelsemeddelanden från centralapparaten till larmcentralen (CMS, Central Monitoring Station) och till appen Protegus2.
 
-Larmsändaren GT+ med mobilanslutning kan anslutas direkt till centralapparater (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) eller till centralapparatens telefonuppringare (som stöder protokollet Contact ID överfört med DTMF-toner).
+Larmsändaren GT+ med mobilanslutning kan anslutas direkt till centralapparater (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) eller till centralapparatens telefonuppringare (som stöder Contact ID överfört med DTMF-toner eller SIA FSK).
 
 Larmsändaren överför fullständig händelseinformation till larmcentralen.
 
@@ -19,7 +19,7 @@ Larmsändaren fungerar också med appen Protegus2. Med Protegus2 kan användarna
 
 **Ansluts till centralapparatens seriella buss, knappsatsbuss eller telefonlinje (TIP/RING).**
 
-DSC-centralapparater kan anslutas till knappsatsbussen och till centralapparatens TIP/RING-plintar samtidigt. Knappsatsbussen används för styrning och för centralapparatens status, och händelserna rapporteras med centralapparatens egna Contact ID-koder.
+DSC-centralapparater kan anslutas till knappsatsbussen och till centralapparatens TIP/RING-plintar samtidigt. Knappsatsbussen används för styrning och för centralapparatens status, och händelserna rapporteras med centralapparatens egna Contact ID- eller SIA-koder.
 
 Skickar händelser till larmcentralens mottagare:
 
@@ -87,7 +87,7 @@ Skickar händelser till larmcentralens mottagare:
 
 DSC-centralapparater kan anslutas enbart till knappsatsbussen, eller till knappsatsbussen och TIP/RING-plintarna samtidigt (se 3.2.1).
 
-\*Centralapparater från andra tillverkare ansluts till GT+-larmsändaren via centralapparatens TIP/RING-plintar (som stöder protokollet Contact ID överfört med DTMF-toner).
+\*Centralapparater från andra tillverkare ansluts till GT+-larmsändaren via centralapparatens TIP/RING-plintar (som stöder Contact ID överfört med DTMF-toner eller SIA FSK).
 
 ### Larmsändarens modelltyper 
 
@@ -361,7 +361,7 @@ Anslut larmsändaren till centralapparaten enligt något av kopplingsschemana ne
 <img class="wiring-diagram" alt="Kopplingsschema: DSC-centralapparatens knappsatsbuss till GT+. RED till +DC, BLK till -DC, YEL till CLK, GRN till DATA." src="./wiring-dsc.webp" width="545" height="480" />
 
 !!! note "Obs!"
-    Enbart med knappsatsbussen får larmsändaren sektionernas allmänna tillstånd från centralapparaten och kan inte avgöra sektionstypen (brand, inbrott, vattenläckage osv.). Alla larm rapporteras som ett allmänt larm, Contact ID E130, och en del larmcentraler hanterar dessa händelser på ett annat sätt än den sektionstyp som faktiskt löstes ut. För att rapportera händelser med centralapparatens egna Contact ID-koder (till exempel E110 för brandlarm), anslut även TIP/RING-plintarna, se 3.2.1.2.
+    Enbart med knappsatsbussen får larmsändaren sektionernas allmänna tillstånd från centralapparaten och kan inte avgöra sektionstypen (brand, inbrott, vattenläckage osv.). Alla larm rapporteras som ett allmänt larm, Contact ID E130, och en del larmcentraler hanterar dessa händelser på ett annat sätt än den sektionstyp som faktiskt löstes ut. För att rapportera händelser med centralapparatens egna Contact ID- eller SIA-koder (till exempel E110 för brandlarm), anslut även TIP/RING-plintarna, se 3.2.1.2.
 
     En 2-tråds rökdetektor på centralapparatens PGM2-plint (PGM2-alternativ 04) rapporteras som Contact ID E140, allmänt larm, och inte som brandlarm E111. För att rapportera den som brand, anslut även TIP/RING-plintarna.
 
@@ -369,7 +369,7 @@ Anslut larmsändaren till centralapparaten enligt något av kopplingsschemana ne
 
 <img class="wiring-diagram" alt="Kopplingsschema: DSC-centralapparat till GT+. Knappsatsbuss: RED till +DC (+12V), BLK till -DC, YEL till CLK, GRN till DATA. Plintar för telefonuppringare: centralapparatens TIP till GT+ TIP, centralapparatens RING till GT+ RING." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
 
-Knappsatsbussen används för styrning och för centralapparatens status: fjärrstyrd tillkoppling/frånkoppling samt tillstånd för områden och sektioner. Händelserna rapporteras via centralapparatens uppringare som är ansluten till TIP/RING-plintarna, så de skickas med centralapparatens egna Contact ID-koder. Händelser från knappsatsbussen skickas inte en andra gång så länge TIP/RING används.
+Knappsatsbussen används för styrning och för centralapparatens status: fjärrstyrd tillkoppling/frånkoppling samt tillstånd för områden och sektioner. Händelserna rapporteras via centralapparatens uppringare som är ansluten till TIP/RING-plintarna, så de skickas med centralapparatens egna Contact ID- eller SIA-koder. Händelser från knappsatsbussen skickas inte en andra gång så länge TIP/RING används.
 
 När du ansluter larmsändaren både till knappsatsbussen och till centralapparatens TIP/RING-plintar måste du göra följande inställningar för GT+-larmsändaren i fönstret ”**Panel settings**”:
 

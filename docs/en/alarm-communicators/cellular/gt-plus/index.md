@@ -9,7 +9,7 @@
 
 The communicator is designed to transmit event messages from the control panel to the CMS (Central Monitoring Station) and the Protegus2 application.
 
-The GT+ cellular communicator can be directly connected to control panels (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) or to a telephone communicator (which supports the Contact ID communication protocol transmitted by DTMF tones) of the control panel.
+The GT+ cellular communicator can be directly connected to control panels (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) or to a telephone communicator (which support Contact ID transmitted by DTMF tones, or SIA FSK) of the control panel.
 
 Communicator transmits full event information to the Central Monitoring Station.
 
@@ -19,7 +19,7 @@ Communicator also works with Protegus2 application. With Protegus2 users can con
 
 **Connects to the control panel's serial or keyboard bus or telephone line (TIP/RING).**
 
-DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID codes.
+DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID or SIA codes.
 
 Sends events to monitoring station receiver:
 
@@ -87,7 +87,7 @@ Sends events to monitoring station receiver:
 
 DSC panels can be connected to the keypad bus only, or to the keypad bus and the TIP/RING terminals together (see 3.2.1).
 
-\*Other manufacturers' control panels connect to the GT+ communicator via the control panel's TIP/RING terminals (which supports the Contact ID communication protocol transmitted by DTMF tones) of the control panel.
+\*Other manufacturers' control panels connect to the GT+ communicator via the control panel's TIP/RING terminals (which support Contact ID transmitted by DTMF tones, or SIA FSK) of the control panel.
 
 ### Communicator model types 
 
@@ -362,7 +362,7 @@ Following one of the schematics provided below, connect communicator to the cont
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel keypad bus to GT+. RED to +DC, BLK to -DC, YEL to CLK, GRN to DATA." src="./wiring-dsc.webp" width="545" height="480" />
 
 !!! note
-    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.2.1.2.
+    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID or SIA codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.2.1.2.
 
     A 2-wire smoke detector on the panel's PGM2 terminal (PGM2 option 04) is reported as Contact ID E140, general alarm, not as fire alarm E111. To report it as fire, connect the TIP/RING terminals as well.
 
@@ -370,7 +370,7 @@ Following one of the schematics provided below, connect communicator to the cont
 
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel to GT+. Keypad bus: RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA. Telephone line communicator terminals: panel TIP to GT+ TIP, panel RING to GT+ RING." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
 
-The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
+The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID or SIA codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
 
 When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GT+ communicator in the “**Panel settings**” window:
 

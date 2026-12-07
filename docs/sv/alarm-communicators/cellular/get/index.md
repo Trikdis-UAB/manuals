@@ -8,7 +8,7 @@
 
 Larmsändaren är avsedd att överföra händelsemeddelanden från centralapparaten till larmcentralen (CMS, Central Monitoring Station) och till appen Protegus2.
 
-Larmsändaren GET med mobil- och Ethernetanslutning kan anslutas direkt till centralapparater från DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange och Honeywell. Larmsändaren kan också anslutas till centralapparaternas telefonuppringare (som stöder protokollet Contact ID överfört med DTMF-toner).
+Larmsändaren GET med mobil- och Ethernetanslutning kan anslutas direkt till centralapparater från DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange och Honeywell. Larmsändaren kan också anslutas till centralapparaternas telefonuppringare (som stöder Contact ID överfört med DTMF-toner eller SIA FSK).
 
 Larmsändaren överför fullständig händelseinformation till larmcentralen.
 
@@ -18,7 +18,7 @@ Larmsändaren fungerar med appen Protegus2. Med Protegus2 kan användarna styra 
 
 **Ansluts till centralapparatens seriella buss, knappsatsbuss eller telefonlinje (TIP/RING).**
 
-DSC-centralapparater kan anslutas till knappsatsbussen och till centralapparatens TIP/RING-plintar samtidigt. Knappsatsbussen används för styrning och för centralapparatens status, och händelserna rapporteras med centralapparatens egna Contact ID-koder.
+DSC-centralapparater kan anslutas till knappsatsbussen och till centralapparatens TIP/RING-plintar samtidigt. Knappsatsbussen används för styrning och för centralapparatens status, och händelserna rapporteras med centralapparatens egna Contact ID- eller SIA-koder.
 
 Skickar händelser till larmcentralens mottagare:
 
@@ -473,13 +473,13 @@ Anslut larmsändaren till centralapparaten enligt något av kopplingsschemana ne
 <img class="wiring-diagram" alt="Kopplingsschema: DSC-centralapparatens knappsatsbuss till GET. RED till +DC (+12V), BLK till -DC, YEL till CLK, GRN till DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note "Obs!"
-    Enbart med knappsatsbussen får larmsändaren sektionernas allmänna tillstånd från centralapparaten och kan inte avgöra sektionstypen (brand, inbrott, vattenläckage osv.). Alla larm rapporteras som ett allmänt larm, Contact ID E130, och en del larmcentraler hanterar dessa händelser på ett annat sätt än den sektionstyp som faktiskt löstes ut. För att rapportera händelser med centralapparatens egna Contact ID-koder (till exempel E110 för brandlarm), anslut även TIP/RING-plintarna, se 3.3.1.2.
+    Enbart med knappsatsbussen får larmsändaren sektionernas allmänna tillstånd från centralapparaten och kan inte avgöra sektionstypen (brand, inbrott, vattenläckage osv.). Alla larm rapporteras som ett allmänt larm, Contact ID E130, och en del larmcentraler hanterar dessa händelser på ett annat sätt än den sektionstyp som faktiskt löstes ut. För att rapportera händelser med centralapparatens egna Contact ID- eller SIA-koder (till exempel E110 för brandlarm), anslut även TIP/RING-plintarna, se 3.3.1.2.
 
 ##### Knappsatsbuss och TIP/RING
 
 <img class="wiring-diagram" alt="Kopplingsschema: DSC-centralapparat till GET. Knappsatsbuss: RED till +DC (+12V), BLK till -DC, YEL till CLK, GRN till DATA. Plintar för telefonuppringare: centralapparatens TIP till GET TIP, centralapparatens RING till GET RING." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-Knappsatsbussen används för styrning och för centralapparatens status: fjärrstyrd tillkoppling/frånkoppling samt tillstånd för områden och sektioner. Händelserna rapporteras via centralapparatens uppringare som är ansluten till TIP/RING-plintarna, så de skickas med centralapparatens egna Contact ID-koder. Händelser från knappsatsbussen skickas inte en andra gång så länge TIP/RING används.
+Knappsatsbussen används för styrning och för centralapparatens status: fjärrstyrd tillkoppling/frånkoppling samt tillstånd för områden och sektioner. Händelserna rapporteras via centralapparatens uppringare som är ansluten till TIP/RING-plintarna, så de skickas med centralapparatens egna Contact ID- eller SIA-koder. Händelser från knappsatsbussen skickas inte en andra gång så länge TIP/RING används.
 
 När du ansluter larmsändaren både till knappsatsbussen och till centralapparatens TIP/RING-plintar måste du göra följande inställningar för GET-larmsändaren i fönstret ”**Panel settings**”:
 

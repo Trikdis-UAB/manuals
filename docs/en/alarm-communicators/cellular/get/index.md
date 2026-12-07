@@ -8,7 +8,7 @@
 
 The communicator is designed to transmit event messages from the control panel to the CMS (Central Monitoring Station) and the Protegus2 application.
 
-Cellular/Ethernet communicator GET can be directly connected to DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell control panels. The communicator can also be connected to the telephone communicators (which supports the Contact ID communication protocol transmitted by DTMF tones) of control panels.
+Cellular/Ethernet communicator GET can be directly connected to DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell control panels. The communicator can also be connected to the telephone communicators (which support Contact ID transmitted by DTMF tones, or SIA FSK) of control panels.
 
 Communicator transmits full event information to the Central Monitoring Station.
 
@@ -18,7 +18,7 @@ Communicator works with Protegus2 application. With Protegus2 users can control 
 
 **Connects to the control panel's serial or keyboard bus or telephone line (TIP/RING).**
 
-DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID codes.
+DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID or SIA codes.
 
 Sends events to monitoring station receiver:
 
@@ -474,13 +474,13 @@ Following one of the schematics provided below, connect communicator to the cont
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel keypad bus to GET. RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note
-    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.3.1.2.
+    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID or SIA codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.3.1.2.
 
 ##### Keypad bus and TIP/RING
 
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel to GET. Keypad bus: RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA. Telephone line communicator terminals: panel TIP to GET TIP, panel RING to GET RING." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
+The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID or SIA codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
 
 When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GET communicator in the “**Panel settings**” window:
 
