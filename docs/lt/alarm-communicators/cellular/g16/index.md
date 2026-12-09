@@ -1052,19 +1052,19 @@ Norint atkurti komunikatoriaus gamyklinius nustatymus, reikia nuspausti programo
     
     4.  Prisiregistravęs prie tinklo („NETWORK" LED šviečia žaliai ir mirksi
         geltonai).
-2.  Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
+1.  Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
-3.  Lauke **Nuotolinė prieiga** įveskite komunikatoriaus *IMEI/Unikalus ID* numerį. Šį numerį rasite ant įrenginio pakuotės ir nugarėlės lipduko.
+2.  Lauke **Nuotolinė prieiga** įveskite komunikatoriaus *IMEI/Unikalus ID* numerį. Šį numerį rasite ant įrenginio pakuotės ir nugarėlės lipduko.
 
 <img alt="TrikdisConfig pradinis langas: viršuje „USB prisijungimas“ su išskleidžiamuoju lauku „Konfigūravimo programa“ ir mygtuku „OK“. Apačioje „Nuotolinė prieiga“: raudonai pažymėti laukas „Unikalus ID“ ir mygtukas „Konfigūravimas“; šalia yra laukas „Sistemos pavadinimas“ ir mygtukas „Valdymas“." src="./image56.webp" style="width:7.086614173228346in;height:2.874015748031496in" />
 
-4.  (Nebūtina) Langelyje **Sistemos pavadinimas** įveskite norimą komunikatoriaus pavadinimą.
+3.  (Nebūtina) Langelyje **Sistemos pavadinimas** įveskite norimą komunikatoriaus pavadinimą.
 
-5.  Paspauskite **Konfigūravimas**.
+4.  Paspauskite **Konfigūravimas**.
 
-6.  Atsidariusiame lange paspauskite **Skaityti [F4]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą.
+5.  Atsidariusiame lange paspauskite **Skaityti [F4]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą.
 
-7.  Nustatykite norimus nustatymus ir pabaigę nuspauskite **Įrašyti [F5]**.
+6.  Nustatykite norimus nustatymus ir pabaigę nuspauskite **Įrašyti [F5]**.
 
 ## GSM komunikatoriaus *G16* testavimas 
 

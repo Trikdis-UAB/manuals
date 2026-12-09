@@ -535,11 +535,11 @@ With TrikdisConfig you can change the controller’s settings (if default settin
 
 <img alt="Three drawings, left to right: hold the controller and insert a flat-head screwdriver into the lid slot; move the screwdriver downward to release the lid; locate the USB Mini-B connector." src="./image47.webp" style="width:5.905511811023622in;height:1.562992125984252in" />
 
-1.  Connect the controller to a computer using a USB Mini-B cable.
+3.  Connect the controller to a computer using a USB Mini-B cable.
 
-2.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the controller configuration window.
+4.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the controller configuration window.
 
-3.  Click **Read [F4]** to see current controller parameters. If prompted, enter administrator’s or installer’s code in the pop-up window.
+5.  Click **Read [F4]** to see current controller parameters. If prompted, enter administrator’s or installer’s code in the pop-up window.
 
 !!! note
     The button **Read [F4]** will make the program read and show the

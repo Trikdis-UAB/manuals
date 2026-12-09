@@ -297,9 +297,9 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     <img alt="Logiciel TrikdisConfig, fenêtre User reporting, onglet PROTEGUS Cloud, deux champs en surbrillance : case Enable connection (5) cochée, PROTEGUS Cloud access Code (6) réglé sur 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9606299212598426in" />
 
-    4. Cochez la case **Enable connection** pour la connexion à Protegus Cloud.
+    5. Cochez la case **Enable connection** pour la connexion à Protegus Cloud.
 
-    2.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs le saisissent pour ajouter le système à l’application Protegus2 (mot de passe par défaut : 123456).
+    6.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs le saisissent pour ajouter le système à l’application Protegus2 (mot de passe par défaut : 123456).
 
     **Dans la fenêtre Network settings :**
 
@@ -307,17 +307,17 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     Ces paramètres sont à définir si le transmetteur est raccordé à un réseau LAN.
 
-    3. Cochez **Use DHCP** pour que le transmetteur lise automatiquement les paramètres du réseau informatique (masque de sous-réseau, passerelle) et se voie attribuer une adresse IP.
+    7. Cochez **Use DHCP** pour que le transmetteur lise automatiquement les paramètres du réseau informatique (masque de sous-réseau, passerelle) et se voie attribuer une adresse IP.
 
     <img alt="Logiciel TrikdisConfig, fenêtre Network settings, onglet SIM1, quatre champs en surbrillance : SIM card PIN (8) réglé sur 1111, APN (9) réglé sur « internet », DNS 1 (10) et DNS 2 (11) laissés vides." src="./image11.webp" style="width:7.086614173228346in;height:2.9173228346456694in" />
 
     Ces paramètres sont à définir si une carte SIM (ou deux cartes SIM) est insérée dans le transmetteur.
 
-    4. Saisissez le code **SIM card PIN**.
+    8. Saisissez le code **SIM card PIN**.
 
-    2.  Modifiez le nom de l'**APN**. L'**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
+    9.  Modifiez le nom de l'**APN**. L'**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-    3.  **DNS1, DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+    10.  **DNS1, DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
     **Dans la fenêtre CMS reporting :**
 

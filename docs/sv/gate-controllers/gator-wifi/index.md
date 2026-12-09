@@ -348,11 +348,11 @@ Med TrikdisConfig kan du ändra inställningarna för GATOR WiFi enligt beskrivn
 
 <img alt="Två ritningar visar en platt skruvmejsel som förs in vid lockets övre kant på GATOR WiFi. Den högra ritningen visar skruvmejseln som rör sig nedåt; den vänstra visar locket som flyttas åt vänster. En USB Mini-B-kontakt är markerad bredvid enheten." src="./image43.webp" style="width:6.881889763779528in;height:1.8503937007874016in" />
 
-1.  Anslut GATOR WiFi till en dator med en USB Mini-B-kabel.
+3.  Anslut GATOR WiFi till en dator med en USB Mini-B-kabel.
 
-2.  Starta konfigurationsprogrammet TrikdisConfig. Programmet identifierar den anslutna enheten automatiskt och öppnar konfigureringsfönstret för GATOR WiFi automatiskt.
+4.  Starta konfigurationsprogrammet TrikdisConfig. Programmet identifierar den anslutna enheten automatiskt och öppnar konfigureringsfönstret för GATOR WiFi automatiskt.
 
-3.  Klicka på **Read [F4]** för att se aktuella parametrar för GATOR WiFi. Ange vid uppmaning administratörens kod i fönstret som öppnas.
+5.  Klicka på **Read [F4]** för att se aktuella parametrar för GATOR WiFi. Ange vid uppmaning administratörens kod i fönstret som öppnas.
 
 !!! note "Obs!"
     Knappen **Read [F4]** gör att programmet läser och visar de

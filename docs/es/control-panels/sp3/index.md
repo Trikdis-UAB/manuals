@@ -1244,17 +1244,17 @@ El panel de seguridad „FLEXi“ SP3 se actualiza a la versión de firmware 4 (
 
 <img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra RF-LORA receiver en Expander ID1, área 1, mientras se edita el campo Núm. de Serie." src="./image70.webp" style="width:7.086614173228346in;height:1.7322834645669292in" />
 
-3. Haga clic en **Escribir [F5]**.
+8. Haga clic en **Escribir [F5]**.
 
-2.  Desconecte el cable USB Mini-B.
+9.  Desconecte el cable USB Mini-B.
 
-3.  Espere 1 minuto para que el **„*FLEXi” SP3 y el RF-LORA*** se conecten.
+10.  Espere 1 minuto para que el **„*FLEXi” SP3 y el RF-LORA*** se conecten.
 
-4.  Conecte el cable USB Mini-B a “FLEXi” SP3.
+11.  Conecte el cable USB Mini-B a “FLEXi” SP3.
 
-5.  Haga clic en **Leer [F4]**.
+12.  Haga clic en **Leer [F4]**.
 
-6.  La versión de firmware del RF-LORA aparecerá en la ventana **„Módulos”**.
+13.  La versión de firmware del RF-LORA aparecerá en la ventana **„Módulos”**.
 
 <img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra un RF-LORA receiver registrado en Expander ID1, área 1, con versión de firmware RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
 
@@ -1326,11 +1326,11 @@ Al registrar sensores, el módulo *RF-LORA* debe estar al menos a 1 m de los sen
 
 <img alt="TrikdisConfig, ventana Se encontró un nuevo dispositivo. Se detectó un PIR de esquina; Número de zona está establecido en 1 y Definición de zona en Instantaneo. Los campos y el botón Guardar están resaltados en rojo." src="./image77.webp" style="width:3.0708661417322833in;height:2.1811023622047245in" />
 
-4. El sensor inalámbrico está incluido en la lista de sensores.
+7. El sensor inalámbrico está incluido en la lista de sensores.
 
-2.  Si necesita agregar el siguiente sensor, presione el botón "**TAMPER**" en el sensor. Y realice los ajustes descritos anteriormente.
+8.  Si necesita agregar el siguiente sensor, presione el botón "**TAMPER**" en el sensor. Y realice los ajustes descritos anteriormente.
 
-3.  Haga clic en **„Dejar de emparejamiento”** para completar el registro de sensores inalámbricos.
+9.  Haga clic en **„Dejar de emparejamiento”** para completar el registro de sensores inalámbricos.
 
 <img alt="TrikdisConfig, ventana Modo de emparejamiento. Se encontró un nuevo dispositivo, identificado como PIR de esquina; están resaltados el aviso y el botón Dejar de emparejamiento." src="./image78.webp" style="width:3.7401574803149606in;height:2.6535433070866143in" />
 
@@ -1385,19 +1385,19 @@ Todos los sensores inalámbricos se pueden vincular simultáneamente. Inserte la
 
 <img alt="Dibujo de la parte posterior de un sensor inalámbrico abierto. Una flecha roja etiquetada «Tamper» señala el interruptor antisabotaje con resorte situado cerca de la esquina superior izquierda." src="./image76.webp" style="width:1.7733366141732283in;height:2.37667104111986in" />
 
-2. En el módulo RF-LORA, el indicador “**DATA/TROUBLE**” se volverá verde por un corto tiempo (esto significa que el sensor está registrado).
+8. En el módulo RF-LORA, el indicador “**DATA/TROUBLE**” se volverá verde por un corto tiempo (esto significa que el sensor está registrado).
 
-2.  Después de unos segundos, el indicador “**DATA/TROUBLE**” comenzará a parpadear en verde/rojo nuevamente.
+9.  Después de unos segundos, el indicador “**DATA/TROUBLE**” comenzará a parpadear en verde/rojo nuevamente.
 
-3.  Si necesita agregar el siguiente sensor, presione el botón "**TAMPER**" en el sensor.
+10.  Si necesita agregar el siguiente sensor, presione el botón "**TAMPER**" en el sensor.
 
-4.  Para completar el registro de sensores inalámbricos, debe presionar y mantener presionado el botón “**LEARN**” hasta que el indicador “**DATA/TROUBLE**” deje de parpadear en verde/rojo. Suelte el botón "**LEARN**". El transceptor RF-LORA ha salido del modo de registro.
+11.  Para completar el registro de sensores inalámbricos, debe presionar y mantener presionado el botón “**LEARN**” hasta que el indicador “**DATA/TROUBLE**” deje de parpadear en verde/rojo. Suelte el botón "**LEARN**". El transceptor RF-LORA ha salido del modo de registro.
 
-5.  Conecte el cable USB Mini-B al “FLEXi” SP3.
+12.  Conecte el cable USB Mini-B al “FLEXi” SP3.
 
-6.  Ejecute TrikdisConfig. Presione el botón **Leer [F4].**
+13.  Ejecute TrikdisConfig. Presione el botón **Leer [F4].**
 
-7.  TrikdisConfig mostrará una lista de sensores inalámbricos registrados en la ventana **„Sensores inalámbricos”**. El campo "**Núm. de serie**" contendrá el número de serie.
+14.  TrikdisConfig mostrará una lista de sensores inalámbricos registrados en la ventana **„Sensores inalámbricos”**. El campo "**Núm. de serie**" contendrá el número de serie.
 
 <img alt="TrikdisConfig, ventana Sensores inalámbricos. La primera fila resaltada muestra ID 1 y Tipo de dispositivo PIR de esquina; la columna Núm. de serie contiene el identificador del sensor." src="./image80.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
 

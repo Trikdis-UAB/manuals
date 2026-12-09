@@ -27,6 +27,8 @@
 
 **TrikdisConfig download link** (every "download TrikdisConfig" step carries a direct link to the file trikdis.com's Download button points to, labelled per language; Joy can give it because it is in the manuals. A newly converted manual gets it with `python3 Scripts/check_trikdisconfig_link.py --add <link>`; a weekly workflow checks the link is still the site's and still downloads, and `--fix` rewrites every copy when the site moves the file): see `Scripts/check_trikdisconfig_link.py`.
 
+**Numbered steps out of order** (the conversion split procedures at screenshots, and each list keeps its source start number, so pages showed 1, 1, 2 or 4, 2; the screenshot callouts are the truth; renumber with `--fix` after reviewing): see `tools/list-numbering/check_list_numbering.py`.
+
 **Protegus app screenshots** (configurator screens from the released web app with sample data, no device or account; the network guard; adding a screen): see `tools/app-screenshots/README.md`, and the `protegus-app-screenshots` skill (`tools/app-screenshots/skill/SKILL.md`).
 
 ## Credentials & API access

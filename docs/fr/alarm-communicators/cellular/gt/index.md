@@ -245,21 +245,21 @@ Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/
 
 <img alt="Logiciel TrikdisConfig, fenêtre User reporting, onglet PROTEGUS Cloud : case Enable connection cochée (en surbrillance), champ PROTEGUS Cloud access Code réglé sur 123456 (en surbrillance)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-4.  Cochez la case **Enable connection** pour la connexion à Protegus Cloud.
+5.  Cochez la case **Enable connection** pour la connexion à Protegus Cloud.
 
-5.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs le saisissent pour ajouter le système à l’application Protegus2 (mot de passe par défaut : 123456). Important : si vous modifiez le code dans TrikdisConfig, vous devez aussi le modifier dans l’application Protegus2.
+6.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs le saisissent pour ajouter le système à l’application Protegus2 (mot de passe par défaut : 123456). Important : si vous modifiez le code dans TrikdisConfig, vous devez aussi le modifier dans l’application Protegus2.
 
 **Dans la fenêtre SIM card :**
 
 <img alt="Logiciel TrikdisConfig, fenêtre Network settings, onglet SIM1, groupe SIM card : SIM card PIN réglé sur 1111 (en surbrillance), APN réglé sur « internet » (en surbrillance), champs DNS 1 et DNS 2 vides (tous deux en surbrillance)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
-3.  Saisissez le code **SIM card PIN**.
+7.  Saisissez le code **SIM card PIN**.
 
-4.  Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
+8.  Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-5.  Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+9.  Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-6.  Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+10.  Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur le bouton **Write \[F5\]** et débranchez le câble USB.
 

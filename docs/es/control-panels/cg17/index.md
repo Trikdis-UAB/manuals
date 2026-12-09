@@ -212,11 +212,11 @@ Antes de comenzar la instalación, asegúrese de tener los componentes necesario
 
 <img alt="Tres dibujos: un destornillador de cabeza plana se inserta en la ranura del borde superior de la cubierta del CG17. Las flechas indican movimientos hacia la izquierda y hacia abajo para abrirla. El último dibujo señala el conector interno USB Mini-B." src="./image6.webp" style="width:5.889763779527559in;height:1.5590551181102361in" />
 
-1.  Usando el cable USB mini-B conecte el CG17 a la computadora.
+3.  Usando el cable USB mini-B conecte el CG17 a la computadora.
 
-2.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el CG17 conectado y abrirá una ventana para su configuración.
+4.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el CG17 conectado y abrirá una ventana para su configuración.
 
-3.  De clic en **Leer (F4)** para leer la información sobre los parámetros del CG17 e ingrese el código del Administrador o del Instalador en la ventana saliente.
+5.  De clic en **Leer (F4)** para leer la información sobre los parámetros del CG17 e ingrese el código del Administrador o del Instalador en la ventana saliente.
 
 A continuación, describimos qué configuraciones deben establecerse para que el CG17 comience a enviar eventos a la CRA y para permitir que el sistema de seguridad se controle por la app de Protegus2.
 
@@ -597,11 +597,11 @@ Haga clic en **Escribir [F5]** después de realizar cambios. Espere a que se com
 
 <img alt="Tres pasos dibujados muestran un destornillador de punta plana que abre la carcasa del CG17 por el lateral y por la parte inferior, seguidos de un detalle de la ubicación del puerto USB Mini-B interno." src="./image44.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Conecte el CG17 a una computadora con un cable USB Mini-B.
+3.  Conecte el CG17 a una computadora con un cable USB Mini-B.
 
-2.  Inicie el programa de configuración TrikdisConfig. El programa reconocerá automáticamente el dispositivo conectado y abrirá automáticamente la ventana de configuración CG17.
+4.  Inicie el programa de configuración TrikdisConfig. El programa reconocerá automáticamente el dispositivo conectado y abrirá automáticamente la ventana de configuración CG17.
 
-3.  Haga clic en el botón **Leer [F4]** para ver los parámetros actuales del CG17. Si se le solicita, ingrese el código de administrador o instalador en la ventana emergente.
+5.  Haga clic en el botón **Leer [F4]** para ver los parámetros actuales del CG17. Si se le solicita, ingrese el código de administrador o instalador en la ventana emergente.
 
 ### Descripción de la barra de estado de TrikdisConfig 
 
@@ -1733,23 +1733,23 @@ Control de salidas OUT utilizando llamadas telefónicas:
 
 <img alt="TrikdisConfig, ventana principal: están resaltados el campo «ID único» de «Acceso remoto» y el botón «Control»." src="./image90.webp" style="width:7.086614173228346in;height:2.4015748031496065in" />
 
-1.  Presione “**Control**”**.**
+4.  Presione “**Control**”**.**
 
-2.  Ingrese el “**Código de autoservicio**” (código predeterminado - 123456) y presione el botón “**OK**”.
+5.  Ingrese el “**Código de autoservicio**” (código predeterminado - 123456) y presione el botón “**OK**”.
 
 <img alt="TrikdisConfig, ventana Acceso: están resaltados el campo Código de autoservicio, con el código oculto, y el botón Ok." src="./image91.webp" style="width:7.086614173228346in;height:2.4606299212598426in" />
 
-3. Se abre la ventana "**Control remoto**", donde puede controlar las “**Particiones**” del panel de control, controlar los estados de la “**Zona**”, controlar las “**Salidas PGM**” y controlar la “**Temperatura**”.
+6. Se abre la ventana "**Control remoto**", donde puede controlar las “**Particiones**” del panel de control, controlar los estados de la “**Zona**”, controlar las “**Salidas PGM**” y controlar la “**Temperatura**”.
 
-2.  Pestaña “**Particiones**”. Presione el botón “**DESARMAR**” (o “**ARMAR**”) e ingrese el código de usuario y el área del panel de control de seguridad será “**DESARMAR**” (o “**ARMAR**”).
+7.  Pestaña “**Particiones**”. Presione el botón “**DESARMAR**” (o “**ARMAR**”) e ingrese el código de usuario y el área del panel de control de seguridad será “**DESARMAR**” (o “**ARMAR**”).
 
 <img alt="Control remoto CG17, pestaña Particiones: Estado En línea. Area 1, Area 2 y Area 4 figuran como Desarmado; Area 3 figura como Armado. Cada fila ofrece ARMAR y DESARMAR." src="./image92.webp" style="width:7.086614173228346in;height:2.84251968503937in" />
 
-3. Pestaña “**Zonas**”. Esta ventana muestra el estado de las zonas. El “**Bypass**” de zona se puede activar.
+8. Pestaña “**Zonas**”. Esta ventana muestra el estado de las zonas. El “**Bypass**” de zona se puede activar.
 
 <img alt="Control remoto CG17, pestaña Zonas: Estado En línea. Zone 1, 3, 4 y 6 figuran como Listo; Zone 5 figura como Con alarma. Cada zona mostrada tiene un botón Ignorar." src="./image93.webp" style="width:7.086614173228346in;height:3.3346456692913384in" />
 
-4. Pestaña de “**Salidas PGM**”. En esta ventana, puede controlar las “**Salidas PGM**” que están configuradas en “**Control remoto**”.
+9. Pestaña de “**Salidas PGM**”. En esta ventana, puede controlar las “**Salidas PGM**” que están configuradas en “**Control remoto**”.
 
 <img alt="Control remoto CG17, pestaña Salidas PGM: PGM1 muestra Estado: apagado, botón Encendido y Tiempo de pulso 0 s. Una nota indica que con tiempo de pulso 0, PGM funciona en modo nivel." src="./image94.webp" style="width:7.086614173228346in;height:2.6535433070866143in" />
 

@@ -151,11 +151,11 @@ Siunčia įvykius į stebėjimo pulto imtuvą:
 
 <img alt="Du E16 priekinio dangtelio nuėmimo piešiniai: plokščio atsuktuvo galas įkištas į viršutinę korpuso angą. Viename piešinyje rodyklė nukreipta į kairę, kitame – žemyn. Dešinėje atskirai parodyta USB Mini-B jungtis." src="./image5.webp" style="width:6.192913385826771in;height:1.6653543307086613in" />
 
-1.  Su USB Mini-B kabeliu sujunkite E16T su kompiuteriu.
+3.  Su USB Mini-B kabeliu sujunkite E16T su kompiuteriu.
 
-2.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys E16T konfigūravimo langą.
+4.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys E16T konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas E16T veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas E16T veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
 
 Žemiau aprašome nustatymus, kuriuos reikia pakeisti, kad komunikatorius pradėtų siųsti pranešimus į stebėjimo pultą ir kad apsaugos centralę būtų galima valdyti su Protegus programėle.
 

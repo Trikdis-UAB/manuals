@@ -177,11 +177,11 @@ Commandez ces éléments séparément auprès de votre distributeur local.
 
 <img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16 avec un tournevis plat : dégager la languette du couvercle avant, puis le verrou latéral, et un gros plan du connecteur USB Mini-B interne." src="./image5.webp" style="width:6.720138888888889in;height:1.7798611111111111in" />
 
-1.  Raccordez le G17F à l’ordinateur avec un câble USB Mini-B.
+3.  Raccordez le G17F à l’ordinateur avec un câble USB Mini-B.
 
-2.  Lancez TrikdisConfig. Le logiciel reconnaît automatiquement l’appareil raccordé et ouvre automatiquement la fenêtre de configuration du G17F.
+4.  Lancez TrikdisConfig. Le logiciel reconnaît automatiquement l’appareil raccordé et ouvre automatiquement la fenêtre de configuration du G17F.
 
-3.  Cliquez sur le bouton **Read [F4]** pour afficher les paramètres actuels du G17F. Si une fenêtre demande le code administrateur ou installateur, saisissez le code à 6 chiffres.
+5.  Cliquez sur le bouton **Read [F4]** pour afficher les paramètres actuels du G17F. Si une fenêtre demande le code administrateur ou installateur, saisissez le code à 6 chiffres.
 
 Les paragraphes ci-dessous décrivent les paramètres à modifier pour que le transmetteur envoie des événements à l’application Protegus2 ou au centre de télésurveillance.
 
@@ -402,37 +402,37 @@ Paramètres du transmetteur G17F dans TrikdisConfig pour le raccordement de la c
 
 <img alt="TrikdisConfig G17F, fenêtre Modules. Le repère 1 met en évidence C-TEC Cast ZFP dans la ligne 1 de RS485 modules, nommée Expander ID1." src="./image33.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
-1.  Saisissez les numéros de téléphone des utilisateurs qui doivent recevoir les messages du transmetteur G17F.
+2.  Saisissez les numéros de téléphone des utilisateurs qui doivent recevoir les messages du transmetteur G17F.
 
 <img alt="TrikdisConfig G17F, Users & Reporting, onglet Users. Le repère 2 met en évidence l’utilisateur 1, nommé IT, avec un numéro de téléphone et les cases ACK et FW cochées." src="./image34.webp" style="width:7.086614173228346in;height:1.5551181102362204in" />
 
-2. Les utilisateurs reçoivent des SMS et des appels téléphoniques pour les événements cochés. Vous pouvez ajouter des codes d’événements CID supplémentaires dans la colonne **CID**. Vous devez saisir les messages **SMS text** en regard des nouveaux codes. Si vous voulez que l’utilisateur reçoive des messages (ou des appels) pour des événements, cochez la case **SMS** (ou **Call**).
+3. Les utilisateurs reçoivent des SMS et des appels téléphoniques pour les événements cochés. Vous pouvez ajouter des codes d’événements CID supplémentaires dans la colonne **CID**. Vous devez saisir les messages **SMS text** en regard des nouveaux codes. Si vous voulez que l’utilisateur reçoive des messages (ou des appels) pour des événements, cochez la case **SMS** (ou **Call**).
 
 <img alt="TrikdisConfig, Users & Reporting, onglet SMS for Panel events. Pour User 1, les événements visibles ont SMS coché et Call décoché ; le tableau associe des codes CID à des textes SMS, dont E110 et Fire alarm." src="./image35.webp" style="width:7.086614173228346in;height:3.5236220472440944in" />
 
-3. Configurez le canal de communication si les messages doivent être envoyés au récepteur du centre de télésurveillance.
+4. Configurez le canal de communication si les messages doivent être envoyés au récepteur du centre de télésurveillance.
 
 <img alt="TrikdisConfig, Reporting to CMS, Primary channel. Le repère 4 met en évidence Communication type Disabled, Domain or IP 0.0.0.0, Port 0, Protocol TRK, un champ Phone number vide et Encryption Key 123456." src="./image36.webp" style="width:7.086614173228346in;height:1.9921259842519685in" />
 
 Installez le programme **ZFPtools** sur votre ordinateur. Lancez **ZFPtools**. Mettez la centrale incendie sous tension. Attendez le chargement du logiciel de la centrale incendie. Raccordez la centrale incendie à l’ordinateur avec un câble USB2.0 A-B.
 
-4. Ouvrez l’onglet « **Node View** ».
+5. Ouvrez l’onglet « **Node View** ».
 
 <img alt="ZFP Programming Tools, fenêtre Site Details. L’onglet Node View est mis en évidence pour être sélectionné." src="./image37.webp" style="width:7.086614173228346in;height:2.8858267716535435in" />
 
-5. Téléchargez les paramètres de la centrale incendie sur votre ordinateur.
+6. Téléchargez les paramètres de la centrale incendie sur votre ordinateur.
 
 <img alt="ZFP Programming Tools, Node View du Panel 1. Le bouton Retrieve All Data est mis en évidence." src="./image38.webp" style="width:7.086614173228346in;height:3.2755905511811023in" />
 
-6. Saisissez le code (code par défaut : 4444).
+7. Saisissez le code (code par défaut : 4444).
 
-2.  Cliquez sur « OK ».
+8.  Cliquez sur « OK ».
 
 <img alt="ZFP Programming Tools, fenêtre Panel Log In. Enter Access Level 3 Code s’affiche au-dessus de quatre cases de code vides ; le bouton à coche verte valide la saisie." src="./image39.webp" style="width:3.047244094488189in;height:1.8070866141732282in" />
 
-3. Sélectionnez « **BMS Interface** ».
+9. Sélectionnez « **BMS Interface** ».
 
-2.  Cliquez sur l’icône libre.
+10.  Cliquez sur l’icône libre.
 
 <img alt="ZFP Programming Tools, Node View  Devices. BMS Interface est sélectionné dans la Device Palette, et le bouton Edit Devices est mis en évidence." src="./image40.webp" style="width:7.086614173228346in;height:4.728346456692913in" />
 

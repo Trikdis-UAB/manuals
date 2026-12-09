@@ -247,9 +247,9 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 !!! note "Obs!"
     Om du har valt protokollet **DC-09** anger du dessutom objekt-, linje-
     och mottagarnummer på fliken **Settings** i fönstret **CMS reporting**.
-7. (Rekommenderas) Konfigurera inställningarna för **Primary channel Backup**.
+9. (Rekommenderas) Konfigurera inställningarna för **Primary channel Backup**.
 
-2.  (Rekommenderas) Konfigurera **Parallel Channel** och dess **Parallel Channel** **Backup**.
+10.  (Rekommenderas) Konfigurera **Parallel Channel** och dess **Parallel Channel** **Backup**.
 
 När konfigureringen är klar klickar du på **Write [F5]** och kopplar bort USB-kabeln.
 

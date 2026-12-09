@@ -177,11 +177,11 @@ Order the necessary components separately from your local distributor.
 
 <img alt="Three line drawings showing how to open the G16 casing with a flat-head screwdriver: prying open the front cover tab, then prying open the side latch, and a close-up of the internal USB Mini-B connector." src="./image5.webp" style="width:6.720138888888889in;height:1.7798611111111111in" />
 
-1.  Connect the G17F to the computer using a USB Mini-B cable.
+3.  Connect the G17F to the computer using a USB Mini-B cable.
 
-2.  Launch TrikdisConfig. The program will automatically recognize the connected device and will automatically open the G17F configuration window.
+4.  Launch TrikdisConfig. The program will automatically recognize the connected device and will automatically open the G17F configuration window.
 
-3.  Click the **Read [F4]** button to see the current parameters of the G17F. If a window requesting the administrator or installer code opens, enter the 6-digit code.
+5.  Click the **Read [F4]** button to see the current parameters of the G17F. If a window requesting the administrator or installer code opens, enter the 6-digit code.
 
 Below we describe the settings you need to edit to make the controller send events to the Protegus2 app or to the Central Monitoring Station (CMS).
 
@@ -413,37 +413,37 @@ G17F communicator settings using TrikdisConfig when connected to the **C-TEC Cas
 
 <img alt="TrikdisConfig G17F, Modules window. Callout 1 highlights C-TEC Cast ZFP in RS485 modules row 1, named Expander ID1." src="./image33.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
-1.  Enter phone numbers of users who should get messages from the G17F communicator.
+2.  Enter phone numbers of users who should get messages from the G17F communicator.
 
 <img alt="TrikdisConfig G17F, Users & Reporting  Users. Callout 2 highlights user 1, named IT, with a telephone number and the ACK and FW boxes checked." src="./image34.webp" style="width:7.086614173228346in;height:1.5551181102362204in" />
 
-2. Users will get SMS messages and phone calls about events that are ticked. You can add additional CID event codes in the **CID** column. You must enter **SMS text** messages next to new codes. If you want the user to receive messages (or calls) about events, tick the **SMS** (or **Call**) box.
+3. Users will get SMS messages and phone calls about events that are ticked. You can add additional CID event codes in the **CID** column. You must enter **SMS text** messages next to new codes. If you want the user to receive messages (or calls) about events, tick the **SMS** (or **Call**) box.
 
 <img alt="TrikdisConfig, Users & Reporting  SMS for Panel events. For User 1, the visible events have SMS checked and Call unchecked; the table pairs CID codes with SMS text, including E110 and Fire alarm." src="./image35.webp" style="width:7.086614173228346in;height:3.5236220472440944in" />
 
-3. Configure the communication channel if messages should be sent to the CMS receiver.
+4. Configure the communication channel if messages should be sent to the CMS receiver.
 
 <img alt="TrikdisConfig, Reporting to CMS  Primary channel. Callout 4 highlights Communication type Disabled, Domain or IP 0.0.0.0, Port 0, Protocol TRK, a blank Phone number field, and Encryption Key 123456." src="./image36.webp" style="width:7.086614173228346in;height:1.9921259842519685in" />
 
 Install the **ZFPtools** program on your computer. Run the **ZFPtools** program. Turn on the power supply of the fire control panel. Wait until the fire panel software is loaded. Connect the fire panel to the computer using a USB2.0 A-B cable.
 
-4. Open the "**Node View**" tab.
+5. Open the "**Node View**" tab.
 
 <img alt="ZFP Programming Tools, Site Details window. The Node View tab is highlighted for selection." src="./image37.webp" style="width:7.086614173228346in;height:2.8858267716535435in" />
 
-5. Download the fire panel settings to your computer.
+6. Download the fire panel settings to your computer.
 
 <img alt="ZFP Programming Tools, Node View for Panel 1. The Retrieve All Data button is highlighted." src="./image38.webp" style="width:7.086614173228346in;height:3.2755905511811023in" />
 
-6. Enter the code (default code – 4444).
+7. Enter the code (default code – 4444).
 
-2.  Click “OK”.
+8.  Click “OK”.
 
 <img alt="ZFP Programming Tools, Panel Log In window. Enter Access Level 3 Code appears above four empty code boxes; the green check button confirms the entry." src="./image39.webp" style="width:3.047244094488189in;height:1.8070866141732282in" />
 
-3. Select “**BMS Interface**”.
+9. Select “**BMS Interface**”.
 
-2.  Click on the free icon.
+10.  Click on the free icon.
 
 <img alt="ZFP Programming Tools, Node View  Devices. BMS Interface is selected in the Device Palette, and the Edit Devices button is highlighted." src="./image40.webp" style="width:7.086614173228346in;height:4.728346456692913in" />
 

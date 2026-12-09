@@ -296,9 +296,9 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
     <img alt="Programmet TrikdisConfig, fönstret User reporting, fliken PROTEGUS Cloud, två markerade fält: kryssrutan Enable connection (5) markerad och PROTEGUS Cloud access Code (6) inställd på 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9606299212598426in" />
 
-    4. Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
+    5. Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
 
-    2.  Ändra ”**PROTEGUS Cloud access Code”** för inloggning i Protegus2 om användarna ska uppmanas att ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456).
+    6.  Ändra ”**PROTEGUS Cloud access Code”** för inloggning i Protegus2 om användarna ska uppmanas att ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456).
 
     **I fönstret ”Network settings”:**
 
@@ -306,17 +306,17 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
     Dessa inställningar måste göras om larmsändaren är ansluten till ett LAN.
 
-    3. Markera kryssrutan ”**Use DHCP”** så att larmsändaren automatiskt läser datornätverkets inställningar (nätmask, gateway) och tilldelas en IP-adress.
+    7. Markera kryssrutan ”**Use DHCP”** så att larmsändaren automatiskt läser datornätverkets inställningar (nätmask, gateway) och tilldelas en IP-adress.
 
     <img alt="Programmet TrikdisConfig, fönstret Network settings, fliken SIM1, fyra markerade fält: SIM card PIN (8) inställd på 1111, APN (9) inställd på ”internet”, DNS 1 (10) och DNS 2 (11) lämnade tomma." src="./image11.webp" style="width:7.086614173228346in;height:2.9173228346456694in" />
 
     Dessa inställningar måste göras om ett SIM-kort (eller två SIM-kort) är isatt i larmsändaren.
 
-    4. Ange PIN-koden i ”**SIM card PIN”**.
+    8. Ange PIN-koden i ”**SIM card PIN”**.
 
-    2.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
+    9.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-    3.  **DNS1, DNS2**: Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+    10.  **DNS1, DNS2**: Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
     **I fönstret ”CMS reporting”:**
 

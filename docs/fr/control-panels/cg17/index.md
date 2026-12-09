@@ -214,11 +214,11 @@ Avant de commencer l’installation, assurez-vous de disposer des composants né
 
 <img alt="Trois étapes en dessin au trait : un tournevis plat soulève le côté et le bas du boîtier de la CG17, puis un gros plan indique l’emplacement du port USB Mini-B à l’intérieur." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Raccordez la CG17 à l’ordinateur avec un câble USB Mini-B.
+3.  Raccordez la CG17 à l’ordinateur avec un câble USB Mini-B.
 
-2.  Lancez TrikdisConfig. Le logiciel reconnaît automatiquement la CG17 raccordée et ouvre la fenêtre de configuration.
+4.  Lancez TrikdisConfig. Le logiciel reconnaît automatiquement la CG17 raccordée et ouvre la fenêtre de configuration.
 
-3.  Cliquez sur **Read [F4]** pour lire les paramètres de la CG17. Si la fenêtre contextuelle vous le demande, saisissez le code à 6 chiffres de l’administrateur ou de l’installateur.
+5.  Cliquez sur **Read [F4]** pour lire les paramètres de la CG17. Si la fenêtre contextuelle vous le demande, saisissez le code à 6 chiffres de l’administrateur ou de l’installateur.
 
 Les paragraphes ci-dessous décrivent les paramètres à régler pour que le transmetteur commence à envoyer les événements au centre de télésurveillance (CTS) et pour que le système d’alarme puisse être commandé avec l’application Protegus2.
 
@@ -468,19 +468,19 @@ Il est obligatoire d’étalonner la sonde de niveau de carburant « **STRELA S
 
 <img alt="Capture de l’écran de configuration de la sonde du logiciel DUTConfig 3.7.2, avec les paramètres de la sonde et les réglages Omnicomm. Le menu View (réglé sur Standart) et le bouton vert Connect sont repérés par les numéros 3 et 4." src="./image29.webp" style="width:5.917322834645669in;height:2.4015748031496065in" />
 
-3. Lorsque la sonde est connectée à « DUTConfig », la mention « **Connection: on** » apparaît.
+5. Lorsque la sonde est connectée à « DUTConfig », la mention « **Connection: on** » apparaît.
 
     <img alt="Capture de la fenêtre principale du logiciel DUTConfig, avec l’indicateur vert « Connection: on » et le bouton « Edit » entourés en rouge et repérés par les numéros 5 et 6." src="./image30.webp" style="width:6.244094488188976in;height:2.4015748031496065in" />
 
-2.  Cliquez sur le bouton « **Edit** » et étalonnez la sonde avec le réservoir plein, puis avec le réservoir vide.
+6.  Cliquez sur le bouton « **Edit** » et étalonnez la sonde avec le réservoir plein, puis avec le réservoir vide.
 
-3.  Étalonnage en conditions réelles : a) le réservoir de carburant est plein et la sonde est dans le réservoir : cliquez sur le bouton « **Full tank** » ; b)** **le réservoir de carburant est vide, la sonde étant retirée du réservoir : cliquez sur le bouton « **Empty tank** »**.**
+7.  Étalonnage en conditions réelles : a) le réservoir de carburant est plein et la sonde est dans le réservoir : cliquez sur le bouton « **Full tank** » ; b)** **le réservoir de carburant est vide, la sonde étant retirée du réservoir : cliquez sur le bouton « **Empty tank** »**.**
 
-4.  Cliquez sur le bouton « **OK** » pour enregistrer les valeurs.
+8.  Cliquez sur le bouton « **OK** » pour enregistrer les valeurs.
 
     <img alt="Capture du logiciel DUTConfig avec les boutons « Empty tank », « Full tank » et « OK » entourés en rouge et repérés par les numéros 7 et 8." src="./image31.webp" style="width:5.925196850393701in;height:2.4015748031496065in" />
 
-5.  Réglez le mode d’affichage « **View** » sur « **Extended** ».
+9.  Réglez le mode d’affichage « **View** » sur « **Extended** ».
 
 <img alt="Capture du logiciel DUTConfig avec le menu View ouvert, qui propose « Standart » et « Extended ». « Extended » est entouré en rouge et repéré par le numéro 9." src="./image32.webp" style="width:5.917322834645669in;height:2.393700787401575in" />
 
@@ -599,11 +599,11 @@ Après avoir effectué les modifications, cliquez sur **Write [F5]**. Attendez l
 
 <img alt="Trois étapes en dessin au trait : un tournevis plat soulève le côté et le bas du boîtier de la CG17, puis un gros plan indique l’emplacement du port USB Mini-B à l’intérieur." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Raccordez la CG17 à un ordinateur avec un câble USB Mini-B.
+3.  Raccordez la CG17 à un ordinateur avec un câble USB Mini-B.
 
-2.  Lancez le logiciel de configuration TrikdisConfig. Le programme reconnaît automatiquement le dispositif raccordé et ouvre automatiquement la fenêtre de configuration de la CG17.
+4.  Lancez le logiciel de configuration TrikdisConfig. Le programme reconnaît automatiquement le dispositif raccordé et ouvre automatiquement la fenêtre de configuration de la CG17.
 
-3.  Cliquez sur le bouton **Read [F4]** pour afficher les paramètres actuels de la CG17. Si une fenêtre contextuelle apparaît, saisissez le code *administrateur* ou *installateur*.
+5.  Cliquez sur le bouton **Read [F4]** pour afficher les paramètres actuels de la CG17. Si une fenêtre contextuelle apparaît, saisissez le code *administrateur* ou *installateur*.
 
 ### Description de la barre d’état de TrikdisConfig
 
@@ -1570,29 +1570,29 @@ Lancez l’application Protegus2 sur votre téléphone. Connectez-vous avec votr
 
 <img alt="Protegus2, écran d’accueil du système CG17, avec un cadre rouge autour de l’icône de menu à trois points en haut à droite." src="./image82.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-1.  Touchez **Configuration du système** (System configuration).
+2.  Touchez **Configuration du système** (System configuration).
 
 <img alt="Protegus2, écran d’accueil avec le menu « Edit home screen » ouvert et l’option « System configuration » en surbrillance." src="./image83.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-2. Touchez **Utilisateurs** (Users).
+3. Touchez **Utilisateurs** (Users).
 
 <img alt="Protegus2, menu « Configure CG17 » qui liste les options de paramètres, avec « Users » en surbrillance en bas." src="./image84.webp" style="width:2.7559055118110236in;height:4.625984251968504in" />
 
-3. Touchez **Ajouter un nouvel utilisateur** (Add new user).
+4. Touchez **Ajouter un nouvel utilisateur** (Add new user).
 
 <img alt="Protegus2, écran Users avec la liste du propriétaire et des administrateurs du dispositif, et le bouton d’ajout d’utilisateur (+) en surbrillance." src="./image85.webp" style="width:2.7559055118110236in;height:3.232283464566929in" />
 
-4. Saisissez l’adresse e-mail ou le nom d’utilisateur.
+5. Saisissez l’adresse e-mail ou le nom d’utilisateur.
 
-2.  Saisissez le numéro de téléphone de l’utilisateur.
+6.  Saisissez le numéro de téléphone de l’utilisateur.
 
-3.  Saisissez le code.
+7.  Saisissez le code.
 
-4.  Cochez la partition que l’utilisateur commandera.
+8.  Cochez la partition que l’utilisateur commandera.
 
-5.  Cochez la sortie PGM que l’utilisateur commandera.
+9.  Cochez la sortie PGM que l’utilisateur commandera.
 
-6.  Touchez **Ajouter un utilisateur** (Add user).
+10.  Touchez **Ajouter un utilisateur** (Add user).
 
 <img alt="Protegus2, formulaire « Add new user » avec les champs nom/e-mail, numéro de téléphone et code renseignés, les interrupteurs de permissions, un interrupteur d’accès aux partitions et le bouton « Add user » en surbrillance." src="./image86.webp" style="width:2.7559055118110236in;height:5.574803149606299in" />
 
@@ -1760,23 +1760,23 @@ Commande des sorties OUT par appel téléphonique :
 
 <img alt="Capture de la fenêtre principale de TrikdisConfig avec le champ « Unique ID » du groupe Remote access et le bouton « Control » en surbrillance." src="./image89.webp" style="width:7.086614173228346in;height:2.405511811023622in" />
 
-1.  Cliquez sur « **Control** »**.**
+4.  Cliquez sur « **Control** »**.**
 
-2.  Saisissez le « **Self-service code** » (code par défaut : 123456) et cliquez sur le bouton « **OK** ».
+5.  Saisissez le « **Self-service code** » (code par défaut : 123456) et cliquez sur le bouton « **OK** ».
 
 <img alt="Capture de TrikdisConfig avec la boîte de dialogue « Access » qui demande le self-service code, le champ du code et le bouton « Ok » en surbrillance." src="./image90.webp" style="width:7.086614173228346in;height:2.405511811023622in" />
 
-3. La fenêtre « **Remote control** » s’ouvre. Elle permet de commander les partitions (« **Area** ») de la centrale, de surveiller l’état des zones (« **Zone** »), de commander les sorties PGM (« **PGM outputs** ») et de surveiller la température (« **Temperature** »).
+6. La fenêtre « **Remote control** » s’ouvre. Elle permet de commander les partitions (« **Area** ») de la centrale, de surveiller l’état des zones (« **Zone** »), de commander les sorties PGM (« **PGM outputs** ») et de surveiller la température (« **Temperature** »).
 
-2.  Onglet « **Partitions** ». Appuyez sur le bouton « **Disarm** » (ou « **ARM** »), saisissez le code utilisateur : la partition de la centrale est désarmée (ou armée).
+7.  Onglet « **Partitions** ». Appuyez sur le bouton « **Disarm** » (ou « **ARM** »), saisissez le code utilisateur : la partition de la centrale est désarmée (ou armée).
 
 <img alt="Capture de l’onglet Partitions de la fenêtre Remote Control de la CG17, avec les huit partitions, leur état armé/désarmé et les boutons ARM/DISARM." src="./image91.webp" style="width:7.086614173228346in;height:3.688976377952756in" />
 
-3. Onglet « **Zones** ». Cette fenêtre indique l’état des zones. Il est possible d’activer l’exclusion (Bypass) d’une zone.
+8. Onglet « **Zones** ». Cette fenêtre indique l’état des zones. Il est possible d’activer l’exclusion (Bypass) d’une zone.
 
 <img alt="Capture de l’onglet Zones de la fenêtre Remote Control de la CG17, avec huit zones, leur état et les boutons Bypass ; une zone est affichée comme exclue." src="./image92.webp" style="width:7.086614173228346in;height:3.9015748031496065in" />
 
-4. Onglet « **PGM outputs** ». Cette fenêtre permet de commander les sorties PGM réglées sur « **Remote control** ».
+9. Onglet « **PGM outputs** ». Cette fenêtre permet de commander les sorties PGM réglées sur « **Remote control** ».
 
 <img alt="Capture de l’onglet PGM outputs de la fenêtre Remote Control de la CG17, avec PGM10 (désactivée) et PGM12 (activée), leurs boutons On/Off et leurs champs de durée d’impulsion." src="./image93.webp" style="width:7.086614173228346in;height:3.5039370078740157in" />
 

@@ -247,21 +247,21 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 <img alt="TrikdisConfig 'User reporting' window, PROTEGUS Cloud tab: 'Enable connection' checkbox highlighted and ticked, and 'PROTEGUS Cloud access Code' field highlighted, set to 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-4. Tick the checkbox “**Enable connection**” to the Protegus Cloud.
+5. Tick the checkbox “**Enable connection**” to the Protegus Cloud.
 
-2.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
+6.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
 
 **In “SIM card” window:**
 
 <img alt="TrikdisConfig 'Network settings' window, SIM1 tab: 'SIM card PIN' highlighted, set to 1111; 'APN' highlighted, set to internet; empty 'DNS 1' and 'DNS 2' fields highlighted." src="./image10.webp" style="width:7.086614173228346in;height:3.0393700787401574in" />
 
-3. Enter “**SIM card PIN**” code.
+7. Enter “**SIM card PIN**” code.
 
-2.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
+8.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-3.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+9.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-4.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+10.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click the button **Write [F5]** and disconnect the USB cable.
 
@@ -278,29 +278,29 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 <img alt="TrikdisConfig 'Panel settings' window: the 'Communication protocol' (TLC) field is highlighted, set to '2. AUTO'." src="./image12.webp" style="width:7.086614173228346in;height:1.5866141732283465in" />
 
-1.  If the communicator is connected to the TIP/RING terminals of the control panel, then you need to make the “**AUTO**” setting.
+2.  If the communicator is connected to the TIP/RING terminals of the control panel, then you need to make the “**AUTO**” setting.
 
 <img alt="TrikdisConfig 'Panel settings' window, Serial Bus section: 'Security panel model' field highlighted, set to '5. PARADOX SP/MG se...'. TLC 'Communication protocol' shows '1. DISABLED'." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. The communicator is connected to the keypad bus or the serial bus of control panel . Select “**Security panel model**” that will be connected to the communicator.
+3. The communicator is connected to the keypad bus or the serial bus of control panel . Select “**Security panel model**” that will be connected to the communicator.
 
 **In “CMS reporting” window settings for “Primary channel”:**
 
 <img alt="TrikdisConfig 'CMS reporting' window, CMS settings tab, Primary channel: 'Communication type' (Disable), 'Protocol', 'Encryption key' (1234567890ABCDEF), 'Domain or IP', 'Port' and 'TCP or UDP' (TCP) fields highlighted. The 'Primary channel Backup' group below, with the same set of fields, is also highlighted." src="./image14.webp" style="width:7.086614173228346in;height:3.3464566929133857in" />
 
-3. **Communication type** - select the **IP** connection method.
+4. **Communication type** - select the **IP** connection method.
 
-2.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GARD receivers).
+5.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GARD receivers).
 
-3.  **Encryption key** - enter the encryption key that is set in the receiver.
+6.  **Encryption key** - enter the encryption key that is set in the receiver.
 
-4.  **Domain or IP** - enter the receiver’s Domain or IP address.
+7.  **Domain or IP** - enter the receiver’s Domain or IP address.
 
-5.  **Port** - enter receiver’s network port number.
+8.  **Port** - enter receiver’s network port number.
 
-6.  **TCP or UDP** - choose event transmission protocol (**TCP** or **UDP**) in which events should be sent.
+9.  **TCP or UDP** - choose event transmission protocol (**TCP** or **UDP**) in which events should be sent.
 
-7.  (Recommended) Configure “**Primary channel Backup**” settings.
+10.  (Recommended) Configure “**Primary channel Backup**” settings.
 
 **In “SIM card” window:**
 

@@ -214,11 +214,11 @@ Innan du påbörjar installationen, se till att du har de komponenter som behöv
 
 <img alt="Tre linjeritningar som visar hur en spårskruvmejsel bänder upp kapslingens sida och nederkant, följt av en detaljbild som visar USB Mini-B-portens läge på kretskortet." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Anslut CG17 till datorn med en USB Mini-B-kabel.
+3.  Anslut CG17 till datorn med en USB Mini-B-kabel.
 
-2.  Starta TrikdisConfig. Programmet identifierar automatiskt den anslutna CG17 och öppnar ett fönster för konfigurering.
+4.  Starta TrikdisConfig. Programmet identifierar automatiskt den anslutna CG17 och öppnar ett fönster för konfigurering.
 
-3.  Klicka på **Read [F4]** för att läsa inställningarna i CG17. Om du uppmanas, ange administratörs- eller installatörskoden (6 siffror) i dialogrutan.
+5.  Klicka på **Read [F4]** för att läsa inställningarna i CG17. Om du uppmanas, ange administratörs- eller installatörskoden (6 siffror) i dialogrutan.
 
 Nedan beskrivs vilka inställningar som behövs för att larmsändaren ska börja skicka händelser till larmcentralen (CMS, Central Monitoring Station) och för att säkerhetssystemet ska kunna styras med appen Protegus2.
 
@@ -457,19 +457,19 @@ Bränslenivågivaren ”**STRELA S485**” (<http://strela-fls.com/products/fuel
 
 <img alt="DUTConfig 3.7.2, skärmen för givarkonfiguration med givarparametrar och Omnicomm-inställningar: menyn View (inställd på Standart) och den gröna knappen Connect är markerade med hänvisningarna 3 och 4." src="./image29.webp" style="width:5.917322834645669in;height:2.4015748031496065in" />
 
-3. När givaren är ansluten till ”DUTConfig” visas en ruta ”**Connection: on**”.
+5. När givaren är ansluten till ”DUTConfig” visas en ruta ”**Connection: on**”.
 
     <img alt="DUTConfig, huvudfönstret: den gröna indikeringen Connection: on och knappen Edit är markerade med röda rutor och numrerade 5 och 6." src="./image30.webp" style="width:6.244094488188976in;height:2.4015748031496065in" />
 
-2.  Klicka på knappen ”**Edit**” och kalibrera givaren för full och tom tank.
+6.  Klicka på knappen ”**Edit**” och kalibrera givaren för full och tom tank.
 
-3.  Kalibrering under verkliga förhållanden: a) Bränsletanken är full och givaren sitter i tanken – klicka på knappen ”**Full tank**”; b) Bränsletanken är tom och givaren är uttagen ur tanken – klicka på knappen ”**Empty tank**”.
+7.  Kalibrering under verkliga förhållanden: a) Bränsletanken är full och givaren sitter i tanken – klicka på knappen ”**Full tank**”; b) Bränsletanken är tom och givaren är uttagen ur tanken – klicka på knappen ”**Empty tank**”.
 
-4.  Klicka på knappen ”**OK**” för att spara värdena.
+8.  Klicka på knappen ”**OK**” för att spara värdena.
 
     <img alt="DUTConfig, knapparna Empty tank och Full tank samt knappen OK är markerade med röda rutor och numrerade 7 och 8." src="./image31.webp" style="width:5.925196850393701in;height:2.4015748031496065in" />
 
-5.  Ändra läget ”**View**” till ”**Extended**”.
+9.  Ändra läget ”**View**” till ”**Extended**”.
 
 <img alt="DUTConfig, menyn View är öppen och visar alternativen Standart och Extended; Extended är markerat med en röd ruta och numrerat 9." src="./image32.webp" style="width:5.917322834645669in;height:2.393700787401575in" />
 
@@ -587,11 +587,11 @@ När du har gjort ändringarna klickar du på **Write [F5]**. Vänta tills uppda
 
 <img alt="Tre linjeritningar som visar hur en spårskruvmejsel bänder upp kapslingens sida och nederkant, följt av en detaljbild som visar USB Mini-B-portens läge på kretskortet." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Anslut CG17 till en dator med en USB Mini-B-kabel.
+3.  Anslut CG17 till en dator med en USB Mini-B-kabel.
 
-2.  Starta konfigurationsprogrammet TrikdisConfig. Programmet identifierar automatiskt den anslutna enheten och öppnar automatiskt konfigurationsfönstret för CG17.
+4.  Starta konfigurationsprogrammet TrikdisConfig. Programmet identifierar automatiskt den anslutna enheten och öppnar automatiskt konfigurationsfönstret för CG17.
 
-3.  Klicka på knappen **Read [F4]** för att se CG17:s aktuella parametrar. Om du uppmanas, ange *administratörs-* eller *installatörskoden* i dialogrutan.
+5.  Klicka på knappen **Read [F4]** för att se CG17:s aktuella parametrar. Om du uppmanas, ange *administratörs-* eller *installatörskoden* i dialogrutan.
 
 ### Statusfältet i TrikdisConfig 
 
@@ -1520,29 +1520,29 @@ Starta appen Protegus2 på din telefon. Logga in med ditt användarnamn och lös
 
 <img alt="Protegus2, hemskärmen för systemet CG17 med en röd ruta runt ikonen med tre punkter i övre högra hörnet." src="./image82.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-1.  Tryck på ”**System configuration**”.
+2.  Tryck på ”**System configuration**”.
 
 <img alt="Protegus2, hemskärmen med menyn Edit home screen öppen och alternativet System configuration markerat." src="./image83.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-2. Tryck på ”**Users**”.
+3. Tryck på ”**Users**”.
 
 <img alt="Protegus2, menyn Configure CG17 med inställningsalternativ, där Users är markerat längst ned." src="./image84.webp" style="width:2.7559055118110236in;height:4.625984251968504in" />
 
-3. Tryck på ”**Add new user**”
+4. Tryck på ”**Add new user**”
 
 <img alt="Protegus2, skärmen Users med listan över ägare och enhetsadministratörer, där knappen för att lägga till användare (+) är markerad." src="./image85.webp" style="width:2.7559055118110236in;height:3.232283464566929in" />
 
-4. Ange användarens e-postadress eller användarnamn.
+5. Ange användarens e-postadress eller användarnamn.
 
-2.  Ange användarens telefonnummer.
+6.  Ange användarens telefonnummer.
 
-3.  Ange koden.
+7.  Ange koden.
 
-4.  Markera det område som användaren ska styra.
+8.  Markera det område som användaren ska styra.
 
-5.  Markera den PGM-utgång som användaren ska styra.
+9.  Markera den PGM-utgång som användaren ska styra.
 
-6.  Tryck på ”**Add user**”.
+10.  Tryck på ”**Add user**”.
 
 <img alt="Protegus2, formuläret Add new user med ifyllda fält för namn/e-post, telefonnummer och kod, omkopplare för behörigheter, en omkopplare för områdesåtkomst och den markerade knappen Add user." src="./image86.webp" style="width:2.7559055118110236in;height:5.574803149606299in" />
 
@@ -1704,23 +1704,23 @@ Styra utgångar OUT med telefonsamtal:
 
 <img alt="TrikdisConfig, huvudfönstret med fältet Unique ID i gruppen Remote access och knappen Control markerade." src="./image89.webp" style="width:7.086614173228346in;height:2.405511811023622in" />
 
-1.  Klicka på ”**Control**”**.**
+4.  Klicka på ”**Control**”**.**
 
-2.  Ange ”**Self-service code**” (förvald kod – 123456) och klicka på knappen ”**OK**”.
+5.  Ange ”**Self-service code**” (förvald kod – 123456) och klicka på knappen ”**OK**”.
 
 <img alt="TrikdisConfig, dialogrutan Access som ber om självbetjäningskoden, med kodfältet och knappen Ok markerade." src="./image90.webp" style="width:7.086614173228346in;height:2.405511811023622in" />
 
-3. Fönstret ”**Remote control**” öppnas. Där kan du styra centralapparatens områden (”**Area**”), övervaka sektionernas status (”**Zone**”), styra PGM-utgångar (”**PGM outputs**”) och övervaka temperaturen (”**Temperature**”).
+6. Fönstret ”**Remote control**” öppnas. Där kan du styra centralapparatens områden (”**Area**”), övervaka sektionernas status (”**Zone**”), styra PGM-utgångar (”**PGM outputs**”) och övervaka temperaturen (”**Temperature**”).
 
-2.  Fliken ”**Partitions**”. Klicka på knappen ”**Disarm**” (eller ”**ARM**”) och ange användarkoden så frånkopplas (eller tillkopplas) centralapparatens område.
+7.  Fliken ”**Partitions**”. Klicka på knappen ”**Disarm**” (eller ”**ARM**”) och ange användarkoden så frånkopplas (eller tillkopplas) centralapparatens område.
 
 <img alt="CG17, fönstret Remote Control, fliken Partitions med en lista över åtta områden med deras tillstånd (tillkopplat/frånkopplat) och knapparna ARM/DISARM." src="./image91.webp" style="width:7.086614173228346in;height:3.688976377952756in" />
 
-3. Fliken ”**Zones**”. Här visas sektionernas status. Du kan aktivera förbikoppling av en sektion.
+8. Fliken ”**Zones**”. Här visas sektionernas status. Du kan aktivera förbikoppling av en sektion.
 
 <img alt="CG17, fönstret Remote Control, fliken Zones med en lista över åtta sektioner med deras status och knapparna Bypass, där en sektion visas som förbikopplad." src="./image92.webp" style="width:7.086614173228346in;height:3.9015748031496065in" />
 
-4. Fliken ”**PGM outputs**”. Här kan du styra de ”**PGM outputs**” som är inställda på ”**Remote control**”.
+9. Fliken ”**PGM outputs**”. Här kan du styra de ”**PGM outputs**” som är inställda på ”**Remote control**”.
 
 <img alt="CG17, fönstret Remote Control, fliken PGM outputs med PGM10 (av) och PGM12 (på), omkopplare On/Off och fält för pulstid." src="./image93.webp" style="width:7.086614173228346in;height:3.5039370078740157in" />
 

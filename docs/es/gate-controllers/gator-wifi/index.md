@@ -323,11 +323,11 @@ Encuentra Protegus2 en la barra de opciones.
 
 <img alt="Pantalla de Protegus para agregar un widget. La llamada 4 señala la selección del controlador Gator WiFi, Output5; la llamada 5 señala el botón AGREGAR WIDGET." src="./image38.webp" style="width:2.7559055118110236in;height:1.9960629921259843in" />
 
-3. Aparecerá un icono en la pantalla del teléfono.
+6. Aparecerá un icono en la pantalla del teléfono.
 
 <img alt="La marca 6 señala el widget Output5 con botón de encendido en el selector de widgets Protegus 2. Debajo aparece Switch Protegus 2 como widget de 1 x 1." src="./image39.webp" style="width:2.7559055118110236in;height:3.1141732283464565in" />
 
-4. Regresa a la pantalla de inicio. Presiona el ícono.
+7. Regresa a la pantalla de inicio. Presiona el ícono.
 
 <img alt="Pantalla de inicio del teléfono con la marca 7 alrededor del widget gris Output5 con botón de encendido, junto al icono de la aplicación Protegus 2." src="./image40.webp" style="width:2.7559055118110236in;height:1.6456692913385826in" />
 
@@ -335,7 +335,7 @@ Aparecerá en la pantalla un círculo que indica cuándo se activa el PGM.
 
 <img alt="Pantalla de inicio del teléfono con el widget gris Output5 junto al icono de la aplicación Protegus 2. Debajo aparece un círculo blanco grande con un botón de encendido gris y un pequeño símbolo de actualización." src="./image41.webp" style="width:2.7559055118110236in;height:2.8818897637795278in" />
 
-5. Cuando el controlador está conectado al portón automático con indicación de estado de portón, el icono mostrará el estado de las puertas abiertas/cerradas.
+8. Cuando el controlador está conectado al portón automático con indicación de estado de portón, el icono mostrará el estado de las puertas abiertas/cerradas.
 
 <img alt="Pantalla de inicio del teléfono con la marca 8 alrededor del widget Output5, cuyo botón de encendido es verde." src="./image42.webp" style="width:2.7559055118110236in;height:1.5393700787401574in" />
 
@@ -349,11 +349,11 @@ Con TrikdisConfig puede cambiar la configuración del controlador GATOR WiFi (si
 
 <img alt="Dos dibujos muestran un destornillador de cabeza plana insertado en el borde superior de la tapa del GATOR WiFi. El dibujo derecho muestra el destornillador moviéndose hacia abajo; el izquierdo muestra la tapa moviéndose hacia la izquierda. Junto al dispositivo se indica un conector USB Mini-B." src="./image43.webp" style="width:6.881889763779528in;height:1.8503937007874016in" />
 
-1.  Conectar el controlador a un ordenador mediante un cable USB Mini-B.
+3.  Conectar el controlador a un ordenador mediante un cable USB Mini-B.
 
-2.  Lanzar el TrikdisConfig software de configuración. El programa reconocerá automáticamente el dispositivo conectado y se abrirá automáticamente la ventana de configuración controlador.
+4.  Lanzar el TrikdisConfig software de configuración. El programa reconocerá automáticamente el dispositivo conectado y se abrirá automáticamente la ventana de configuración controlador.
 
-3.  Haga clic en **Leer [F4]** para ver los parámetros actuales controlador. Si se le solicita, introduzca el código del administrador o instalador de en la ventana emergente.
+5.  Haga clic en **Leer [F4]** para ver los parámetros actuales controlador. Si se le solicita, introduzca el código del administrador o instalador de en la ventana emergente.
 
 !!! note "Nota"
     El botón **Leer [F4]** hará que el programa lea y muestre la

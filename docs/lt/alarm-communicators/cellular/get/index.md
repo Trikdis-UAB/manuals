@@ -248,9 +248,9 @@ Kai DSC centralė prijungta ir prie klaviatūros magistralės, ir prie TIP/RING 
 
 <img alt="TrikdisConfig programos langas „Pranešimai vartotojui“, kortelė „PROTEGUS servisas“: pažymėtas langelis „Leisti prisijungti“ (5); laukas „PROTEGUS Cloud prieigos kodas“ (6) užpildytas." src="./image9.webp" style="width:7.086614173228346in;height:1.9763779527559056in" />
 
-4. Pažymėkite varnele „**Leisti prisijungti“** prie Protegus serviso.
+5. Pažymėkite varnele „**Leisti prisijungti“** prie Protegus serviso.
 
-2.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456).
+6.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456).
 
 **Lange „Tinklo nustatymai“:**
 
@@ -258,19 +258,19 @@ Kai DSC centralė prijungta ir prie klaviatūros magistralės, ir prie TIP/RING 
 
 Šiuos nustatymus reikia atlikti, jei komunikatorius prijungtas prie LAN tinklo.
 
-3. Pažymėkite varnele **„Naudoti DHCP“** režimą, kad komunikatorius automatiškai nuskaitytų kompiuterinio tinklo nustatymus (potinklio kaukę, šliuzą) ir jam būtų priskirtas IP adresas.
+7. Pažymėkite varnele **„Naudoti DHCP“** režimą, kad komunikatorius automatiškai nuskaitytų kompiuterinio tinklo nustatymus (potinklio kaukę, šliuzą) ir jam būtų priskirtas IP adresas.
 
 <img alt="TrikdisConfig programos langas „Tinklo nustatymai“, kortelė „SIM1“: laukas „SIM kortelės PIN kodas“ (8) užpildytas, „APN“ (9) įrašyta „internet“, laukai „DNS 1“ (10) ir „DNS 2“ (11) tušti." src="./image11.webp" style="width:7.086614173228346in;height:2.877952755905512in" />
 
 Jei komunikatoriuje įdėta SIM kortelė (arba dvi SIM kortelės), reikia atlikti šiuos nustatymus.
 
-4. Įveskite „**SIM kortelės PIN kodą“**.
+8. Įveskite „**SIM kortelės PIN kodą“**.
 
-2.  Pakeiskite „**APN“** vardą. „**APN“** rasite SIM operatoriaus interneto puslapyje. „**Internet**” yra universalus ir veikia daugelio operatorių tinkluose.
+9.  Pakeiskite „**APN“** vardą. „**APN“** rasite SIM operatoriaus interneto puslapyje. „**Internet**” yra universalus ir veikia daugelio operatorių tinkluose.
 
-3.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+10.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-4.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+11.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 **Lange „Pranešimai į CSP“:**
 
@@ -1086,7 +1086,7 @@ Kitas būdas atkurti gamyklinius nustatymus.
 
 Maitinimas prijungtas prie komunikatoriaus. Paspauskite ir palaikykite mygtuką „RESET“ komunikatoriaus plokštėje. Laikykite nuspaustą mygtuką „RESET“ 10 sekundžių, kol užges LED indikatoriai ("NETWORK", "POWER", "TROUBLE") ir užsidegs "POWER" LED indikatorius. Atleiskite mygtuką "RESET". Komunikatoriaus gamykliniai nustatymai atkurti.
 
-1.  <span id="_Toc172799572"></span>**Nuotolinis veikimo parametrų nustatymas**
+## Nuotolinis veikimo parametrų nustatymas
 
 !!! note "Pastaba"
     Nuotolinis konfigūravimas veiks tik tuomet, kai GET:
@@ -1102,7 +1102,7 @@ Maitinimas prijungtas prie komunikatoriaus. Paspauskite ir palaikykite mygtuką 
     
     5.  Prisiregistravęs prie tinklo („NETWORK LTE" LED šviečia žaliai ir
         mirksi geltonai).
-2. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
+1. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
 2.  Lauke „**Nuotolinė prieiga“** įveskite komunikatoriaus *IMEI/Unikalus ID* numerį. Šį numerį rasite ant įrenginio pakuotės ir nugarėlės lipduko.
 

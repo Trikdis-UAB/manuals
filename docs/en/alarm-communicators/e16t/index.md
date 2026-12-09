@@ -152,11 +152,11 @@ Sends events to monitoring station receiver:
 
 <img alt="Two drawings show a flat-head screwdriver inserted into the small slot at the upper edge of the E16T cover. A left-pointing arrow appears in the first drawing and a downward-pointing arrow beside the screwdriver in the second. A separate detail labels the USB Mini-B connector." src="./image5.webp" style="width:5.503937007874016in;height:1.4803149606299213in" />
 
-1.  Using a USB Mini-B cable connect the E16T to the computer.
+3.  Using a USB Mini-B cable connect the E16T to the computer.
 
-2.  Run TrikdisConfig. The software will automatically recognize the connected communicator and will open a window for configuration. /
+4.  Run TrikdisConfig. The software will automatically recognize the connected communicator and will open a window for configuration. /
 
-3.  Click **Read [F4]** to read the communicator’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
+5.  Click **Read [F4]** to read the communicator’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
 
 Below we describe what settings need to be set for the communicator to begin sending events to the Central Monitoring Station and to allow the security control to be controlled with the Protegus app.
 

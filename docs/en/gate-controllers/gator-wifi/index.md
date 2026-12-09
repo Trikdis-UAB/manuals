@@ -348,11 +348,11 @@ With TrikdisConfig you can change the GATOR WiFi controller’s settings accordi
 
 <img alt="Two drawings show a flat-head screwdriver inserted at the top edge of the GATOR WiFi lid. The right drawing shows the screwdriver moving down; the left shows the lid moving left. A USB Mini-B connector is labelled beside the device." src="./image43.webp" style="width:6.881889763779528in;height:1.8503937007874016in" />
 
-1.  Connect the GATOR WiFi to a computer using a USB Mini-B cable.
+3.  Connect the GATOR WiFi to a computer using a USB Mini-B cable.
 
-2.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the GATOR WiFi configuration window.
+4.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the GATOR WiFi configuration window.
 
-3.  Click **Read [F4]** to see current GATOR WiFi parameters. If prompted, enter administrator’s code in the pop-up window.
+5.  Click **Read [F4]** to see current GATOR WiFi parameters. If prompted, enter administrator’s code in the pop-up window.
 
 !!! note
     The button **Read [F4]** will make the program read and show the

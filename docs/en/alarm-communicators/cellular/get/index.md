@@ -297,9 +297,9 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
     <img alt="TrikdisConfig software, User reporting window, PROTEGUS Cloud tab, two highlighted fields: Enable connection (5) checkbox ticked, PROTEGUS Cloud access Code (6) set to 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9606299212598426in" />
 
-    4. Tick the checkbox “**Enable connection”** to the Protegus Cloud.
+    5. Tick the checkbox “**Enable connection”** to the Protegus Cloud.
 
-    2.  Change the “**PROTEGUS Cloud access Code”** for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456).
+    6.  Change the “**PROTEGUS Cloud access Code”** for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456).
 
     **In “Network settings” window:**
 
@@ -307,17 +307,17 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
     These settings must be made if the communicator is connected to a LAN network.
 
-    3. Check “**Use DHCP”** the box so that the communicator automatically reads the computer network settings (subnet mask, gateway) and is assigned an IP address.
+    7. Check “**Use DHCP”** the box so that the communicator automatically reads the computer network settings (subnet mask, gateway) and is assigned an IP address.
 
     <img alt="TrikdisConfig software, Network settings window, SIM1 tab, four highlighted fields: SIM card PIN (8) set to 1111, APN (9) set to 'internet', DNS 1 (10) and DNS 2 (11) left blank." src="./image11.webp" style="width:7.086614173228346in;height:2.9173228346456694in" />
 
     These settings must be made if the SIM (or two SIM cards) card is inserted into the communicator.
 
-    4. Enter “**SIM card PIN”** code.
+    8. Enter “**SIM card PIN”** code.
 
-    2.  Change “**APN”** name. “**APN”** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
+    9.  Change “**APN”** name. “**APN”** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-    3.  **DNS1, DNS2**: Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+    10.  **DNS1, DNS2**: Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
     **In “CMS reporting” window:**
 

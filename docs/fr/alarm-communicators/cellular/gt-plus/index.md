@@ -242,21 +242,21 @@ Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/
 
 <img alt="Fenêtre « User reporting » de TrikdisConfig, onglet PROTEGUS Cloud : la case Enable connection est mise en évidence et cochée, et le champ PROTEGUS Cloud access Code est mis en évidence, réglé sur 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-4. Cochez la case **Enable connection** pour activer la connexion au Protegus Cloud.
+5. Cochez la case **Enable connection** pour activer la connexion au Protegus Cloud.
 
-2.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs doivent le saisir lors de l’ajout du système dans l’application Protegus2 (mot de passe par défaut : 123456). Important : si vous modifiez le code dans TrikdisConfig, vous devez aussi le modifier dans l’application Protegus2.
+6.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs doivent le saisir lors de l’ajout du système dans l’application Protegus2 (mot de passe par défaut : 123456). Important : si vous modifiez le code dans TrikdisConfig, vous devez aussi le modifier dans l’application Protegus2.
 
 **Dans la fenêtre SIM card :**
 
 <img alt="Fenêtre « Network settings » de TrikdisConfig, onglet SIM1 : SIM card PIN est mis en évidence, réglé sur 1111 ; APN est mis en évidence, réglé sur internet ; les champs DNS 1 et DNS 2, vides, sont mis en évidence." src="./image10.webp" style="width:7.086614173228346in;height:3.0393700787401574in" />
 
-3. Saisissez le code **SIM card PIN**.
+7. Saisissez le code **SIM card PIN**.
 
-2.  Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
+8.  Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-3.  Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+9.  Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-4.  Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+10.  Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et débranchez le câble USB.
 
@@ -273,29 +273,29 @@ Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et dé
 
 <img alt="Fenêtre « Panel settings » de TrikdisConfig : le champ Communication protocol (TLC) est mis en évidence, réglé sur 2. AUTO." src="./image12.webp" style="width:7.086614173228346in;height:1.5866141732283465in" />
 
-1.  Si le transmetteur est raccordé aux bornes TIP/RING de la centrale, choisissez le réglage **AUTO**.
+2.  Si le transmetteur est raccordé aux bornes TIP/RING de la centrale, choisissez le réglage **AUTO**.
 
 <img alt="Fenêtre « Panel settings » de TrikdisConfig, section Serial Bus : le champ Security panel model est mis en évidence, réglé sur 5. PARADOX SP/MG se... Communication protocol (TLC) affiche 1. DISABLED." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. Le transmetteur est raccordé au Keybus ou au bus série de la centrale. Sélectionnez le **Security panel model** correspondant à la centrale qui sera raccordée au transmetteur.
+3. Le transmetteur est raccordé au Keybus ou au bus série de la centrale. Sélectionnez le **Security panel model** correspondant à la centrale qui sera raccordée au transmetteur.
 
 **Dans la fenêtre CMS reporting, réglages du groupe Primary channel :**
 
 <img alt="Fenêtre « CMS reporting » de TrikdisConfig, onglet CMS settings, Primary channel : les champs Communication type (Disable), Protocol, Encryption key (1234567890ABCDEF), Domain or IP, Port et TCP or UDP (TCP) sont mis en évidence. Le groupe Primary channel Backup en dessous, avec les mêmes champs, est également mis en évidence." src="./image14.webp" style="width:7.086614173228346in;height:3.3464566929133857in" />
 
-3. **Communication type** : sélectionnez le mode de connexion **IP**.
+4. **Communication type** : sélectionnez le mode de connexion **IP**.
 
-2.  **Protocol** : sélectionnez le type de protocole des messages d’événements : **TRK8** (vers les récepteurs TRIKDIS), **DC-09_2007** ou **DC-09_2012** (vers les récepteurs universels), **TL150** (vers les récepteurs SUR-GARD).
+5.  **Protocol** : sélectionnez le type de protocole des messages d’événements : **TRK8** (vers les récepteurs TRIKDIS), **DC-09_2007** ou **DC-09_2012** (vers les récepteurs universels), **TL150** (vers les récepteurs SUR-GARD).
 
-3.  **Encryption key** : saisissez la clé de chiffrement définie dans le récepteur.
+6.  **Encryption key** : saisissez la clé de chiffrement définie dans le récepteur.
 
-4.  **Domain or IP** : saisissez le domaine ou l’adresse IP du récepteur.
+7.  **Domain or IP** : saisissez le domaine ou l’adresse IP du récepteur.
 
-5.  **Port** : saisissez le numéro de port réseau du récepteur.
+8.  **Port** : saisissez le numéro de port réseau du récepteur.
 
-6.  **TCP or UDP** : choisissez le protocole de transmission des événements (**TCP** ou **UDP**).
+9.  **TCP or UDP** : choisissez le protocole de transmission des événements (**TCP** ou **UDP**).
 
-7.  (Recommandé) Configurez les paramètres du groupe **Primary channel Backup**.
+10.  (Recommandé) Configurez les paramètres du groupe **Primary channel Backup**.
 
 **Dans la fenêtre SIM card :**
 

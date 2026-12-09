@@ -277,9 +277,9 @@ Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et dé
     RM14 et récepteur SMS GM14. / Si vous avez sélectionné le protocole
     **DC-09**, saisissez en plus les numéros d’objet, de ligne et de récepteur dans l’onglet
     **Settings** de la fenêtre **CMS reporting**.
-7. (Recommandé) Configurez les réglages **Primary channel Backup**.
+8. (Recommandé) Configurez les réglages **Primary channel Backup**.
 
-2.  (Recommandé) Saisissez le **Backup SMS reporting number.**
+9.  (Recommandé) Saisissez le **Backup SMS reporting number.**
 
 **Dans la fenêtre « SIM card » :**
 

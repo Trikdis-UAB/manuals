@@ -247,21 +247,21 @@ Kai DSC centralė prijungta ir prie klaviatūros magistralės, ir prie TIP/RING 
 
 <img alt="TrikdisConfig langas „Pranešimai vartotojui“, skirtukas „PROTEGUS servisas“: pažymėtas ir raudonai apibrėžtas laukas „Leisti prisijungti“; laukas „PROTEGUS Cloud prieigos kodas“ užpildytas ir raudonai apibrėžtas." src="./image9.webp" style="width:7.086614173228346in;height:1.952755905511811in" />
 
-4. Pažymėkite varnele „**Leisti prisijungti**“ prie Protegus serviso.
+5. Pažymėkite varnele „**Leisti prisijungti**“ prie Protegus serviso.
 
-2.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456). Svarbu: jei pakeisite kodą naudodami TrikdisConfig, turėsite jį pakeisti ir programėlėje Protegus2.
+6.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456). Svarbu: jei pakeisite kodą naudodami TrikdisConfig, turėsite jį pakeisti ir programėlėje Protegus2.
 
 **Lange „Tinklo nustatymai“:**
 
 <img alt="TrikdisConfig langas „Tinklo nustatymai“, kortelė „SIM1“, grupė „SIM kortelė“: paryškintas užpildytas laukas „SIM kortelės PIN kodas“, „APN“ reikšmė – internet; paryškinti laukai „DNS 1“ ir „DNS 2“ tušti." src="./image10.webp" style="width:7.086614173228346in;height:3.031496062992126in" />
 
-3. Įveskite „**SIM kortelės PIN kodą**“.
+7. Įveskite „**SIM kortelės PIN kodą**“.
 
-2.  Pakeiskite **APN** vardą. **APN** rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
+8.  Pakeiskite **APN** vardą. **APN** rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
 
-3.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+9.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-4.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+10.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
@@ -1133,7 +1133,7 @@ Kitas būdas atkurti gamyklinius nustatymus.
 
 Komunikatoriaus maitinimas įjungtas. Paspauskite ir palaikykite mygtuką „RESET“ komunikatoriaus plokštėje. Laikykite nuspaustą „RESET“ mygtuką 10 sekundžių, kol LED indikatoriai („NETWORK“, „POWER“, „TROUBLE“) išsijungs ir užsidegs indikatorius „POWER“. Atleiskite mygtuką "RESET". Komunikatoriaus gamykliniai nustatymai atkurti.
 
-1.  <span id="_Toc208219790"></span>**Nuotolinis veikimo parametrų nustatymas**
+## Nuotolinis veikimo parametrų nustatymas
 
 !!! note "Pastaba"
     Nuotolinis konfigūravimas veiks tik tuomet, kai GT:
@@ -1147,7 +1147,7 @@ Komunikatoriaus maitinimas įjungtas. Paspauskite ir palaikykite mygtuką „RES
     
     4.  Prisiregistravęs prie tinklo („NETWORK" LED šviečia žaliai ir mirksi
         geltonai).
-2. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
+1. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
 2.  Lauke „**Nuotolinė prieiga“** įveskite komunikatoriaus „*IMEI/Unikalus ID“* numerį. Šį numerį rasite ant įrenginio pakuotės ir nugarėlės lipduko.
 

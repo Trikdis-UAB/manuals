@@ -536,11 +536,11 @@ Avec TrikdisConfig, vous pouvez modifier les paramètres du contrôleur (si les 
 
 <img alt="Trois schémas, de gauche à droite : tenez le contrôleur et insérez un tournevis plat dans la fente du couvercle ; déplacez le tournevis vers le bas pour libérer le couvercle ; repérez le connecteur USB Mini-B." src="./image47.webp" style="width:5.905511811023622in;height:1.562992125984252in" />
 
-1.  Raccordez le contrôleur à un ordinateur avec un câble USB Mini-B.
+3.  Raccordez le contrôleur à un ordinateur avec un câble USB Mini-B.
 
-2.  Lancez le logiciel de configuration TrikdisConfig. Le logiciel reconnaît automatiquement l’appareil raccordé et ouvre automatiquement la fenêtre de configuration du contrôleur.
+4.  Lancez le logiciel de configuration TrikdisConfig. Le logiciel reconnaît automatiquement l’appareil raccordé et ouvre automatiquement la fenêtre de configuration du contrôleur.
 
-3.  Cliquez sur **Read [F4]** pour afficher les paramètres actuels du contrôleur. Si le code est demandé, saisissez dans la fenêtre qui s’affiche le code de l’administrateur ou de l’installateur.
+5.  Cliquez sur **Read [F4]** pour afficher les paramètres actuels du contrôleur. Si le code est demandé, saisissez dans la fenêtre qui s’affiche le code de l’administrateur ou de l’installateur.
 
 !!! note
     Le bouton **Read [F4]** lit et affiche les paramètres actuellement

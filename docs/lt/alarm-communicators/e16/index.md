@@ -249,9 +249,9 @@ Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas�
     Jei pasirinkote **DC-09** pranešimų perdavimo koduotę, papildomai **  **
      / **Langas "Pranešimai į** CSP", skirtuke **Parametrai**, įveskite
     objekto, linijos ir imtuvo numerius.
-7. (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
+9. (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
 
-2.  (Rekomenduojama) Sukonfigūruokite **Lygiagretaus kanalo** ir jo **Lygiagretaus atsarginio ryšio** kanalų nustatymus.
+10.  (Rekomenduojama) Sukonfigūruokite **Lygiagretaus kanalo** ir jo **Lygiagretaus atsarginio ryšio** kanalų nustatymus.
 
 Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
@@ -823,7 +823,7 @@ Norint atkurti komunikatoriaus gamyklinius nustatymus, reikia nuspausti programo
 
 <img alt="TrikdisConfig skiltyje „Gamintojo parametrai“ raudonai apibrėžtas mygtukas „Atkurti“. Po juo rodomas įrenginio MAC/unikalus numeris, apačioje – įrenginio būsenos juosta." src="./image45.webp" style="width:7.082677165354331in;height:1.0275590551181102in" />
 
-1.  <span id="_Toc169871370"></span>**Nuotolinis veikimo parametrų nustatymas**
+## Nuotolinis veikimo parametrų nustatymas
 
 !!! note "Pastaba"
     Nuotolinis konfigūravimas veiks tik tuomet, kai E16:
@@ -834,7 +834,7 @@ Norint atkurti komunikatoriaus gamyklinius nustatymus, reikia nuspausti programo
     2.  Įjungtas maitinimas („POWER" LED šviečia žaliai).
     
     3.  Prisiregistravęs prie tinklo („NETWORK" LED šviečia žaliai).
-2. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
+1. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
 2.  Lauke **Nuotolinė prieiga** įveskite komunikatoriaus *MAC adresą*. Šį adresą rasite ant įrenginio pakuotės ir nugarėlės lipdukų.
 

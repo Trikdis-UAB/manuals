@@ -245,21 +245,21 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 <img alt="TrikdisConfig software, User reporting tab, PROTEGUS Cloud sub-tab: 'Enable connection' checkbox ticked (highlighted), 'PROTEGUS Cloud access Code' field set to 123456 (highlighted)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-4.  Tick the checkbox “**Enable connection**” to the Protegus Cloud.
+5.  Tick the checkbox “**Enable connection**” to the Protegus Cloud.
 
-5.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
+6.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
 
 **In “SIM card” window:**
 
 <img alt="TrikdisConfig software, Network settings tab, SIM1 sub-tab, SIM card group: 'SIM card PIN' set to 1111 (highlighted), 'APN' set to internet (highlighted), 'DNS 1' and 'DNS 2' fields empty (both highlighted)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
-3.  Enter “**SIM card PIN**” code.
+7.  Enter “**SIM card PIN**” code.
 
-4.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
+8.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-5.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+9.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-6.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+10.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click the button **Write \[F5\]** and disconnect the USB cable.
 

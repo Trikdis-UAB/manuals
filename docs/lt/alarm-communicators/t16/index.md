@@ -341,9 +341,9 @@ Wi-Fi modulis W485 suderinamas su T16 radijo siųstuvų. Kai įdiegsite ir užpr
 
 <img alt="Trys brėžiniai: plokščias atsuktuvas įstatomas į T16 dangtelio įpjovą ir spaudžiamas žemyn; priekinis dangtelis atitraukiamas į kairę; parodyta USB Mini-B jungtis atidaryto įrenginio šone." src="./image20.webp" style="width:6.208661417322834in;height:1.6456692913385826in" />
 
-1.  Su USB Mini-B kabeliu prijunkite T16 prie kompiuterio.
+3.  Su USB Mini-B kabeliu prijunkite T16 prie kompiuterio.
 
-2.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį. Jei reikalaujama, įveskite administratoriaus arba instaliuotojo kodą iššokančiame langelyje ir TrikdisConfig automatiškai atidarys T16 konfigūravimo langą.
+4.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį. Jei reikalaujama, įveskite administratoriaus arba instaliuotojo kodą iššokančiame langelyje ir TrikdisConfig automatiškai atidarys T16 konfigūravimo langą.
 
 ### TrikdisConfig būsenos juostos aprašymas 
 

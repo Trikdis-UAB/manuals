@@ -1236,17 +1236,17 @@ Centralės „FLEXi“ SP3 veikimo programą yra 4 revizijos SP3_xxx4_0121.fw (v
 
 <img alt="TrikdisConfig lango Moduliai skirtukas RS485 moduliai. Raudonu rėmeliu pažymėtoje pirmoje eilutėje pasirinktas Modulis RF-LORA imtuvas, užpildytas laukas Serijos Nr., nustatyta Sritis 1; Mikroprogramos versija nerodoma." src="./image70.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
 
-3.  Nuspauskite **Įrašyti \[F5\]**.
+8.  Nuspauskite **Įrašyti \[F5\]**.
 
-4.  Ištraukite USB Mini-B kabelį.
+9.  Ištraukite USB Mini-B kabelį.
 
-5.  Palaukite 1 minutę, kad „FLEXi” SP3 ir RF-LORA susijungtu tarpusavyje.
+10.  Palaukite 1 minutę, kad „FLEXi” SP3 ir RF-LORA susijungtu tarpusavyje.
 
-6.  Prijunkite USB Mini-B kabelį prie „FLEXi” SP3.
+11.  Prijunkite USB Mini-B kabelį prie „FLEXi” SP3.
 
-7.  Nuspauskite **Skaityti \[F4\]**.
+12.  Nuspauskite **Skaityti \[F4\]**.
 
-8.  Lange „**Moduliai**“ rodoma RF-LORA mikroprogramos versija.
+13.  Lange „**Moduliai**“ rodoma RF-LORA mikroprogramos versija.
 
 <img alt="TrikdisConfig lango Moduliai skirtukas RS485 moduliai. Raudonu rėmeliu pažymėtoje pirmoje eilutėje Modulis yra RF-LORA imtuvas, Sritis 1, o Mikroprogramos versija RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
 
@@ -1317,11 +1317,11 @@ Registruojant jutiklius *RF-LORA* modulis turi būti ne arčiau 1 m atstumu nuo
 
 <img alt="TrikdisConfig langas 'Rastas naujas jutiklis'. Rasto 'Corner PIR' jutiklio laukai: 'Zonos numeris' – 1, 'Zonos paskirtis' – 'Momentinė'; raudonai pažymėtas mygtukas 'Išsaugoti'." src="./image77.webp" style="width:3.0708661417322833in;height:2.173228346456693in" />
 
-4.  Naujas jutiklis įtrauktas į jutiklių sąrašą.
+7.  Naujas jutiklis įtrauktas į jutiklių sąrašą.
 
-5.  Jei reikia primokyti sekanti jutiklį, tai reikia nuspausti „**TAMPER**“ mygtuką jutiklyje. Ir atlikti nustatymus, kurie aprašyti aukščiau.
+8.  Jei reikia primokyti sekanti jutiklį, tai reikia nuspausti „**TAMPER**“ mygtuką jutiklyje. Ir atlikti nustatymus, kurie aprašyti aukščiau.
 
-6.  Jei jutiklių primokymas baigtas nuspauskite **„Sustabdyti“**.
+9.  Jei jutiklių primokymas baigtas nuspauskite **„Sustabdyti“**.
 
 <img alt="TrikdisConfig lange „Primokymas“ rodomas pranešimas „Rastas naujas jutiklis: ID:1 Corner PIR“ su jutiklio UID. Raudonai pažymėti pranešimas ir mygtukas „Sustabdyti“." src="./image78.webp" style="width:3.7401574803149606in;height:2.6496062992125986in" />
 
@@ -1378,19 +1378,19 @@ Bevielių jutiklių registravimą galima atlikti visiems iš karto. Įdėkite į
 
 <img alt="Atviro bevielio jutiklio galinės dalies brėžinys. Raudona rodyklė su užrašu „Tamperis“ rodo spyruoklinį tamperio jungiklį viršuje kairėje." src="./image76.webp" style="width:1.8233366141732283in;height:2.37667104111986in" />
 
-2.  RF-LORA modulyje **„DATA/TROUBLE“** indikatorius trumpam užsidegs žalia spalva (tai reiškia, kad jutiklis priregistruotas).
+8.  RF-LORA modulyje **„DATA/TROUBLE“** indikatorius trumpam užsidegs žalia spalva (tai reiškia, kad jutiklis priregistruotas).
 
-3.  Po kelių sekundžių indikatorius “**DATA/TROUBLE**” vėl mirksės žaliai/raudonai.
+9.  Po kelių sekundžių indikatorius “**DATA/TROUBLE**” vėl mirksės žaliai/raudonai.
 
-4.  Jei reikia primokyti sekanti jutiklį, tai reikia nuspausti „**TAMPER**“ mygtuką jutiklyje.
+10.  Jei reikia primokyti sekanti jutiklį, tai reikia nuspausti „**TAMPER**“ mygtuką jutiklyje.
 
-5.  Jei jutiklių primokymas baigtas nuspauskite ir palaikykite mygtuką **„LEARN“,** kol LED indikatorius “**DATA/TROUBLE**” nustos mirksėti žaliai/raudonai. Imtuvas RF-LORA išėjo iš registravimo režimo.
+11.  Jei jutiklių primokymas baigtas nuspauskite ir palaikykite mygtuką **„LEARN“,** kol LED indikatorius “**DATA/TROUBLE**” nustos mirksėti žaliai/raudonai. Imtuvas RF-LORA išėjo iš registravimo režimo.
 
-6.  Prijunkite USB Mini-B kabelį prie „FLEXi” SP3.
+12.  Prijunkite USB Mini-B kabelį prie „FLEXi” SP3.
 
-7.  Paleiskite TrikdisConfig, nuspauskite mygtuką **Skaityti \[F4\]**.
+13.  Paleiskite TrikdisConfig, nuspauskite mygtuką **Skaityti \[F4\]**.
 
-8.  Programoje TrikdisConfig lange **„Bevieliai jutikliai“** bus sąrašas priregistruotų bevielių jutiklių. Lauke **„Serijos Nr.“** bus surašyti 7-ženkliai kodai.
+14.  Programoje TrikdisConfig lange **„Bevieliai jutikliai“** bus sąrašas priregistruotų bevielių jutiklių. Lauke **„Serijos Nr.“** bus surašyti 7-ženkliai kodai.
 
 <img alt="TrikdisConfig programos langas 'Bevieliai jutikliai', skirtukas 'Jutikliai'. Pirmoje sąrašo eilutėje raudonai pažymėti priregistruoto 'Corner PIR' jutiklio tipas ir užpildytas laukas 'Serijos Nr.'." src="./image80.webp" style="width:7.086614173228346in;height:1.7322834645669292in" />
 

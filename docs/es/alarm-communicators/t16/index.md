@@ -339,9 +339,9 @@ El módulo E485 es compatible con el transmisor de radio T16. El *E485* envía m
 
 <img alt="Tres dibujos muestran un destornillador de punta plana introducido en la ranura de la tapa del T16 y presionado hacia abajo, la tapa frontal retirada hacia la izquierda y el conector USB Mini-B en el lateral de la unidad abierta." src="./image20.webp" style="width:6.208661417322834in;height:1.6456692913385826in" />
 
-1.  Conecte el T16 a una computadora usando un cable USB Mini-B.
+3.  Conecte el T16 a una computadora usando un cable USB Mini-B.
 
-2.  Inicie el programa de configuración TrikdisConfig. El programa reconocerá automáticamente el dispositivo conectado. Si es necesario, ingrese la clave de administrador o instalador en una ventana emergente y TrikdisConfig abrirá automáticamente la ventana de configuración de T16.
+4.  Inicie el programa de configuración TrikdisConfig. El programa reconocerá automáticamente el dispositivo conectado. Si es necesario, ingrese la clave de administrador o instalador en una ventana emergente y TrikdisConfig abrirá automáticamente la ventana de configuración de T16.
 
 ### Descripción de la barra de estado de TrikdisConfig
 
