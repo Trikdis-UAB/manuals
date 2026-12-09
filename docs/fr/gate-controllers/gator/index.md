@@ -530,7 +530,7 @@ Liste des commandes SMS de configuration
 
 Avec TrikdisConfig, vous pouvez modifier les paramètres du contrôleur (si les paramètres par défaut ne suffisent pas) d’après les descriptions des fenêtres du logiciel ci-dessous.
 
-1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le.
+1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/lt](http://www.trikdis.com/lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
 2.  À l’aide d’un tournevis plat, retirez le couvercle du contrôleur comme indiqué ci-dessous :
 
@@ -1062,7 +1062,7 @@ Dans la fenêtre « User settings », cochez la case IN1 si vous voulez que l�
 
     3.  Le contrôleur est connecté au réseau (le voyant « NETWORK » est vert fixe et
         clignote en jaune).
-1.  Téléchargez le logiciel TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com).
+1.  Téléchargez le logiciel TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Vérifiez que le contrôleur est connecté à Internet et que la connexion à Protegus est activée***.***
 

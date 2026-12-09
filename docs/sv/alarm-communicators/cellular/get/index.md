@@ -223,7 +223,7 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
 === "TrikdisConfig"
 
-    1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+    1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
     2.  Öppna larmsändarens kapsling med en spårskruvmejsel enligt bilden nedan:
 

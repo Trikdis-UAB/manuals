@@ -659,7 +659,7 @@ Encienda el comunicador. Los LED del comunicador deberían funcionar de la sigui
     alimentación y las conexiones de cableado.
 ## Configuración rápida con el software TrikdisConfig 
 
-1.  Descargue el software de configuración de ***TrikdisConfig*** en [www.trikdis.com](http://www.trikdis.com) (En el campo de búsqueda TrikdisConfig) e instálelo.
+1.  Descargue el software de configuración de ***TrikdisConfig*** en [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Utilizando el cable USB Type-C ***FIRECOM*** conecte al ordenador.
 

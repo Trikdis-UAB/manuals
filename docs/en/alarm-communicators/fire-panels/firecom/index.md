@@ -672,7 +672,7 @@ To turn on the communicator, first you need to turn on its power supply. The com
 
 ## Quick configuration using *TrikdisConfig* software
 
-1.  Download the configuration software ***TrikdisConfig*** from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it*.*
+1.  Download the configuration software ***TrikdisConfig*** from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it*.*
 
 2.  Connect the ***FIRECOM*** to the computer using a USB Type-C cable.
 

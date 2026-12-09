@@ -342,7 +342,7 @@ A circle that shows when the PGM is turned on will appear on the screen.
 
 With TrikdisConfig you can change the GATOR WiFi controller’s settings according to the program window descriptions below.
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (enter “TrikdisConfig” in the search field) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Using a flat-head screwdriver, remove the GATOR WiFi’s lid as shown below:
 
@@ -685,7 +685,7 @@ Connect GATOR WiFi to your computer using a USB Mini-B cable. To restore the def
 
     2.  Connected to network („**NETWORK**" LED is green solid and yellow
         blinking).
-1.  Download the program TrikdisConfig from [www.trikdis.com](http://www.trikdis.com).
+1.  Download the program TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Make sure that the controller is connected to the internet and connection to Protegus2 is enabled***.***
 

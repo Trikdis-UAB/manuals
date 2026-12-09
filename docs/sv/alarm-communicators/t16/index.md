@@ -334,7 +334,7 @@ Ethernet-modulen E485 är kompatibel med radiosändaren T16. E485 skickar meddel
 
 ## Inställning av parametrar med programvaran TrikdisConfig 
 
-1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com/lt) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Ta av det främre locket på T16 med en spårskruvmejsel enligt bilden nedan:
 

@@ -773,7 +773,7 @@ Una señal de audio acompaña al principio y al final de la grabación del archi
 
 ## Configuración de parámetros con el software *TrikdisConfig*
 
-1.  Descarga el software de configuración TrikdisConfig desde <u>www.trikdis.com/</u> (ingresa “TrikdisConfig” en el campo de búsqueda) e instálalo.
+1.  Descarga el software de configuración TrikdisConfig desde <u>www.trikdis.com/</u> ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálalo.
 
 2.  Conecta el „FLEXi” SP3 a una computadora con un cable USB Mini-B.
 

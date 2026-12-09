@@ -779,7 +779,7 @@
 
 ## Конфигурация с программой TrikdisConfig
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) (в поле поиска напишите „TrikdisConfig“).
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Кабелем USB Mini-B подключите „FLEXi” SP3 к компьютеру.
 

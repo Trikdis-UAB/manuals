@@ -224,7 +224,7 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
 === "TrikdisConfig"
 
-    1.  Téléchargez le logiciel de configuration **TrikdisConfig** sur [www.trikdis.com](http://www.trikdis.com) (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le.
+    1.  Téléchargez le logiciel de configuration **TrikdisConfig** sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
     2.  Ouvrez le boîtier du transmetteur avec un tournevis plat, comme indiqué ci-dessous :
 

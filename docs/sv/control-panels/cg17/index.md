@@ -208,7 +208,7 @@ Innan du påbörjar installationen, se till att du har de komponenter som behöv
 
 ## Snabbkonfiguration med programvaran *TrikdisConfig* 
 
-1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Öppna kapslingen på CG17 med en spårskruvmejsel enligt bilden nedan:
 
@@ -581,7 +581,7 @@ När du har gjort ändringarna klickar du på **Write [F5]**. Vänta tills uppda
 
 ## Inställning av parametrar med programvaran *TrikdisConfig* 
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Ta bort locket på CG17 med en spårskruvmejsel enligt bilden nedan:
 
@@ -1682,7 +1682,7 @@ Styra utgångar OUT med telefonsamtal:
         blinkar gult).
 <img alt="TrikdisConfig, huvudfönstret med fältet Unique ID i gruppen Remote access och knappen Configure markerade." src="./image88.webp" style="width:7.086614173228346in;height:2.4133858267716537in" />
 
-1.  Ladda ned programvaran TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) .
+1.  Ladda ned programvaran TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Kontrollera att centralapparaten är ansluten till internet och att anslutningen till Protegus är aktiverad.
 
@@ -1696,7 +1696,7 @@ Styra utgångar OUT med telefonsamtal:
 
 ### Fjärrstyrning med TrikdisConfig
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Kontrollera att centralapparaten är ansluten till internet. Tjänsten ”Protegus cloud” måste vara aktiverad.
 

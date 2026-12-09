@@ -208,7 +208,7 @@ Before beginning installation, make sure you have the necessary components that 
 
 ## Quick configuration with *TrikdisConfig* software 
 
-1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Open the casing of the CG17 with a flat-head screwdriver as shown below:
 
@@ -592,7 +592,7 @@ After making the changes click **Write [F5]**. Wait for the update to complete.
 
 ## Setting parameters using *TrikdisConfig* software 
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) (enter “TrikdisConfig” in the search field) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Remove the lid of the CG17 using a flat-head screwdriver as shown below:
 
@@ -1738,7 +1738,7 @@ Controlling outputs OUT using phone calls:
         blinks yellow).
 <img alt="Screenshot of the TrikdisConfig software main window with the Remote access &quot;Unique ID&quot; field and &quot;Configure&quot; button highlighted." src="./image88.webp" style="width:7.086614173228346in;height:2.4133858267716537in" />
 
-1.  Download the software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) .
+1.  Download the software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Make sure that the controller is connected to the Internet and that connection with Protegus is enabled.
 
@@ -1752,7 +1752,7 @@ Controlling outputs OUT using phone calls:
 
 ### Remote control with TrikdisConfig
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) (enter “TrikdisConfig” in the search field) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Make sure the control panel is connected to the internet. The “Protegus cloud” service must be enabled.
 

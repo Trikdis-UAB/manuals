@@ -534,7 +534,7 @@ SMS команды конфигурации
 
 С TrikdisConfig вы можете изменить настройки контроллера (если заводских настроек недостаточно).
 
-1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) (программу найдете в окне поиска написав - TrikdisConfig) и установите ее.
+1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
 
 2.  Плоской отверткой снимите крышку контроллера, как показано ниже на рисунке:
 
@@ -1060,7 +1060,7 @@ SMS команды конфигурации
     
     3.  SIM карта контроллера зарегистрировалась в сети (светит зеленый и
         мигает желтый „**NETWORK**" индикатор).
-1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) и установите ее.
+1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
 
 2.  Убедитесь, что контроллер подключен к интернету и включен Protegus сервис.
 

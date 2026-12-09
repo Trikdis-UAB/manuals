@@ -206,7 +206,7 @@ Dirba su „Protegus2“ programėle:
 
 ## Greitas konfigūravimas su programa *TrikdisConfig*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite*.*
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite*.*
 
 2.  Plokščiu atsuktuvu nuimkite CG17 dangtelį kaip parodyta žemiau:
 
@@ -594,7 +594,7 @@ Atlikus pakeitimus nuspauskite **Įrašyti [F5]**. Palaukite, kol bus atlikti a
 
 ## Veikimo parametrų nustatymas su programa *TrikdisConfig*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke surinkę „TrikdisConfig“) ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite CG17 dangtelį kaip parodyta žemiau:
 
@@ -1736,7 +1736,7 @@ Išėjimų OUT ir signalizacijos sričių valdymas skambučiu:
     
     4.  Prisiregistravęs prie tinklo („**NETWORK**" LED šviečia žaliai ir
         mirksi geltonai).
-1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt)
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV))
 
 2.  Įsitikinkite, kad valdiklis yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus2.
 
@@ -1752,7 +1752,7 @@ Išėjimų OUT ir signalizacijos sričių valdymas skambučiu:
 
 ### Nuotolinis valdymas su TrikdisConfig
 
-1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt)
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV))
 
 2.  Įsitikinkite, kad valdiklis yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus2.
 
