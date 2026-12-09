@@ -343,7 +343,7 @@ Kонтроллер GATOR WiFi предназначен для удаленно
 
 С TrikdisConfig вы можете изменить настройки контроллера GATOR WiFi.
 
-1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) (программу найдете в окне поиска написав - TrikdisConfig) и установите ее.
+1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
 
 2.  Плоской отверткой снимите крышку контроллера, как показано ниже на рисунке:
 
@@ -683,7 +683,7 @@ Kонтроллер GATOR WiFi предназначен для удаленно
     
     2.  Контроллер подключился к Wi-Fi сети („**NETWORK**" индикатор -
         светит зеленый и мигает желтый).
-1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) и установите ее.
+1.  Загрузите программу TrikdisConfig с сайта [www.trikdis.com/ru/](http://www.trikdis.com/ru/) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
 
 2.  Убедитесь, что контроллер подключен к интернету и включен Protegus2 сервис.
 

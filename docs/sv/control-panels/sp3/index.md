@@ -766,7 +766,7 @@ De flesta inställningarna som beskrivs nedan kan ändras i Protegus-appen eller
 
 === "TrikdisConfig"
 
-    1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+    1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
     2.  Anslut FLEXi SP3 till en dator med en USB Mini-B-kabel (kretskort SP3_8xx: USB Type-C).
 

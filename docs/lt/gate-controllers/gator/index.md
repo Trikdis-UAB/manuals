@@ -560,7 +560,7 @@ SMS konfigūravimo komandų sąrašas
 
 Su TrikdisConfig galite pakeisti valdiklio nustatymus (jei gamyklinių nustatymų nepakanka) pagal žemiau pateiktus programos langų aprašymus.
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke, surinkę „TrikdisConfig“) ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite valdiklio dangtelį, kaip parodyta žemiau:
 
@@ -1076,7 +1076,7 @@ Lange „Vartotojai“ reikia pažymėti lauką IN1 varnele, kad vartotojas gaut
     
     3.  Prisiregistravęs prie tinklo („**NETWORK**" LED šviečia žaliai ir
         mirksi geltonai).
-1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt).
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Įsitikinkite, kad valdiklis yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus.
 

@@ -210,7 +210,7 @@ CG17 - многофункциональная панель охранной си
 
 ## Быстрая настройка с программой *TrikdisConfig* 
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru)/ (в поле поиска напишите „TrikdisConfig“), и установите ее на компьютер.
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
 
 2.  Плоской отверткой снимите крышку, как показано на рисунке:
 
@@ -594,7 +594,7 @@ CG17 имеет 4 зоны (IN) для подключения различных
 
 ## Конфигурация с программой *TrikdisConfig*
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru)/ (в поле поиска напишите „TrikdisConfig“), и установите ее на компьютер.
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
 
 2.  Плоской отверткой снимите крышку, как показано на рисунке:
 
@@ -1751,7 +1751,7 @@ CG17, с подключенным RF-SH модулем, может исполь�
     
     4.  CG17 подключен к GSM сети (индикатор „**NETWORK**" светит
         зеленым цветом и мигает желтым).
-1.  Скачайте программу TrikdisConfig с [www.trikdis.com](http://www.trikdis.com) .
+1.  Скачайте программу TrikdisConfig с [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Убедитесь, что CG17 подключен к мобильному интернету и ему включен сервис Protegus.
 
@@ -1767,7 +1767,7 @@ CG17, с подключенным RF-SH модулем, может исполь�
 
 ### Управление через TrikdisConfig 
 
-1.  Скачайте программу TrikdisConfig с [www.trikdis.com](http://www.trikdis.com) .
+1.  Скачайте программу TrikdisConfig с [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Убедитесь, что CG17 подключен к мобильному интернету и ему включен сервис Protegus.
 

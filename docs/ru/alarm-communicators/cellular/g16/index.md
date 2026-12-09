@@ -208,7 +208,7 @@ GSM коммуникатор G16 может быть напрямую подкл
     Необходимые материалы можете заказать у местного поставщика.
 ## Быстрая настройка с программой *TrikdisConfig* 
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru)/ (в поле поиска напишите „TrikdisConfig“), и установите ее на компьютер.
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
 
 2.  Плоской отверткой снимите крышку, как показано на рисунке:
 

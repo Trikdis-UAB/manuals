@@ -54,7 +54,7 @@ COMMON = {
             """
             ## Greitas konfigūravimas su programa *TrikdisConfig*
 
-            1. Parsisiųskite **TrikdisConfig** iš [www.trikdis.com](http://www.trikdis.com) ir ją įdiekite.
+            1. Parsisiųskite **TrikdisConfig** iš [www.trikdis.com](http://www.trikdis.com) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
             2. Plokščiu atsuktuvu atidarykite E16 korpusą.
 
             ![Atidarykite E16 korpusą](../../../../e16/image6.png)
@@ -121,7 +121,7 @@ COMMON = {
             """
             ## Greitas konfigūravimas su programa *TrikdisConfig*
 
-            1. Parsisiųskite **TrikdisConfig** iš [www.trikdis.com](http://www.trikdis.com) ir ją įdiekite.
+            1. Parsisiųskite **TrikdisConfig** iš [www.trikdis.com](http://www.trikdis.com) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
             2. Plokščiu atsuktuvu atidarykite E16T korpusą.
 
             ![Atidarykite E16T korpusą](../../../e16t/image5.png)
@@ -205,7 +205,7 @@ COMMON = {
             """
             ## Configuración rápida con el software *TrikdisConfig*
 
-            1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) e instálelo.
+            1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
             2. Abra la carcasa del E16 con un destornillador plano.
 
             ![Abrir la carcasa del E16](../../../../e16/image6.png)
@@ -272,7 +272,7 @@ COMMON = {
             """
             ## Configuración rápida con el software *TrikdisConfig*
 
-            1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) e instálelo.
+            1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
             2. Abra la carcasa del E16T con un destornillador plano.
 
             ![Abrir la carcasa del E16T](../../../e16t/image5.png)
@@ -356,7 +356,7 @@ COMMON = {
             """
             ## Быстрая настройка с программой *TrikdisConfig*
 
-            1. Загрузите **TrikdisConfig** со страницы [www.trikdis.com](http://www.trikdis.com) и установите программу.
+            1. Загрузите **TrikdisConfig** со страницы [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите программу.
             2. Плоской отверткой откройте корпус E16.
 
             ![Откройте корпус E16](../../../../e16/image6.png)
@@ -423,7 +423,7 @@ COMMON = {
             """
             ## Быстрая настройка с программой *TrikdisConfig*
 
-            1. Загрузите **TrikdisConfig** со страницы [www.trikdis.com](http://www.trikdis.com) и установите программу.
+            1. Загрузите **TrikdisConfig** со страницы [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите программу.
             2. Плоской отверткой откройте корпус E16T.
 
             ![Откройте корпус E16T](../../../e16t/image5.png)

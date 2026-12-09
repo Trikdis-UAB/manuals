@@ -145,7 +145,7 @@ Siunčia įvykius į stebėjimo pulto imtuvą:
     Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 ## Greitas konfigūravimas su programa *<u>TrikdisConfig</u>*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite E16T dangtelį kaip parodyta žemiau:
 
@@ -417,7 +417,7 @@ Sekite nurodymus žemiau, jei apsaugos centralė bus valdoma su E16T PGM išėji
     
     3.  E16T prijungtas prie interneto (prijungtas LAN kabelis).
         Indikatorius "NETWORK" šviečia žaliai, kai yra ryšys.
-1.  Parsisiųskite programa TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt).
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Įsitikinkite, kad komunikatorius E16T yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus.
 

@@ -140,7 +140,7 @@
     Необходимые материалы можете заказать у местного поставщика.
 ## Быстрая настройка с программой *TrikdisConfig* 
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com](http://www.trikdis.com) (в поле поиска напишите „TrikdisConfig“), и установите ее на компьютер.
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
 
 2.  Плоской отверткой снимите крышку, как показано на рисунке:
 
@@ -402,7 +402,7 @@ Cхемы типов входных цепей NC, NO, EOL:
     3.  E16T подключен к интернет сети (подсоединен LAN кабель).
         Индикатор "NETWORK" светит зеленым цветом, когда есть соединение с
         интернет сетью).
-1.  Загрузите программу TrikdisConfig с [www.trikdis.соm.](http://www.trikdis.соm.)
+1.  Загрузите программу TrikdisConfig с [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Убедитесь, что коммуникатор Е16Т подключен к интернет сети и ему включен Protegus сервис.
 

@@ -199,7 +199,7 @@ Este manual se aplica a estos modelos G16T:
     Ordene los componentes necesarios por separado en su distribuidor local.
 ## Configuración rápida con el software TrikdisConfig 
 
-1.  Descargue el software de configuración de TrikdisConfig en [www.trikdis.com](http://www.trikdis.com) (En el campo de búsqueda TrikdisConfig) e instálelo.
+1.  Descargue el software de configuración de TrikdisConfig en [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la carcasa del G16T con el destornillador de cabeza plana como se muestra a continuación:
 

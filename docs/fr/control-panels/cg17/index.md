@@ -208,7 +208,7 @@ Avant de commencer l’installation, assurez-vous de disposer des composants né
 
 ## Configuration rapide avec le logiciel *TrikdisConfig*
 
-1.  Téléchargez le logiciel de configuration **TrikdisConfig** sur [www.trikdis.com](http://www.trikdis.com) (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le.
+1.  Téléchargez le logiciel de configuration **TrikdisConfig** sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
 2.  Ouvrez le boîtier de la CG17 avec un tournevis plat, comme indiqué ci-dessous :
 
@@ -593,7 +593,7 @@ Après avoir effectué les modifications, cliquez sur **Write [F5]**. Attendez l
 
 ## Paramétrage avec le logiciel *TrikdisConfig*
 
-1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/](http://www.trikdis.com/lt) (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le.
+1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/](http://www.trikdis.com/lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
 2.  Retirez le couvercle de la CG17 avec un tournevis plat, comme indiqué ci-dessous :
 
@@ -1738,7 +1738,7 @@ Commande des sorties OUT par appel téléphonique :
         clignote en jaune).
 <img alt="Capture de la fenêtre principale de TrikdisConfig avec le champ « Unique ID » du groupe Remote access et le bouton « Configure » en surbrillance." src="./image88.webp" style="width:7.086614173228346in;height:2.4133858267716537in" />
 
-1.  Téléchargez le logiciel TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com) .
+1.  Téléchargez le logiciel TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Assurez-vous que la centrale est connectée à Internet et que la connexion avec Protegus est activée.
 
@@ -1752,7 +1752,7 @@ Commande des sorties OUT par appel téléphonique :
 
 ### Commande à distance avec TrikdisConfig
 
-1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/](http://www.trikdis.com/lt) (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le.
+1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/](http://www.trikdis.com/lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
 2.  Assurez-vous que la centrale est connectée à Internet. Le service « cloud Protegus » doit être activé.
 
