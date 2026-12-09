@@ -166,7 +166,7 @@ Using wires, connect the GATOR WiFi controller according to the schematic shown 
 
 ### Schematic for connecting the RFID reader (Wiegand 26/34)
 
-Configuring controller with an RFID reader is described in chapter  5.3. „„IN/OUT” window”. Only output 5 OUT can be controlled with an RFID reader.
+Configuring controller with an RFID reader is described in chapter  5.3. “IN/OUT” window”. Only output 5 OUT can be controlled with an RFID reader.
 
 Schematic for connecting of RFID reader to GATOR WiFi controller.
 
@@ -239,10 +239,10 @@ With Protegus2 app users will be able to control controller remotely. They will 
 !!! warning "Important"
     When adding the controller to Protegus2 app:
 
-    1.  The power supply must be turned on („**STATUS**" LED must blink
+    1.  The power supply must be turned on (“**STATUS**” LED must blink
         green);
 
-    2.  Must be registered in to network („**NETWORK**" LED must be green
+    2.  Must be registered in to network (“**NETWORK**” LED must be green
         solid and blink yellow).
 Choose “**Add new system”**.
 
@@ -284,7 +284,7 @@ Enter the system name. Press "**Next**".
 
 <img alt="Protegus2 Add new system screen shows Name set to WP17 and Time zone set to Europe/Vilnius, with Next highlighted." src="./image31.webp" style="width:2.7559055118110236in;height:2.6811023622047245in" />
 
-Press „**Skip**“.
+Press “**Skip**”.
 
 <img alt="Protegus2 confirms System added successfully. The screen offers Personalize to change default names or the highlighted Skip option." src="./image32.webp" style="width:2.7559055118110236in;height:3.7755905511811023in" />
 
@@ -308,11 +308,11 @@ Touch the screen with your finger and hold. A settings bar will appear.
 
 Find Protegus2 in the settings bar.
 
-2. Select „Protegus2“.
+2. Select “Protegus2”.
 
 <img alt="Android widget picker. Callout 2 highlights the Protegus 2 widget group." src="./image36.webp" style="width:2.7559055118110236in;height:3.0708661417322833in" />
 
-3. Click on „**Switch** **Protegus2**“.
+3. Click on “**Switch** **Protegus2**”.
 
 <img alt="Android widget picker showing Protegus 2 widgets. Callout 3 highlights the Switch Protegus 2 widget." src="./image37.webp" style="width:2.7559055118110236in;height:3.0708661417322833in" />
 
@@ -383,11 +383,11 @@ After connecting the GATOR WiFi to the TrikdisConfig software, the software will
 
 When the button **Read [F4]** is clicked, the program will read and show the settings currently saved on the GATOR WiFi. With TrikdisConfig, adjust the required settings according to the program window descriptions below.
 
-### „System options“ windows 
+### “System options” windows 
 
 <img alt="TrikdisConfig System Options window. General shows Object ID 0001, Time set NTP server, Time zone +0, DST region Europe, Administrator Code 123456, and User list language Baltic. Communicator network settings shows DHCP mode checked, Static IP 192.168.0.6, Subnet mask 255.255.255.0, and Default gateway 192.168.0.1. Periodical Test shows Test Enable unchecked, a test period of 1 day and 0 hours, and Start test at 12:00." src="./image45.webp" style="width:7.086614173228346in;height:4.043307086614173in" />
 
-**Settings group „General“**
+**Settings group “General”**
 
 - **Object ID** – enter account number (4 symbol hexadecimal number, 0-9, A-F. **Do not use FFFE, FFFF Object ID**).
 
@@ -403,7 +403,7 @@ When the button **Read [F4]** is clicked, the program will read and show the set
 
 - **User list language** – select a language (The user list can be entered in the characters of the selected language).
 
-**Settings group „Periodic test”**
+**Settings group “Periodic test”**
 
 - **Test Enable** – if the box is ticked, periodic test messages are enabled.
 
@@ -413,7 +413,7 @@ When the button **Read [F4]** is clicked, the program will read and show the set
 
 - **To mobile application** – if the box is ticked, the test message will be sent to Protegus2.
 
-**Settings group „Communicator network settings“**
+**Settings group “Communicator network settings”**
 
 - **DHCP mode** – WiFi controller’s mode for registering to network (manual or automatic).
 
@@ -426,15 +426,15 @@ When the button **Read [F4]** is clicked, the program will read and show the set
 - **Wifi SSID name** – enter the Wi-Fi network name, to which the controller GATOR WiFi will connect.
 - **Wifi SSID password** - enter the Wi-Fi network password.
 
-### „IN/OUT“ windows 
+### “IN/OUT” windows 
 
-**„IN/OUT“ tab**
+**“IN/OUT” tab**
 
 <img alt="TrikdisConfig IN/OUT tab: terminals 1–4 are Disabled; terminal 5 OUT is named Output5, with Type Pulse, Inactive 0, Delay 400, and No rest. Pulse 3 s. In Tag reader settings, Low voltage reader is checked." src="./image46.webp" style="width:7.086614173228346in;height:2.9448818897637796in" />
 
 Input / Output settings window.
 
-**Settings group „Input/Output settings“**
+**Settings group “Input/Output settings”**
 
 - **Terminal** – controller’s input and output terminal numbers.
 
@@ -461,7 +461,7 @@ Input / Output settings window.
 
 - **CTRL by IN** - the selected input activates the output.
 
-  **Settings group „Tag reader settings“**
+  **Settings group “Tag reader settings”**
 - **Wiegand reader mode** – tick the box if an RFID reader (Wiegand 26/34) will be connected to the GATOR WiFi controller.
 
 - **Entry/Exit event with output** - tick the box and input / output events will be sent when controlling the output through Protegus.
@@ -470,7 +470,7 @@ Input / Output settings window.
 
 - **Low voltage reader** - tick the box if you are using low voltage readers.
 
-**„Scheduler“ tab**
+**“Scheduler” tab**
 
 Outputs can be controlled automatically according to a set schedule.
 
@@ -516,7 +516,7 @@ Enter the calendar holidays during which it will be possible to set the addition
 
 ### “Modules” window
 
-**„Modules“ tab**
+**“Modules” tab**
 
 iO-LORA modules can be connected to the GATOR WiFi controller.
 
@@ -528,11 +528,11 @@ By connecting the RF-LORA transceiver, up to 8 iO-LORA wireless expansion module
 
 - **Serial No.** – enter the module serial number (6 digits), which is indicated on stickers on the module’s case and packaging.
 
-### „IP reporting“ windows
+### “IP reporting” windows
 
 <img alt="TrikdisConfig IP Reporting window: Primary channel and Backup channel have Communication type Disabled. Settings shows Return to Primary after 5 min, IP Ping period 60 s checked, and Backup reporting after 3 attempts. Cloud application has Enable cloud service and Parallel reporting checked, with Cloud Access Code 123456." src="./image50.webp" style="width:7.086614173228346in;height:3.2244094488188977in" />
 
-**Settings group „Primary channel“**
+**Settings group “Primary channel”**
 
 Messages from the GATOR WiFi controller can be sent to the CMS. This requires setting up communication channels with the CMS receiver.
 
@@ -544,11 +544,11 @@ Messages from the GATOR WiFi controller can be sent to the CMS. This requires se
 
 - **Encryption Key** – 6-digit message encryption key that must match the encryption key of the CMS receiver.
 
-**Settings group „Backup channel“**
+**Settings group “Backup channel”**
 
 The settings are identical to those of the main communication channel.
 
-**Settings group „Settings“**
+**Settings group “Settings”**
 
 - **Return to primary after** – time period after which the controller will attempt to regain connection with the primary channel.
 
@@ -556,7 +556,7 @@ The settings are identical to those of the main communication channel.
 
 - **Backup reporting after** – specify amount of attempts to connect with the main channel, after which the controller will automatically connect to the backup connection channel.
 
-**Settings group „Cloud application“**
+**Settings group “Cloud application”**
 
 - **Enable cloud service** – enable Protegus2service, the GATOR WiFi will be able to exchange data with the Protegus2app and also remote configuration with TrikdisConfig will be possible.
 
@@ -564,9 +564,9 @@ The settings are identical to those of the main communication channel.
 
 - **Cloud Access Code** – 6-digit code for connecting with Protegus2(default code - 123456).
 
-### „User list“ window 
+### “User list” window 
 
-**„User list“ tab**
+**“User list” tab**
 
 <img alt="TrikdisConfig User list window on the Users tab, with Register RFID and Clear users buttons above a table of E-mail address, RFID Code, Name, En, Schedule, output 5, and More Settings." src="./image51.webp" style="width:7.086614173228346in;height:2.0in" />
 
@@ -617,7 +617,7 @@ The settings are identical to those of the main communication channel.
 
 #### RFID pendant (card) registration 
 
-Connect the RFID reader to the controller (see p.2.3 " Schematic for connecting for RFID reader (Wiegand 26/34)"). Turn on the power to the controller. Connect the USB Mini-B cable to the controller. In the „IN / OUT” window of the TrikdisConfig program, select the “**Wiegand reader mode”** field.
+Connect the RFID reader to the controller (see p.2.3 " Schematic for connecting for RFID reader (Wiegand 26/34)"). Turn on the power to the controller. Connect the USB Mini-B cable to the controller. In the “IN / OUT” window of the TrikdisConfig program, select the “**Wiegand reader mode”** field.
 
 <img alt="TrikdisConfig WP17, IN/OUT window: Wiegand reader mode is checked. The 5 OUT row is set to Output, Pulse, with a 3-second pulse." src="./image8.webp" style="width:7.086614173228346in;height:2.3897637795275593in" />
 
@@ -641,7 +641,7 @@ When the registration of all RFID pendant (cards) is completed, press the “**S
 
 RFID pendants (cards) can be registered in TrikdisConfig by entering their ID numbers in the “**RFID code”** field. Give the user a “**Name”**, check field the “**En.”** and a managed “**Outputs”** field. Press the **Write [F5]** button to save the list of RFID pendants (cards) to the controller.
 
-**„Scheduler“ tab**
+**“Scheduler” tab**
 
 <img alt="TrikdisConfig WP17 User list, Scheduler tab. Four schedules have Enable checkboxes, Start time and Stop time fields set to 00:00, and day-of-week checkboxes for each time." src="./image58.webp" style="width:7.086614173228346in;height:2.0in" />
 
@@ -655,15 +655,15 @@ A schedule can be created for the user, specifying the time and days of the week
 
 - **Stop time** – specify time and days of the week until when the user can control controller’s outputs.
 
-**„Black list“ tab**
+**“Black list” tab**
 
 <img alt="TrikdisConfig WP17 User list, Black list tab. An empty table has an E-mail/RFID code column." src="./image59.webp" style="width:7.086614173228346in;height:1.720472440944882in" />
 
 The “**Black list”** contains e-mail addresses of users, ID numbers of RFID cards who are banned from controlling the GATOR WiFi.
 
-It is convenient to add users to the „**Black List“** directly from the „**Events Log“**. In the „**Events Log“**, right-click on the „**Name“** or ID number of the RFID card and choose „**Add to Black List“**.
+It is convenient to add users to the “**Black List”** directly from the “**Events Log”**. In the “**Events Log”**, right-click on the “**Name”** or ID number of the RFID card and choose “**Add to Black List”**.
 
-### „Event Log“ window 
+### “Event Log” window 
 
 <img alt="TrikdisConfig WP17 Events Log window. Read Log and Clear Log buttons appear above a table with Event No., Name / E-mail, User code, Time, and Event definition columns. Visible events include Output ON and Output OFF for OUT 5." src="./image60.webp" style="width:7.086614173228346in;height:1.9645669291338583in" />
 
@@ -683,7 +683,7 @@ Connect GATOR WiFi to your computer using a USB Mini-B cable. To restore the def
     1.  Protegus2 service is enabed. Enabling the service is described
         in chapter 5.5 ""IP reporting" window";
 
-    2.  Connected to network („**NETWORK**" LED is green solid and yellow
+    2.  Connected to network (“**NETWORK**” LED is green solid and yellow
         blinking).
 1.  Download the program TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
@@ -705,7 +705,7 @@ When configuration and installation are finished, test the system:
 
 1.  Check if the power is on;
 
-2.  Check network connectivity („**NETWORK**” indicator must be green solid and blink yellow);
+2.  Check network connectivity (“**NETWORK**” indicator must be green solid and blink yellow);
 
 3.  To test the GATOR WiFi’s inputs, trigger them and make sure that the recipients get correct messages;
 

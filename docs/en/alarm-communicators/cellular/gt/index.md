@@ -127,7 +127,7 @@ This manual is for 4G communicators.
 
 5.  USB-C port for communicator programming
 
-6.  „RESET” button
+6.  “RESET” button
 
 7.  SIM card slot
 
@@ -264,7 +264,7 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 After finishing configuration, click the button **Write \[F5\]** and disconnect the USB cable.
 
 !!! note
-    For more information about other GT settings in TrikdisConfig, see chapter 6 „TrikdisConfig window description”.
+    For more information about other GT settings in TrikdisConfig, see chapter 6 “TrikdisConfig window description”.
 
 ### Settings for connection with Central Monitoring Station
 
@@ -276,29 +276,29 @@ After finishing configuration, click the button **Write \[F5\]** and disconnect 
 
 <img alt="TrikdisConfig software, Panel settings tab, TLC group: Communication protocol dropdown set to '2. Dual Tone' (highlighted)." src="./image12.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  If the communicator is connected to the TIP/RING terminals of the control panel, then you need to make the “**Dual tone**” setting.
+2.  If the communicator is connected to the TIP/RING terminals of the control panel, then you need to make the “**Dual tone**” setting.
 
 <img alt="TrikdisConfig software, Panel settings tab: Communication protocol set to '1. DISABLED'; Serial Bus group: Event coding protocol 'CID', Security panel model '5. PARADOX SP/MG se...' (highlighted), Remote Arm/Disarm checkbox ticked." src="./image13.webp" style="width:7.086614173228346in;height:1.5984251968503937in" />
 
-2.  The communicator is connected to the keypad bus or the serial bus of control panel. Select „**Security panel model**” that will be connected to the communicator.
+3.  The communicator is connected to the keypad bus or the serial bus of control panel. Select “**Security panel model**” that will be connected to the communicator.
 
 **In “CMS reporting” window settings for “Primary channel”:**
 
 <img alt="TrikdisConfig software, CMS reporting tab, CMS settings sub-tab, Primary channel group: Communication type 'Disable', Protocol empty, Encryption key '1234567890ABCDEF' (hex unticked), Domain or IP empty, Port empty, TCP or UDP 'TCP' (all highlighted); Primary channel Backup group below repeats the same fields (also highlighted); Parallel channel group on the right shows Communication type 'Disable' (not highlighted)." src="./image14.webp" style="width:7.086614173228346in;height:3.3503937007874014in" />
 
-3.  **Communication type** - select the **IP** connection method.
+4.  **Communication type** - select the **IP** connection method.
 
-4.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GARD receivers).
+5.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GARD receivers).
 
-5.  **Encryption key** - enter the encryption key that is set in the receiver.
+6.  **Encryption key** - enter the encryption key that is set in the receiver.
 
-6.  **Domain or IP** - enter the receiver’s Domain or IP address.
+7.  **Domain or IP** - enter the receiver’s Domain or IP address.
 
-7.  **Port** - enter receiver’s network port number.
+8.  **Port** - enter receiver’s network port number.
 
-8.  **TCP or UDP** - choose event transmission protocol (**TCP** or **UDP**) in which events should be sent.
+9.  **TCP or UDP** - choose event transmission protocol (**TCP** or **UDP**) in which events should be sent.
 
-9.  (Recommended) Configure “**Primary channel Backup**” settings.
+10. (Recommended) Configure “**Primary channel Backup**” settings.
 
 **In “SIM card” window:**
 
@@ -308,14 +308,14 @@ After finishing configuration, click the button **Write \[F5\]** and disconnect 
 
 12. Change the **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-13. Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+13. **DNS1** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-14. Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+14. **DNS2** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click **Write \[F5\]** and disconnect the USB cable.
 
 !!! note
-    For more information about other GT settings in TrikdisConfig, see chapter 6 „TrikdisConfig window description”.
+    For more information about other GT settings in TrikdisConfig, see chapter 6 “TrikdisConfig window description”.
 
 ## Installation and wiring
 
@@ -598,7 +598,7 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 2.  Turn on the sending of Contact ID events via LRR. Press \[\*\]\[2\]\[9\]\[1\]\[\*\] in keypad.
 
-3.  When using the „**Remote Arm/Disarm**“ function, allow to use the 2nd AUI address. In keypad press \[\*\]\[1\]\[8\]\[9\]\[1\]\[\*\] .
+3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press \[\*\]\[1\]\[8\]\[9\]\[1\]\[\*\] .
 
 Exit the programming mode. In keypad press \[\*\]\[9\]\[9\]
 
@@ -717,7 +717,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/gt-add-system-qr-phone.webp){ .trik-mob-img }
 
-4.  Enter the system „**Name**”. Click “**Next**”.
+4.  Enter the system “**Name**”. Click “**Next**”.
 
 ![Protegus2 app 'Add new system' page: Name GT, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/gt-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -726,7 +726,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 !!! warning
     “Important” The control panel zone to which the GT output OUT is connected to has to be set to keyswitch mode. Follow the instructions below if the security control panel will be controlled with a GT PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/gt-add-system-indirect-phone.webp){ .trik-mob-img }
 
@@ -734,7 +734,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 3.  Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the “**Pulse**” interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/gt-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -818,7 +818,7 @@ When setting up the communicator GT there are two levels of access for, the admi
 
 - **Allow installer to change** – the administrator can specify which settings can be changed by the installer.
 
-### „Panel settings“ window
+### “Panel settings” window
 
 **“TLC” settings group**
 
@@ -944,7 +944,7 @@ You can change the texts for SMS messages of default events, change the contact 
 
 <img alt="TrikdisConfig 'Control by SMS' tab: Reply text table mapping Command done to 'Command OK', Wrong password to 'Wrong Access Code', Wrong command to 'Wrong Command', Wrong data to 'Wrong Data'; Tel numbers for control by SMS table with empty Tel 1-4 entries." src="./image50.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-You can send an SMS command to the GT communicator, which will activate the output or send information about the communicator. Find the control commands in chapter see the referenced section „see the referenced section”.
+You can send an SMS command to the GT communicator, which will activate the output or send information about the communicator. Find the control commands in chapter see the referenced section “see the referenced section”.
 
 - **Reply text** - SMS text that the user receives after sending an SMS command. SMS text can be edited.
 
@@ -1087,7 +1087,7 @@ You can change the Contact ID code for each event, and also the zone and partiti
 
 ### Restoring factory settings
 
-To restore the communicator’s factory settings, you need to click the „**Restore”** button in the TrikdisConfig window.
+To restore the communicator’s factory settings, you need to click the “**Restore”** button in the TrikdisConfig window.
 
 <img alt="TrikdisConfig window with the Restore button highlighted in the Default settings group, used to restore factory settings." src="./image57.webp" style="width:7.086614173228346in;height:0.984251968503937in" />
 
@@ -1160,7 +1160,7 @@ When the configuration and installation is complete, perform a system check:
 
 <img alt="TrikdisConfig 'Firmware' window: empty Open field with an 'Open firmware' button, a greyed-out Update (F12) button, and a progress bar at 0%." src="./image59.webp" style="width:7.086614173228346in;height:2.52755905511811in" />
 
-4.  Press „**Open firmware**” and select the required firmware file.
+4.  Press “**Open firmware**” and select the required firmware file.
 
 5.  Press **Update \[F12\]**.
 

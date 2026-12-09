@@ -228,7 +228,7 @@ Below we describe what settings need to be set for the communicator to begin sen
 
 <img alt="Screenshot of the TrikdisConfig software System Options screen with the SIM card PIN field (1) and APN field (2) highlighted in red boxes for entry." src="./image7.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
 
-1.  Enter „**SIM card PIN**” code.
+1.  Enter “**SIM card PIN**” code.
 
 2.  Change “**APN**” name. “**APN**” can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
@@ -394,7 +394,7 @@ The iButton key reader should be connected to the CG17 using the “1 Wire” p
 
 !!! note
     Linking keys to the CG17 is described in chapter 4.4.1
-    „Registration of contact (iButton) keys".
+    “Registration of contact (iButton) keys”.
 ### Schematic for connecting a wireless sensor RF-SH transceiver 
 
 The wireless sensor *RF-SH* transceiver is meant for working with Crow brand wireless devices (movement sensors, magnetic contacts, siren, remote controllers etc.). One *RF-SH* transceiver can be connected to the *CG17*.
@@ -416,7 +416,7 @@ If the security control panel CG17 needs to have more inputs IN or outputs OUT, 
 
 ### Schematics for connecting keypad Crow CR-16 
 
-Up to 8 keypads (Crow CR-16 Runner, Crow LCD Runner, Crow Touch Runner or Crow CR-16 PowerWave) can be connected to the *CG17*. In *TrikdisConfig*, it should be noted that the Crow keypad will be used (see chapter 4.2 „„System Options“ window“).
+Up to 8 keypads (Crow CR-16 Runner, Crow LCD Runner, Crow Touch Runner or Crow CR-16 PowerWave) can be connected to the *CG17*. In *TrikdisConfig*, it should be noted that the Crow keypad will be used (see chapter 4.2 “System Options” window“).
 
 <img alt="Wiring diagram connecting the CG17's +12V, COM, 2 I/O, and 1 WIRE terminals to a Crow keypad's POS, NEG, CLOCK, and DATA terminals, labeled as compatible with Crow CR-16, Crow LCD, and Crow Touch keypads." src="./image24.webp" style="width:3.366673228346457in;height:1.19333552055993in" />
 
@@ -444,19 +444,19 @@ Up to 8 keypads (Crow CR-16 Runner, Crow LCD Runner, Crow Touch Runner or Crow C
 
   - Up to eight iO or / and iO-WL modules.
 
-- iButton key readers and temperature sensors should be connected to the „1-Wire” terminal.
+- iButton key readers and temperature sensors should be connected to the “1-Wire” terminal.
 
 ### Schematics for connecting of the fuel level sensor Strela RS485
 
 <img alt="Wiring diagram connecting the CG17's +12V, COM, A RS485, and B RS485 terminals to a Strela RS485 fuel sensor via BL (blue), BN (brown), Y/G (yellow/green), and B (black) wires." src="./image27.webp" style="width:3.6200076552930884in;height:1.2375021872265968in" />
 
-One „Strela RS485” fuel level sensor can be connected to the CG17. When the fuel sensor is connected, no other modules (iO-8, iO, iO-WL, RF-SH, TM17, E485, W485, iO-LORA, iO8-LORA, PB-LORA, REL-LORA) are connected to the CG17.
+One “Strela RS485” fuel level sensor can be connected to the CG17. When the fuel sensor is connected, no other modules (iO-8, iO, iO-WL, RF-SH, TM17, E485, W485, iO-LORA, iO8-LORA, PB-LORA, REL-LORA) are connected to the CG17.
 
 **Configuring and preparing the fuel level sensor to work with the *CG17***
 
 It is mandatory to calibrate the fuel level sensor “**STRELA S485**” (<http://strela-fls.com/products/fuel_level_sensors_strela.html>) using the manufacturer’s calibration software “DUTConfig” (<http://strela-fls.com/programs.html>) and specify the fuel tank’s capacity – otherwise the sensor’s measurements can be imprecise.
 
-1.  Connect the fuel level sensor to a computer using a programming adapter. Press the „brown” button on the adapter to make the green indicator in the RS-485 UART section light up.
+1.  Connect the fuel level sensor to a computer using a programming adapter. Press the “brown” button on the adapter to make the green indicator in the RS-485 UART section light up.
 
 2.  Launch the “DUTConfig” program. Choose “**Interface sensor**”.
 
@@ -566,13 +566,13 @@ Go to the “**Set Action**” tab.
 
 ### Schematic for connecting the *W485* WiFi module 
 
-The *W485* module sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a WiFi internet router. When WiFi connectivity is available, the *CG17* (firmware from Ver.1.13) sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *CG17* sends messages via GPRS. When WiFi connectivity is re-established, the *CG17* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *CG17* is described in chapter 4.5. „„Modules” window”. / You do not need a SIM card, when using the *W485* with the *CG17* security panel. / One *W485* module can be connected to the *CG17*.
+The *W485* module sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a WiFi internet router. When WiFi connectivity is available, the *CG17* (firmware from Ver.1.13) sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *CG17* sends messages via GPRS. When WiFi connectivity is re-established, the *CG17* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *CG17* is described in chapter 4.5. “Modules” window”. / You do not need a SIM card, when using the *W485* with the *CG17* security panel. / One *W485* module can be connected to the *CG17*.
 
 <img alt="Wiring diagram showing a power supply connected to the CG17 panel's AC power terminals, and the CG17's A/B RS485 and +12V/COM terminals wired to the matching A 485/B 485 and +DC/-DC terminals on a W485 module up to 100 meters away." src="./image40.webp" style="width:3.09500656167979in;height:2.4225043744531933in" />
 
-### Schematic for connecting the E485 „Ethernet“ module
+### Schematic for connecting the E485 “Ethernet” module
 
-The *E485* sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a wired internet connection. Using the *E485* with *CG17* (firmware from Ver.1.13), CSP and *Protegus* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *CG17* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *CG17* starts sending messages via *E485*. / Configuration of the *E485* Ethernet module to work with the *CG17* is described in chapter 4.5. „„Modules” window”. / You do not need a SIM card, when using the *E485* with the *CG17* security panel. / One *E485* module can be connected to the *CG17*.
+The *E485* sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a wired internet connection. Using the *E485* with *CG17* (firmware from Ver.1.13), CSP and *Protegus* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *CG17* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *CG17* starts sending messages via *E485*. / Configuration of the *E485* Ethernet module to work with the *CG17* is described in chapter 4.5. “Modules” window”. / You do not need a SIM card, when using the *E485* with the *CG17* security panel. / One *E485* module can be connected to the *CG17*.
 
 <img alt="Wiring diagram showing a power supply connected to the CG17 panel's AC power terminals, and the CG17's A/B RS485 and +12V/COM terminals wired to the matching A 485/B 485 and +DC/-DC terminals on an E485 module up to 100 meters away." src="./image41.webp" style="width:3.09000656167979in;height:2.4225043744531933in" />
 
@@ -693,7 +693,7 @@ If the siren is connected and an output OUT (must be allocated to an area) is se
 
 - **Keyswitch** sets the alarm’s arm/disarm mode using the “**Keyswitch**” zone*.* You can choose control using “**Pulse**” or “**Level**”.
 
-- **Tamper mode** – choose the reaction type (“**Silent**”, “**Audible when armed**”, “**Always Audible**”) when the system detects a sensor tamper event. “**Silent**” – recipients will receive event reports, but the siren will not switch on; „**Audible when armed**“ - recipients will receive event reports, but the siren will switch on only if the tamper event happens when the system is armed; „**Always audible**“ - recipients will receive event reports and the siren will will switch on even when the alarm system is disarmed.
+- **Tamper mode** – choose the reaction type (“**Silent**”, “**Audible when armed**”, “**Always Audible**”) when the system detects a sensor tamper event. “**Silent**” – recipients will receive event reports, but the siren will not switch on; “**Audible when armed**” - recipients will receive event reports, but the siren will switch on only if the tamper event happens when the system is armed; “**Always audible**” - recipients will receive event reports and the siren will will switch on even when the alarm system is disarmed.
 
 **“Access” tab**
 
@@ -814,7 +814,7 @@ The control panel can send messages to the security company's CMS receiver.
 
 #### Registration of contact (iButton) keys
 
-1.  If the “iButtons” list is empty, the first registered key is saved to the first line of the list and becomes the „**Master key**”.
+1.  If the “iButtons” list is empty, the first registered key is saved to the first line of the list and becomes the “**Master key**”.
 
 2.  To turn on contact key registration mode, hold the “**Master key**” against the key reader for at least 10 seconds. When registration mode is on, the TM17 key reader’s LED indicator “*State*” will start to blink in green.
 
@@ -995,7 +995,7 @@ The user will be informed about sudden fuel level changes with an SMS message. T
 
 <img alt="Screenshot of TrikdisConfig software System events window with a red box highlighting three fuel-related event rows (Fuel loss alarm, Low fuel level, High fuel level) and their SMS event/restore text and CID codes." src="./image58.webp" style="width:7.086614173228346in;height:3.074803149606299in" />
 
-Description of the operation of the fuel level sensor. The fuel level sensor **Strela RS485** is connected to the CG17 (see 3.12 „Schematics for connecting of the fuel level sensor Strela RS485”). The measuring parameters are set for the CG17. The fuel level sensor starts measurements:
+Description of the operation of the fuel level sensor. The fuel level sensor **Strela RS485** is connected to the CG17 (see 3.12 “Schematics for connecting of the fuel level sensor Strela RS485”). The measuring parameters are set for the CG17. The fuel level sensor starts measurements:
 
 1.  When the box "**Enable fuel loss detection**" is ticked. When the power is turned on for the CG17, the fuel level sensor starts to monitor fuel consumption. Measurements stop when the power for the CG17 is turned off.
 
@@ -1021,7 +1021,7 @@ The CG17 can operate with Crow brand wireless Shepherd series sensors, sirens, r
 
 4.  Launch the TrikdisConfig program, click the button **Read [F4]**.
 
-5.  In the „**Modules”** list, choose “**RF-SH wireless transceiver”**.
+5.  In the “**Modules”** list, choose “**RF-SH wireless transceiver”**.
 
 6.  Enter the device’s serial number in the field “**Serial No”**.
 
@@ -1383,9 +1383,9 @@ This window will only show if at least one user phone number is added in the “
 
 - **PGM ON** – state of output OUT – “On”.
 
-- **Pulse OFF** – initial state of output OUT - „On“. After a command the OUT state will become “Off” during the “**Pulse time**”, and later it will automatically return to the initial “On” state**.**
+- **Pulse OFF** – initial state of output OUT - “On”. After a command the OUT state will become “Off” during the “**Pulse time**”, and later it will automatically return to the initial “On” state**.**
 
-- **Pulse ON** – initial state of output OUT - „Off“. After a command the OUT state will become “On” during the “**Pulse time**”, and later it will automatically return to the initial “Off” state**.**
+- **Pulse ON** – initial state of output OUT - “Off”. After a command the OUT state will become “On” during the “**Pulse time**”, and later it will automatically return to the initial “Off” state**.**
 - **Pulse time, s** – you can set the pulse time anywhere from 0 to 9999 seconds.
 - **Factor/Factor No.** – choose which event (*Zone, Sensor, Schedule, Jamming*, *Sensor lost*, *iButton, Arm, Disarm, SMS received*) turns on the output OUT.
 
@@ -1397,11 +1397,11 @@ This window will only show if at least one user phone number is added in the “
 
 The text of the SMS message can be distinguished be the % symbols. % symbol separates the PGM control keyword from all SMS text.
 
-**%.....%** - the text portion of an incoming SMS message must match the text entered between % symbols (example: **%sMS%**. In the SMS message text should contain the text „**sMS**“. Example of SMS message: **1155sMS332**).
+**%.....%** - the text portion of an incoming SMS message must match the text entered between % symbols (example: **%sMS%**. In the SMS message text should contain the text “**sMS**”. Example of SMS message: **1155sMS332**).
 
-**.....%** - the start of the text of the incoming SMS message must match the text recorded before the % symbol (example: **sMS%**. The SMS message text must start the text „**sMS**“. Example of SMS message: **sMS332**).
+**.....%** - the start of the text of the incoming SMS message must match the text recorded before the % symbol (example: **sMS%**. The SMS message text must start the text “**sMS**”. Example of SMS message: **sMS332**).
 
-**%.....** - the end of the text of the incoming SMS message must match the text recorded after the % symbol (example: **%sMS**. The SMS message text must end the text „**sMS**“. Example of SMS message: **1155sMS**).
+**%.....** - the end of the text of the incoming SMS message must match the text recorded after the % symbol (example: **%sMS**. The SMS message text must end the text “**sMS**”. Example of SMS message: **1155sMS**).
 
 SMS text messages are important uppercase and lowercase letters.
 
@@ -1566,19 +1566,19 @@ Using Protegus2 users can control their security system remotely. They can also 
 
 Launch Protegus2 application on your phone. Log in with your user name and password.
 
-1.  Click „**Settings**“.
+1.  Click “**Settings**”.
 
 <img alt="Screenshot of the Protegus2 app's CG17 system home screen with a red box highlighting the three-dot menu icon in the top right corner." src="./image82.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-1.  Click „**System configuration**“.
+1.  Click “**System configuration**”.
 
 <img alt="Screenshot of the Protegus2 app home screen with the &quot;Edit home screen&quot; menu open and &quot;System configuration&quot; option highlighted." src="./image83.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-2. Click „**Users**“.
+2. Click “**Users**”.
 
 <img alt="Screenshot of the Protegus2 app &quot;Configure CG17&quot; menu listing settings options with &quot;Users&quot; highlighted at the bottom." src="./image84.webp" style="width:2.7559055118110236in;height:4.625984251968504in" />
 
-3. Click „**Add new user**“
+3. Click “**Add new user**”
 
 <img alt="Screenshot of the Protegus2 app Users screen showing the owner and device administrator list with the add-user (+) button highlighted." src="./image85.webp" style="width:2.7559055118110236in;height:3.232283464566929in" />
 
@@ -1592,13 +1592,13 @@ Launch Protegus2 application on your phone. Log in with your user name and passw
 
 5.  Mark the PGM output that the user will control.
 
-6.  Click „**Add user**“.
+6.  Click “**Add user**”.
 
 <img alt="Screenshot of the Protegus2 app &quot;Add new user&quot; form with name/email, phone number, and code fields filled in, permission toggles, an area access toggle, and the &quot;Add user&quot; button highlighted." src="./image86.webp" style="width:2.7559055118110236in;height:5.574803149606299in" />
 
 11. A new user appears in the user list.
 
-12. Click „**Back**“ to return to the main window.
+12. Click “**Back**” to return to the main window.
 
 <img alt="Screenshot of the Protegus2 app Users screen showing the newly added second device administrator in the list with the back arrow highlighted." src="./image87.webp" style="width:2.7559055118110236in;height:3.625984251968504in" />
 
@@ -1687,8 +1687,8 @@ Reset the smoke detectors remotely using an SMS message:
 | CONNECT |  | APN user. E.g.: CONNECT 123456 USER=User |
 | CONNECT |  | APN password. E.g.: CONNECT 123456 PSW=Password |
 | SETHx | Ty=45 | The settings are for thermostat "x". "X" is the thermostat number, which can be 1,2,3,4. |
-| SETHx | Sy=2 | Sets the temperature of the „y“ mode (4 modes can be assigned). / E.g. (assign the first thermostat to the second mode at + 45oC): / SETH1 123456 T2=45 |
-| SETHx | O=1 | Sets the number of the temperature sensor in „y“ mode (4 modes can be assigned) by which the measurement will be made. / E.g. (assign 2 temperature sensors to the second thermostat for the first mode): SETH2 123456 S1=2 |
+| SETHx | Sy=2 | Sets the temperature of the “y” mode (4 modes can be assigned). / E.g. (assign the first thermostat to the second mode at + 45oC): / SETH1 123456 T2=45 |
+| SETHx | O=1 | Sets the number of the temperature sensor in “y” mode (4 modes can be assigned) by which the measurement will be made. / E.g. (assign 2 temperature sensors to the second thermostat for the first mode): SETH2 123456 S1=2 |
 | SETHx | A=2 | The thermostat is assigned an OUT output (must be set to an OUT output of "Remote Control" or "Thermostat"). / E.g. (assign first output to first thermostat): SETH1 123456 O=1 |
 | SETHx | M=C | Specifies the thermostat operating temperature sensor (select one of the four thermostat operating temperature sensors specified). / E.g. (assign the first thermostat to the third thermostat temperature sensor): SETH1 123456 A=3 |
 | SETHx |  | The operating mode of the thermostat is set: C - cooling; H - heating. / E.g. (set cooling mode for the first thermostat): SETH1 123456 M=С |
@@ -1727,7 +1727,7 @@ Controlling outputs OUT using phone calls:
 
     1.  The "Protegus cloud" service is enabled. Turning on the
         service is described in chapter 4.4 **"Users & Reporting"** window
-        (settings group **„Cloud application"**);
+        (settings group **“Cloud application”**);
 
     2.  An activated SIM card is inserted and the PIN code is entered or
         disabled;

@@ -126,7 +126,7 @@ This manual is for 4G communicators.
 
 5.  USB-C port for communicator programming
 
-6.  „RESET” button
+6.  “RESET” button
 
 7.  SIM card slot
 
@@ -267,7 +267,7 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 !!! note
     For more information about other GT+ settings in
-    TrikdisConfig, see chapter 6 „TrikdisConfig window description".
+    TrikdisConfig, see chapter 6 “TrikdisConfig window description”.
 ### Settings for connection with Central Monitoring Station 
 
 **In “System settings” window:**
@@ -282,7 +282,7 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 <img alt="TrikdisConfig 'Panel settings' window, Serial Bus section: 'Security panel model' field highlighted, set to '5. PARADOX SP/MG se...'. TLC 'Communication protocol' shows '1. DISABLED'." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. The communicator is connected to the keypad bus or the serial bus of control panel . Select „**Security panel model**” that will be connected to the communicator.
+2. The communicator is connected to the keypad bus or the serial bus of control panel . Select “**Security panel model**” that will be connected to the communicator.
 
 **In “CMS reporting” window settings for “Primary channel”:**
 
@@ -318,7 +318,7 @@ After finishing configuration, click **Write [F5]** and disconnect the USB cable
 
 !!! note
     For more information about other GT+ settings in
-    TrikdisConfig, see chapter 6 „TrikdisConfig window description".
+    TrikdisConfig, see chapter 6 “TrikdisConfig window description”.
 ## Installation and wiring 
 
 ### Installation process 
@@ -620,7 +620,7 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][\*] in keypad.
 
-3.  When using the „**Remote Arm/Disarm**“ function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][\*] .
+3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][\*] .
 
 Exit the programming mode. In keypad press [\*][9][9]
 
@@ -746,7 +746,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/gt-plus-add-system-qr-phone.webp){ .trik-mob-img }
 
-4. Enter the system „**Name**”. Click "**Next**".
+4. Enter the system “**Name**”. Click "**Next**".
 
 ![Protegus2 app 'Add new system' page: Name GT+, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/gt-plus-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -757,14 +757,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a GT+ PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/gt-plus-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/gt-plus-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -848,7 +848,7 @@ When setting up the communicator GT+ there are two levels of access for, the adm
 
 - **Allow installer to change** – the administrator can specify which settings can be changed by the installer.
 
-### „Panel settings“ window 
+### “Panel settings” window 
 
 **“TLC” settings group**
 
@@ -1123,7 +1123,7 @@ You can change the Contact ID code for each event, and also the zone and partiti
 
 ### Restoring factory settings 
 
-To restore the communicator's factory settings, you need to click the „**Restore”** button in the TrikdisConfig window.
+To restore the communicator's factory settings, you need to click the “**Restore”** button in the TrikdisConfig window.
 
 <img alt="TrikdisConfig window with the Restore button highlighted in the Default settings group, used to restore factory settings." src="./image58.webp" style="width:7.086614173228346in;height:0.9488188976377953in" />
 
@@ -1201,7 +1201,7 @@ The communicator’s firmware can also be updated or changed manually. After an 
 
 <img alt="TrikdisConfig Firmware window (GT+_M150): empty Open field, Open firmware button, greyed-out Update (F12) button, and a progress bar at 0%." src="./image60.webp" style="width:7.086614173228346in;height:2.5078740157480315in" />
 
-4. Press „**Open firmware**” and select the required firmware file.
+4. Press “**Open firmware**” and select the required firmware file.
 
 2.  Press **Update [F12]**.
 

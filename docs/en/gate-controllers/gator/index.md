@@ -206,7 +206,7 @@ All wiring should be done with the power supply disconnected. / The purposes and
 
 ### Schematic for connecting for RFID reader (Wiegand 26/34) 
 
-Configuring controller with an RFID Reader is described in chapter 5.3. „„IN/OUT” window”.
+Configuring controller with an RFID Reader is described in chapter 5.3. “IN/OUT” window”.
 
 Schematic for connecting of single RFID reader to GATOR controller.
 
@@ -226,13 +226,13 @@ When connecting two RFID readers to the controller, it should be noted in the Tr
 
 ### Schematic for connecting the W485 WiFi module 
 
-Controller firmware version from 1.06. / The *W485* module sends messages to the CMS (Central Monitoring Station) and to *Protegus2* apps using a WiFi internet router. When WiFi connectivity is available, the controller sends event messages via the *W485* module. When WiFi connectivity is disrupted, the controller sends messages via GPRS. When WiFi connectivity is re-established, the controller returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the controller is described in chapter 5.4. „„Modules” window”. / You do not need a SIM card, when using the *W485* with the controller*.*
+Controller firmware version from 1.06. / The *W485* module sends messages to the CMS (Central Monitoring Station) and to *Protegus2* apps using a WiFi internet router. When WiFi connectivity is available, the controller sends event messages via the *W485* module. When WiFi connectivity is disrupted, the controller sends messages via GPRS. When WiFi connectivity is re-established, the controller returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the controller is described in chapter 5.4. “Modules” window”. / You do not need a SIM card, when using the *W485* with the controller*.*
 
 <img alt="Wiring diagram: GATOR to W485. Power supply 10-28 V DC, 0,5 A: positive to GATOR AC/+ DC and W485 + DC; negative to GATOR AC/- DC and W485 - DC, joined at junction dots. RS485 connection up to 100 m: GATOR A 485 to W485 A 485, B 485 to B 485." src="./image15.webp" style="width:3.141732283464567in;height:2.1496062992125986in" />
 
 ### Schematic for connecting the E485 “Ethernet” module 
 
-Controller firmware version from 1.06. / The *E485* sends messages to the CMS (Central Monitoring Station) and to *Protegus2* apps using a wired internet connection. Using the *E485* with controller, CMS and *GATOR* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the controller sends messages via the mobile Internet. When the wired Internet connectivity is re-established, controller starts sending messages via *E485*. / Configuration of the *E485* module to work with the controller is described in chapter 5.4. „„Modules” window”. / You do not need a SIM card, when using the *E485* with the controller*.*
+Controller firmware version from 1.06. / The *E485* sends messages to the CMS (Central Monitoring Station) and to *Protegus2* apps using a wired internet connection. Using the *E485* with controller, CMS and *GATOR* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the controller sends messages via the mobile Internet. When the wired Internet connectivity is re-established, controller starts sending messages via *E485*. / Configuration of the *E485* module to work with the controller is described in chapter 5.4. “Modules” window”. / You do not need a SIM card, when using the *E485* with the controller*.*
 
 <img alt="Wiring diagram: GATOR to E485. Power supply 10-28 V DC, 0,5 A: positive to GATOR AC/+ DC and E485 + DC; negative to GATOR AC/- DC and E485 - DC, joined at junction dots. RS485 connection up to 100 m: GATOR A 485 to E485 A 485, B 485 to B 485." src="./image16.webp" style="width:3.141732283464567in;height:2.1496062992125986in" />
 
@@ -291,7 +291,7 @@ If you want to allow only particular people to control the controller, send an S
 
 !!! note
     If you wish to alter the default settings or turn on other functions of
-    the controller, refer to chapter 5 „Setting of parameters using
+    the controller, refer to chapter 5 “Setting of parameters using
     TrikdisConfig software".
 ## Remote control 
 
@@ -344,9 +344,9 @@ With Protegus2 cloud users will be able to control controller remotely. They wil
     1.  The Protegus service must be turned on. Turning on the
         service is described in chapter 5.5 ""IP reporting" window";
 
-    2.  The power supply must be turned on („POWER" LED must blink green);
+    2.  The power supply must be turned on (“POWER” LED must blink green);
 
-    3.  Must be registered in to network („NETWORK" LED must be green solid
+    3.  Must be registered in to network (“NETWORK” LED must be green solid
         and blink yellow).
 3. Choose “**Add new system”**.
 
@@ -360,7 +360,7 @@ With Protegus2 cloud users will be able to control controller remotely. They wil
 
 <img alt="Protegus2 Add new system screen. Name is set to Gator, Time zone shows Europe/Kaliningrad, and Next is highlighted." src="./image29.webp" style="width:2.7559055118110236in;height:2.7598425196850394in" />
 
-6. Press „**Skip**“.
+6. Press “**Skip**”.
 
 <img alt="Protegus2 System added successfully screen. It offers Personalize to change default names and highlights Skip to change them later." src="./image30.webp" style="width:2.7559055118110236in;height:3.8464566929133857in" />
 
@@ -384,11 +384,11 @@ Touch the screen with your finger and hold. A settings bar will appear.
 
 Find Protegus2 in the settings bar.
 
-2. Select „Protegus2“.
+2. Select “Protegus2”.
 
 <img alt="Android widget picker. Callout 2 highlights the Protegus 2 widget group." src="./image34.webp" style="width:2.7559055118110236in;height:3.0708661417322833in" />
 
-3. Click on „**Switch** **Protegus2**“.
+3. Click on “**Switch** **Protegus2**”.
 
 <img alt="Android widget picker showing Protegus 2 widgets. Callout 3 highlights the Switch Protegus 2 widget." src="./image35.webp" style="width:2.7559055118110236in;height:3.0708661417322833in" />
 
@@ -416,13 +416,13 @@ A circle that shows when the PGM is turned on will appear on the screen.
 
 ### Adding users on your phone 
 
-| Launch Protegus2 application on your phone. Log in with your user name and password. 1. Press „Settings“. |  |
+| Launch Protegus2 application on your phone. Log in with your user name and password. 1. Press “Settings”. |  |
 |-----------------------------------------------------------------------------------------------------------|--|
-| Press „System configuration“. |  |
-| Press „Users“. |  |
-| Press „Add new user“. |  |
-| Enter the user's e-mail address. Enter the user's name. Enter the user's phone number. Select the PGM output that will be controlled by the user. Press „Add user“. |  |
-| A new user appears in the user list. Click „Back“ to return to the main window. |  |
+| Press “System configuration”. |  |
+| Press “Users”. |  |
+| Press “Add new user”. |  |
+| Enter the user's e-mail address. Enter the user's name. Enter the user's phone number. Select the PGM output that will be controlled by the user. Press “Add user”. |  |
+| A new user appears in the user list. Click “Back” to return to the main window. |  |
 
 ### Control with SMS messages 
 
@@ -498,7 +498,7 @@ SMS configuration command list
 | ASKO |  | Output status inquiry. E.g.: ASKO 123456 |
 | SETA | NoX=phoneno#name#email | Add administrator to list (administrator number from 1A to 7A). Adds the phone number, name and e-mail to the specified line. The number must be separated from the name with a hash (#). The number must start with “+” and the international code. / E.g.: SETA 123456 No3=+37061234567#John#john_M@trikdis.com |
 | SETA | NoX=DEL | Deletes phone number and name from the specified line. / E.g.: SETA 123456 No2=DEL |
-| SETU | phoneno#name#email | Add new user (user number from 11 to 1010). Adds the phone number, name and e-mail to the list. The number must be separated from the name with a hash (#). The number must start with „+” and the international code. / E.g.: SETU 123456 +37061234567#Peter#peter@trikdis.com |
+| SETU | phoneno#name#email | Add new user (user number from 11 to 1010). Adds the phone number, name and e-mail to the list. The number must be separated from the name with a hash (#). The number must start with “+” and the international code. / E.g.: SETU 123456 +37061234567#Peter#peter@trikdis.com |
 | DELU | phoneno | Delete user with specified phone number. E.g.: DELU 123456 +37061234567 |
 | DELU | name | Delete user with specified name. E.g.: DELU 123456 Peter |
 | SETB | Email/phoneNo | Add entry into black-list (e-mail; phone No.). / E.g.: SETB 123456 john_S@trikdis.com / E.g.: SETB 123456 +37060123456 |
@@ -617,7 +617,7 @@ When the button **Read [F4]** is clicked, the program will read and show the set
 
 - **Preferred operator** - if a code is entered in the field, the controller will connect only to the selected mobile network operator. The mobile network operator code consists of MCC + MNC codes. This setting is relevant for global SIM cards.
 
-**Settings group „Time zone”**
+**Settings group “Time zone”**
 
 In the GATOR, you can set the current time of your country. To do this, you must specify the “**Time zone**” of your country and indicate if your country has a “**Daylight saving time**” conversion.
 
@@ -625,7 +625,7 @@ In the GATOR, you can set the current time of your country. To do this, you must
 
 - **Daylighting saving time** - check the box if your country is going to daylight saving time.
 
-**Settings group „SMS ack texts“**
+**Settings group “SMS ack texts”**
 
 The text of SMS messages that the user will receive after sending SMS commands.
 
@@ -637,7 +637,7 @@ The text of SMS messages that the user will receive after sending SMS commands.
 
 <img alt="TrikdisConfig Gator IN/OUT window, IN/OUT tab. The Input/Output settings table shows terminal 1 IN as Input, terminal 2 IN and terminals 3 and 4 I/O as Disabled, and terminal 5 OUT as Output named PGM5_5 with Type Pulse and a 5-second pulse. Tag reader settings and Work status settings appear below." src="./image50.webp" style="width:7.086614173228346in;height:3.015748031496063in" />
 
-**Settings group „Input/Output settings“**
+**Settings group “Input/Output settings”**
 
 - **Terminal** – controller’s input and output terminal numbers.
 
@@ -670,7 +670,7 @@ The text of SMS messages that the user will receive after sending SMS commands.
 
 - **CTRL by IN** - the selected input activates the output.
 
-  **Settings group „Tag reader settings“**
+  **Settings group “Tag reader settings”**
 
 - **Wiegand reader mode** - specify the number of “Wiegand” RFID readers connected to the controller.
 
@@ -680,7 +680,7 @@ The text of SMS messages that the user will receive after sending SMS commands.
 
 - **Disable reader filter** - check the box and the internal device filter for the reader that sends short pulses will be disabled.
 
-  **Settings group „Work status“**
+  **Settings group “Work status”**
 
 - **Enable “work status” feature** - by checking the box, enable the indication of the “**Work status**” in the Protegus2 app.
 
@@ -736,7 +736,7 @@ Enter the calendar holidays during which it will be possible to set the addition
 
 ### “Modules” window
 
-**„Modules“ tab**
+**“Modules” tab**
 
 The following modules can be connected to the GATOR controller: iO-LORA, W485, ***E485**, **iO8, iO8-LORA***.
 
@@ -744,7 +744,7 @@ By connecting the RF-LORA transceiver, you can connect the iO8-LORA wireless exp
 
 Only one iO8 or iO8-LORA expander can be connected to the GATOR controller.
 
-If there is wireless internet (WiFi) or wired internet at the controller installation site, the W485 WiFi module or the E485 „Ethernet“ module can be connected to the controller. The module will be able to transfer data to Protegus2 cloud and CMS (central monitoring station) via the Internet. Using a module (W485 or E485) with controller: 1) does not use mobile internet, it is also possible to disable controller GPRS data transmission; 2) You can use the controller without a SIM card (controlled by the Protegus2 apps).
+If there is wireless internet (WiFi) or wired internet at the controller installation site, the W485 WiFi module or the E485 “Ethernet” module can be connected to the controller. The module will be able to transfer data to Protegus2 cloud and CMS (central monitoring station) via the Internet. Using a module (W485 or E485) with controller: 1) does not use mobile internet, it is also possible to disable controller GPRS data transmission; 2) You can use the controller without a SIM card (controlled by the Protegus2 apps).
 
 <img alt="TrikdisConfig Gator Modules window. The Module dropdown is open with options including W485 (W17u) module, E485 communicator, iO-LORA controller, IO-8, IO8-Lora, and AP-IO4R. The table also has Serial No., Name, and Firmware version columns." src="./image53.webp" style="width:7.086614173228346in;height:2.2755905511811023in" />
 
@@ -754,13 +754,13 @@ If there is wireless internet (WiFi) or wired internet at the controller install
 
 After selecting the connected module and entering its serial number, go to **Modules** → **Parameters.**
 
-**„Parameters“ tab**
+**“Parameters” tab**
 
 **WiFi module W485 settings window**
 
 <img alt="TrikdisConfig Gator Modules window, Parameters tab. Communicator network settings show DHCP mode checked, Static IP, Subnet mask, and Default gateway all 0.0.0.0, and WiFi SSID name TRIKDIS. In SIM parameters, Use dial and SMS when working over internet module is checked; the other two options are unchecked." src="./image54.webp" style="width:7.086614173228346in;height:2.7007874015748032in" />
 
-**Settings group „Communicator network settings“**
+**Settings group “Communicator network settings”**
 
 - **DHCP mode** – WiFi module’s mode for registering to network (manual or automatic). Check the box (automatic registration mode) and the WiFi module will automatically scan the network settings (subnet mask, gateway) and will be assigned an IP address.
 
@@ -774,7 +774,7 @@ After selecting the connected module and entering its serial number, go to **Mod
 
 - **Wifi SSID password** - WiFi network password.
 
-**Settings group „SIM parameters“**
+**Settings group “SIM parameters”**
 
 - **Disable indication of the absence of a SIM card** – checking the box will disable the indication of the absence of the SIM card in the controller.
 
@@ -782,13 +782,13 @@ After selecting the connected module and entering its serial number, go to **Mod
 
 - **Disable the use of SIM card mobile data** – checking the box will disable the use of mobile data from the SIM card. Data will only be sent via module W485. If the WiFi network is disconnected, controller will store data in memory. After restoring the WiFi network, the controller will send the saved data via the WiFi W485 module.
 
-**„Ethernet“ module E485 settings windows**
+**“Ethernet” module E485 settings windows**
 
 <img alt="TrikdisConfig Gator Modules window, Parameters tab. Communicator network settings show DHCP mode checked and Static IP, Subnet mask, and Default gateway all 0.0.0.0. In SIM parameters, Use dial and SMS when working over internet module is checked; the other two options are unchecked." src="./image55.webp" style="width:7.086614173228346in;height:2.094488188976378in" />
 
-**Settings group „ Communicator network settings“**
+**Settings group “ Communicator network settings”**
 
-- **DHCP mode** – „Ethernet” module’s mode for registering to network (manual or automatic).
+- **DHCP mode** – “Ethernet” module’s mode for registering to network (manual or automatic).
 
 - **Static IP** – static IP address for when manual registering mode is set.
 
@@ -796,7 +796,7 @@ After selecting the connected module and entering its serial number, go to **Mod
 
 - **Default gateway** – gateway address for when manual registering mode is set.
 
-**Settings group „ SIM parameters“**
+**Settings group “ SIM parameters”**
 
 - **Disable indication of the absence of a SIM card** – checking the box will disable the indication of the absence of the SIM card in the controller.
 
@@ -1053,9 +1053,9 @@ In the “User settings” window, tick the IN1 box if you want the user to rece
     1.  Protegus service is enabed. Enabling the service is
         described in chapter 5.5 ""IP reporting" window";
 
-    2.  Power is on („POWER" LED is blinking green);
+    2.  Power is on (“POWER” LED is blinking green);
 
-    3.  Connected to network („NETWORK" LED is green solid and yellow
+    3.  Connected to network (“NETWORK” LED is green solid and yellow
         blinking).
 1.  Download the program TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 

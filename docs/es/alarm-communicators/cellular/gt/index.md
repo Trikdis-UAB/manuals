@@ -279,29 +279,29 @@ Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Protocolo de comunicación en la sección TLC, ajustado a 2. Dual Tone." src="./image11.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**Dual tone**”.
+2.  Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**Dual tone**”.
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 3 resalta Tipo de panel, cuyo valor visible es 5. PARADOX SP/MG se." src="./image12.webp" style="width:7.086614173228346in;height:1.6181102362204725in" />
 
-2. Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+3.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
 En la ventana de opciones de “Ajustes CRA” para el “Canal de comunicación principal”:
 
 <img alt="TrikdisConfig, «CRA informes», pestaña «CRA ajustes»: en «Canal de comunicación principal», «Modo» muestra «Desactivar», «Protocolo» está vacío, «Clave de encriptación» contiene una clave y la casilla «hex» está desmarcada, «Dominio o IP» y «Puerto» están vacíos, y «TCP o UDP» muestra «TCP»; todos estos campos están resaltados. Debajo, «Modo del canal de reserva» repite los mismos campos, también resaltados. A la derecha, «Segundo canal» muestra «Tipo de comunicación» en «Desactivar», sin resaltar." src="./image13.webp" style="width:7.086614173228346in;height:3.3503937007874014in" />
 
-3. **Modo** – seleccione el método de conexión IP.
+4.  **Modo** – seleccione el método de conexión IP.
 
-2.  **Protocolo** – seleccione el tipo de protocolo para mensajes de evento: **TRK8** (para los receptores de TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
+5.  **Protocolo** – seleccione el tipo de protocolo para mensajes de evento: **TRK8** (para los receptores de TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
 
-3.  **Clave de encriptación** – Ingrese la llave de encriptación que está establecida en el receptor.
+6.  **Clave de encriptación** – Ingrese la llave de encriptación que está establecida en el receptor.
 
-4.  **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
+7.  **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
 
-5.  **Puerto** – ingrese el número de puerto de la red del receptor.
+8.  **Puerto** – ingrese el número de puerto de la red del receptor.
 
-6.  **TCP o UDP** – elija un protocolo de transmisión de evento (TCP o UDP, en donde se transmitirán los eventos.
+9.  **TCP o UDP** – elija un protocolo de transmisión de evento (TCP o UDP, en donde se transmitirán los eventos.
 
-7.  (Recomendado) Realice ajustes para el “**Modo del canal de reserva**”.
+10. (Recomendado) Realice ajustes para el “**Modo del canal de reserva**”.
 
 **En la ventana de “Configuración de la red”:**
 

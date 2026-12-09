@@ -142,8 +142,8 @@ Principle of operation. When an input (zone) of the communicator is violated, th
 
 | Terminal           | Description                                            |
 |--------------------|--------------------------------------------------------|
-| Power terminal „+“ | Power supply terminal (15 – 32 V DC positive terminal) |
-| Power terminal „-“ | Power supply terminal (15 – 32 V DC negative terminal) |
+| Power terminal “+” | Power supply terminal (15 – 32 V DC positive terminal) |
+| Power terminal “-” | Power supply terminal (15 – 32 V DC negative terminal) |
 | BAT+               | Backup power supply positive terminal 12 V             |
 | BAT-               | Backup power supply negative terminal 12 V             |
 | AUX+               | Positive 12 V power terminal for external devices      |
@@ -512,17 +512,17 @@ Install the **ZFPtools** program on your computer. Run the **ZFPtools** program.
 
 3.  Enter the code (default code – 4444).
 
-4.  Click „**OK**“.
+4.  Click “**OK**”.
 
 <img alt="ZFP Programming Tools, Panel Log In window. Enter Access Level 3 Code appears above four empty code boxes; the green check button confirms the entry." src="./image46.webp" style="width:3.5in;height:in" />
 
-5.  Select „**BMS Interface**“.
+5.  Select “**BMS Interface**”.
 
 6.  Click on the free icon.
 
 <img alt="ZFP Programming Tools, Node View  Devices. BMS Interface is selected in the Device Palette, and the Edit Devices button is highlighted." src="./image47.webp" style="width:7.0in;height:in" />
 
-7.  Click „**Edit Devices**“.
+7.  Click “**Edit Devices**”.
 
 <img alt="ZFP Programming Tools, Node View  Devices. A BMS Interface occupies device slot 16, and the Edit Devices button is highlighted." src="./image48.webp" style="width:7.0in;height:in" />
 
@@ -542,7 +542,7 @@ Install the **ZFPtools** program on your computer. Run the **ZFPtools** program.
 
 13. Enter the code (default code – 4444).
 
-14. Click „**OK**“.
+14. Click “**OK**”.
 
 <img alt="ZFP Programming Tools, Panel Log In window. Enter Access Level 3 Code appears above four empty code boxes; the green check button confirms the entry." src="./image51.webp" style="width:3.5in;height:in" />
 
@@ -704,7 +704,7 @@ Below we describe the settings you need to edit to make the controller send even
 
 <img alt="TrikdisConfig FIRECOM configuration, Reporting to CMS window, Settings tab. Callout 5 highlights checked DHCP. Callout 6 highlights the Protegus reporting mode: Main type Ethernet (LAN), Backup type SIM and Backup type 2 Disabled." src="./image62.webp" style="width:7.0in;height:in" />
 
-5.  If a LAN cable is connected to the communicator, check the box „**DHCP**“ (automatic registration mode) so that the ***FIRECOM*** communicator will automatically read the network settings (subnet mask, gateway) and an IP address will be assigned to it.
+5.  If a LAN cable is connected to the communicator, check the box “**DHCP**” (automatic registration mode) so that the ***FIRECOM*** communicator will automatically read the network settings (subnet mask, gateway) and an IP address will be assigned to it.
 
 6.  The parameters for how the communicator will send messages to ***Protegus2*** are set. Connection types are set in sequence. If the connection with the primary connection type fails, it switches to the next one and so on. If the fallback connection type succeeded in passing the message to ***Protegus2***, then the “**Return to Primary**” connection type will be attempted after a set time interval.
 
@@ -770,7 +770,7 @@ After finishing configuration, click the **Write [F5]** button and disconnect th
 
 11. (Recommended) Configure the “**Backup channel**” settings. 
 
-12. Configure „**Parallel channel**” if messages will be sent to the second receiver of the CMS.
+12. Configure “**Parallel channel**” if messages will be sent to the second receiver of the CMS.
 
 After finishing configuration, click the **Write [F5]** button and disconnect the USB cable.
 
@@ -1179,7 +1179,7 @@ Fire panels (with **ESPA4.4.4** protocol, **NSC solution**, **INIM smartline**, 
 
 <img alt="TrikdisConfig FC_E170, Zones  SMS & Call reporting: the User 1 table has SMS and Call columns for zone events and restores. The visible boxes for Zone 1 Event, Zone 1 Restore, and Zone 2 Event are empty." src="./image85.webp" style="width:7.0in;height:in" />
 
-**This window will only be displayed if at least one user phone number has been added to the „Users & Reporting“ window.**
+**This window will only be displayed if at least one user phone number has been added to the “Users & Reporting” window.**
 
 - **Zn** – zone number with an event identification word. Can be “**Event**” or “**Restore**”.
 

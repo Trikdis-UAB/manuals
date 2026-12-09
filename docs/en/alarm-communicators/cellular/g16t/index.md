@@ -405,13 +405,13 @@ If more inputs or outputs need to be connected to the communicator, or if you wa
 
 ### Schematic for connecting the *W485* WiFi module 
 
-The *W485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a WiFi internet router. When WiFi connectivity is available, the *G16T* sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *G16T* sends messages via GPRS. When WiFi connectivity is re-established, the *G16T* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *G16T* is described in chapter 6.6. „„RS485 modules” window”. / Insert SIM card into the communicator *G16T* for *E485* to work.
+The *W485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a WiFi internet router. When WiFi connectivity is available, the *G16T* sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *G16T* sends messages via GPRS. When WiFi connectivity is re-established, the *G16T* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *G16T* is described in chapter 6.6. “RS485 modules” window”. / Insert SIM card into the communicator *G16T* for *E485* to work.
 
 <img alt="Wiring diagram: external power supply (12V DC, 0.5A) to G16T +DC and -DC, shared via junction dots down to W485 +DC and -DC. RS485 connection (up to 100m): G16T A 485 to W485 A 485, G16T B 485 to W485 B 485." src="./image20.webp" style="width:2.9325054680664917in;height:2.1975043744531932in" />
 
-### Schematic for connecting the E485 „Ethernet“ module 
+### Schematic for connecting the E485 “Ethernet” module 
 
-The *E485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a wired internet connection. Using the *E485* with *G16T*, CMS and *Protegus* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *G16T* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *G16T* starts sending messages via *E485*. / Configuration of the *E485* Ethernet module to work with the *G16T* is described in chapter 6.6. „„RS485 modules” window”. / Insert SIM card into the communicator *G16T* for *E485* to work.
+The *E485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a wired internet connection. Using the *E485* with *G16T*, CMS and *Protegus* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *G16T* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *G16T* starts sending messages via *E485*. / Configuration of the *E485* Ethernet module to work with the *G16T* is described in chapter 6.6. “RS485 modules” window”. / Insert SIM card into the communicator *G16T* for *E485* to work.
 
 <img alt="Wiring diagram: external power supply (12V DC, 0.5A) to G16T +DC and -DC, shared via junction dots down to E485 +DC and -DC. RS485 connection (up to 100m): G16T A 485 to E485 A 485, G16T B 485 to E485 B 485." src="./image21.webp" style="width:2.9600054680664916in;height:2.2300043744531934in" />
 
@@ -431,7 +431,7 @@ To start the communicator, turn on the security control panel’s power supply. 
     is insufficient. We recommend to select a different place to install the
     communicator, or to use a more sensitive cellular antenna. / If you see
     a different LED indication, it indicates a certain malfunction. Diagnose
-    it following the LED indication table in chapter **1.6 „LED indication
+    it following the LED indication table in chapter **1.6 “LED indication
     of operation".** / If the G16T indication does not illuminate at
     all, check the power supply and connections.
 ## Programming the control panel 
@@ -531,7 +531,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/g16t-add-system-qr-phone.webp){ .trik-mob-img }
 
-4.  Enter the system „Name”. Click "Next".
+4.  Enter the system “Name”. Click "Next".
 
 ![Protegus2 app 'Add new system' page: Name G16T, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/g16t-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -542,14 +542,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a G16T PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/g16t-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2.  Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3.  Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/g16t-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -810,7 +810,7 @@ After selecting the connected module and entering its serial number, press the *
 
 **“Module” tabs**
 
-After adding the expander to the communicator as described above, in the **RS485 modules** window a new tab will appear with this module’s settings. The tab will be given a number. Below we describe the settings for **iO-8** and **iO** series expanders, for the WiFi module W485, for „Ethernet” module E485.
+After adding the expander to the communicator as described above, in the **RS485 modules** window a new tab will appear with this module’s settings. The tab will be given a number. Below we describe the settings for **iO-8** and **iO** series expanders, for the WiFi module W485, for “Ethernet” module E485.
 
 **iO-8 expander settings window**
 

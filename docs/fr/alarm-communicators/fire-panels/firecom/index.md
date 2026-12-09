@@ -999,7 +999,7 @@ Le transmetteur envoie les messages au centre de télésurveillance par Internet
 
 Vous pouvez affecter un canal de secours au canal principal. Il est utilisé lorsque la connexion par le canal principal est perdue.
 
-Les messages envoyés au centre de télésurveillance sont codés et protégés par mot de passe. Pour recevoir les messages et les transmettre au logiciel de télésurveillance, un récepteur TRIKDIS est nécessaire :
+Les messages envoyés au centre de télésurveillance sont chiffrés et protégés par mot de passe. Pour recevoir les messages et les transmettre au logiciel de télésurveillance, un récepteur TRIKDIS est nécessaire :
 
 - Pour les messages IP : programme de réception IPcom Windows/Linux, récepteur matériel IP/SMS RL14 ou récepteur multicanal RM14.
 

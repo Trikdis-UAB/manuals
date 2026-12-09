@@ -16,13 +16,13 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 ## Description
 
-**The *„FLEXi“ SP3* control panel** is a processor part of intrusion and fire alarm system. It comes with a built-in WiFi module and 2G/4G cellular modem. The „FLEXi“ SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi and (or) via cellular network if a SIM card is inserted.
+**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. It comes with a built-in WiFi module and 2G/4G cellular modem. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi and (or) via cellular network if a SIM card is inserted.
 
-**When it’s recommended to choose the *„FLEXi“ SP3* control panel?**
+**When it’s recommended to choose the *“FLEXi” SP3* control panel?**
 
-- For securing small or medium sized premises which will be monitored by a security company. The „FLEXi“ SP3 supports both wired and wireless zones. The panel can provide remote control and system information to both end-users and the security company.
+- For securing small or medium sized premises which will be monitored by a security company. The “FLEXi” SP3 supports both wired and wireless zones. The panel can provide remote control and system information to both end-users and the security company.
 
-- As a replacement for existing intrusion alarm panel. „FLEXi“ SP3 allows to set a different resistor value to the type used with the old alarm panel. This saves a lot of time during installation, as then there is no need to change resistors in each sensor.
+- As a replacement for existing intrusion alarm panel. “FLEXi” SP3 allows to set a different resistor value to the type used with the old alarm panel. This saves a lot of time during installation, as then there is no need to change resistors in each sensor.
 
 - When the alarm system needs to perform more functions than just protection of the premises. For example: opening the doors and gates, watering the lawn, lighting, heating, ventilation, cooling, controlling as well as many other automatic start and stop functions.
 
@@ -81,17 +81,17 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 **Simple installation:**
 
-- Multiple sizes of „FLEXi“ SP3 mounting kits that include a decorative white metal housing with a built-in step-down transformer or impulse power supply.
+- Multiple sizes of “FLEXi” SP3 mounting kits that include a decorative white metal housing with a built-in step-down transformer or impulse power supply.
 
-- Default „FLEXi“ SP3 operational settings are based on many years of experience. That allows to install the system in 7 out of 10 small and medium-sized premises without the need to change the default settings.
+- Default “FLEXi” SP3 operational settings are based on many years of experience. That allows to install the system in 7 out of 10 small and medium-sized premises without the need to change the default settings.
 
-- The „FLEXi“ SP3 control panel allows to replace the previous panel without changing the resistors in each wired sensor.
+- The “FLEXi” SP3 control panel allows to replace the previous panel without changing the resistors in each wired sensor.
 
 - Settings can be saved as a file to be used later.
 
 - Device configuration via USB cable or remotely by using TrikdisConfig software.
 
-- Remote connection via TrikdisConfig software allows not only altering „FLEXi“ SP3 parameters but monitoring the operation of the panel as well.
+- Remote connection via TrikdisConfig software allows not only altering “FLEXi” SP3 parameters but monitoring the operation of the panel as well.
 - Two access levels for parameter settings: installer and administrator.
 
 ### Technical specifications 
@@ -111,9 +111,9 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | WiFi network configuration type | DHCP or manual |
 | SIM card | 1, NANO size |
 | GSM/​GPRS modem frequencies | 850 /​ 900 /​ 1800 /​ 1900 MHz |
-| 4G modem frequencies „FLEXi” SP3_14E /​ „FLEXi” SP3_24E /​ EMEA/​Thailand | B1/​B3/​B7/​B8/​B20/​B28 |
-| 4G modem frequencies „FLEXi” SP3_24S /​ Latin America/​Australia/​New Zealand | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
-| 4G modem frequencies „FLEXi” SP3_24A /​ North America | B2/​B4/​B12 |
+| 4G modem frequencies “FLEXi” SP3_14E /​ “FLEXi” SP3_24E /​ EMEA/​Thailand | B1/​B3/​B7/​B8/​B20/​B28 |
+| 4G modem frequencies “FLEXi” SP3_24S /​ Latin America/​Australia/​New Zealand | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
+| 4G modem frequencies “FLEXi” SP3_24A /​ North America | B2/​B4/​B12 |
 | Report transmission directions | To main and backup receivers of 2 different security companies;​ To Protegus cloud, to iOS/​Android Protegus2 mobile apps;​ To 8 mobile phones via SMS messages. Calls 8 mobile phones. If a user answers the call, announces what happened using voice (For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive). |
 | Event reporting transmission channels | GPRS or 4G, WiFi, LAN (with module E485), SMS, Voice call (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
 | Protocols for connection to CMS | TCP /​ IP or UDP /​ IP, or SMS |
@@ -257,22 +257,22 @@ If there are problems with powering the system from the main power supply, an *A
 
 ### Control panel kits
 
-#### Control panel *„FLEXi“ SP3*  
+#### Control panel *“FLEXi” SP3*  
 
 | Name                                  | Quantity |
 |:--------------------------------------|:---------|
-| „FLEXi“ SP3 control panel board | 1 pc.    |
+| “FLEXi” SP3 control panel board | 1 pc.    |
 | Wire for connecting battery           | 1 pc.    |
 | Resistor 2,2 kΩ                       | 20 pcs.  |
 | Resistor 4,7 kΩ                       | 10 pcs.  |
 | Plastic spacer (mounting parts)       | 4 pcs.   |
 | Antenna ME301M with 2,5 m long cable  | 2 pcs.   |
 
-#### Control panel *„FLEXi“ SP3* KIT
+#### Control panel *“FLEXi” SP3* KIT
 
 | Name                                                            | Quantity |
 |:----------------------------------------------------------------|:---------|
-| „FLEXi“ SP3 control panel board, built into metal housing | 1 pc.    |
+| “FLEXi” SP3 control panel board, built into metal housing | 1 pc.    |
 | Metal housing K01 with 40 VA transformer                        | 1 pc.    |
 | Resistor 2,2 kΩ                                                 | 20 pcs.  |
 | Resistor 4,7 kΩ                                                 | 10 pcs.  |
@@ -281,11 +281,11 @@ If there are problems with powering the system from the main power supply, an *A
 | Tamper sensor                                                   | 1 pc.    |
 | Terminal block with 0,5 A fuse                                  | 1 pc.    |
 
-#### Control panel *„FLEXi“ SP3* KITi
+#### Control panel *“FLEXi” SP3* KITi
 
 | Name                                                            | Quantity |
 |:----------------------------------------------------------------|:---------|
-| „FLEXi“ SP3 control panel board, built into metal housing | 1 pc.    |
+| “FLEXi” SP3 control panel board, built into metal housing | 1 pc.    |
 | Metal housing K02 with Mean Well impulse power supply           | 1 pc.    |
 | Resistor 2,2 kΩ                                                 | 20 pcs.  |
 | Resistor 4,7 kΩ                                                 | 10 pcs.  |
@@ -313,7 +313,7 @@ The control panel’s board can be installed into a mounting housing that alread
 
 <img alt="Front and side views of a spacer fixing the SP3 circuit board above the box housing. The board hole is marked Ø4; the housing hole is marked Ø4,8." src="./image5.webp" style="width:2.6766721347331583in;height:1.810003280839895in" />
 
-**Dimensions of the „FLEXi“ SP3 board**
+**Dimensions of the “FLEXi” SP3 board**
 
 The picture below shows the dimensions of the board and its mounting holes (in millimeters), and also the locations of the holes.
 
@@ -329,7 +329,7 @@ The picture below shows the dimensions of the board and its mounting holes (in m
 
 3.  Using the given connection schematics and the connection schematics for every device to be connected, connect the door and window magnetic contacts, motion, fire and other sensors, signallers, keypads and controlled devices. Connect the housing door and wall mounting tamper sensors to the panel’s terminals.
 
-4.  Connect the wires of the main power supply to the control panel’s AC/DC terminals. Turn on the main power supply. The „FLEXi“ SP3 will recognize the keypads, expanders and interfaces that are correctly connected using 1-WIRE and YEL/GRN data busses.
+4.  Connect the wires of the main power supply to the control panel’s AC/DC terminals. Turn on the main power supply. The “FLEXi” SP3 will recognize the keypads, expanders and interfaces that are correctly connected using 1-WIRE and YEL/GRN data busses.
 
 5.  Insert a backup battery into the mounting housing. Connect the battery’s terminals to the BAT+ / BAT– terminals on the control panel.
 
@@ -421,7 +421,7 @@ There are 10 terminals IO1–IO10 (inputs) on the control panel board for connec
 
 ### Connecting smoke detectors 
 
-Up to 5 two-wire fire detectors can be connected to the „FLEXi“ SP3.
+Up to 5 two-wire fire detectors can be connected to the “FLEXi” SP3.
 
 Schematic for connecting two-wire smoke detectors to PGM (LED) outputs. When using this scheme for connecting fire detectors, it is necessary to mark the "**LED out as 2Wire fire**" field with a tick (see chapter5.2 “Window “System options””).
 
@@ -471,17 +471,17 @@ Up to 2 RFID readers can be connected to the control panel. If 2 RFID readers ar
 
 ### Schematics for connecting TM17, CZ-Dallas readers 
 
-The **CZ-Dallas** iButton key reader connects to the „FLEXi“ SP3 using the “*1 Wire*” data bus. The length of the wires connecting to the data bus can be up to 30 m:
+The **CZ-Dallas** iButton key reader connects to the “FLEXi” SP3 using the “*1 Wire*” data bus. The length of the wires connecting to the data bus can be up to 30 m:
 
 <img alt="Wiring diagram: SP3 to CZ-Dallas reader. AUX+ through separate 1k resistors to brown wire RED LED+ and green wire GREEN LED+; LED also joins the green wire after its resistor. 1 W to white wire; C to yellow wire LED- and gray wire. Set the LED output to 'System state': the reader light is red when armed and yellow when disarmed." src="./image28.webp" style="width:4.896676509186352in;height:2.7000054680664918in" />
 
-The **TM17** reader connects to the „FLEXi“ SP3 using the *RS485* data bus. The length of the wires connecting to the *RS485* data bus can be up to 100 m.
+The **TM17** reader connects to the “FLEXi” SP3 using the *RS485* data bus. The length of the wires connecting to the *RS485* data bus can be up to 100 m.
 
 <img alt="Wiring diagram: SP3 to TM17 reader. AUX+ (+12V) to red wire; AUX- to blue wire; 485 A to black wire; 485 B to white wire." src="./image29.webp" style="width:3.840007655293088in;height:2.04667104111986in" />
 
 ### Schematic for connecting a temperature sensor
 
-**Temperature sensors** should be connected according to the given schematic. Maxim®/Dallas® DS18S20, DS18B20 temperature sensors (up to 8) or AM2301 humidity and temperature sensor (up to 1) can be connected to the „FLEXi" SP3 control panel.
+**Temperature sensors** should be connected according to the given schematic. Maxim®/Dallas® DS18S20, DS18B20 temperature sensors (up to 8) or AM2301 humidity and temperature sensor (up to 1) can be connected to the “FLEXi” SP3 control panel.
 
 If a wire longer than 0,5 meters is used to connect a temperature sensor, we recommend using **twisted pair cable (UTP4x2x0,5 or STP4x2x0,5)**.
 
@@ -508,7 +508,7 @@ The *E485* module allows the control panel to send and receive control commands 
 
 <img alt="Wiring diagram: SP3 to E485 Ethernet communicator. AUX+ (+12V) to + DC; AUX- to - DC; 485 A to A 485; 485 B to B 485. The E485 connects to a LAN cable; RS485 connection up to 100 m." src="./image33.webp" style="width:3.3033398950131234in;height:1.6066699475065618in" />
 
-See chapter 5.3 ““Reporting to CMS” window” on how to choose connectivity priority (SIM, WiFi, LAN(E485)). The „FLEXi“ SP3’s configuration for the E485 Ethernet module is described in chapter 5.5. ““Modules” window”.
+See chapter 5.3 ““Reporting to CMS” window” on how to choose connectivity priority (SIM, WiFi, LAN(E485)). The “FLEXi” SP3’s configuration for the E485 Ethernet module is described in chapter 5.5. ““Modules” window”.
 
 If the E485 is connected, a SIM card is not necessary for the control panel.
 
@@ -540,7 +540,7 @@ The *"FLEXi" SP3* control panel firmware version must be SP3_xxx4_0122.fw (firm
 
 ### Schematic for connecting RF-LORA 
 
-The *„FLEXi“ SP3* control panel firmware version must be SP3_xxx4_0122.fw (firmware version 1.22 or higher). When connected to an *RF-LORA* wireless sensor receiver, the *„FLEXi“ SP3* can work with wireless sensors (up to 32), sirens (up to 16), and key fobs (up to 32) from company „Maximum“. / Configuring the *„FLEXi“ SP3* using expansion modules is described in Section 5.5. "The 'Modules' Window."
+The *“FLEXi” SP3* control panel firmware version must be SP3_xxx4_0122.fw (firmware version 1.22 or higher). When connected to an *RF-LORA* wireless sensor receiver, the *“FLEXi” SP3* can work with wireless sensors (up to 32), sirens (up to 16), and key fobs (up to 32) from company “Maximum”. / Configuring the *“FLEXi” SP3* using expansion modules is described in Section 5.5. "The 'Modules' Window."
 
 <img alt="Wiring diagram: SP3 to RF-LORA. SP3 AUX+ (+12 V) to RF-LORA +DC, AUX- to -DC, 485 A to A 485, and 485 B to B 485." src="./image38.webp" style="width:2.8700054680664917in;height:1.2566688538932633in" />
 
@@ -550,7 +550,7 @@ The *„FLEXi“ SP3* control panel firmware version must be SP3_xxx4_0122.fw (
 
 ### Schematics for connecting iO series expander modules 
 
-If the security control panel „FLEXi“ SP3 needs to have more inputs IN or outputs OUT, connect a wired or wireless TRIKDIS iO series input and output expander. The „FLEXi“SP3’s configuration for expander modules is described in chapter 5.5 ““Modules” window”.
+If the security control panel “FLEXi” SP3 needs to have more inputs IN or outputs OUT, connect a wired or wireless TRIKDIS iO series input and output expander. The “FLEXi”SP3’s configuration for expander modules is described in chapter 5.5 ““Modules” window”.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0; max-width: 66%;">
   <figure style="margin: 0;">
@@ -575,13 +575,13 @@ RF transmitter T16 used for transmitting security control panel event messages v
 
 <img alt="Wiring diagram: SP3 to SF485. SP3 AUX+ (+12 V) to SF485 +DC, AUX- to -DC, 485 A to A 485, and 485 B to B 485." src="./image44.webp" style="width:2.31667104111986in;height:1.2300021872265967in" />
 
-### DC Voltage measurement with „FLEXi“ SP3 
+### DC Voltage measurement with “FLEXi” SP3 
 
-The *„FLEXI“ SP3* can be used to measure DC voltage. Voltage from 0 V to 30 V is measured (exceeding 30 V will cause damage to the control panel *„FLEXI“ SP3*). The measured voltage must be connected to terminals “IN1” and “C”. “IN1” - positive terminal. “C” - negative terminal.
+The *“FLEXI” SP3* can be used to measure DC voltage. Voltage from 0 V to 30 V is measured (exceeding 30 V will cause damage to the control panel *“FLEXI” SP3*). The measured voltage must be connected to terminals “IN1” and “C”. “IN1” - positive terminal. “C” - negative terminal.
 
 <img alt="Wiring diagram: SP3 to equipment whose voltage is measured. SP3 IN1 connects to equipment +U, and SP3 C connects to equipment -U." src="./image45.webp" style="width:3.516674321959755in;height:0.8000010936132983in" />
 
-Connect the „FLEXI“ SP3 to a computer with a USB Mini-B cable (SP3_8xx boards: USB Type-C). Run TrikdisConfig. The software will automatically recognize the connected „FLEXI“ SP3 and will open a window for configuration. In the “**Sensor**” window, specify the “**In1 Voltage**” and also specify the amount of voltage above which a message will be generated.
+Connect the “FLEXI” SP3 to a computer with a USB Mini-B cable (SP3_8xx boards: USB Type-C). Run TrikdisConfig. The software will automatically recognize the connected “FLEXI” SP3 and will open a window for configuration. In the “**Sensor**” window, specify the “**In1 Voltage**” and also specify the amount of voltage above which a message will be generated.
 
 - **Max** – when the voltage is higher than this setting, an event message will be generated. For an event message to be generated, the “**High**” box must be ticked.
 
@@ -633,11 +633,11 @@ To turn on the control panel, first you need to turn on its power supply. The co
     different place for installing the control panel, changing the location
     of the antenna or using a more sensitive mobile antenna. / If the light
     indication is different, see chapter 1.5 "LED indication of operation"
-    to find out the reason. / If all of the „FLEXi" SP3 indicator
+    to find out the reason. / If all of the “FLEXi” SP3 indicator
     lights are off, check the power supply and connections.
 ## Remote control 
 
-### Linking the *„FLEXi“ SP3* to a user’s *Protegus2* account 
+### Linking the *“FLEXi” SP3* to a user’s *Protegus2* account 
 
 With Protegus2, users can control the alarm system remotely. They can also see the system state and receive system event reports.
 
@@ -661,7 +661,7 @@ With Protegus2, users can control the alarm system remotely. They can also see t
 4. Launch the Protegus2 mobile app on your smartphone and log in using your username and password.
 
 !!! warning "Important"
-    When adding the „FLEXi" SP3 to Protegus2:
+    When adding the “FLEXi” SP3 to Protegus2:
 
     1.  An activated SIM card must be inserted and the PIN code must be
         entered or disabled, or the control panel must be connected to a
@@ -675,7 +675,7 @@ With Protegus2, users can control the alarm system remotely. They can also see t
     4.  Must be connected to network ("NET" LED must be green solid when
         connected to Cellular network; and/or "MOD" LED must be green solid when
         connected to WiFi network).
-5. Click „Add new system” and enter the *„FLEXi“ SP3*’s “*Unique ID/IMEI*” number. You can find it on the packaging sticker. After entering the ID, click “Next”.
+5. Click “Add new system” and enter the *“FLEXi” SP3*’s “*Unique ID/IMEI*” number. You can find it on the packaging sticker. After entering the ID, click “Next”.
 
 <img alt="Protegus2 Scan QR code screen with a Unique ID/IMEI field, a Scan QR code button and Next. A callout says the IMEI can be found on the package, on the controller or in TrikdisConfig as a Unique ID." src="./image50.webp" style="width:2.811023622047244in;height:3.8464566929133857in" />
 
@@ -692,7 +692,7 @@ With Protegus2, users can control the alarm system remotely. They can also see t
 
 ### Configuration and control via SMS messages 
 
-The „FLEXi“ SP3 security control panel can be controlled and configured remotely using SMS messages.
+The “FLEXi” SP3 security control panel can be controlled and configured remotely using SMS messages.
 
 Structue of SMS message: Command `[space]` Password `[space]` Data
 
@@ -736,18 +736,18 @@ The control panel’s default SMS password is **123456**. For safety reasons we 
 ### Control via phone call 
 
 !!! note
-    The system administrator can control the „FLEXi" SP3 by SMS
+    The system administrator can control the “FLEXi” SP3 by SMS
     messages and phone calls. / If you want to allow others to control the
     system using phone calls, enter their identification data using
     TrikdisConfig software or SMS commands. / **<u>Control via phone
     call does not work with control panels *SP3_хх7х*. Control panel
     *SP3_12xx* does not have a voice message with firmware 1.14 and
     higher.</u>**
-**„FLEXi“ SP3 phone call control commands**
+**“FLEXi” SP3 phone call control commands**
 
 Controlling outputs OUT and alarm system partitions using phone calls:
 
-1.  If the user is assigned the right to control outputs OUT and the output OUT is assigned the type “Remote control” (using TrikdisConfig), or the security system „FLEXi“ SP3 is partitioned into 1 or more areas: call the phone number of the „FLEXi“ SP3’s SIM card***. The „FLEXi“ SP3*** will answer the call and you can dial commands using the phone’s numeric keypad (see table below).
+1.  If the user is assigned the right to control outputs OUT and the output OUT is assigned the type “Remote control” (using TrikdisConfig), or the security system “FLEXi” SP3 is partitioned into 1 or more areas: call the phone number of the “FLEXi” SP3’s SIM card***. The “FLEXi” SP3*** will answer the call and you can dial commands using the phone’s numeric keypad (see table below).
 
 #### Mobile phone keypad command list
 
@@ -768,7 +768,7 @@ Most settings described below can be changed in the Protegus app or in TrikdisCo
 
 === "Protegus app"
 
-    **Before you configure in the app.** The control panel must be online and added to a Protegus2 account (see [Linking the „FLEXi“ SP3 to a user’s Protegus2 account](#41-linking-the-flexi-sp3-to-a-users-protegus2-account)), and its firmware must be 1.12 or later: with older firmware the app says the version is not supported and shows no **Read** button. A panel that is not yet online is set up first over USB in TrikdisConfig. When a panel is added in the phone app and the app cannot find it online, it offers to set up the panel’s WiFi from the phone only for revisions starting with 1, 2, 3E or 52. The app’s revision lists do not yet include SP3_8xx boards (version SP3_8…, for example SP3_8E74), which replace SP3_1xx. On these boards it hides the **SIM** group and **WiFi network parameters**, and it does not offer WiFi setup from the phone, so set these in TrikdisConfig.
+    **Before you configure in the app.** The control panel must be online and added to a Protegus2 account (see [Linking the “FLEXi” SP3 to a user’s Protegus2 account](#41-linking-the-flexi-sp3-to-a-users-protegus2-account)), and its firmware must be 1.12 or later: with older firmware the app says the version is not supported and shows no **Read** button. A panel that is not yet online is set up first over USB in TrikdisConfig. When a panel is added in the phone app and the app cannot find it online, it offers to set up the panel’s WiFi from the phone only for revisions starting with 1, 2, 3E or 52. The app’s revision lists do not yet include SP3_8xx boards (version SP3_8…, for example SP3_8E74), which replace SP3_1xx. On these boards it hides the **SIM** group and **WiFi network parameters**, and it does not offer WiFi setup from the phone, so set these in TrikdisConfig.
 
     1. Open the system in the Protegus app and go to **Settings → Advanced settings**. The first time, the app warns that wrong settings can stop the system working; confirm to go on.
     2. Tap **Read** to load the panel’s settings. If the panel does not use the default administrator code, the app asks for the access code.
@@ -782,19 +782,19 @@ Most settings described below can be changed in the Protegus app or in TrikdisCo
 
     1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
-    2.  Connect the „FLEXi“ SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C).
+    2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C).
 
-        **Note:** If you connect the „FLEXi“ SP3 to a computer using a USB cable while it is powered on and operating, the „FLEXi“ SP3 will stop performing its control panel functions and will switch to programming mode.
+        **Note:** If you connect the “FLEXi” SP3 to a computer using a USB cable while it is powered on and operating, the “FLEXi” SP3 will stop performing its control panel functions and will switch to programming mode.
 
-    3.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the „FLEXi“ SP3 configuration window.
+    3.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the “FLEXi” SP3 configuration window.
 
-    4.  Click **Read [F4]** to see current „FLEXi“ SP3 parameters. If a pop-up window appears, enter the *administrator* or *installer* code.
+    4.  Click **Read [F4]** to see current “FLEXi” SP3 parameters. If a pop-up window appears, enter the *administrator* or *installer* code.
 
-    5.  Change the settings, then click **Write [F5]** to save them to the „FLEXi“ SP3.
+    5.  Change the settings, then click **Write [F5]** to save them to the “FLEXi” SP3.
 
 ### Description of TrikdisConfig status bar 
 
-When the „FLEXI“ SP3 is connected, TrikdisConfig will show information about the connected device in the status bar.
+When the “FLEXI” SP3 is connected, TrikdisConfig will show information about the connected device in the status bar.
 
 <img alt="TrikdisConfig status bar showing the IMEI/Unique ID field, Status: reading done, device and serial number fields, BL: 1.02, FW: 1.23, State: USB and Role: Administrator." src="./image52.webp" style="width:7.086614173228346in;height:0.5905511811023622in" />
 
@@ -810,7 +810,7 @@ When the „FLEXI“ SP3 is connected, TrikdisConfig will show information about
 | State | Type of connection with the program (USB or remote) |
 | Role | Shows the access level (shown after entering an access code) |
 
-When the **Read [F4]** button is clicked, the program will read and display the settings currently stored inside the „FLEXi“ SP3. With TrikdisConfig, alter the desired settings according to the program window descriptions given below.
+When the **Read [F4]** button is clicked, the program will read and display the settings currently stored inside the “FLEXi” SP3. With TrikdisConfig, alter the desired settings according to the program window descriptions given below.
 
 ### System options <span id="52-system-options-window"></span>
 
@@ -855,7 +855,7 @@ When the **Read [F4]** button is clicked, the program will read and display the 
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Restore event reporting</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Restore event reporting after</strong><span class="trik-term-note">)</span></span></span> – set the time after which suspending of event reporting will be cancelled. The time can be anywhere from 0 to 999 minutes.
 
-- **Call** – when an event occurs, the „FLEXi“ SP3 will call user(-s) as many times as is set. If the call is declined or answered, the „FLEXi“ SP3 will stop calling. Duration of a call is 20 seconds. *Only in TrikdisConfig.*
+- **Call** – when an event occurs, the “FLEXi” SP3 will call user(-s) as many times as is set. If the call is declined or answered, the “FLEXi” SP3 will stop calling. Duration of a call is 20 seconds. *Only in TrikdisConfig.*
 
 - **EOL Type** – specify the nominals of the resistors connected to the sensors (EOL – End Of Line. RT + R1 + R2. Resistor RT - tamper; resistor R1 - sensor No 1; resistor R2 - sensor No 2). The choices are 2k2+2k2+4k7, 1k+1k+2k2, 5k6+5k6+3k3, 5k6+3k3+5k6, 3k3+6k8+3k3 and 2k2+4k7+8k2, and from firmware 1.19 also 4k7+4k7+2k2.
 
@@ -880,7 +880,7 @@ You can set the time with the <span class="trik-term"><span class="trik-term-app
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Time zone</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Time zone (Hours)</strong><span class="trik-term-note">)</span></span></span> – specify your country’s time zone. For example, if the control panel will be installed in Lithuania, enter **+2**.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Update time through</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Time set</strong><span class="trik-term-note">)</span></span></span> – specify a server to synchronize the ***„FLEXi“ SP3**’s* internal clock with. Synchronization occurs after the control panel is powered on.
+- <span class="trik-term"><span class="trik-term-app"><strong>Update time through</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Time set</strong><span class="trik-term-note">)</span></span></span> – specify a server to synchronize the ***“FLEXi” SP3**’s* internal clock with. Synchronization occurs after the control panel is powered on.
 
 - **Daylight saving time** – if it is on, the control panel's internal clock will be automatically switched to summer or winter time.
 
@@ -924,7 +924,7 @@ You can set the time with the <span class="trik-term"><span class="trik-term-app
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Keyswitch mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Keyswitch</strong><span class="trik-term-note">)</span></span></span> – choose in what way – *Pulse* or *Level* – a Keyswitch zone must be triggered for the system to enable or disable premise protection*.*
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Tamper action</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tamper</strong><span class="trik-term-note">)</span></span></span> – choose the reaction type (Silent, Audible when armed, Always Audible) when the system detects a sensor tamper event. “Silent” – recipients will receive event reports, but the siren will not switch on; „Audible when armed“ - recipients will receive event reports, but the siren will switch on only if the tamper event happens when the system is armed; „Always audible“ - recipients will receive event reports and the siren will switch on even when the alarm system is disarmed.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tamper action</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tamper</strong><span class="trik-term-note">)</span></span></span> – choose the reaction type (Silent, Audible when armed, Always Audible) when the system detects a sensor tamper event. “Silent” – recipients will receive event reports, but the siren will not switch on; “Audible when armed” - recipients will receive event reports, but the siren will switch on only if the tamper event happens when the system is armed; “Always audible” - recipients will receive event reports and the siren will switch on even when the alarm system is disarmed.
 
 **Schedulers**
 
@@ -1124,7 +1124,7 @@ SMS notifications will be sent to the Central Monitoring Station SMS receiver: 1
 
 **Settings group “Settings”**
 
-- **Return to primary after** – time period after which the „FLEXi“ SP3 will attempt to regain connection using the *primary* channel, in minutes.
+- **Return to primary after** – time period after which the “FLEXi” SP3 will attempt to regain connection using the *primary* channel, in minutes.
 
 - **IP Ping period** – period for sending PING signals for checking the IP connection (mobile data, WiFi or Ethernet), in seconds. To send these signals, turn them on.
 
@@ -1156,11 +1156,11 @@ For setting parameters on how the control panel will communicate with the CMS ch
 - **Backup type 2** – select a connection type (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LAN(E485)</strong><span class="trik-term-note">)</span></span></span>) with the CMS receiver and Protegus2.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Radio T16/SF485</strong><span class="trik-term-note">)</span></span></span> – turn it on when the T16 transmitter is used for transmitting information. The T16 transmitter operates as a backup connectivity channel if at least one of the other connection methods (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LAN(E485)</strong><span class="trik-term-note">)</span></span></span>) is used. If there are no other connection methods, it is the main one. The T16 can only be used to send reports to the CMS.
-- <span class="trik-term"><span class="trik-term-app"><strong>Return to main (both channels)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Return to main (both channel)</strong><span class="trik-term-note">)</span></span></span> – time period after which the „FLEXi“ SP3 will attempt to regain connection using the *primary* channel, if it was running a backup channel, min.
+- <span class="trik-term"><span class="trik-term-app"><strong>Return to main (both channels)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Return to main (both channel)</strong><span class="trik-term-note">)</span></span></span> – time period after which the “FLEXi” SP3 will attempt to regain connection using the *primary* channel, if it was running a backup channel, min.
 
 **Settings group “Communicator network settings”**
 
-- **DHCP mode** – mode for registering on the WiFi network (manual or automatic). When it is on, the „FLEXi“ SP3 control panel will automatically read the network settings (subnet mask, gateway) and will automatically be assigned an IP address (automatic registration mode).
+- **DHCP mode** – mode for registering on the WiFi network (manual or automatic). When it is on, the “FLEXi” SP3 control panel will automatically read the network settings (subnet mask, gateway) and will automatically be assigned an IP address (automatic registration mode).
 
 - **Static IP** – static IP address for manual registration mode.
 
@@ -1168,17 +1168,17 @@ For setting parameters on how the control panel will communicate with the CMS ch
 
 - **Default gateway** – gateway for manual registration mode.
 
-- **WiFi SSID name** – name of the WiFi network (that the „FLEXi“ SP3 control panel will connect to).
+- **WiFi SSID name** – name of the WiFi network (that the “FLEXi” SP3 control panel will connect to).
 
 - **WiFi SSID password** – WiFi network password.
 
 **Settings group “SIM parameters”** *Only in TrikdisConfig.*
 
-- **Disable indication of the absence of a SIM card** – when it is on, the „FLEXi“ SP3 control panel will not display an indication that there is no SIM card inserted. Turn it on when the control panel works without a SIM card.
+- **Disable indication of the absence of a SIM card** – when it is on, the “FLEXi” SP3 control panel will not display an indication that there is no SIM card inserted. Turn it on when the control panel works without a SIM card.
 
-- **Use dial and SMS when the working over internet module** – turning it on enables controlling the panel using phone calls and SMS messages. If it is off and there is a WiFi network available, then SMS and phone calls are not used. If it is off and there is no WiFi network, the „FLEXi“ SP3 can still be controlled using phone calls and SMS messages. The „FLEXi“ SP3 will send SMS messages to the user.
+- **Use dial and SMS when the working over internet module** – turning it on enables controlling the panel using phone calls and SMS messages. If it is off and there is a WiFi network available, then SMS and phone calls are not used. If it is off and there is no WiFi network, the “FLEXi” SP3 can still be controlled using phone calls and SMS messages. The “FLEXi” SP3 will send SMS messages to the user.
 
-- **Disable the use of SIM card mobile data** – turning it on disables the usage of the SIM card’s mobile data. Data will only be sent using WiFi. If a WiFi network is temporarily unavailable, the „FLEXi“ SP3 will store data in memory. When the WiFi network is restored, the „FLEXi“ SP3 will send data using WiFi.
+- **Disable the use of SIM card mobile data** – turning it on disables the usage of the SIM card’s mobile data. Data will only be sent using WiFi. If a WiFi network is temporarily unavailable, the “FLEXi” SP3 will store data in memory. When the WiFi network is restored, the “FLEXi” SP3 will send data using WiFi.
 
 <a id="Users_window"></a>
 
@@ -1222,9 +1222,9 @@ For setting parameters on how the control panel will communicate with the CMS ch
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Can DISARM system</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>D</strong><span class="trik-term-note">)</span></span></span> – allows the user to DISARM the alarm.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Can remotely control PGM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM</strong><span class="trik-term-note">)</span></span></span> – when it is on, the user can call the „FLEXi“ SP3 and turn on or off desired outputs OUT using DTMF tones.
+- <span class="trik-term"><span class="trik-term-app"><strong>Can remotely control PGM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM</strong><span class="trik-term-note">)</span></span></span> – when it is on, the user can call the “FLEXi” SP3 and turn on or off desired outputs OUT using DTMF tones.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>User get response messages from module</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ACK</strong><span class="trik-term-note">)</span></span></span> – when it is on, the „FLEXi“ SP3 will send the user SMS messages with **SMS answer text** about the completion of received commands.
+- <span class="trik-term"><span class="trik-term-app"><strong>User get response messages from module</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ACK</strong><span class="trik-term-note">)</span></span></span> – when it is on, the “FLEXi” SP3 will send the user SMS messages with **SMS answer text** about the completion of received commands.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Readdress SMS messages from unknown sender</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>FWD</strong><span class="trik-term-note">)</span></span></span> – when it is on, SMS messages received from non-users of the system (e.g. SIM card account balance, random promotional messages, etc.) will be forwarded to the user.
 
@@ -1263,7 +1263,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 2.  To turn on contact key linking mode, hold the **Master key** against the “eye” of the key reader for at least 10 seconds.
 
-3.  To link user keys, hold them against the „eye” of the key reader one by one.
+3.  To link user keys, hold them against the “eye” of the key reader one by one.
 
 4.  When you finish linking the user electronic (*iButton*) keys, hold the **Master key** against the key reader again to disable linking mode.
 
@@ -1291,7 +1291,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 **Settings group “Cloud application”**
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Enable Protegus2 cloud service</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enable cloud service</strong><span class="trik-term-note">)</span></span></span> – enable Protegus cloud service, the „FLEXi“ SP3 will be able to exchange data with Protegus2 app and it will be possible to configure the control panel remotely using TrikdisConfig.
+- <span class="trik-term"><span class="trik-term-app"><strong>Enable Protegus2 cloud service</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enable cloud service</strong><span class="trik-term-note">)</span></span></span> – enable Protegus cloud service, the “FLEXi” SP3 will be able to exchange data with Protegus2 app and it will be possible to configure the control panel remotely using TrikdisConfig.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Enable parallel reporting</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Parallel reporting</strong><span class="trik-term-note">)</span></span></span> – when it is on, messages are sent simultaneously via the primary channel (to CMS) and to Protegus2.
 
@@ -1415,7 +1415,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Expander name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Name</strong><span class="trik-term-note">)</span></span></span> – you can give the module a name.
 
-- **Firmware version** – when the „FLEXi“ SP3 finds the connected module, the version of its firmware will be shown.
+- **Firmware version** – when the “FLEXi” SP3 finds the connected module, the version of its firmware will be shown.
 
 **E485 settings**
 
@@ -1432,7 +1432,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
     <img alt="TrikdisConfig Modules window, E485 settings tab. Under Communicator network settings, DHCP mode is checked; Static IP, Subnet mask and Default gateway each show 0.0.0.0." src="./image67.webp" style="width:7.086614173228346in;height:2.1141732283464565in" />
 
-- **DHCP mode** – mode for registering on the LAN network (manual or automatic). When it is on, the „FLEXi“ SP3 control panel will automatically read the network settings (subnet mask, gateway) and will automatically be assigned an IP address (automatic registration mode).
+- **DHCP mode** – mode for registering on the LAN network (manual or automatic). When it is on, the “FLEXi” SP3 control panel will automatically read the network settings (subnet mask, gateway) and will automatically be assigned an IP address (automatic registration mode).
 
 - **Static IP** – static IP address for manual registration mode.
 
@@ -1463,16 +1463,16 @@ Linking electronic keys using the CZ-Dallas reader.
 
 #### Registration of the RF-LORA receiver of wireless sensors to the FLEXi SP3 control panel
 
-The „FLEXi“ SP3 control panel is equipped with firmware revision 4 SP3_xxx**4**\_0121.fw (firmware version 1.21 or higher), which will ensure the operation of “Maximum” wireless sensors. The RF-LORA wireless transceiver must be connected to the control panel.
+The “FLEXi” SP3 control panel is equipped with firmware revision 4 SP3_xxx**4**\_0121.fw (firmware version 1.21 or higher), which will ensure the operation of “Maximum” wireless sensors. The RF-LORA wireless transceiver must be connected to the control panel.
 
 === "Protegus app"
 
-    1.  Switch on the power supply to the „FLEXi“ SP3 and wait 1 minute.
+    1.  Switch on the power supply to the “FLEXi” SP3 and wait 1 minute.
     2.  In the Protegus app, open **Settings → Advanced settings** and tap **Read**.
     3.  Open **Modules → RS485 modules**. If **RF-LORA** is in the list, tap it: if it shows a **Firmware version**, it is already linked and you can stop here.
     4.  Tap **&lt;Add module&gt;**, choose **RF-LORA** under **Module**, enter the RF-LORA’s **Serial number** (on the device and the packaging sticker) and tap **Ok**.
     5.  Tap **Advanced settings → Write**.
-    6.  Wait 1 minute for the „FLEXi“ SP3 and the RF-LORA to link together, then tap **Read**.
+    6.  Wait 1 minute for the “FLEXi” SP3 and the RF-LORA to link together, then tap **Read**.
     7.  In **Modules → RS485 modules**, tap the RF-LORA row: a **Firmware version** shows that it is linked.
 
 === "TrikdisConfig"
@@ -1627,8 +1627,8 @@ The „FLEXi“ SP3 control panel is equipped with firmware revision 4 SP3_xxx**
 
         1.  Launch ***TrikdisConfig**.*
 
-        2.  Connect the „FLEXi" SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C)
-            or connect to the „FLEXi" SP3 remotely. Click the
+        2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C)
+            or connect to the “FLEXi” SP3 remotely. Click the
             **Read [F4]** button.
 
         3.  In the TrikdisConfig window "**Wireless sensors**", in the
@@ -1641,7 +1641,7 @@ The „FLEXi“ SP3 control panel is equipped with firmware revision 4 SP3_xxx**
 
 All wireless sensors can be linked simultaneously. Insert batteries into the wireless sensors (PIR, magnetic contact, flood detector, smoke detector, siren). **When enrolling sensors, the *RF-LORA* module must be at least 1 m from the sensors.**
 
-1. Make sure that the RF-LORA transceiver is registered with the „FLEXi“ SP3 security panel.
+1. Make sure that the RF-LORA transceiver is registered with the “FLEXi” SP3 security panel.
 
 2. Switch on the power supply to the “FLEXi” SP3 control panel.
 
@@ -1719,7 +1719,7 @@ Then check the result:
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Zone name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Name</strong><span class="trik-term-note">)</span></span></span> - enter the name of the zone.
 
-- **Input** – you can select which „FLEXi“ SP3 or expander module input IN to assign to the zone.
+- **Input** – you can select which “FLEXi” SP3 or expander module input IN to assign to the zone.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Assigned areas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Area</strong><span class="trik-term-note">)</span></span></span> – assign the zone to an area.
 
@@ -1773,13 +1773,13 @@ When the alarm system is armed in STAY mode, “Interior Stay” zones are not p
 - <span class="trik-term"><span class="trik-term-app"><strong>Reaction time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Delay</strong><span class="trik-term-note">)</span></span></span> – input IN zone reaction time, in milliseconds.
 - <span class="trik-term"><span class="trik-term-app"><strong>Zone event CID code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CID code</strong><span class="trik-term-note">)</span></span></span> – event contact ID codes. This code will be filled in automatically after selecting a definition for the zone.
 
-- **Sound** – specify the number of the voice recording that will be played back to the user when the „FLEXi“ SP3 control panel calls during an alarm (this function is valid for SP3_12xx control panel with firmware version up to 1.13 inclusive). *Only in TrikdisConfig.*
+- **Sound** – specify the number of the voice recording that will be played back to the user when the “FLEXi” SP3 control panel calls during an alarm (this function is valid for SP3_12xx control panel with firmware version up to 1.13 inclusive). *Only in TrikdisConfig.*
 
 **“SMS & Call reporting” tab** *Only in TrikdisConfig.*
 
 <img alt="TrikdisConfig Zones window, SMS & Call reporting tab. A table lists zone Event and Restore rows with SMS and Call checkboxes under User 1; the visible boxes are clear." src="./image83.webp" style="width:7.086614173228346in;height:1.921259842519685in" />
 
-This tab will only be shown if there is at least one user phone number in the *[„Users & Reporting"](#Users_window)* window*.*
+This tab will only be shown if there is at least one user phone number in the *[“Users & Reporting”](#Users_window)* window*.*
 
 - **Zn** – zone number with the event identification word. Can be *“Event”* or “Restore”.
 
@@ -1811,7 +1811,7 @@ This tab will only be shown if there is at least one user phone number in the *[
 
 - **Name** - enter PGM output name.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Output</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM output</strong><span class="trik-term-note">)</span></span></span> – assign the outputs OUT of the „FLEXi“ SP3 or an external device to the PGM.
+- <span class="trik-term"><span class="trik-term-app"><strong>Output</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM output</strong><span class="trik-term-note">)</span></span></span> – assign the outputs OUT of the “FLEXi” SP3 or an external device to the PGM.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Assigned area(s)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Area</strong><span class="trik-term-note">)</span></span></span> – assign the output OUT to an area.
 
@@ -1826,7 +1826,7 @@ This tab will only be shown if there is at least one user phone number in the *[
 
 - **Flash** – if the alarm is armed a line signal is generated, if it is triggered – a pulse type signal. The signal is cut off when the alarm is disarmed.
 
-- **Thermostat** – this setting will make the PGM output operate in thermostat mode. A temperature sensor must be connected to the „FLEXi“ SP3. The PGM output must have thermostat mode set and the temperature that it must maintain has to be specified.
+- **Thermostat** – this setting will make the PGM output operate in thermostat mode. A temperature sensor must be connected to the “FLEXi” SP3. The PGM output must have thermostat mode set and the temperature that it must maintain has to be specified.
 
 - **Buzzer** – for repeating the sound signals from a keypad.
 - <span class="trik-term"><span class="trik-term-app"><strong>Pulse time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Pulse time, s</strong><span class="trik-term-note">)</span></span></span> – you can set the desired OUT turn on duration from 0 to 9999 seconds.
@@ -2085,7 +2085,7 @@ This tab will only be shown if there is at least one user phone number in the �
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Clear log</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Clear Log</strong><span class="trik-term-note">)</span></span></span> – command for clearing the events log entries from the device’s memory.
 
-- Each entry shows its number, the event, its code and the time. The events log can show up to 1000 events stored in the „FLEXi“ SP3’s memory.
+- Each entry shows its number, the event, its code and the time. The events log can show up to 1000 events stored in the “FLEXi” SP3’s memory.
 
 ### Restore default settings 
 
@@ -2142,19 +2142,19 @@ When the configuration and installation is complete, perform a system check:
 ### Updating firmware
 
 !!! note
-    After connecting the „FLEXi" SP3 to TrikdisConfig, the
+    After connecting the “FLEXi” SP3 to TrikdisConfig, the
     program will automatically offer to update the firmware if any updates
     are available. An internet connection is needed for this feature. / If
     antivirus software is installed on your computer, it may block the
     automatic firmware update function. In this case, you will have to
     reconfigure your antivirus software.
-The „FLEXi“ SP3’s firmware can also be updated or changed manually. All prior settings of the „FLEXi“ SP3 remain unchanged after an update. If the firmware is installed manually, it can be changed to a newer or an older version.
+The “FLEXi” SP3’s firmware can also be updated or changed manually. All prior settings of the “FLEXi” SP3 remain unchanged after an update. If the firmware is installed manually, it can be changed to a newer or an older version.
 
 Perform these steps:
 
 1.  Launch ***TrikdisConfig**.*
 
-2.  Connect the „FLEXi“ SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C) or connect to the „FLEXi“ SP3 remotely. If a newer version of firmware is available, the program will automatically offer to install it.
+2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C) or connect to the “FLEXi” SP3 remotely. If a newer version of firmware is available, the program will automatically offer to install it.
 
 3.  Open the TrikdisConfig window **Firmware**.
 
@@ -2206,7 +2206,7 @@ The manufacturer is not responsible for:
 
 Read this manual carefully before using the control panel.
 
-The „FLEXi“ SP3 control panel is an electrical device, which means it must be installed and serviced only by qualified personnel following the instructions in this document and applicable regulations for installing electrical equipment.
+The “FLEXi” SP3 control panel is an electrical device, which means it must be installed and serviced only by qualified personnel following the instructions in this document and applicable regulations for installing electrical equipment.
 
 Power to the panel must be switched off during installation!
 

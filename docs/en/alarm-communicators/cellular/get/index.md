@@ -569,7 +569,7 @@ The communicator is connected to the telephone communicator (TIP/RING terminals)
 
 ### Schematics for input connection 
 
-The communicator has 2 universal input / output terminals that can be set to input IN mode. NC, NO, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL circuits can be connected to the input terminal. The input type can be changed in the TrikdisConfig window „**IN/OUT” -> “Type”**, or in the Protegus app under **Advanced settings → IN/OUT**, terminal **1** or **2** **→ Type**.
+The communicator has 2 universal input / output terminals that can be set to input IN mode. NC, NO, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL circuits can be connected to the input terminal. The input type can be changed in the TrikdisConfig window “**IN/OUT” -> “Type”**, or in the Protegus app under **Advanced settings → IN/OUT**, terminal **1** or **2** **→ Type**.
 
 Connect the input according to the selected input type (NO, NC, NC/EOL, NO/EOL, NO/DEOL, NC/DEOL), as shown in the schemes below:
 
@@ -720,7 +720,7 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 
-3.  When using the „Remote Arm/Disarm“ function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
+3.  When using the “Remote Arm/Disarm” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
 
 Exit the programming mode. In keypad press [\*][9][9].
 
@@ -848,7 +848,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/get-add-system-qr-phone.webp){ .trik-mob-img }
 
-4. Enter the system „**Name**”. Click "**Next**".
+4. Enter the system “**Name**”. Click "**Next**".
 
 ![Protegus2 app 'Add new system' page: Name GET, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/get-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -859,14 +859,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a GET PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/get-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/get-add-system-area-phone.webp){ .trik-mob-img }
 
