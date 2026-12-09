@@ -45,7 +45,7 @@ class: language-home
 ### Helpful resources
 
 - [Trikdis Support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } — open a ticket or contact the help desk.
-- [Find a distributor](https://www.trikdis.com/all-distributors/){: target="_blank" rel="noopener" } — connect with a regional partner for training and certification.
+- [Find a distributor](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } — connect with a regional partner for training and certification.
 """
     content_lt = """---
 hide:
@@ -207,7 +207,7 @@ class: language-home
 ### Användbara länkar
 
 - [Trikdis support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } – skicka ett ärende eller kontakta supporten.
-- [Hitta en återförsäljare](https://www.trikdis.com/all-distributors/){: target="_blank" rel="noopener" } – kontakta en regional partner för utbildning och certifiering.
+- [Hitta en återförsäljare](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } – kontakta en regional partner för utbildning och certifiering.
 """
 
     content_fr = """---
@@ -246,7 +246,7 @@ class: language-home
 ### Liens utiles
 
 - [Trikdis support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } – ouvrez un ticket ou contactez le support.
-- [Trouver un distributeur](https://www.trikdis.com/all-distributors/){: target="_blank" rel="noopener" } – contactez un partenaire régional pour la formation et la certification.
+- [Trouver un distributeur](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } – contactez un partenaire régional pour la formation et la certification.
 """
 
     docs_dir = Path(__file__).parent / "docs"

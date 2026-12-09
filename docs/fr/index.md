@@ -34,4 +34,4 @@ class: language-home
 ### Liens utiles
 
 - [Trikdis support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } – ouvrez un ticket ou contactez le support.
-- [Trouver un distributeur](https://www.trikdis.com/all-distributors/){: target="_blank" rel="noopener" } – contactez un partenaire régional pour la formation et la certification.
+- [Trouver un distributeur](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } – contactez un partenaire régional pour la formation et la certification.
