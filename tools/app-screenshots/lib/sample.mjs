@@ -101,10 +101,31 @@ function permissionGrid() {
   return grid;
 }
 
+// A system user's own permissions (personal_permissions): full rights on the listed areas, none elsewhere.
+// A walk gives them as `grants` on a protegus_users entry; the mock turns them into this grid.
+// `grants` is a list of areas (every action on) or { area: [actions] } for exact rights.
+export function grantGrid(grants) {
+  const ALL = ['view', 'create', 'edit', 'delete', 'execute'];
+  const acts = Array.isArray(grants) ? Object.fromEntries(grants.map((a) => [a, ALL])) : grants;
+  const grid = {};
+  for (const a of PERMISSION_AREAS) grid[a] = Object.fromEntries(ALL.map((x) => [x, (acts[a] ?? []).includes(x)]));
+  return grid;
+}
+
 export function installerRule() {
   return {
     id: 3, name: 'Installer', description: '', role: 3, company_id: 0, parent_id: null,
     default: true, companyName: null, tags: [], permissions: permissionGrid(),
+  };
+}
+
+// An ordinary user (General user, the server's built-in rule 4): nothing account-wide but adding a system.
+// What they may do in a system comes from their entry in it (protegus_users: master, grants).
+export function generalUserRule() {
+  const permissions = grantGrid({ system: ['create'] });
+  return {
+    id: 4, name: 'General user', description: '', role: 4, company_id: 0, parent_id: null,
+    default: true, companyName: null, tags: [], permissions,
   };
 }
 
@@ -215,6 +236,19 @@ export function sampleAreaSystem(modelName) {
       zone(900403, 3, 'Garage door', 900202), zone(900404, 4, 'Back door', 900202),
       zone(900405, 5, 'Garage window', 900202), zone(900406, 6, 'Garage motion', 900202),
     ],
+  };
+}
+
+// A walk's event in short form ({ id, title, subTitle, reaction, area, at: [daysAgo, 'hh:mm'], ... }), filled out to
+// the documented shape of GET /v3/api/events and timed at that hour of the system's day, so the list's day titles
+// (Today, Yesterday) hold whenever the walk runs.
+export function fullEvent(sys, { at = [0, '12:00'], ...e }) {
+  const [hh, mm] = at[1].split(':').map(Number);
+  return {
+    event_id: 0, zone_id: 0, qualifier: 'E', type: '', area_info: '', pgm_info: null, user_id: null, user_name: '',
+    tags: [], latitude: null, longitude: null, alarm_type: 0, related_event_id: null, parent_system_id: null,
+    verification_url: null, area: 0, subTitle: '', system_id: sys.id, ...e,
+    area_event: (e.area ?? 0) > 0, time: todayAt(hh, mm, sys.timeZone) - at[0] * 86400,
   };
 }
 

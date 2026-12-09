@@ -183,8 +183,8 @@ async function runWalks(lang, t) {
       if (walk.layouts && !walk.layouts.includes(layout)) continue; // a walk that exists in some layouts only
       const label = `${lang} ${layout} ${model} ${walk.id}`;
       // The sample state this walk needs (lib/mocks.mjs, createMocks): the flow's system plus the walk's changes.
-      const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company };
-      const app = await openOrFail(label, { lang, model, layout, timezoneId: def.timezones?.[lang], frontend: fe, scenario });
+      const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company, otherSystems: walk.otherSystems, account: walk.account };
+      const app = await openOrFail(label, { lang, model, layout, timezoneId: def.timezones?.[lang], frontend: fe, scenario, nativeApp: walk.nativeApp ?? def.nativeApp ?? false, storage: walk.cacheReactions ? cachedReactions() : {} });
       if (!app) continue;
       const { page, browser, guard, errors, mocks } = app;
       const files = [];
@@ -198,7 +198,7 @@ async function runWalks(lang, t) {
           if (!step.shot) continue;
           // Screens that do not depend on the device are named by the flow (filePrefix), not the model.
           const s = { variant: layout, file: `${def.filePrefix ?? modelSlug}-${step.shot}-${layout}.png` };
-          const rec = await shoot(page, { s, layout, screen: { id: step.shot, unverified: step.unverified, fullScreen: step.fullScreen, sheet: step.sheet }, id: step.shot, revision: null, lang,
+          const rec = await shoot(page, { s, layout, screen: { id: step.shot, unverified: step.unverified, fullScreen: step.fullScreen, sheet: step.sheet, footer: step.footer }, id: step.shot, revision: null, lang,
             appPath: step.title ? [t(step.title)] : [], label: `${label} ${step.shot}` });
           rec.walk = walk.id;
           if (def.sampleNote) rec.sample = def.sampleNote;
@@ -350,16 +350,19 @@ async function shoot(page, { s, layout, screen, id, revision, lang, appPath, lab
     // Pages longer than the window are rendered whole: the window is made taller, then the image is
     // cut 24 px below the last card. Phone images are always cut there (the manual shows them at
     // 320 px wide); desktop images keep the full window when the page fits.
-    crop = await contentBottom(page);
+    // screen.footer (CSS of a bar fixed to the window's bottom): the window grows until the content ends
+    // above the bar, and the image keeps the bar.
+    crop = await contentBottom(page, screen.footer);
     const { width, height } = LAYOUTS[layout].viewport;
     if (crop.overflows) {
-      await page.setViewportSize({ width, height: Math.min(crop.bottom + 24, MAX_CSS_HEIGHT) });
+      await page.setViewportSize({ width, height: Math.min(crop.bottom + 24 + crop.footerHeight, MAX_CSS_HEIGHT) });
       await settle(page, 500);
-      const again = await contentBottom(page);
+      const again = await contentBottom(page, screen.footer);
       crop = { ...again, overflows: true };
-      console.log(`note ${label}: page is longer than one ${layout} screen; image is ${Math.min(again.bottom + 24, MAX_CSS_HEIGHT)} CSS px tall`);
+      console.log(`note ${label}: page is longer than one ${layout} screen; image is ${Math.min(again.bottom + 24 + again.footerHeight, MAX_CSS_HEIGHT)} CSS px tall`);
     }
-    crop.height = crop.overflows ? Math.min(crop.bottom + 24, MAX_CSS_HEIGHT) : layout === 'phone' ? Math.min(height, crop.bottom + 24) : height;
+    crop.height = crop.overflows ? Math.min(crop.bottom + 24 + crop.footerHeight, MAX_CSS_HEIGHT)
+      : screen.footer ? height : layout === 'phone' ? Math.min(height, crop.bottom + 24) : height;
     // A long list (64 zones, 16 schedules) is cut after its first rows: screen.maxHeight in CSS px.
     if (screen.maxHeight && crop.height > screen.maxHeight) { crop.height = screen.maxHeight; crop.cutAt = screen.maxHeight; }
     crop.top = s.below ? Math.ceil(await page.locator(s.below).first().evaluate((e) => e.getBoundingClientRect().bottom)) : 0;
@@ -436,6 +439,13 @@ async function pageText(page) {
 }
 
 // A browser on the app, or null when the app would not load (counted as a problem; the run goes on).
+// The event types' icons as a returning user's app keeps them (localStorage basicReactions). Without them, events
+// loaded before the app fetches the list are drawn with no icon (a General user's systems load that early).
+function cachedReactions() {
+  const r = readJson(ROOT, 'fixtures', 'public', 'reactions.json');
+  return { basicReactions: r.icons, reactionsIconsVersion: r.version };
+}
+
 async function openOrFail(label, opts) {
   try {
     return await openApp(opts);
