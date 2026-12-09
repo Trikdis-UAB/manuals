@@ -1011,7 +1011,7 @@ Le transmetteur est raccordé à la centrale par un bus série.
 
 Les événements peuvent être envoyés par plusieurs canaux de communication. Les canaux de communication principal et parallèle peuvent fonctionner simultanément : le transmetteur peut ainsi envoyer les événements à deux récepteurs en même temps. Des canaux de secours peuvent être attribués aux canaux principal et parallèle ; ils sont utilisés lorsque la liaison par le canal principal ou parallèle est interrompue.
 
-La communication est codée et protégée par mot de passe. Avec les protocoles TRK, un récepteur TRIKDIS est nécessaire pour recevoir les informations d’événements et les transmettre aux logiciels de télésurveillance (DC-09 et TL150 sont destinés aux récepteurs universels et SUR-GARD, voir **Protocol** ci-dessous) :
+La communication est chiffrée et protégée par mot de passe. Avec les protocoles TRK, un récepteur TRIKDIS est nécessaire pour recevoir les informations d’événements et les transmettre aux logiciels de télésurveillance (DC-09 et TL150 sont destinés aux récepteurs universels et SUR-GARD, voir **Protocol** ci-dessous) :
 
 - **Pour une connexion par IP** : récepteur logiciel IPcom Windows/Linux, récepteur matériel IP/SMS RL14 ou récepteur multicanal RM14.
 
@@ -1379,13 +1379,13 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Urgence personnelle | E101 | "QA" |
 | Incendie dans la zone : <z> | E110 | "FA" |
 | Écoulement d’eau détecté dans la zone : <z> | E113 | "SA" |
-| Alarme du déclencheur manuel dans la zone : <z> | E115 | "FA" |
+| Alarme incendie manuelle dans la zone : <z> | E115 | "FA" |
 | Panique dans la zone : <z> | E120 | "PA" |
-| Alarme panique par l’utilisateur : <v> | E121 | "HA" |
+| Alarme agression par l’utilisateur : <v> | E121 | "HA" |
 | Alarme panique dans la zone : <z> | E122 | "PA" |
 | Alarme panique dans la zone : <z> | E123 | "PA" |
-| Alarme panique dans la zone : <z> | E124 | "HA" |
-| Alarme panique dans la zone : <z> | E125 | "HA" |
+| Alarme agression dans la zone : <z> | E124 | "HA" |
+| Alarme agression dans la zone : <z> | E125 | "HA" |
 | Alarme active dans la zone : <z> | E130 | "BA" |
 | Alarme active dans la zone : <z> | E131 | "BA" |
 | Alarme active dans la zone : <z> | E132 | "BA" |
@@ -1402,10 +1402,10 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Alarme active dans la zone : <z> | E150 | "UA" |
 | Gaz détecté dans la zone : <z> | E151 | "GA" |
 | Fuite d’eau détectée dans la zone : <z> | E154 | "WA" |
-| Rupture de feuillard détectée dans la zone : <z> | E155 | "BA" |
+| Bris d’opercule détecté dans la zone : <z> | E155 | "BA" |
 | Température élevée au capteur : <n> | E158 | "KA" |
 | Température basse au capteur : <n> | E159 | "ZA" |
-| CO détecté dans la zone : <z> | E162 | "GA" |
+| Monoxyde de carbone détecté dans la zone : <z> | E162 | "GA" |
 | Défaut incendie dans la zone : <z> | E200 | "FS" |
 | Alarme surveillée | E220 | "BA" |
 | Défaut système (300) | E300 | "YP" |
@@ -1505,11 +1505,11 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Plus d’alarme incendie dans la zone : <z> | R110 | "FH" |
 | Plus d’alarme d’écoulement d’eau dans la zone : <z> | R113 | "SH" |
 | Alarme panique rétablie dans la zone : <z> | R120 | "PH" |
-| Alarme panique annulée par l’utilisateur : <v> | R121 | "HH" |
+| Alarme agression annulée par l’utilisateur : <v> | R121 | "HH" |
 | Alarme panique rétablie dans la zone : <z> | R122 | "PH" |
 | Alarme panique rétablie dans la zone : <z> | R123 | "PH" |
-| Alarme panique rétablie dans la zone : <z> | R124 | "HH" |
-| Alarme panique rétablie dans la zone : <z> | R125 | "HH" |
+| Alarme agression rétablie dans la zone : <z> | R124 | "HH" |
+| Alarme agression rétablie dans la zone : <z> | R125 | "HH" |
 | Plus d’alarme dans la zone : <z> | R130 | "BH" |
 | Plus d’alarme dans la zone : <z> | R131 | "BH" |
 | Plus d’alarme dans la zone : <z> | R132 | "BH" |
@@ -1525,10 +1525,10 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Plus d’alarme dans la zone : <z> | R150 | "UH" |
 | Plus d’alarme gaz dans la zone : <z> | R151 | "GH" |
 | Plus d’alarme de fuite d’eau dans la zone : <z> | R154 | "WH" |
-| Rupture de feuillard rétablie dans la zone : <z> | R155 | "BH" |
+| Bris d’opercule rétabli dans la zone : <z> | R155 | "BH" |
 | Température normalisée au capteur : <n> | R158 | "KH" |
 | Température normalisée au capteur : <n> | R159 | "ZH" |
-| Plus d’alarme CO dans la zone : <z> | R162 | "GH" |
+| Plus d’alarme monoxyde de carbone dans la zone : <z> | R162 | "GH" |
 | Plus de défaut incendie dans la zone : <z> | R200 | "FV" |
 | Rétablissement de l’alarme surveillée | R220 | "BH" |
 | Plus de défaut système (300) | R300 | "YQ" |

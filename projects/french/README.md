@@ -31,5 +31,7 @@ page: `progress.md`.
 
 Robin Bonneau (Francofa technical service) reviewed the pages on 2026-12-02; his four corrections
 (Keybus, zone clé, bistable, DSC NEO HS2xxx) went live the same day (PR #56). Français is in the
-language menu and `/fr/` is open to search engines since 2026-12-04. Charles Berno (IXO) was also
-asked; apply any further comments as they come, glossary first.
+language menu and `/fr/` is open to search engines since 2026-12-04. Charles Berno (IXO) read the GT
+manual on 2026-12-08: kiss-off is a *signal d’acquittement*, the communication is *chiffrée*,
+and four annex event names changed (all in the glossary). Apply any further comments as they come,
+glossary first.

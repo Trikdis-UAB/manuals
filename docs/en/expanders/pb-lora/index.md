@@ -149,8 +149,8 @@ NOTE: after installing the battery, it is recommended to wait at least 10 second
     
     1.  Launch ***TrikdisConfig**.*
     
-    2.  Connect the „FLEXi" SP3 to a computer using a USB Mini-B cable
-        or connect to the „FLEXi" SP3 remotely. Click the
+    2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable
+        or connect to the “FLEXi” SP3 remotely. Click the
         **Read [F4]** button.
     
     3.  In the TrikdisConfig window "**Modules**", in the column
@@ -187,11 +187,11 @@ NOTE: after installing the battery, it is recommended to wait at least 10 second
 
     5.  Must be connected to network ("**NET**" LED must be green solid and
         yellow blinking).
-6.  Launch the configuration program TrikdisConfig and in the field “**Unique ID”** of the “**Remote access**” section enter the IMEI number of „FLEXi“ SP3. The IMEI number is given on the stickers that can be found on the control panel and on the packaging.
+6.  Launch the configuration program TrikdisConfig and in the field “**Unique ID”** of the “**Remote access**” section enter the IMEI number of “FLEXi” SP3. The IMEI number is given on the stickers that can be found on the control panel and on the packaging.
 
 <img alt="TrikdisConfig, Remote access section. The empty Unique ID field and Configure button are highlighted." src="./image11.webp" style="display: block; margin: 0.5rem auto; max-width: 100%; height: auto;" />
 
-7.  Click „**Configure”**.
+7.  Click “**Configure”**.
 
 8.  Click the button **Read [F4]** for the program to read the parameters currently set for the "FLEXi" SP3. If a window for entering the Administrator code opens, enter the six-symbol administrator code.
 
@@ -259,8 +259,8 @@ TrikdisConfig will display a list of registered wireless panic buttons in the �
     
     1.  Launch ***TrikdisConfig**.*
     
-    2.  Connect the „FLEXi" SP3 to a computer using a USB Mini-B cable
-        or connect to the „FLEXi" SP3 remotely. Click the
+    2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable
+        or connect to the “FLEXi” SP3 remotely. Click the
         **Read [F4]** button.
     
     3.  In TrikdisConfig, in the "**Wireless sensors**" window,

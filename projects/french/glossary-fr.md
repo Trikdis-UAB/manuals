@@ -100,6 +100,7 @@ uses it too, so the installer finds in the app what the manual says.
 | keyswitch zone | **zone clé** (plural *zones clés*) | ~~zone à clé~~ | Robin Bonneau (Francofa) 2026-12-02 |
 | alarm | **alarme** | | |
 | panic | **panique** | | APP |
+| panic / holdup alarm, SIA HA/HH (CID 121, 124, 125) | **alarme agression** | ~~alarme panique~~ | Annex tables. Charles Berno (IXO), 2026-12-08. SIA PA/PH rows keep « alarme panique » |
 | duress | **contrainte** | | APP |
 | fire alarm | **alarme incendie** | | |
 | trouble / fault | **défaut** | défectuosité, problème (CA) | APP · SPC · GAL · RIS |
@@ -144,6 +145,7 @@ uses it too, so the installer finds in the app what the manual says.
 | periodic test | **test cyclique** | rapport d'essai (CA) | GAL · RIS. APP label *Test périodique* |
 | primary / backup channel | **canal principal** / **canal de secours** | | APP · GET23 |
 | encryption key | **clé de chiffrement** | clé de cryptage | standard |
+| (communication is) encrypted | **chiffrée** (messages **chiffrés**) | ~~codée, codés~~ | Charles Berno (IXO), 2026-12-08. « codage » stays for event-message encoding (protocol) and radio coding |
 | push notification | **notification push** | | AJX |
 | cloud service | **service cloud** | nuage | |
 | remote configuration | **configuration à distance** | | GET23 |
@@ -178,9 +180,10 @@ uses it too, so the installer finds in the app what the manual says.
 | momentary keyswitch zone | **zone clé, impulsionnelle** | | DSC quick setup |
 | PSTN | **RTC** (réseau téléphonique commuté) | PSTN | standard French |
 | walk test | **test de marche** | | GET annex |
-| pull station (fire) | **déclencheur manuel** | | GET annex. Standard French fire term |
-| foil break | **rupture de feuillard** | | GET annex. ⚠ |
-| kiss-off (tone) | « kiss-off » (kept in quotes) | | GET. ⚠ no French term found |
+| pull station (fire) | **déclencheur manuel** | | Standard French fire term. In the annex event « Pull station alarm » is **Alarme incendie manuelle** (Charles Berno, IXO, 2026-12-08) |
+| foil break | **bris d’opercule** | ~~rupture de feuillard~~ | Annex E155/R155. Charles Berno (IXO), 2026-12-08 |
+| CO (gas) | **monoxyde de carbone** | ~~CO~~ | Annex E162/R162: write it out. Charles Berno (IXO), 2026-12-08 |
+| kiss-off (tone) | **signal d’acquittement « kiss-off »** | ~~signal « kiss-off »~~ | Charles Berno (IXO), 2026-12-08 |
 | EOL / DEOL | **RFL** / **DRFL** (résistance de fin de ligne / double) | | GET. ⚠ DRFL coined by the translator; write in full where space allows |
 | handshake tone | **tonalité de prise de contact** (handshake) | | GET. App label *Premier ton* |
 | hardware version | **version matérielle** | | GET |

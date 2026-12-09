@@ -276,29 +276,29 @@ Une fois la configuration terminée, cliquez sur le bouton **Write \[F5\]** et d
 
 <img alt="Logiciel TrikdisConfig, fenêtre Panel settings, section TLC : le menu déroulant Communication protocol est réglé sur « 2. Dual Tone » (en surbrillance)." src="./image12.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Si le transmetteur est raccordé aux bornes TIP/RING de la centrale, choisissez le réglage **Dual tone**.
+2.  Si le transmetteur est raccordé aux bornes TIP/RING de la centrale, choisissez le réglage **Dual tone**.
 
 <img alt="Logiciel TrikdisConfig, fenêtre Panel settings : Communication protocol réglé sur « 1. DISABLED » ; section Serial Bus : Event coding protocol « CID », Security panel model « 5. PARADOX SP/MG se... » (en surbrillance), case Remote Arm/Disarm cochée." src="./image13.webp" style="width:7.086614173228346in;height:1.5984251968503937in" />
 
-2.  Le transmetteur est raccordé au Keybus ou au bus série de la centrale. Sélectionnez le **Security panel model** de la centrale qui sera raccordée au transmetteur.
+3.  Le transmetteur est raccordé au Keybus ou au bus série de la centrale. Sélectionnez le **Security panel model** de la centrale qui sera raccordée au transmetteur.
 
 **Dans la fenêtre CMS reporting, réglages du groupe Primary channel :**
 
 <img alt="Logiciel TrikdisConfig, fenêtre CMS reporting, onglet CMS settings, groupe Primary channel : Communication type « Disable », Protocol vide, Encryption key « 1234567890ABCDEF » (hex décoché), Domain or IP vide, Port vide, TCP or UDP « TCP » (tous en surbrillance) ; le groupe Primary channel Backup en dessous reprend les mêmes champs (également en surbrillance) ; le groupe Parallel channel à droite affiche Communication type « Disable » (sans surbrillance)." src="./image14.webp" style="width:7.086614173228346in;height:3.3503937007874014in" />
 
-3.  **Communication type** : sélectionnez le mode de connexion **IP**.
+4.  **Communication type** : sélectionnez le mode de connexion **IP**.
 
-4.  **Protocol** : sélectionnez le type de protocole des messages d’événements : **TRK8** (vers les récepteurs TRIKDIS), **DC-09_2007** ou **DC-09_2012** (vers les récepteurs universels), **TL150** (vers les récepteurs SUR-GARD).
+5.  **Protocol** : sélectionnez le type de protocole des messages d’événements : **TRK8** (vers les récepteurs TRIKDIS), **DC-09_2007** ou **DC-09_2012** (vers les récepteurs universels), **TL150** (vers les récepteurs SUR-GARD).
 
-5.  **Encryption key** : saisissez la clé de chiffrement définie dans le récepteur.
+6.  **Encryption key** : saisissez la clé de chiffrement définie dans le récepteur.
 
-6.  **Domain or IP** : saisissez le domaine ou l’adresse IP du récepteur.
+7.  **Domain or IP** : saisissez le domaine ou l’adresse IP du récepteur.
 
-7.  **Port** : saisissez le numéro de port réseau du récepteur.
+8.  **Port** : saisissez le numéro de port réseau du récepteur.
 
-8.  **TCP or UDP** : choisissez le protocole de transmission des événements (**TCP** ou **UDP**).
+9.  **TCP or UDP** : choisissez le protocole de transmission des événements (**TCP** ou **UDP**).
 
-9.  (Recommandé) Configurez les réglages **Primary channel Backup**.
+10. (Recommandé) Configurez les réglages **Primary channel Backup**.
 
 **Dans la fenêtre SIM card :**
 
@@ -308,9 +308,9 @@ Une fois la configuration terminée, cliquez sur le bouton **Write \[F5\]** et d
 
 12. Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-13. Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+13. **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-14. Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+14. **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur **Write \[F5\]** et débranchez le câble USB.
 
@@ -827,7 +827,7 @@ Lorsque le transmetteur est raccordé aux bornes TIP/RING de la centrale, les r�
 
 - **Use security panel account ID** : l’identifiant de compte est défini dans la centrale et transmis au GT.
 
-- **Wait acknowledgment from CMS** : après la bonne réception d’un message, le centre de télésurveillance envoie un signal « kiss-off » au transmetteur. Si le transmetteur ne reçoit pas la tonalité « kiss-off » à temps, il retransmet le message.
+- **Wait acknowledgment from CMS** : après la bonne réception d’un message, le centre de télésurveillance envoie un signal d’acquittement « kiss-off » au transmetteur. Si le transmetteur ne reçoit pas la tonalité « kiss-off » à temps, il retransmet le message.
 
 - **Dial tone frequency** : fréquence à laquelle le GT communique avec le transmetteur téléphonique de la centrale.
 
@@ -855,7 +855,7 @@ Le transmetteur envoie les événements au centre de télésurveillance par Inte
 
 Les événements peuvent être envoyés par plusieurs canaux de communication. Les canaux de communication principal et parallèle peuvent fonctionner simultanément : le transmetteur peut ainsi envoyer les événements à deux récepteurs en même temps. Des canaux de secours peuvent être attribués aux canaux principal et parallèle ; ils sont utilisés lorsque la liaison par le canal principal ou parallèle est interrompue.
 
-La communication est codée et protégée par mot de passe. Un récepteur TRIKDIS est nécessaire pour recevoir les informations d’événements et les transmettre aux logiciels de télésurveillance :
+La communication est chiffrée et protégée par mot de passe. Un récepteur TRIKDIS est nécessaire pour recevoir les informations d’événements et les transmettre aux logiciels de télésurveillance :
 
 - Pour la connexion par IP : récepteur logiciel IPcom Windows/Linux, récepteur matériel IP/SMS RL14.
 
@@ -1184,13 +1184,13 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Urgence personnelle | E101 | "QA" |
 | Incendie dans la zone : <z> | E110 | "FA" |
 | Écoulement d’eau détecté dans la zone : <z> | E113 | "SA" |
-| Alarme du déclencheur manuel dans la zone : <z> | E115 | "FA" |
+| Alarme incendie manuelle dans la zone : <z> | E115 | "FA" |
 | Panique dans la zone : <z> | E120 | "PA" |
-| Alarme panique par l’utilisateur : <v> | E121 | "HA" |
+| Alarme agression par l’utilisateur : <v> | E121 | "HA" |
 | Alarme panique dans la zone : <z> | E122 | "PA" |
 | Alarme panique dans la zone : <z> | E123 | "PA" |
-| Alarme panique dans la zone : <z> | E124 | "HA" |
-| Alarme panique dans la zone : <z> | E125 | "HA" |
+| Alarme agression dans la zone : <z> | E124 | "HA" |
+| Alarme agression dans la zone : <z> | E125 | "HA" |
 | Alarme active dans la zone : <z> | E130 | "BA" |
 | Alarme active dans la zone : <z> | E131 | "BA" |
 | Alarme active dans la zone : <z> | E132 | "BA" |
@@ -1207,10 +1207,10 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Alarme active dans la zone : <z> | E150 | "UA" |
 | Gaz détecté dans la zone : <z> | E151 | "GA" |
 | Fuite d’eau détectée dans la zone : <z> | E154 | "WA" |
-| Rupture de feuillard détectée dans la zone : <z> | E155 | "BA" |
+| Bris d’opercule détecté dans la zone : <z> | E155 | "BA" |
 | Température élevée au capteur : <n> | E158 | "KA" |
 | Température basse au capteur : <n> | E159 | "ZA" |
-| CO détecté dans la zone : <z> | E162 | "GA" |
+| Monoxyde de carbone détecté dans la zone : <z> | E162 | "GA" |
 | Défaut incendie dans la zone : <z> | E200 | "FS" |
 | Alarme surveillée | E220 | "BA" |
 | Défaut système (300) | E300 | "YP" |
@@ -1310,11 +1310,11 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Plus d’alarme incendie dans la zone : <z> | R110 | "FH" |
 | Plus d’alarme d’écoulement d’eau dans la zone : <z> | R113 | "SH" |
 | Alarme panique rétablie dans la zone : <z> | R120 | "PH" |
-| Alarme panique annulée par l’utilisateur : <v> | R121 | "HH" |
+| Alarme agression annulée par l’utilisateur : <v> | R121 | "HH" |
 | Alarme panique rétablie dans la zone : <z> | R122 | "PH" |
 | Alarme panique rétablie dans la zone : <z> | R123 | "PH" |
-| Alarme panique rétablie dans la zone : <z> | R124 | "HH" |
-| Alarme panique rétablie dans la zone : <z> | R125 | "HH" |
+| Alarme agression rétablie dans la zone : <z> | R124 | "HH" |
+| Alarme agression rétablie dans la zone : <z> | R125 | "HH" |
 | Plus d’alarme dans la zone : <z> | R130 | "BH" |
 | Plus d’alarme dans la zone : <z> | R131 | "BH" |
 | Plus d’alarme dans la zone : <z> | R132 | "BH" |
@@ -1330,10 +1330,10 @@ Le transmetteur convertit les codes Contact ID reçus de la centrale d’alarme 
 | Plus d’alarme dans la zone : <z> | R150 | "UH" |
 | Plus d’alarme gaz dans la zone : <z> | R151 | "GH" |
 | Plus d’alarme de fuite d’eau dans la zone : <z> | R154 | "WH" |
-| Rupture de feuillard rétablie dans la zone : <z> | R155 | "BH" |
+| Bris d’opercule rétabli dans la zone : <z> | R155 | "BH" |
 | Température normalisée au capteur : <n> | R158 | "KH" |
 | Température normalisée au capteur : <n> | R159 | "ZH" |
-| Plus d’alarme CO dans la zone : <z> | R162 | "GH" |
+| Plus d’alarme monoxyde de carbone dans la zone : <z> | R162 | "GH" |
 | Plus de défaut incendie dans la zone : <z> | R200 | "FV" |
 | Rétablissement de l’alarme surveillée | R220 | "BH" |
 | Plus de défaut système (300) | R300 | "YQ" |

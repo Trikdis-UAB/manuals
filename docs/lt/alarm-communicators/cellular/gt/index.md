@@ -278,29 +278,29 @@ Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB 
 
 <img alt="TrikdisConfig, langas Centralės sąsaja. Žyma 2 nurodo Tip/Ring sąsajos lauką Komunikacijos protokolas; pasirinkta 2. Dual Tone." src="./image12.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Jei komunikatorius prijungtas prie centralės TIP/RING gnybtų, tuomet reikia nustatyti „**Dual tone**“.
+2.  Jei komunikatorius prijungtas prie centralės TIP/RING gnybtų, tuomet reikia nustatyti „**Dual tone**“.
 
 <img alt="TrikdisConfig, langas Centralės sąsaja. Žyma 3 nurodo Data/CLK sąsajos lauką Centralės modelis; matomas pasirinkimas 5. PARADOX SP/MG se." src="./image13.webp" style="width:7.086614173228346in;height:1.9960629921259843in" />
 
-2. Komunikatorius yra prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. Pasirinkite „**Centralės modelį**“, kuris bus prijungtas prie komunikatoriaus.
+3.  Komunikatorius yra prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. Pasirinkite „**Centralės modelį**“, kuris bus prijungtas prie komunikatoriaus.
 
 Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas“:
 
 <img alt="TrikdisConfig langas „Pranešimai į CSP“, kortelė „CSP nustatymai“, grupė „Pirminis ryšio kanalas“: paryškinti laukai „Ryšio būdas“ – „Išjungtas“, „Protokolas“ – tuščias, „Šifravimo raktas“ – užpildytas, „hex“ – nepažymėtas, „Domenas arba IP“ ir „Prievadas“ – tušti, „TCP ar UDP“ – „TCP“. Žemiau grupėje „Atsarginio kanalo režimas“ paryškinti tie patys laukai. Dešinėje grupėje „Lygiagretusis ryšio kanalas“ laukas „Ryšio būdas“ – „Išjungtas“ ir neparyškintas." src="./image14.webp" style="width:7.086614173228346in;height:3.326771653543307in" />
 
-3. **Ryšio būdas** – pasirinkite **IP** ryšio būdą.
+4.  **Ryšio būdas** – pasirinkite **IP** ryšio būdą.
 
-2.  **Protokolas** – pasirinkite, kuria koduote turėtų būti siunčiami pranešimai: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į SUR-GARD imtuvus).
+5.  **Protokolas** – pasirinkite, kuria koduote turėtų būti siunčiami pranešimai: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į SUR-GARD imtuvus).
 
-3.  **Šifravimo raktas** – įrašykite šifravimo raktą, kuris yra nustatytas imtuve.
+6.  **Šifravimo raktas** – įrašykite šifravimo raktą, kuris yra nustatytas imtuve.
 
-4.  **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
+7.  **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
 
-5.  **Prievadas** – įrašykite imtuvo prievado (*angl. port*) numerį tinkle.
+8.  **Prievadas** – įrašykite imtuvo prievado (*angl. port*) numerį tinkle.
 
-6.  **TCP arba UDP** – pasirinkite, kuriuo protokolu (TCP arba UDP) turėtų būti siunčiami pranešimai.
+9.  **TCP arba UDP** – pasirinkite, kuriuo protokolu (TCP arba UDP) turėtų būti siunčiami pranešimai.
 
-7.  (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
+10. (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
 
 **Lange „Tinklo nustatymai“:**
 
@@ -310,9 +310,9 @@ Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas�
 
 12. Pakeiskite **APN** vardą. Jį rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
 
-13. Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+13. **DNS1** – gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-14. Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+14. **DNS2** – gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
