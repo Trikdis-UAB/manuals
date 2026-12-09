@@ -19,7 +19,8 @@
 // language and the device class, never what anyone typed: joy_cta_shown, joy_cta_click,
 // joy_widget_opened or joy_widget_failed, joy_chat_started (the visitor's first message).
 //
-// Config comes from the JSON block that mkdocs_hooks.py injects into each page.
+// Config comes from the JSON block that mkdocs_hooks.py puts in each page's <head>. Not in the
+// content: instant navigation re-creates the scripts there without their id (2026-12-04).
 (function () {
   var CONFIG_ID = "trikdocs-chat-config";
   var PREVIEW_SESSION_KEY = "trikdocs-chat-preview-enabled";
