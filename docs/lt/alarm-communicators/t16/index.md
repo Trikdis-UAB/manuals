@@ -335,7 +335,7 @@ Wi-Fi modulis W485 suderinamas su T16 radijo siųstuvų. Kai įdiegsite ir užpr
 
 ## Veikimo parametrų nustatymas su programa TrikdisConfig 
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite T16 dangtelį kaip parodyta žemiau:
 

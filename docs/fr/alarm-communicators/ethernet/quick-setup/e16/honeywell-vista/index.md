@@ -15,7 +15,7 @@ Raccordement et configuration en quelques étapes pour relier le transmetteur E1
 
 ## Configuration rapide avec le logiciel *TrikdisConfig*
 
-1. Téléchargez **TrikdisConfig** sur [www.trikdis.com](http://www.trikdis.com) et installez-le.
+1. Téléchargez **TrikdisConfig** sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 2. Ouvrez le boîtier de l’E16 avec un tournevis plat.
 
 ![Ouverture du boîtier de l’E16 avec un tournevis plat ; le connecteur USB Mini-B est indiqué](../../../../e16/image6.webp)

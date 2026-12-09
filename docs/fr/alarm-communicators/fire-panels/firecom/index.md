@@ -671,7 +671,7 @@ Pour mettre le transmetteur sous tension, mettez d’abord son alimentation sous
 
 ## Configuration rapide avec le logiciel *TrikdisConfig*
 
-1.  Téléchargez le logiciel de configuration ***TrikdisConfig*** sur [www.trikdis.com](http://www.trikdis.com) (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le*.*
+1.  Téléchargez le logiciel de configuration ***TrikdisConfig*** sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le*.*
 
 2.  Raccordez le ***FIRECOM*** à l’ordinateur avec un câble USB Type-C.
 

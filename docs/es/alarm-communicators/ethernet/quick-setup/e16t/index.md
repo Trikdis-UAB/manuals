@@ -15,7 +15,7 @@ Pasos breves para conectar el comunicador E16T al comunicador telefónico del pa
 
 ## Configuración rápida con el software *TrikdisConfig*
 
-1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) e instálelo.
+1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 2. Abra la carcasa del E16T con un destornillador plano.
 
 ![Abrir la carcasa del E16T](../../../e16t/image5.webp)

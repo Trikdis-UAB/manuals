@@ -203,7 +203,7 @@ Este manual es para comunicadores LTE.
     local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig? 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) (en la barra de búsqueda ponga TrikdisConfig) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del GET con el desatornillador de cabeza plana como se muestra a continuación:
 

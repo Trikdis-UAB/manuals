@@ -342,7 +342,7 @@ En cirkel som visar när PGM-utgången är påslagen visas på skärmen.
 
 Med TrikdisConfig kan du ändra inställningarna för GATOR WiFi enligt beskrivningarna av programfönstren nedan.
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Ta av locket på GATOR WiFi med en platt skruvmejsel enligt bilden nedan:
 
@@ -686,7 +686,7 @@ Anslut GATOR WiFi till datorn med en USB Mini-B-kabel. Om du vill återställa f
 
     2.  Styrenheten är ansluten till nätet (lysdioden ”**NETWORK**” har fast
         grönt sken och blinkar gult).
-1.  Ladda ned programmet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com).
+1.  Ladda ned programmet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Kontrollera att styrenheten är ansluten till internet och att anslutningen till Protegus2 är aktiverad***.***
 

@@ -780,7 +780,7 @@ Most settings described below can be changed in the Protegus app or in TrikdisCo
 
 === "TrikdisConfig"
 
-    1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) (enter “TrikdisConfig” in the search field) and install it.
+    1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
     2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable (SP3_8xx boards: USB Type-C).
 

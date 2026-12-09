@@ -333,7 +333,7 @@ El módulo E485 es compatible con el transmisor de radio T16. El *E485* envía m
 
 ## Configuración de parámetros con el software TrikdisConfig
 
-1.  Descarga el software de configuración TrikdisConfig desde www.trikdis.com (puede encontrar el programa escribiendo ” TrikdisConfig ” en la barra de búsqueda) e instálelo.
+1.  Descarga el software de configuración TrikdisConfig desde www.trikdis.com ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Retire la tapa frontal del T16 usando un destornillador de cabeza plana como se muestra a continuación:
 

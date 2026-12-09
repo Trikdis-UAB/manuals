@@ -773,7 +773,7 @@ Garso failo įrašo pradžią ir pabaigą palydi garso signalas. Garso failo įr
 
 ## Veikimo parametrų nustatymas su programa TrikdisConfig
 
-1.  Iš tinklapio [www.trikdis.com/lt](http://www.trikdis.com/lt)/ į kompiuterį įdiekite konfigūravimo programą TrikdisConfig (programą rasite paieškos lauke surinkę „TrikdisConfig“).
+1.  Iš tinklapio [www.trikdis.com/lt](http://www.trikdis.com/lt)/ į kompiuterį įdiekite konfigūravimo programą TrikdisConfig ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Su USB Mini-B kabeliu „FLEXi” SP3 prijunkite prie kompiuterio.
 

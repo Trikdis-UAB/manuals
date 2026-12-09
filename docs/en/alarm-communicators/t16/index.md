@@ -334,7 +334,7 @@ The E485 “Ethernet” module is compatible with T16 radio transmitters. The E4
 
 ## Setting parameters with TrikdisConfig software 
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com/lt) (you can find the program by typing “TrikdisConfig” into the search field) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Remove the front cover of the T16 using a flat-head screwdriver as shown below:
 

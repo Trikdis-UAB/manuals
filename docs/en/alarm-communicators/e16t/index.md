@@ -146,7 +146,7 @@ Sends events to monitoring station receiver:
     Missing components order separately from your local distributor.
 ## Quick configuration with *TrikdisConfig* software 
 
-1.  Download configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+1.  Download configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Open the casing of the E16T with a flat-head screwdriver as shown below:
 
@@ -416,7 +416,7 @@ Follow the instructions below if the security control panel will be controlled w
 
     3.  E16T connected to the Internet (LAN cable connected). The
         "NETWORK" indicator lights up green when there is a connection.
-1.  Download TrikdisConfig from [www.trikdis.lt](http://www.trikdis.lt).
+1.  Download TrikdisConfig from [www.trikdis.lt](http://www.trikdis.lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Make sure the E16T communicator is connected to the Internet and is enabled to Protegus service.
 

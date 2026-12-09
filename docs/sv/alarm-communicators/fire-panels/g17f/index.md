@@ -171,7 +171,7 @@ Beställ nödvändiga komponenter separat från din lokala distributör.
 
 ## Snabbkonfiguration med programvaran *TrikdisConfig* 
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det*.*
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det*.*
 
 2.  Ta bort G17F:s lock med en spårskruvmejsel enligt bilden nedan:
 

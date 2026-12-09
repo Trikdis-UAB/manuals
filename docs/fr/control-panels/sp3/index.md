@@ -763,7 +763,7 @@ La plupart des paramètres décrits ci-dessous peuvent être modifiés dans l’
 
 === "TrikdisConfig"
 
-    1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/](http://www.trikdis.com/lt) (saisissez « TrikdisConfig » dans le champ de recherche) et installez-le.
+    1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/](http://www.trikdis.com/lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
     2.  Raccordez la « FLEXi » SP3 à un ordinateur avec un câble USB Mini-B (cartes SP3_8xx : USB Type-C).
 

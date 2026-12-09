@@ -224,7 +224,7 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
 === "TrikdisConfig"
 
-    1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+    1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
     2.  Open the casing of the communicator with a flat-head screwdriver as shown below:
 

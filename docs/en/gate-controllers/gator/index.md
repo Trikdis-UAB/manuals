@@ -529,7 +529,7 @@ SMS configuration command list
 
 With TrikdisConfig you can change the controller’s settings (if default settings are not enough) according to the program window descriptions below.
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (enter “TrikdisConfig” in the search field) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Using a flat-head screwdriver, remove the controller’s lid as shown below:
 
@@ -1057,7 +1057,7 @@ In the “User settings” window, tick the IN1 box if you want the user to rece
 
     3.  Connected to network (“NETWORK” LED is green solid and yellow
         blinking).
-1.  Download the program TrikdisConfig from [www.trikdis.com](http://www.trikdis.com).
+1.  Download the program TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Make sure that the controller is connected to the internet and connection to Protegus is enabled***.***
 
