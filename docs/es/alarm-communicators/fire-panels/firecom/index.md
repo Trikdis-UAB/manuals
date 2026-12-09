@@ -543,6 +543,7 @@ Pruebe el sistema. Active la alarma contra incendios y verifique que los mensaje
 <img alt="Diagrama de conexión: Polon-Alfa 3000 con MSO-30 y MK-30 a FIRECOM. Alimentación: Z1 «24V ZEW» + del MSO-30 a «15-32V/DC 2,5A» + de FIRECOM, y Z1 − a − de FIRECOM. RS485: A de «Z1 RS485» del MK-30 a «RS485 A2» de FIRECOM, y B a «B2». El terminal GND del MK-30 aparece sin conectar." src="./image100.webp" style="width:7.0in;height:in" />
 
 Configuración del comunicador ***FIRECOM*** con ***TrikdisConfig***. 
+
 1.	Seleccione **Polon-Alfa 3000**. 
 2.	Seleccione el tipo de conexión **RS485**.
 
@@ -571,6 +572,7 @@ Pruebe el sistema. Active la alarma contra incendios y verifique que los mensaje
 <img alt="Diagrama de conexión: Polon-Alfa 3000 con MSO-30 y MK-30 a FIRECOM mediante un «Enrutador». LAN: el puerto LAN del MK-30 se conecta a un puerto LAN del enrutador, y otro puerto LAN del enrutador se conecta al puerto LAN de FIRECOM mediante cables LAN." src="./image105.webp" style="width:7.0in;height:in" />
 
 Configuración del comunicador ***FIRECOM*** con ***TrikdisConfig***. 
+
 1.	Seleccione **Polon-Alfa 3000**. 
 2.	Seleccione el tipo de conexión **TCP**. 
 3.	Introduzca la dirección IP del panel de control de incendios **Polon-Alfa 3000**. 

@@ -273,7 +273,7 @@ Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte
 
 **En la ventana de “Ajustes del sistema”:**
 
-<img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Protocolo de comunicación en la sección TLC, ajustado a 2. Dual Tone." src="./image11.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
+<img alt="TrikdisConfig para GT_M150, ventana Ajustes del sistema. La llamada 1 señala el campo Número de objeto, con el valor de ejemplo 561234." src="./system-settings-object-id.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
 1.  Ingrese el **Número de objeto** (**No utilice números de objeto FFFE, FFFF**.).
 

@@ -722,6 +722,7 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
         <img src="./protegus-ios.webp" alt="Download on the App Store" style="height:50px;">
       </a>
     </div>
+
 2. Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
 
 !!! note "Nota"
