@@ -1528,6 +1528,7 @@ Avec Protegus2, les utilisateurs peuvent commander leur système d’alarme à d
         <img src="./protegus-ios.webp" alt="Badge « Télécharger dans l’App Store » pour télécharger l’application Protegus2 iOS." style="height:50px;">
       </a>
     </div>
+
 2. Connectez-vous avec votre nom d’utilisateur et votre mot de passe, ou inscrivez-vous et créez un compte.
 
 2.  Touchez **Ajouter un système** (Add new system) et saisissez le code IMEI de la *CG17* dans le champ **Identifiant unique** (Unique ID). Vous trouverez ce numéro sur le dispositif ou sur l’étiquette de l’emballage.
