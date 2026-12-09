@@ -537,11 +537,11 @@ Med TrikdisConfig kan du ändra styrenhetens inställningar (om de förvalda ins
 
 <img alt="Tre ritningar, från vänster till höger: håll styrenheten och för in en platt skruvmejsel i spåret i locket; för skruvmejseln nedåt för att lossa locket; leta upp USB Mini-B-kontakten." src="./image47.webp" style="width:5.905511811023622in;height:1.562992125984252in" />
 
-1.  Anslut styrenheten till en dator med en USB Mini-B-kabel.
+3.  Anslut styrenheten till en dator med en USB Mini-B-kabel.
 
-2.  Starta konfigurationsprogrammet TrikdisConfig. Programmet identifierar den anslutna enheten automatiskt och öppnar styrenhetens konfigurationsfönster automatiskt.
+4.  Starta konfigurationsprogrammet TrikdisConfig. Programmet identifierar den anslutna enheten automatiskt och öppnar styrenhetens konfigurationsfönster automatiskt.
 
-3.  Klicka på **Read [F4]** för att se styrenhetens aktuella parametrar. Ange vid uppmaning administratörens eller installatörens kod i fönstret som öppnas.
+5.  Klicka på **Read [F4]** för att se styrenhetens aktuella parametrar. Ange vid uppmaning administratörens eller installatörens kod i fönstret som öppnas.
 
 !!! note "Obs!"
     Knappen **Read [F4]** gör att programmet läser och visar de

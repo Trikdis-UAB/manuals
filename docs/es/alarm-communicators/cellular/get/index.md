@@ -227,11 +227,11 @@ A continuación, habrá una descripción de las opciones que necesitan ser confi
 
 <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. Las llamadas destacan Tipo de panel: 6. PARADOX SP+/MG+; Control directo: marcado; y el campo Contraseña de descarga de PC." src="./image8.webp" style="width:7.086614173228346in;height:2.0354330708661417in" />
 
-1.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+2.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
-2.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de seguridad) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
+3.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de seguridad) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
 
-3.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
+4.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
 
 Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**AUTO**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
 
@@ -244,9 +244,9 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 <img alt="TrikdisConfig, ventana «Informes para usuario», pestaña «Servicio PROTEGUS»: dos controles resaltados, la casilla «Activar conexión» (5) marcada y el campo «Código de acceso a Protegus» (6)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-4. Habilitar la conexión a la “**Servicio *Protegus”***.
+5. Habilitar la conexión a la “**Servicio *Protegus”***.
 
-2.  Cambie el “**Código de acceso a** **Protegus*” si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (сontraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2***.
+6.  Cambie el “**Código de acceso a** **Protegus*” si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (сontraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2***.
 
 **En la ventana de la “Configuración de la red”**
 
@@ -254,19 +254,19 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.
 
-3. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
+7. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
 
 <img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «SIM1»: cuatro campos resaltados. «PIN de la tarjeta SIM» (8), «APN» (9) con el valor «internet», «DNS 1» (10) vacío y «DNS 2» (11) vacío." src="./image11.webp" style="width:7.086614173228346in;height:2.8818897637795278in" />
 
 Si tiene una tarjeta SIM (o dos tarjetas SIM) insertada en su dispositivo, debe realizar las siguientes configuraciones:
 
-4. Ingrese el código PIN para la tarjeta SIM.
+8. Ingrese el código PIN para la tarjeta SIM.
 
-2.  Cambie el nombre “**APN”**, el “**APN”** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+9.  Cambie el nombre “**APN”**, el “**APN”** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
 
-3.  **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+10.  **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
 
-4.  **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+11.  **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
 
 **En la ventana de la “CRA informes”**
 

@@ -380,31 +380,33 @@ Su programėle vartotojai galės valdyti valdiklį nuotoliniu būdu. Jie taip pa
 
 Vartų valdymo Widget galima įkelti į telefono ekraną. Valdiklis turi būti priregistruotas programėlėje Protegus2. Telefone prisijunkite prie programėlės Protegus2. Uždarykite programėlės langą.
 
-Pridėkite pirštą prie ekrano ir palaikykite. Atsiras parinkčių juosta. / 1. Nuspauskite „**Widgets**“.
+Pridėkite pirštą prie ekrano ir palaikykite. Atsiras parinkčių juosta.
+
+1.  Nuspauskite „**Widgets**“.
 
 <img alt="Android pradžios ekrano redagavimo rodinys. Žyma 1 išryškina „Widgets“ apatinėje parinkčių juostoje." src="./image35.webp" style="width:2.7559055118110236in;height:3.02755905511811in" />
 
 Suraskite parinkčių juostoje Protegus2.
 
-1.  Nuspauskite Protegus2.
+2.  Nuspauskite Protegus2.
 
 <img alt="Android valdiklių pasirinkimo langas. Žyma 2 išryškina Protegus 2 valdiklių grupę." src="./image36.webp" style="width:2.7559055118110236in;height:3.0708661417322833in" />
 
-2. Nuspauskite „**Switch Protegus2**“.
+3. Nuspauskite „**Switch Protegus2**“.
 
 <img alt="Android valdiklių pasirinkimo langas su Protegus 2 valdikliais. Žyma 3 išryškina valdiklį „Switch Protegus 2“." src="./image37.webp" style="width:2.7559055118110236in;height:3.0708661417322833in" />
 
-3. Pasirinkite valdiklio „**Gator Output5**“**.**
+4. Pasirinkite valdiklio „**Gator Output5**“**.**
 
-2.  Nuspauskite „**Pridėti valdiklį**“.
+5.  Nuspauskite „**Pridėti valdiklį**“.
 
 <img alt="Protegus valdiklio pridėjimo langas. Skaičiumi 4 pažymėtas Gator Output5 pasirinkimo apskritimas, skaičiumi 5 – mygtukas PRIDĖTI VALDIKLĮ." src="./image38.webp" style="width:2.7559055118110236in;height:2.216535433070866in" />
 
-3. Telefono ekrane atsiras ikona.
+6. Telefono ekrane atsiras ikona.
 
 <img alt="Žyma 6 Protegus 2 valdiklių pasirinkimo lange nurodo „Output5“ valdiklį su įjungimo mygtuku. Po juo „Switch Protegus 2“ rodomas kaip 1 x 1 valdiklis." src="./image39.webp" style="width:2.7559055118110236in;height:3.1141732283464565in" />
 
-4. Pereikite prie normalaus ekrano. Spustelkite ikoną.
+7. Pereikite prie normalaus ekrano. Spustelkite ikoną.
 
 <img alt="Telefono pradžios ekranas. Žyma 7 apibrėžia pilką „Output5“ valdiklį su įjungimo mygtuku šalia Protegus 2 programėlės piktogramos." src="./image40.webp" style="width:2.7559055118110236in;height:1.6456692913385826in" />
 
@@ -412,7 +414,7 @@ Ekrane atsiras apskritimas, kuriame bus atvaizduotas PGM suveikimas.
 
 <img alt="Telefono pradžios ekranas su pilku „Output5“ valdikliu šalia Protegus 2 programėlės piktogramos. Apačioje matomas didelis baltas apskritimas su pilku įjungimo mygtuku ir mažu atnaujinimo simboliu." src="./image41.webp" style="width:2.7559055118110236in;height:2.8818897637795278in" />
 
-5. Kai valdiklis prijungtas prie vartų automatikos su vartų būsenos indikacija, tai ikona atvaizduos atvirų/uždarų vartų būseną.
+8. Kai valdiklis prijungtas prie vartų automatikos su vartų būsenos indikacija, tai ikona atvaizduos atvirų/uždarų vartų būseną.
 
 <img alt="Telefono pradžios ekranas. Žyma 8 apibrėžia „Output5“ valdiklį, kurio įjungimo mygtukas žalias." src="./image42.webp" style="width:2.7559055118110236in;height:1.5393700787401574in" />
 
@@ -424,27 +426,27 @@ Paleiskite Protegus2 programėlę telefone. Prisijunkite savo vartotojo vardu ir
 
 <img alt="Protegus2 sistemos Gator pagrindinis ekranas. Viršutiniame dešiniajame kampe pažymėtas trijų taškų meniu mygtukas." src="./image43.webp" style="width:2.7559055118110236in;height:1.921259842519685in" />
 
-1.  Nuspauskite „**Sistemos konfigūracija**“.
+2.  Nuspauskite „**Sistemos konfigūracija**“.
 
 <img alt="Protegus2 sistemos Gator trijų taškų meniu. Pažymėtas pasirinkimas Sistemos konfigūracija." src="./image44.webp" style="width:2.7559055118110236in;height:1.921259842519685in" />
 
-2. Nuspauskite „**Vartotojai**“.
+3. Nuspauskite „**Vartotojai**“.
 
 <img alt="Protegus2 langas Konfigūruoti Gator. Nustatymų sąraše pažymėtas pasirinkimas Vartotojai." src="./image45.webp" style="width:2.7559055118110236in;height:3.1692913385826773in" />
 
-3. Nuspauskite „**Pridėti naują vartotoją**“.
+4. Nuspauskite „**Pridėti naują vartotoją**“.
 
 <img alt="Protegus2 langas Vartotojai. Po esamų vartotojų kategorijomis pažymėtas rožinis pliuso mygtukas naujam vartotojui pridėti." src="./image46.webp" style="width:2.7559055118110236in;height:4.421259842519685in" />
 
-4. Įveskite vartotojo el. pašto adresą.
+5. Įveskite vartotojo el. pašto adresą.
 
-2.  Įveskite vartotojo vardą.
+6.  Įveskite vartotojo vardą.
 
-3.  Įveskite vartotojo telefono numerį.
+7.  Įveskite vartotojo telefono numerį.
 
-4.  Pažymėkite PGM išėjimą, kurį valdys vartotojas.
+8.  Pažymėkite PGM išėjimą, kurį valdys vartotojas.
 
-5.  Nuspauskite „**Pridėti vartotoją**“.
+9.  Nuspauskite „**Pridėti vartotoją**“.
 
 <img alt="Telefono programėlės langas Pridėti naują vartotoją. Užpildyti laukai El. pašto adresas, Vartotojo vardas ir Telefono numeris arba RFID kodas; leidimas valdyti Output5 įjungtas. Apačioje pažymėtas mygtukas Pridėti vartotoją." src="./image47.webp" style="width:2.7559055118110236in;height:5.645669291338582in" />
 
@@ -566,11 +568,11 @@ Su TrikdisConfig galite pakeisti valdiklio nustatymus (jei gamyklinių nustatym�
 
 <img alt="Trys brėžiniai iš kairės į dešinę: laikykite valdiklį ir įkiškite plokščią atsuktuvą į dangtelio plyšį; nuleiskite atsuktuvą, kad atlaisvintumėte dangtelį; raskite USB Mini-B jungtį." src="./image49.webp" style="width:7.086805555555555in;height:1.8763888888888889in" />
 
-1.  Su USB Mini-B kabeliu prijunkite valdiklį prie kompiuterio.
+3.  Su USB Mini-B kabeliu prijunkite valdiklį prie kompiuterio.
 
-2.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir automatiškai atidarys valdiklio konfigūravimo langą.
+4.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir automatiškai atidarys valdiklio konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas valdiklio veikimo parametrų reikšmes. Jei reikalaujama, įveskite administratoriaus arba instaliuotojo kodą iššokančiame lange.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas valdiklio veikimo parametrų reikšmes. Jei reikalaujama, įveskite administratoriaus arba instaliuotojo kodą iššokančiame lange.
 
 !!! note "Pastaba"
     Nuspaudus mygtuką **Skaityti [F4]**, programa nuskaitys ir parodys

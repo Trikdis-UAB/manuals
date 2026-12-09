@@ -206,19 +206,19 @@ En la ventana "Usuarios y Reportes", grupo de configuración "Servicio PROTEGUS"
 
 <img alt="TrikdisConfig G17F, ventana «Zonas». Las casillas «Prot.» están marcadas para las zonas 1 a 6." src="./image8.webp" style="width:7.086614173228346in;height:2.106299212598425in" />
 
-3. Marque las casillas si desea que los usuarios reciban notificaciones de Protegus2 sobre los cambios en los estados de las zonas.
+5. Marque las casillas si desea que los usuarios reciban notificaciones de Protegus2 sobre los cambios en los estados de las zonas.
 
 **En la ventana “PGM”:**
 
 <img alt="TrikdisConfig G17F, ventana «PGM». PGM 1 usa G17F 4 I/O; PGM 2 y 3 figuran como «Desabilitado». Las casillas «Prot.» están marcadas en las tres filas." src="./image9.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
 
-4. Marque las casillas si desea que los usuarios reciban notificaciones a Protegus2 sobre los cambios en los estados de salida de PGM.
+6. Marque las casillas si desea que los usuarios reciban notificaciones a Protegus2 sobre los cambios en los estados de salida de PGM.
 
 **En la ventana "Eventos de sistema":**
 
 <img alt="TrikdisConfig, ventana Eventos de sistema, pestaña Eventos. La columna Prot. está resaltada y sus casillas aparecen marcadas para Baja potencia, Periodo de prueba, Falla RS485, Jamming GSM y Evento de IP." src="./image10.webp" style="width:7.086614173228346in;height:1.9133858267716535in" />
 
-5. Marque las casillas si desea que los usuarios reciban notificaciones a Protegus2 sobre cambios en los estados de eventos internos del comunicador.
+7. Marque las casillas si desea que los usuarios reciban notificaciones a Protegus2 sobre cambios en los estados de eventos internos del comunicador.
 
 Después de terminar la configuración, haga clic en el botón **Escribir [F5]** y desconecte el cable USB.
 
@@ -410,37 +410,37 @@ Configuración del comunicador G17F con TrikdisConfig al conectar el panel de al
 
 <img alt="TrikdisConfig G17F, ventana «Módulos». La llamada 1 resalta «C-TEC Cast ZFP» en la fila 1 de «Módulos RS485», con el nombre «Expander ID1»." src="./image33.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
-1.  Introduzca los números de teléfono de los usuarios que deben recibir mensajes de G17F.
+2.  Introduzca los números de teléfono de los usuarios que deben recibir mensajes de G17F.
 
 <img alt="TrikdisConfig G17F, ventana «Usuarios y Reportes». La llamada 2 resalta el usuario 1: «Nombre» IT, un número de teléfono y las casillas ACK y FW marcadas." src="./image34.webp" style="width:7.086614173228346in;height:1.5551181102362204in" />
 
-2. Los usuarios recibirán mensajes SMS y llamadas telefónicas sobre los eventos que estén marcados. Puede agregar códigos de eventos CID adicionales en la columna **CID**. Debe ingresar mensajes de “**Texto SMS**” junto a los nuevos códigos. Si desea que el usuario reciba mensajes (o llamadas) sobre eventos, marque la casilla **SMS** (o **Llamada**).
+3. Los usuarios recibirán mensajes SMS y llamadas telefónicas sobre los eventos que estén marcados. Puede agregar códigos de eventos CID adicionales en la columna **CID**. Debe ingresar mensajes de “**Texto SMS**” junto a los nuevos códigos. Si desea que el usuario reciba mensajes (o llamadas) sobre eventos, marque la casilla **SMS** (o **Llamada**).
 
 <img alt="TrikdisConfig, «Usuarios y Reportes», pestaña «SMS para eventos del Panel». Para «Usuario 1», los eventos visibles tienen marcada la casilla «SMS» y sin marcar la casilla «Llam.»; la tabla relaciona códigos CID con «Texto SMS», incluidos E110 y «Fire alarm»." src="./image35.webp" style="width:7.086614173228346in;height:3.5236220472440944in" />
 
-3. Configure el canal de comunicación si los mensajes deben enviarse al receptor CRA.
+4. Configure el canal de comunicación si los mensajes deben enviarse al receptor CRA.
 
 <img alt="TrikdisConfig, «Informar a CRA», sección «Canal principal». La llamada 4 resalta «Tipo de comunicación»: «Desabilitado»; «Dominio o IP»: 0.0.0.0; «Puerto»: 0; «Protocolo»: TRK; «Número de teléfono» vacío; y el campo «Clave de encriptación»." src="./image36.webp" style="width:7.086614173228346in;height:1.9921259842519685in" />
 
 Instale el programa **ZFPtools** en su computadora. Inicie el programa **ZFPtools**. Encienda la alimentación de la central de incendios. Espere mientras se carga el software de la central de incendios. Conecte el cable USB2.0 A-B entre la central de incendios y el ordenador.
 
-4. Abra la pestaña „**Node View**“.
+5. Abra la pestaña „**Node View**“.
 
 <img alt="Ventana «Site Details» de ZFP Programming Tools. La pestaña «Node View» está resaltada para seleccionarla." src="./image37.webp" style="width:7.086614173228346in;height:2.8858267716535435in" />
 
-5. Lea la configuración del panel de incendios en la computadora.
+6. Lea la configuración del panel de incendios en la computadora.
 
 <img alt="ZFP Programming Tools, «Node View» para «Panel 1». El botón «Retrieve All Data» está resaltado." src="./image38.webp" style="width:7.086614173228346in;height:3.2755905511811023in" />
 
-6. Ingrese el código (el código de fábrica es 4444).
+7. Ingrese el código (el código de fábrica es 4444).
 
-2.  Haga clic en „ОК“.
+8.  Haga clic en „ОК“.
 
 <img alt="Ventana «Panel Log In» de ZFP Programming Tools. «Enter Access Level 3 Code» aparece encima de cuatro casillas de código vacías; el botón verde con una marca de verificación confirma la entrada." src="./image39.webp" style="width:3.047244094488189in;height:1.8070866141732282in" />
 
-3. Seleccione „BMS Interface“.
+9. Seleccione „BMS Interface“.
 
-2.  Haga clic en el icono gratuito.
+10.  Haga clic en el icono gratuito.
 
 <img alt="ZFP Programming Tools, «Node View Devices». «BMS Interface» está seleccionado en «Device Palette» y el botón «Edit Devices» está resaltado." src="./image40.webp" style="width:7.086614173228346in;height:4.728346456692913in" />
 

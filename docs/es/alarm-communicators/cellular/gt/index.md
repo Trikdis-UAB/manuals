@@ -229,11 +229,11 @@ A continuación, habrá una descripción de las opciones que necesitan ser confi
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Tipo de panel, cuyo valor visible es 5. PARADOX SP/MG se; la 3 señala la casilla Control directo marcada y la 4 el campo Contraseña de descarga de PC." src="./image8.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-1.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+2.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
-2.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de control) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
+3.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de control) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
 
-3.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
+4.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
 
 Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**Dual tone**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
 
@@ -247,21 +247,21 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 <img alt="TrikdisConfig, «Informes para usuario», pestaña «Servicio PROTEGUS»: casilla «Activar conexión» marcada y resaltada; campo «Código de acceso a Protegus» con un código introducido y resaltado." src="./image9.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-4. Habilitar la conexión a la “**Servicio Protegus**”.
+5. Habilitar la conexión a la “**Servicio Protegus**”.
 
-2.  Cambie el Código de acceso de la nube para iniciar sesión con Protegus si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (contraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
+6.  Cambie el Código de acceso de la nube para iniciar sesión con Protegus si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (contraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
 
 **En la ventana de la “Configuración de la red”**
 
 <img alt="TrikdisConfig, ventana Configuración de la red, pestaña SIM1. Las llamadas 7 a 10 señalan, respectivamente, PIN de la tarjeta SIM con valor 1111, APN con valor internet, DNS 1 vacío y DNS 2 vacío." src="./image10.webp" style="width:7.086614173228346in;height:2.62992125984252in" />
 
-3. Ingrese el código PIN para la tarjeta SIM.
+7. Ingrese el código PIN para la tarjeta SIM.
 
-2.  Cambie el nombre **APN**, el **APN** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+8.  Cambie el nombre **APN**, el **APN** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
 
-3.  **DNS1** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
+9.  **DNS1** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
-4.  **DNS2** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
+10.  **DNS2** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
 Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte el cable USB.
 

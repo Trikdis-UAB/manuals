@@ -205,11 +205,11 @@ Este manual se aplica a estos modelos G16T:
 
 <img alt="Tres dibujos lineales muestran cómo abrir la cubierta del G16 con un desatornillador de cabeza plana: hacer palanca en la pestaña frontal de la cubierta, luego en el cierre lateral, y un detalle del conector USB Mini-B interno." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
-1.  Utilizando el cable USB Mini-B G16T conecte al ordenador.
+3.  Utilizando el cable USB Mini-B G16T conecte al ordenador.
 
-2.  Ejecutar TrikdisConfig. El software reconocerá automáticamente que el comunicador está conectado y se abrirá una ventana para la configuración.
+4.  Ejecutar TrikdisConfig. El software reconocerá automáticamente que el comunicador está conectado y se abrirá una ventana para la configuración.
 
-3.  Haga clic en **Leer [F4]** para leer la configuración del comunicador. Si se le solicita, introduzca el código de administrador o instalador de 6 dígitos en la ventana emergente.
+5.  Haga clic en **Leer [F4]** para leer la configuración del comunicador. Si se le solicita, introduzca el código de administrador o instalador de 6 dígitos en la ventana emergente.
 
 A continuación, se describe qué ajustes deben establecerse para que el comunicador comience a enviar eventos al Centro de Recepción de Alarmas y permita controlar el panel de control con la aplicación Protegus.
 
@@ -274,9 +274,9 @@ En “Ajustes CRA” configure la ventana para “Canal de comunicación princip
     GM14. / Si seleccionó el protocolo DC-09, además, en la pestaña
     **Configuración de la ventana de Informes CRA** ingrese los números de
     objeto, línea y receptor.
-1.  (Recomendado) Configure los parámetros de canal de **Respaldo del canal Principal.**
+8.  (Recomendado) Configure los parámetros de canal de **Respaldo del canal Principal.**
 
-2.  (Recomendado) Introduzca el número de informes **Informe por SMS de reserva.**
+9.  (Recomendado) Introduzca el número de informes **Informe por SMS de reserva.**
 
 **En la ventana “Tarjeta SIM”:**
 

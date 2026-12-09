@@ -214,11 +214,11 @@ Siunčia įvykius į stebėjimo pulto imtuvą:
 
 <img alt="Trys brėžiniai, rodantys, kaip plokščiu atsuktuvu atidaryti G16 korpusą: atlenkti priekinio dangtelio fiksatorių, tada šoninį fiksatorių; stambiu planu parodyta vidinė USB Mini-B jungtis." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
-1.  Su USB Mini-B kabeliu sujunkite G16T su kompiuteriu.
+3.  Su USB Mini-B kabeliu sujunkite G16T su kompiuteriu.
 
-2.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys G16T konfigūravimo langą.
+4.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys G16T konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas G16T veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas G16T veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
 
 Žemiau aprašome nustatymus, kuriuos reikia pakeisti, kad komunikatorius pradėtų siųsti pranešimus į stebėjimo pultą ir kad apsaugos centralę būtų galima valdyti su Protegus programėle.
 
@@ -281,9 +281,9 @@ Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas�
     imtuvas RM14 ir SMS imtuvas GM14. / Jei pasirinkote **DC-09** pranešimų
     perdavimo koduotę, papildomai **Siuntimas į CSP** lange, skirtuke
     **Parametrai**, įveskite objekto, linijos ir imtuvo numerius.
-7. (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
+8. (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
 
-2.  (Rekomenduojama) Įveskite **Atsarginio SMS kanalo** telefono numerį.
+9.  (Rekomenduojama) Įveskite **Atsarginio SMS kanalo** telefono numerį.
 
 **Lange „SIM kortelė“:**
 

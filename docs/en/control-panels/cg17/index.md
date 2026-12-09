@@ -214,11 +214,11 @@ Before beginning installation, make sure you have the necessary components that 
 
 <img alt="Three line-drawing steps showing a flat-head screwdriver prying open the side and bottom of the CG17 casing, followed by a close-up diagram of the internal USB Mini-B port location." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Using a USB Mini-B cable connect the CG17 to the computer.
+3.  Using a USB Mini-B cable connect the CG17 to the computer.
 
-2.  Run TrikdisConfig. The software will automatically recognize the connected CG17 and will open a window for configuration.
+4.  Run TrikdisConfig. The software will automatically recognize the connected CG17 and will open a window for configuration.
 
-3.  Click **Read [F4]** to read the CG17’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
+5.  Click **Read [F4]** to read the CG17’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
 
 Below we describe what settings need to be set for the communicator to begin sending events to the Central Monitoring Station (CMS) and to allow the security system to be controlled with the Protegus2 app.
 
@@ -468,19 +468,19 @@ It is mandatory to calibrate the fuel level sensor “**STRELA S485**” (<http
 
 <img alt="Screenshot of the DUTConfig 3.7.2 software's sensor configuration screen showing sensor parameters and Omnicomm settings, with the View menu (set to Standart) and the green Connect button highlighted by numbered callouts &quot;3&quot; and &quot;4&quot;." src="./image29.webp" style="width:5.917322834645669in;height:2.4015748031496065in" />
 
-3. When the sensor is connected to “DUTConfig”, a box “**Connection: on**” appears.
+5. When the sensor is connected to “DUTConfig”, a box “**Connection: on**” appears.
 
     <img alt="Screenshot of the DUTConfig software main window with the green &quot;Connection: on&quot; indicator and the &quot;Edit&quot; button both highlighted by red boxes and numbered 5 and 6." src="./image30.webp" style="width:6.244094488188976in;height:2.4015748031496065in" />
 
-2.  Click the “**Edit**” button and calibrate the sensor in full and empty tank modes.
+6.  Click the “**Edit**” button and calibrate the sensor in full and empty tank modes.
 
-3.  Calibrating under real conditions: a) Fuel tank is full and the sensor is inside the fuel tank – click the button “**Full tank**”; b)** **Fuel tank is empty, when the sensor is removed from the fuel tank – click the button “**Empty tank**”**.**
+7.  Calibrating under real conditions: a) Fuel tank is full and the sensor is inside the fuel tank – click the button “**Full tank**”; b)** **Fuel tank is empty, when the sensor is removed from the fuel tank – click the button “**Empty tank**”**.**
 
-4.  Click the “**OK**” button to save the values.
+8.  Click the “**OK**” button to save the values.
 
     <img alt="Screenshot of the DUTConfig software showing the &quot;Empty tank&quot; and &quot;Full tank&quot; buttons and the &quot;OK&quot; button highlighted with red boxes and numbered 7 and 8." src="./image31.webp" style="width:5.925196850393701in;height:2.4015748031496065in" />
 
-5.  Change the “**View**” mode to “**Extended**”.
+9.  Change the “**View**” mode to “**Extended**”.
 
 <img alt="Screenshot of the DUTConfig software with the View menu open, showing &quot;Standart&quot; and &quot;Extended&quot; options, with &quot;Extended&quot; highlighted by a red box and numbered 9." src="./image32.webp" style="width:5.917322834645669in;height:2.393700787401575in" />
 
@@ -598,11 +598,11 @@ After making the changes click **Write [F5]**. Wait for the update to complete.
 
 <img alt="Three line-drawing steps showing a flat-head screwdriver prying open the side and bottom of the CG17 casing, followed by a close-up diagram of the internal USB Mini-B port location." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Connect the CG17 to a computer using a USB Mini-B cable.
+3.  Connect the CG17 to a computer using a USB Mini-B cable.
 
-2.  Launch the configuration program TrikdisConfig. The program will automatically recognize the connected device and will automatically open the CG17 configuration window.
+4.  Launch the configuration program TrikdisConfig. The program will automatically recognize the connected device and will automatically open the CG17 configuration window.
 
-3.  Click the **Read [F4]** button to see the current parameters of the CG17. If prompted, enter the *administrator* or *installer* code in the pop-up window.
+5.  Click the **Read [F4]** button to see the current parameters of the CG17. If prompted, enter the *administrator* or *installer* code in the pop-up window.
 
 ### Description of TrikdisConfig status bar 
 
@@ -1570,29 +1570,29 @@ Launch Protegus2 application on your phone. Log in with your user name and passw
 
 <img alt="Screenshot of the Protegus2 app's CG17 system home screen with a red box highlighting the three-dot menu icon in the top right corner." src="./image82.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-1.  Click “**System configuration**”.
+2.  Click “**System configuration**”.
 
 <img alt="Screenshot of the Protegus2 app home screen with the &quot;Edit home screen&quot; menu open and &quot;System configuration&quot; option highlighted." src="./image83.webp" style="width:2.7559055118110236in;height:2.3858267716535435in" />
 
-2. Click “**Users**”.
+3. Click “**Users**”.
 
 <img alt="Screenshot of the Protegus2 app &quot;Configure CG17&quot; menu listing settings options with &quot;Users&quot; highlighted at the bottom." src="./image84.webp" style="width:2.7559055118110236in;height:4.625984251968504in" />
 
-3. Click “**Add new user**”
+4. Click “**Add new user**”
 
 <img alt="Screenshot of the Protegus2 app Users screen showing the owner and device administrator list with the add-user (+) button highlighted." src="./image85.webp" style="width:2.7559055118110236in;height:3.232283464566929in" />
 
-4. Enter user's email address or username.
+5. Enter user's email address or username.
 
-2.  Enter the user's phone number.
+6.  Enter the user's phone number.
 
-3.  Enter the code.
+7.  Enter the code.
 
-4.  Mark the area that the user will control.
+8.  Mark the area that the user will control.
 
-5.  Mark the PGM output that the user will control.
+9.  Mark the PGM output that the user will control.
 
-6.  Click “**Add user**”.
+10.  Click “**Add user**”.
 
 <img alt="Screenshot of the Protegus2 app &quot;Add new user&quot; form with name/email, phone number, and code fields filled in, permission toggles, an area access toggle, and the &quot;Add user&quot; button highlighted." src="./image86.webp" style="width:2.7559055118110236in;height:5.574803149606299in" />
 
@@ -1760,23 +1760,23 @@ Controlling outputs OUT using phone calls:
 
 <img alt="Screenshot of the TrikdisConfig software main window with the Remote access &quot;Unique ID&quot; field and &quot;Control&quot; button highlighted." src="./image89.webp" style="width:7.086614173228346in;height:2.405511811023622in" />
 
-1.  Click “**Control**”**.**
+4.  Click “**Control**”**.**
 
-2.  Enter the “**Self-service code**” (default code – 123456) and press the “**OK**” button.
+5.  Enter the “**Self-service code**” (default code – 123456) and press the “**OK**” button.
 
 <img alt="Screenshot of the TrikdisConfig software showing an &quot;Access&quot; dialog prompting for the self-service code with the code field and &quot;Ok&quot; button highlighted." src="./image90.webp" style="width:7.086614173228346in;height:2.405511811023622in" />
 
-3. The “**Remote control**” window opens,where you can control the control panel “**Area**”, monitor “**Zone**” states, control “**PGM outputs**” and monitor the “**Temperature**”.
+6. The “**Remote control**” window opens,where you can control the control panel “**Area**”, monitor “**Zone**” states, control “**PGM outputs**” and monitor the “**Temperature**”.
 
-2.  “**Partitions**” tab. Press “**Disarm**” (or “**ARM**”) button and enter the user code and the security control panel area will be Disarm (or Arm).
+7.  “**Partitions**” tab. Press “**Disarm**” (or “**ARM**”) button and enter the user code and the security control panel area will be Disarm (or Arm).
 
 <img alt="Screenshot of the CG17 Remote Control window's Partitions tab listing eight areas with their armed/disarmed state and ARM/DISARM buttons." src="./image91.webp" style="width:7.086614173228346in;height:3.688976377952756in" />
 
-3. “**Zones**” tab. This windows shows the status of the zones. The Bypass of zone can be activated.
+8. “**Zones**” tab. This windows shows the status of the zones. The Bypass of zone can be activated.
 
 <img alt="Screenshot of the CG17 Remote Control window's Zones tab listing eight zones with their status and Bypass buttons, one zone shown as bypassed." src="./image92.webp" style="width:7.086614173228346in;height:3.9015748031496065in" />
 
-4. “**PGM outputs**” tab. In this windows, you can control “**PGM outputs**” that are set to “**Remote control**”.
+9. “**PGM outputs**” tab. In this windows, you can control “**PGM outputs**” that are set to “**Remote control**”.
 
 <img alt="Screenshot of the CG17 Remote Control window's PGM outputs tab showing PGM10 (off) and PGM12 (on) with On/Off toggle buttons and pulse time fields." src="./image93.webp" style="width:7.086614173228346in;height:3.5039370078740157in" />
 

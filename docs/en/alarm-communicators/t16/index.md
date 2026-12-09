@@ -340,9 +340,9 @@ The E485 “Ethernet” module is compatible with T16 radio transmitters. The E4
 
 <img alt="Three drawings show a flat-head screwdriver inserted into the T16 cover notch and pressed downward, the front cover pulled away to the left, and the USB Mini-B socket on the side of the opened unit." src="./image20.webp" style="width:6.208661417322834in;height:1.6456692913385826in" />
 
-1.  Connect the T16 to a computer using a USB Mini-B cable.
+3.  Connect the T16 to a computer using a USB Mini-B cable.
 
-2.  Launch the configuration program TrikdisConfig. The program will automatically recognize the connected device. If required, enter the administrator or installer code in a pop-up window and TrikdisConfig will automatically open the T16 configuration window.
+4.  Launch the configuration program TrikdisConfig. The program will automatically recognize the connected device. If required, enter the administrator or installer code in a pop-up window and TrikdisConfig will automatically open the T16 configuration window.
 
 ### Description of TrikdisConfig status bar 
 

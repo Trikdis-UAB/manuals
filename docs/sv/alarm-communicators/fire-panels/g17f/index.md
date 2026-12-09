@@ -177,11 +177,11 @@ Beställ nödvändiga komponenter separat från din lokala distributör.
 
 <img alt="Tre linjeritningar som visar hur kapslingen öppnas med en spårskruvmejsel: fliken på det främre locket bänds upp, därefter sidolåset, och en närbild av den inre USB Mini-B-kontakten." src="./image5.webp" style="width:6.720138888888889in;height:1.7798611111111111in" />
 
-1.  Anslut G17F till datorn med en USB Mini-B-kabel.
+3.  Anslut G17F till datorn med en USB Mini-B-kabel.
 
-2.  Starta TrikdisConfig. Programmet identifierar automatiskt den anslutna enheten och öppnar automatiskt konfigurationsfönstret för G17F.
+4.  Starta TrikdisConfig. Programmet identifierar automatiskt den anslutna enheten och öppnar automatiskt konfigurationsfönstret för G17F.
 
-3.  Klicka på knappen **Read [F4]** för att se de aktuella parametrarna för G17F. Om ett fönster öppnas som begär administratörs- eller installatörskoden, ange den 6-siffriga koden.
+5.  Klicka på knappen **Read [F4]** för att se de aktuella parametrarna för G17F. Om ett fönster öppnas som begär administratörs- eller installatörskoden, ange den 6-siffriga koden.
 
 Nedan beskrivs vilka inställningar som behöver ändras för att larmsändaren ska skicka händelser till appen Protegus2 eller till larmcentralen (CMS, Central Monitoring Station).
 
@@ -407,37 +407,37 @@ Inställningar för larmsändaren G17F i TrikdisConfig när brandlarmcentralen *
 
 <img alt="TrikdisConfig, G17F, fönstret Modules. Hänvisning 1 markerar C-TEC Cast ZFP på rad 1 i RS485 modules, med namnet Expander ID1." src="./image33.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
-1.  Ange telefonnummer för de användare som ska få meddelanden från larmsändaren G17F.
+2.  Ange telefonnummer för de användare som ska få meddelanden från larmsändaren G17F.
 
 <img alt="TrikdisConfig, G17F, fönstret Users & Reporting, fliken Users. Hänvisning 2 markerar användare 1 med namnet IT, ett telefonnummer och rutorna ACK och FW markerade." src="./image34.webp" style="width:7.086614173228346in;height:1.5551181102362204in" />
 
-2. Användarna får SMS och samtal om de händelser som är markerade. Du kan lägga till fler CID-händelsekoder i kolumnen **CID**. Du måste ange **SMS text** bredvid nya koder. Om användaren ska få meddelanden (eller samtal) om händelser, markera rutan **SMS** (eller **Call**).
+3. Användarna får SMS och samtal om de händelser som är markerade. Du kan lägga till fler CID-händelsekoder i kolumnen **CID**. Du måste ange **SMS text** bredvid nya koder. Om användaren ska få meddelanden (eller samtal) om händelser, markera rutan **SMS** (eller **Call**).
 
 <img alt="TrikdisConfig, fönstret Users & Reporting, fliken SMS for Panel events. För User 1 är SMS markerat och Call inte markerat för de synliga händelserna; tabellen kopplar CID-koder till SMS-texter, bland annat E110 och Fire alarm." src="./image35.webp" style="width:7.086614173228346in;height:3.5236220472440944in" />
 
-3. Konfigurera kommunikationskanalen om meddelanden ska skickas till larmcentralens mottagare.
+4. Konfigurera kommunikationskanalen om meddelanden ska skickas till larmcentralens mottagare.
 
 <img alt="TrikdisConfig, fönstret Reporting to CMS, Primary channel. Hänvisning 4 markerar Communication type Disabled, Domain or IP 0.0.0.0, Port 0, Protocol TRK, ett tomt fält Phone number och Encryption Key 123456." src="./image36.webp" style="width:7.086614173228346in;height:1.9921259842519685in" />
 
 Installera programmet **ZFPtools** på datorn. Starta programmet **ZFPtools**. Slå på brandlarmcentralens matning. Vänta tills brandlarmcentralens programvara har laddats. Anslut brandlarmcentralen till datorn med en USB2.0 A-B-kabel.
 
-4. Öppna fliken ”**Node View**”.
+5. Öppna fliken ”**Node View**”.
 
 <img alt="ZFP Programming Tools, fönstret Site Details. Fliken Node View är markerad för val." src="./image37.webp" style="width:7.086614173228346in;height:2.8858267716535435in" />
 
-5. Ladda ned brandlarmcentralens inställningar till datorn.
+6. Ladda ned brandlarmcentralens inställningar till datorn.
 
 <img alt="ZFP Programming Tools, Node View för Panel 1. Knappen Retrieve All Data är markerad." src="./image38.webp" style="width:7.086614173228346in;height:3.2755905511811023in" />
 
-6. Ange koden (förvald kod – 4444).
+7. Ange koden (förvald kod – 4444).
 
-2.  Klicka på ”OK”.
+8.  Klicka på ”OK”.
 
 <img alt="ZFP Programming Tools, fönstret Panel Log In. Texten Enter Access Level 3 Code står ovanför fyra tomma kodrutor; den gröna bockknappen bekräftar inmatningen." src="./image39.webp" style="width:3.047244094488189in;height:1.8070866141732282in" />
 
-3. Välj ”**BMS Interface**”.
+9. Välj ”**BMS Interface**”.
 
-2.  Klicka på den lediga ikonen.
+10.  Klicka på den lediga ikonen.
 
 <img alt="ZFP Programming Tools, Node View, Devices. BMS Interface är valt i Device Palette och knappen Edit Devices är markerad." src="./image40.webp" style="width:7.086614173228346in;height:4.728346456692913in" />
 

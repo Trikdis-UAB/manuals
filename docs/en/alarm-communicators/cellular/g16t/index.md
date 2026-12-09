@@ -213,11 +213,11 @@ This manual applies to these G16T models:
 
 <img alt="Three line drawings showing how to open the G16 casing with a flat-head screwdriver: prying open the front cover tab, then prying open the side latch, and a close-up of the internal USB Mini-B connector." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
-1.  Using a USB Mini-B cable connect the G16T to the computer.
+3.  Using a USB Mini-B cable connect the G16T to the computer.
 
-2.  Run TrikdisConfig. The software will automatically recognize the connected communicator and will open a window for configuration.
+4.  Run TrikdisConfig. The software will automatically recognize the connected communicator and will open a window for configuration.
 
-3.  Click **Read [F4]** to read the communicator’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
+5.  Click **Read [F4]** to read the communicator’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
 
 Below we describe what settings need to be set for the communicator to begin sending events to the Central Monitoring Station and to allow the security control to be controlled with the Protegus app.
 
@@ -279,9 +279,9 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
     receiver RM14 and SMS receiver GM14. / If you selected the **DC-09**
     protocol, additionally enter object, line and receiver numbers in the
     **Settings** tab of the **CMS reporting** window.
-7. (Recommended) Configure **Primary channel Backup** settings.
+8. (Recommended) Configure **Primary channel Backup** settings.
 
-2.  (Recommended) Enter **Backup SMS reporting number.**
+9.  (Recommended) Enter **Backup SMS reporting number.**
 
 **In “SIM card” window:**
 

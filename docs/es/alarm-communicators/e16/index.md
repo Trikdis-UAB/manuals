@@ -248,9 +248,9 @@ En la ventana de opciones de “CRA ajustes” para el “Canal de comunicación
 !!! note "Nota"
     SI usted seleccione el protocolo DC-09, adicionalmente en la pestaña de
     Opciones ingrese los números del objeto, línea y receptor.
-7. (Recomendado) Configure las opciones de respaldo del canal primario.
+9. (Recomendado) Configure las opciones de respaldo del canal primario.
 
-2.  (Recomendado) Configure el canal paralelo y su configuración de canal de respaldo paralelo.
+10.  (Recomendado) Configure el canal paralelo y su configuración de canal de respaldo paralelo.
 
 Cuando la configuración esté lista, de clic en **Escribir [F5]** y desconecte el cable USB.
 

@@ -249,9 +249,9 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
     If you selected the **DC-09** protocol, additionally enter object, line
     and receiver numbers in the **Settings** tab of the **CMS reporting**
     window.
-7. (Recommended) Configure **Primary channel Backup** settings.
+9. (Recommended) Configure **Primary channel Backup** settings.
 
-2.  (Recommended) Configure **Parallel Channel** and its **Parallel Channel** **Backup** settings.
+10.  (Recommended) Configure **Parallel Channel** and its **Parallel Channel** **Backup** settings.
 
 After finishing configuration, click **Write [F5]** and disconnect the USB cable.
 

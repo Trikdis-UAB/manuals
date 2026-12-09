@@ -244,21 +244,21 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 <img alt="Programmet TrikdisConfig, fliken User reporting, underfliken PROTEGUS Cloud: kryssrutan ”Enable connection” ikryssad (markerad), fältet ”PROTEGUS Cloud access Code” inställt på 123456 (markerat)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-4.  Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
+5.  Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
 
-5.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om du vill att användarna ska behöva ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
+6.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om du vill att användarna ska behöva ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
 
 **I fönstret ”SIM card”:**
 
 <img alt="Programmet TrikdisConfig, fliken Network settings, underfliken SIM1, gruppen SIM card: ”SIM card PIN” inställd på 1111 (markerad), ”APN” inställd på internet (markerad), fälten ”DNS 1” och ”DNS 2” tomma (båda markerade)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
-3.  Ange PIN-koden i ”**SIM card PIN”**.
+7.  Ange PIN-koden i ”**SIM card PIN”**.
 
-4.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
+8.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-5.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+9.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-6.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+10.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar bort USB-kabeln.
 

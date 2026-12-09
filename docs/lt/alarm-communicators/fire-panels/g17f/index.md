@@ -176,11 +176,11 @@ Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 
 <img alt="Trys brėžiniai, rodantys, kaip plokščiu atsuktuvu atidaryti G16 korpusą: atlenkti priekinio dangtelio fiksatorių, tada šoninį fiksatorių; stambiu planu parodyta vidinė USB Mini-B jungtis." src="./image5.webp" style="width:6.720138888888889in;height:1.7798611111111111in" />
 
-1.  Sujunkite G17F su kompiuteriu USB Mini-B kabeliu.
+3.  Sujunkite G17F su kompiuteriu USB Mini-B kabeliu.
 
-2.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą įrenginį ir atidarys G17F konfigūravimo langą.
+4.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą įrenginį ir atidarys G17F konfigūravimo langą.
 
-3.  Paspauskite **Skaityti [F4]**, kad programa pateiktų esamas G17F veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliuotojo kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
+5.  Paspauskite **Skaityti [F4]**, kad programa pateiktų esamas G17F veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliuotojo kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
 
 Žemiau aprašome nustatymus, kuriuos reikia pakeisti, kad komunikatorius pradėtų siųsti pranešimus į Protegus2 programėlę arba į stebėjimo pultą.
 
@@ -206,19 +206,19 @@ Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 
 <img alt="TrikdisConfig langas „Zonų įėjimai“, kortelė „Zonų nustatymai“. Raudonai pažymėtame „Prot.“ stulpelyje pažymėti 1–6 zonų langeliai." src="./image8.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
 
-3. Pažymėkite varnele, jei norite, kad vartotojas gautų pranešimus į Protegus2 apie zonų būsenos pasikeitimus.
+5. Pažymėkite varnele, jei norite, kad vartotojas gautų pranešimus į Protegus2 apie zonų būsenos pasikeitimus.
 
 **Lange „PGM išėjimai“:**
 
 <img alt="TrikdisConfig G17F, langas „PGM išėjimai“, skirtukas „Išėjimai“. PGM 1 išėjimas yra G17F 4 I/O; PGM 2 ir 3 nustatyti „Išjungta“. Visų trijų eilučių „Prot.“ pranešimų langeliai pažymėti." src="./image9.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
 
-4. Pažymėkite varnele, jei norite, kad vartotojas gautų pranešimus į Protegus2 apie PGM išėjimų būsenos pasikeitimus.
+6. Pažymėkite varnele, jei norite, kad vartotojas gautų pranešimus į Protegus2 apie PGM išėjimų būsenos pasikeitimus.
 
 **Lange „Sistemos įvykiai“:**
 
 <img alt="TrikdisConfig langas „Sistemos įvykiai“, kortelė „Įvykiai“. Raudonai pažymėtame „Prot.“ stulpelyje pažymėti penkių rodomų įvykių langeliai: „Žema maitinimo įtampa“, „Testas“, „RS485 gedimas“, „GSM slopinimas“ ir „IP prisistatymas“." src="./image10.webp" style="width:7.086614173228346in;height:1.9251968503937007in" />
 
-5. Pažymėkite varnele, jei norite, kad vartotojas gautų pranešimus į Protegus2 apie komunikatoriaus vidinių įvykių būsenos pasikeitimus.
+7. Pažymėkite varnele, jei norite, kad vartotojas gautų pranešimus į Protegus2 apie komunikatoriaus vidinių įvykių būsenos pasikeitimus.
 
 Baigę konfigūravimą, paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
@@ -411,37 +411,37 @@ G17F komunikatoriaus nustatymai su TrikdisConfig jungiant su priešgaisrine cent
 
 <img alt="TrikdisConfig G17F langas „Moduliai“. Žyma 1 išskiria „RS485 moduliai“ pirmą eilutę: modulis C-TEC Cast ZFP, pavadinimas „Expander ID1“." src="./image33.webp" style="width:7.086614173228346in;height:1.5511811023622046in" />
 
-1.  Įveskite vartotojų, kurie turėtų gauti žinutes iš G17F, telefono numerius.
+2.  Įveskite vartotojų, kurie turėtų gauti žinutes iš G17F, telefono numerius.
 
 <img alt="TrikdisConfig langas Vartotojai ir pranešimai, skirtukas Vartotojai. Raudonai pažymėta pirmoji vartotojo eilutė su laukais Vardas ir Telefono numeris; ACK ir FW langeliai pažymėti." src="./image34.webp" style="width:7.086614173228346in;height:1.7598425196850394in" />
 
-2. Vartotojai gaus SMS žinutes ir skambučius apie pažymėtus įvykius. CID stulpelyje galite pridėti papildomų CID įvykių kodų. Prie naujų kodų turite įvesti SMS žinučių tekstus. Jei norite, kad vartotojas gautų žinutes (arba skambučius) apie įvykius, pažymėkite „**SMS**“ (arba „**Skamb.**“) laukelį.
+3. Vartotojai gaus SMS žinutes ir skambučius apie pažymėtus įvykius. CID stulpelyje galite pridėti papildomų CID įvykių kodų. Prie naujų kodų turite įvesti SMS žinučių tekstus. Jei norite, kad vartotojas gautų žinutes (arba skambučius) apie įvykius, pažymėkite „**SMS**“ (arba „**Skamb.**“) laukelį.
 
 <img alt="TrikdisConfig G17F langas „Vartotojai ir pranešimai“, skirtukas „SMS centralės įvykiams“. Žyma 3 išskiria „Vartotojas 1“: visiems 16 matomų įvykių, nuo E110 Fire alarm iki R373 Fault restore, SMS laukeliai pažymėti, o skambučio laukeliai nepažymėti." src="./image35.webp" style="width:7.086614173228346in;height:3.5196850393700787in" />
 
-3. Sukonfigūruokite ryšio kanalą, jei pranešimai turi būti siunčiami į CSP imtuvą.
+4. Sukonfigūruokite ryšio kanalą, jei pranešimai turi būti siunčiami į CSP imtuvą.
 
 <img alt="TrikdisConfig langas Pranešimai į ST pultą. Raudonai pažymėti Pagrindinio kanalo laukai: Ryšio tipas – Išjungta, Domenas arba IP – tuščias, Prievadas – 0, Protokolas – TRK, Telefono numeris – tuščias, Šifravimo raktas – užpildytas." src="./image36.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
 
 Įdiekite **ZFPtools** programą savo kompiuteryje. Paleiskite programą **ZFPtools**. Įjunkite priešgaisrinės centralės maitinimą. Palaukite, kol bus įkelta priešgaisrinės centralės programinė įranga. Prijunkite USB2.0 A-B kabelį tarp priešgaisrinės centralės ir kompiuterio.
 
-4. Atidarykite „**Node View**“ skirtuką.
+5. Atidarykite „**Node View**“ skirtuką.
 
 <img alt="ZFP Programming Tools programos langas „Site Details“. Pažymėtas skirtukas „Node View“." src="./image37.webp" style="width:7.086614173228346in;height:2.8858267716535435in" />
 
-5. Nuskaitykite priešgaisrinės centralės nustatymus.
+6. Nuskaitykite priešgaisrinės centralės nustatymus.
 
 <img alt="ZFP Programming Tools programos „Panel 1“ langas „Node View“. Pažymėtas mygtukas „Retrieve All Data“." src="./image38.webp" style="width:7.086614173228346in;height:3.2755905511811023in" />
 
-6. Įveskite kodą (gamyklinis kodas – 4444).
+7. Įveskite kodą (gamyklinis kodas – 4444).
 
-2.  Spustelėkite „ОК“.
+8.  Spustelėkite „ОК“.
 
 <img alt="ZFP Programming Tools programos langas „Panel Log In“. Virš keturių tuščių kodo langelių rodomas užrašas „Enter Access Level 3 Code“; žalias varnelės mygtukas patvirtina įvestį." src="./image39.webp" style="width:3.047244094488189in;height:1.8070866141732282in" />
 
-3. Pasirinkite „**BMS Interface**“.
+9. Pasirinkite „**BMS Interface**“.
 
-2.  Spustelėkite laisvą piktogramą.
+10.  Spustelėkite laisvą piktogramą.
 
 <img alt="ZFP Programming Tools programos langas „Node View“ → „Devices“. Skiltyje „Device Palette“ pasirinkta „BMS Interface“, pažymėtas mygtukas „Edit Devices“." src="./image40.webp" style="width:7.086614173228346in;height:4.728346456692913in" />
 

@@ -246,21 +246,21 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 <img alt="TrikdisConfig, fönstret ”User reporting”, fliken PROTEGUS Cloud: kryssrutan Enable connection markerad och ikryssad samt fältet PROTEGUS Cloud access Code markerat och inställt på 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-4. Markera kryssrutan ”**Enable connection**” till Protegus Cloud.
+5. Markera kryssrutan ”**Enable connection**” till Protegus Cloud.
 
-2.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om användarna ska uppmanas att ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
+6.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om användarna ska uppmanas att ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
 
 **I fönstret ”Network settings”:**
 
 <img alt="TrikdisConfig, fönstret ”Network settings”, fliken SIM1: SIM card PIN markerad och inställd på 1111, APN markerad och inställd på ”internet”, tomma fält DNS 1 och DNS 2 markerade." src="./image10.webp" style="width:7.086614173228346in;height:3.0393700787401574in" />
 
-3. Ange PIN-koden i ”**SIM card PIN**”.
+7. Ange PIN-koden i ”**SIM card PIN**”.
 
-2.  Ändra **APN**-namnet. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
+8.  Ändra **APN**-namnet. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-3.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+9.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-4.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+10.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -277,29 +277,29 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 
 <img alt="TrikdisConfig, fönstret ”Panel settings”: fältet Communication protocol (TLC) är markerat och inställt på ”2. AUTO”." src="./image12.webp" style="width:7.086614173228346in;height:1.5866141732283465in" />
 
-1.  Om larmsändaren är ansluten till centralapparatens TIP/RING-plintar måste du välja inställningen ”**AUTO**”.
+2.  Om larmsändaren är ansluten till centralapparatens TIP/RING-plintar måste du välja inställningen ”**AUTO**”.
 
 <img alt="TrikdisConfig, fönstret ”Panel settings”, avsnittet Serial Bus: fältet Security panel model markerat och inställt på ”5. PARADOX SP/MG se...”. TLC Communication protocol visar ”1. DISABLED”." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. Välj den ”**Security panel model**” som ska anslutas till larmsändaren.
+3. Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. Välj den ”**Security panel model**” som ska anslutas till larmsändaren.
 
 **I fönstret ”CMS reporting”, inställningar för ”Primary channel”:**
 
 <img alt="TrikdisConfig, fönstret ”CMS reporting”, fliken CMS settings, Primary channel: fälten Communication type (Disable), Protocol, Encryption key (1234567890ABCDEF), Domain or IP, Port och TCP or UDP (TCP) är markerade. Gruppen Primary channel Backup nedanför, med samma uppsättning fält, är också markerad." src="./image14.webp" style="width:7.086614173228346in;height:3.3464566929133857in" />
 
-3. **Communication type** - välj anslutningsmetoden **IP**.
+4. **Communication type** - välj anslutningsmetoden **IP**.
 
-2.  **Protocol** - välj protokolltyp för händelsemeddelandena: **TRK8** (till TRIKDIS-mottagare), **DC-09_2007** eller **DC-09_2012** (till universella mottagare), **TL150** (till SUR-GARD-mottagare).
+5.  **Protocol** - välj protokolltyp för händelsemeddelandena: **TRK8** (till TRIKDIS-mottagare), **DC-09_2007** eller **DC-09_2012** (till universella mottagare), **TL150** (till SUR-GARD-mottagare).
 
-3.  **Encryption key** - ange den krypteringsnyckel som är inställd i mottagaren.
+6.  **Encryption key** - ange den krypteringsnyckel som är inställd i mottagaren.
 
-4.  **Domain or IP** - ange mottagarens domän eller IP-adress.
+7.  **Domain or IP** - ange mottagarens domän eller IP-adress.
 
-5.  **Port** - ange mottagarens nätverksportnummer.
+8.  **Port** - ange mottagarens nätverksportnummer.
 
-6.  **TCP or UDP** - välj det överföringsprotokoll (**TCP** eller **UDP**) som händelserna ska skickas med.
+9.  **TCP or UDP** - välj det överföringsprotokoll (**TCP** eller **UDP**) som händelserna ska skickas med.
 
-7.  (Rekommenderas) Konfigurera inställningarna för ”**Primary channel Backup**”.
+10.  (Rekommenderas) Konfigurera inställningarna för ”**Primary channel Backup**”.
 
 **I fönstret ”Network settings”:**
 

@@ -405,11 +405,11 @@ Encuentre a Protegus2 en la barra de configuración.
 
 <img alt="Pantalla Elija una Salida para el widget. El número 4 señala la selección de Gator, Output5; el número 5 señala el botón AGREGAR WIDGET." src="./image36.webp" style="width:2.7559055118110236in;height:2.0708661417322833in" />
 
-3. Aparecerá un icono en la pantalla del teléfono.
+6. Aparecerá un icono en la pantalla del teléfono.
 
 <img alt="La llamada 6 señala el widget de botón de encendido Output5 en el selector de widgets de Protegus 2. Debajo, «Switch Protegus 2» aparece como widget de 1 x 1." src="./image37.webp" style="width:2.7559055118110236in;height:3.263779527559055in" />
 
-4. Regresa a la pantalla de inicio. Presiona el ícono.
+7. Regresa a la pantalla de inicio. Presiona el ícono.
 
 <img alt="Pantalla de inicio del teléfono. El número 7 señala el icono Output5 que aparece junto a Protegus 2 y que se debe pulsar." src="./image38.webp" style="width:2.7559055118110236in;height:1.3031496062992125in" />
 
@@ -417,7 +417,7 @@ Aparecerá en la pantalla un círculo que indica cuándo se activa el PGM.
 
 <img alt="Pantalla de inicio del teléfono con el widget Output5. Debajo aparece un círculo grande con un símbolo de encendido gris y un pequeño símbolo de actualización." src="./image39.webp" style="width:2.7559055118110236in;height:2.5393700787401574in" />
 
-5. Cuando el controlador está conectado al portón automático con indicación de estado de portón, el icono mostrará el estado de las puertas abiertas/cerradas.
+8. Cuando el controlador está conectado al portón automático con indicación de estado de portón, el icono mostrará el estado de las puertas abiertas/cerradas.
 
 <img alt="Pantalla de inicio del teléfono. El número 8 señala el widget Output5, cuyo símbolo de encendido aparece en verde." src="./image40.webp" style="width:2.7559055118110236in;height:1.2165354330708662in" />
 
@@ -429,27 +429,27 @@ Inicie la aplicación Protegus2 en su teléfono. Inicie sesión con su nombre de
 
 <img alt="Pantalla principal de Protegus2 para Gator. El icono de tres puntos de la esquina superior derecha está resaltado para abrir Configuración." src="./image41.webp" style="width:2.7559055118110236in;height:1.8976377952755905in" />
 
-1.  Haga clic en “**Configuración del sistema**”.
+2.  Haga clic en “**Configuración del sistema**”.
 
 <img alt="Pantalla principal de Protegus2 para Gator con el menú de tres puntos abierto. La opción Configuración del sistema está resaltada." src="./image42.webp" style="width:2.7559055118110236in;height:1.8976377952755905in" />
 
-2. Haga clic en “**Usuarios**”.
+3. Haga clic en “**Usuarios**”.
 
 <img alt="Pantalla Configurar Gator de la aplicación móvil. La opción Usuarios está resaltada debajo de Información del sistema, Notificaciones, Zonas y Salidas." src="./image43.webp" style="width:2.7559055118110236in;height:3.0826771653543306in" />
 
-3. Haga clic en “**Añadir nuevo usuario**”.
+4. Haga clic en “**Añadir nuevo usuario**”.
 
 <img alt="Pantalla Usuarios de la aplicación móvil. El botón rosa con el signo más está resaltado para añadir un usuario." src="./image44.webp" style="width:2.7559055118110236in;height:4.460629921259843in" />
 
-4. Ingrese la dirección de correo electrónico del usuario.
+5. Ingrese la dirección de correo electrónico del usuario.
 
-2.  Ingrese el nombre de usuario.
+6.  Ingrese el nombre de usuario.
 
-3.  Ingrese el número de teléfono del usuario.
+7.  Ingrese el número de teléfono del usuario.
 
-4.  Marque la salida PGM que controlará el usuario.
+8.  Marque la salida PGM que controlará el usuario.
 
-5.  Haga clic en “**Añadir usuario**”.
+9.  Haga clic en “**Añadir usuario**”.
 
 <img alt="Pantalla Añadir nuevo usuario. Están resaltados los campos Correo electrónico, Nombre y Número de teléfono o código RFID, el control activado de Output5 y el botón Añadir usuario." src="./image45.webp" style="width:2.7559055118110236in;height:5.618110236220472in" />
 
@@ -567,11 +567,11 @@ Con TrikdisConfig puede cambiar la configuración del controlador (si la configu
 
 <img alt="Tres dibujos, de izquierda a derecha: sujetar el controlador e insertar un destornillador de cabeza plana en la ranura de la tapa; mover el destornillador hacia abajo para soltar la tapa; localizar el conector USB Mini-B." src="./image47.webp" style="width:5.905511811023622in;height:1.562992125984252in" />
 
-1.  Conectar el controlador a un ordenador mediante un cable USB Mini-B.
+3.  Conectar el controlador a un ordenador mediante un cable USB Mini-B.
 
-2.  Lanzar el TrikdisConfig software de configuración. El programa reconocerá automáticamente el dispositivo conectado y se abrirá automáticamente la ventana de configuración controlador.
+4.  Lanzar el TrikdisConfig software de configuración. El programa reconocerá automáticamente el dispositivo conectado y se abrirá automáticamente la ventana de configuración controlador.
 
-3.  Haga clic en **Leer [F4]** para ver los parámetros actuales controlador. Si se le solicita, introduzca el código del administrador o instalador de en la ventana emergente.
+5.  Haga clic en **Leer [F4]** para ver los parámetros actuales controlador. Si se le solicita, introduzca el código del administrador o instalador de en la ventana emergente.
 
 !!! note "Nota"
     El botón **Leer [F4]** hará que el programa lea y muestre la
