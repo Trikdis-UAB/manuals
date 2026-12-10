@@ -2106,40 +2106,40 @@ Factory default event codes, from the firmware design notes; a test panel showed
 
 | Event | Contact ID |
 |---|---|
+| Medical alarm | 100 |
+| Fire alarm | 110 |
+| Panic alarm | 120 |
+| Duress alarm | 121 |
+| Tamper alarm | 144 |
+| High temperature | 158 |
+| Low temperature | 159 |
+| High humidity | 168 |
+| Low humidity | 169 |
+| AC fault | 301 |
 | Low battery | 302 |
 | Missing battery | 311 |
-| AC fault | 301 |
-| Periodic test | 602 |
 | AUX+ overcurrent | 312 |
 | BELL+ overcurrent | 321 |
 | Bell missing | 321 |
-| Tamper alarm | 144 |
-| Zone bypassed | 570 |
 | RS485 device fault | 333 |
 | Communication path lost | 358 |
 | Fire loop trouble | 370 |
-| Fire alarm | 110 |
-| Medical alarm | 100 |
-| Panic alarm | 120 |
+| Sensor fault | 380 |
+| Wireless device lost | 381 |
+| Wireless low battery | 384 |
 | Antimasking alarm | 389 |
+| Arm/disarm | 401 |
+| Automatic Arm | 403 |
+| Remote arm/disarm | 407 |
 | Keyswitch arm/disarm | 409 |
+| Zone/door opened | 426 |
+| STAY arm | 441 |
 | Keyswitch Stay | 442 |
 | Keyswitch Sleep | 442 |
-| Arm/disarm | 401 |
+| Auto arm failed | 455 |
 | Partial Arm | 456 |
-| Automatic Arm | 403 |
-| STAY arm | 441 |
 | SLEEP arm | 480 |
-| Remote arm/disarm | 407 |
-| Duress alarm | 121 |
-| Wireless low battery | 384 |
-| Wireless device lost | 381 |
-| High temperature | 158 |
-| Low temperature | 159 |
-| Sensor fault | 380 |
+| Zone bypassed | 570 |
+| Periodic test | 602 |
 | Low voltage | 784 |
 | High voltage | 785 |
-| Low humidity | 169 |
-| High humidity | 168 |
-| Auto arm failed | 455 |
-| Zone/door opened | 426 |
