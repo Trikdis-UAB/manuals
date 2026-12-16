@@ -6,7 +6,7 @@
 
 ## About the control panel
 
-The **"FLEXi" SP5** is an intrusion alarm control panel for small and medium sites: shops, offices, warehouses, service centres, schools and gyms. It has a built-in 4G LTE modem, a LAN port and a 2.4 GHz WiFi module. It reports events to monitoring stations (CMS) and to the **Protegus2** cloud, and it is configured in the **Protegus2** app.
+The **"FLEXi" SP5** is an intrusion alarm control panel for small and medium sites: shops, offices, warehouses, service centers, schools and gyms. It has a built-in 4G LTE modem, a LAN port and a 2.4 GHz WiFi module. It reports events to monitoring stations (CMS) and to the **Protegus2** cloud, and it is configured in the **Protegus2** app.
 
 The panel has 10 on-board input/output terminals, a keypad bus and an RS485 bus. With keypads, RS485 expanders and wireless devices it supports up to 192 zones in 16 areas.
 
@@ -20,7 +20,7 @@ The panel has 10 on-board input/output terminals, a keypad bus and an RS485 bus.
     <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Zones</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 64</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 192</td></tr>
     <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Areas (partitions)</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">8</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">16</td></tr>
     <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Keypads</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 8</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 16</td></tr>
-    <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Devices on the RS485 bus</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 8</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 64</td></tr>
+    <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Devices on the RS485 bus</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 8</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 32</td></tr>
     <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Users</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">40</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">up to 1000</td></tr>
     <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Event log</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">1000 events</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">5000 events</td></tr>
     <tr><td style="border: 1px solid #888; padding: 0.4em 0.8em;">Event buffer</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">60 events</td><td style="border: 1px solid #888; padding: 0.4em 0.8em;">256 events</td></tr>
@@ -36,14 +36,15 @@ The panel has 10 on-board input/output terminals, a keypad bus and an RS485 bus.
 | Parameter | Value |
 |---|---|
 | Power supply voltage [AC / DC] | 16 V AC or 16–24 V DC, 2.5 A. At 12 V DC the panel can't charge the battery |
-| Current consumption | <span style="color: green;">**[to confirm: not measured yet]**</span> |
+| Current consumption | Up to 70 mA (standby)<br>Up to 200 mA (short-term, while sending) |
 | Backup power source [BAT] | 12 V lead-acid battery, usually 7 Ah; choose the capacity for the connected equipment (see [Power budget](#power-budget)) |
 | Battery charge current | Up to 500 mA |
 | Power output for external devices [AUX] | 12 V DC, up to 2 A |
 | Siren output [BELL] | 1 A |
 | Open-collector output on an I/O terminal | 0.1 A |
 | Relay output [REL] | Changeover contacts NC, C, NO; up to 1 A at 30 V DC or 0.3 A at 125 V AC, resistive load |
-| Cellular modem | 4G LTE, EU version (EG915) <span style="color: green;">**[bands to confirm]**</span> |
+| Modem EG915U-EU<br>(Europe) | LTE FDD: B1/B3/B5/B7/B8/B20/B28<br>GSM: B2/B3/B5/B8 |
+| Modem EG915U-LA<br>(Latin America) | LTE FDD: B2/B3/B4/B5/B7/B8/B28/B66<br>GSM: B2/B3/B5/B8 |
 | SIM card | 1, nano-SIM |
 | WiFi | 2.4 GHz; DHCP or manual IP |
 | LAN | Built in; DHCP or manual IP |
@@ -51,11 +52,11 @@ The panel has 10 on-board input/output terminals, a keypad bus and an RS485 bus.
 | Report destinations | Two monitoring stations (primary and parallel), each with a backup channel and an SMS fallback; **Protegus2** cloud and app; SMS to users |
 | Protocols to the CMS | TRK, TRK8, SIA DC-09 (also its IPcom variant), TL150; TCP/IP, UDP/IP; SMS |
 | Event encoding | Contact ID, SIA |
-| Report encryption | TRK8 AES 128, SIA DC-09 AES 128 |
+| Report encryption | TRK8, SIA DC-09 and TL150, AES 128 |
 | Account (object) number | Up to 6 characters, hexadecimal |
-| Internal clock | Yes, with time synchronization (SIM, LAN, NTP server) |
+| Internal clock | Yes, with time synchronization (WiFi, SIM, LAN, **Protegus2** cloud, CMS) |
 | Event buffer | 256 events |
-| Event log | Up to 5000 events; the oldest are deleted automatically. Read and clear it in **Diagnostics → Log**. |
+| Event log | Up to 5000 events; the oldest are deleted automatically. Read and clear it in **Diagnostics → Event Log**. |
 | Users | Up to 1000 |
 | On-board I/O terminals | 10 (IO1–IO10) |
 | Areas | 16 |
@@ -63,7 +64,7 @@ The panel has 10 on-board input/output terminals, a keypad bus and an RS485 bus.
 | PGM outputs | Up to 64 |
 | Keypads | Up to 16 |
 | Temperature, voltage and resistance inputs | Up to 20 sensors |
-| Devices on the RS485 bus | Up to 64 |
+| Devices on the RS485 bus | Up to 32 |
 | Cable length | RS485 bus and keypad bus: up to 100 m each |
 | Wireless devices | Up to 42 |
 | Operating environment | −10 °C to +50 °C, relative humidity up to 80 % at +20 °C, no condensation |
@@ -79,7 +80,7 @@ The app enforces these maximums:
 | Zones | 192 |
 | Areas | 16 |
 | Keypads | 16 |
-| RS485 expanders | 64 (the **Protegus2** app shows 32 for now) |
+| RS485 expanders | 32 |
 | Wireless devices | 42 (per-type limits for **RF-C8/C9**: see [Receivers and device families](#9117-receivers-and-device-families)) |
 | Sensors (temperature, voltage, resistance) | 20 |
 | Thermostats | 8 |
@@ -89,7 +90,7 @@ The app enforces these maximums:
 | Schedules | 64 |
 | Scenes | 32 |
 | Holidays | 32 |
-| Blacklisted numbers | 40 |
+| Black list entries (phone numbers, emails, RFID cards) | 40 |
 
 ### Board and terminals
 
@@ -138,9 +139,9 @@ The board has five LEDs along the top edge, marked **SIM**, **ETH**, **WIFI**, *
 | | Yellow, blinking | Shows the mobile signal strength: 5 blinks – the strongest signal; 3 blinks – sufficient signal |
 | **ETH** | Green, blinking | No LAN cable |
 | | Green, steady | LAN cable connected |
-| **WIFI** | Green, blinking | Connecting to the Wi-Fi network |
-| | Green, steady | Connected to the Wi-Fi network |
-| | Yellow, blinking | Shows the Wi-Fi signal strength: 5 blinks – the strongest signal; 3 blinks – sufficient signal |
+| **WIFI** | Green, blinking | Connecting to the WiFi network |
+| | Green, steady | Connected to the WiFi network |
+| | Yellow, blinking | Shows the WiFi signal strength: 5 blinks – the strongest signal; 3 blinks – sufficient signal |
 | **DAT** | Green, steady | There are messages in memory waiting to be sent |
 | | Yellow, steady | Communication channel trouble; unsent messages in memory |
 | | Off | All messages have been sent |
@@ -151,7 +152,7 @@ The board has five LEDs along the top edge, marked **SIM**, **ETH**, **WIFI**, *
 | | 4 red blinks | CMS1 problem |
 | | 5 red blinks | CMS2 problem |
 | | 6 red blinks | No LAN cable |
-| | 7 red blinks | Wi-Fi network problem |
+| | 7 red blinks | WiFi network problem |
 | | 8 red blinks | No battery |
 | | 9 red blinks | No supply voltage |
 
@@ -161,8 +162,8 @@ The board has five LEDs along the top edge, marked **SIM**, **ETH**, **WIFI**, *
 
 - **On-board terminals (IO1–IO10):** wired detectors, sirens, relays and sensors.
 - **Keypad bus (GRN, YEL):** up to 16 keypads. Each keypad also gives one zone input.
-- **RS485 bus (A, B):** up to 64 devices: input/output expanders and wireless receivers.
-- **Wireless:** detectors, sirens and key fobs through an **RF-S8/S9** (S8/S9 series) or **RF-C8/C9** (C8/C9 series) receiver on the RS485 bus, up to 42 devices.
+- **RS485 bus (A, B):** up to 32 devices: input/output expanders and wireless receivers.
+- **Wireless:** detectors, sirens, keyfobs, sockets and repeaters through an **RF-S8/S9** (S8/S9 series) or **RF-C8/C9** (C8/C9 series) receiver on the RS485 bus, up to 42 devices.
 - **Reporting:** 4G LTE (nano-SIM), LAN and WiFi to monitoring stations and to the **Protegus2** cloud.
 
 ### Where zones come from
@@ -172,9 +173,9 @@ The panel has up to 192 logical zones. Each zone takes its input from one of the
 | Zone source | Number of inputs | Zone types allowed |
 |---|---|---|
 | On-board terminals IO1–IO10 | 10, or 20 with ATZ | All |
-| RS485 expanders (**iO-8**, **iO-LORA**, **iO8-LORA**) | 1 or 8 per expander; ATZ on **iO-8** and **iO8-LORA** doubles them | All on **iO-8** and **iO8-LORA** |
+| RS485 expanders (**iO-8**, **iO-LORA**, **iO8-LORA**) | 1 or 8 per expander; ATZ on **iO-8** and **iO8-LORA** doubles them | All on **iO-8** and **iO8-LORA**; **iO-LORA**: NO, NC |
 | Keypad inputs | 1 per keypad, up to 16 | Paradox keypads: NO, NC, EOL. FLEXi keypads: NO, NC, EOL, EOL_T |
-| Wireless devices | 1 per device, up to 42 | Set by the device |
+| Wireless devices | 1 per device, up to 42 | NO, NC, EOL or EOL_T (a learned device gets EOL_T) |
 | 2-wire fire loops | IO9, IO10 or both | None to choose: a fixed 2.2 kΩ end-of-line resistor |
 
 ### Supported keypads
@@ -183,7 +184,7 @@ The panel has up to 192 logical zones. Each zone takes its input from one of the
 
 ### Supported RS485 modules
 
-**iO-8**, **iO-LORA** and **iO8-LORA** expanders, the **RF-LORA** receiver for the **iO-LORA** and **iO8-LORA** expanders and the **PB-LORA** panic button, **RF-S8/S9** (S8/S9 series) and **RF-C8/C9** (C8/C9 series) wireless receivers, and **T16** and **T16v2** <span style="color: green;">**[other modules: to confirm]**</span>. The panel recognises connected RS485 modules automatically.
+**iO-8**, **iO-LORA** and **iO8-LORA** expanders, the **RF-LORA** receiver for the **iO-LORA** and **iO8-LORA** expanders and the **PB-LORA** panic button, **RF-S8/S9** (S8/S9 series) and **RF-C8/C9** (C8/C9 series) wireless receivers, and **T16** and **T16v2**. The panel recognizes connected RS485 modules automatically.
 
 ### Power budget
 
@@ -193,10 +194,9 @@ The backup battery must keep the system running after a mains failure. EN 50131 
 
 Battery capacity (Ah) ≥ standby current (A) × required hours + alarm current (A) × alarm time (h)
 
-A 7 Ah battery is the usual choice; a system with many devices on AUX may need a larger one.
+The standby and alarm currents include the panel's own current: up to 70 mA in standby and up to 200 mA for a short time while sending.
 
-!!! question "To confirm"
-    <span style="color: green;">The panel's own current in standby and while transmitting. It has not been measured yet.</span>
+A 7 Ah battery is the usual choice; a system with many devices on AUX may need a larger one.
 
 ### Choosing the installation site
 
@@ -287,7 +287,7 @@ The setting names list the resistors in the order RT + R1 + R2.
 
 ### Connecting fire detectors
 
-A 2-wire fire loop can be connected to IO9, IO10 or both (marked FL1 and FL2 on the board); the two loops work independently. Connect **AUX+** to the first detector's **+ IN** and **IO9** (or **IO10**) to its **− IN**, connect each detector's **+ OUT** and **− OUT** to the next detector's inputs, and fit a 2.2 kΩ end-of-line resistor between the + and − wires after the last detector.
+The **"FLEXi" SP5** control panel board has terminals **IO9** and **IO10** for connecting 2-wire fire detector loops. The loop is connected to **AUX+** and **IO9** or **IO10**. A 2.2 kΩ end-of-line resistor must be fitted at the end of the loop. If you use loops with 2-wire fire detectors, turn on **2-wire fire on IO9** (or **2-wire fire on IO10**, or both) in **System options → System Identity & Behavior**.
 
 <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1.5rem 2.5rem; margin: 1rem 0;">
   <figure style="margin: 0;">
@@ -295,7 +295,7 @@ A 2-wire fire loop can be connected to IO9, IO10 or both (marked FL1 and FL2 on 
   </figure>
 </div>
 
-Turn on **2-wire fire on IO9**, **2-wire fire on IO10** or both in **System options → System Behavior**. The terminal then becomes a Fire zone and can't be used for anything else. A zone set to **Fire** gets a response time of 2000 ms.
+With the setting on, the terminal becomes a Fire zone and can't be used for anything else. A zone set to **Fire** gets a response time of 2000 ms.
 
 Wire 4-wire detectors as follows: the alarm contacts to a zone with the **Fire** definition, and the detectors' power through an output with the **Fire sensor reset** definition, which cuts their power to reset them. Choosing **Fire** sets the zone's **CID code** to 110 and **Delay** to 2000 ms. The relay K1 is used to detect a broken cable and removal of a fire detector.
 
@@ -334,7 +334,7 @@ Connect the siren between **BELL+** and **BELL−**. The BELL output is supervis
   </figure>
 </div>
 
-The diagram shows the connection and settings of the **MR100** outdoor siren. If the control panel will use a different method for monitoring the EOL (factory setting is 2.2 kOhm EOL) of the siren tamper (SAB terminals) circuit, it is necessary to close the JPS1 contacts and connect a resistor of the corresponding rating in series to the tamper circuit. The **24 Hour** zone definition is factory set for IO9 input.
+The diagram shows the connection and settings of the **MR100** outdoor siren. If the control panel will use a different method for monitoring the EOL (factory setting is 2.2 kΩ EOL) of the siren tamper (SAB terminals) circuit, it is necessary to close the JPS1 contacts and connect a resistor of the corresponding rating in series to the tamper circuit. The **24 Hour** zone definition is factory set for IO9 input.
 
 ### Connecting outputs
 
@@ -358,7 +358,7 @@ Connect keypads in parallel to **AUX+**, **AUX−**, **GRN** and **YEL**. Up to 
 
 ### Connecting RS485 expanders and wireless receivers
 
-Connect RS485 devices in parallel to **AUX+**, **AUX−**, **A** and **B**; the bus can be up to 100 m long. Each device must have a unique RS485 address (1–64; the **Protegus2** app shows addresses 1–32 for now). The panel recognises the modules; you then configure them in **Devices & Interfaces → Expanders** or **Wireless**.
+Connect RS485 devices in parallel to **AUX+**, **AUX−**, **A** and **B**; the bus can be up to 100 m long. In **Devices & Interfaces → Expanders**, choose **Expanders → Scan for new expanders**: the modules the panel has detected appear in the list. Check the list of modules and their serial numbers. Each module gets its ID automatically, in the order the modules are added; you do not set it. If the scan does not find a module, add it manually by its type and serial number (see **Add manually**).
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 1.5rem 0;">
   <figure style="margin: 0; flex: 0 1 340px;">
@@ -371,35 +371,35 @@ Connect RS485 devices in parallel to **AUX+**, **AUX−**, **A** and **B**; the 
   <figure style="margin: 0; flex: 0 1 340px;">
     <img src="./rs485-t16.webp" alt="T16 module: SP5 AUX+ (+12 V) to +DC, AUX− to −DC, 485 A to A 485, 485 B to B 485." style="width: 254px; max-width: 100%; height: auto;" />
   </figure>
-  <div style="flex: 1 1 240px; color: red;"><strong>T16 radio transmitter.</strong> Sends the panel's event messages to the monitoring station (CMS) over TRIKDIS radio networks (VHF or UHF).</div>
+  <div style="flex: 1 1 240px;"><strong>T16 radio transmitter.</strong> Sends the panel's event messages to the monitoring station (CMS) over TRIKDIS radio networks (VHF or UHF).</div>
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 1.5rem 0;">
   <figure style="margin: 0; flex: 0 1 340px;">
     <img src="./rs485-rf-s8.webp" alt="RF-S8/S9 wireless receiver: SP5 AUX+ (+12 V) to +DC, AUX− to −DC, 485 A to A 485, 485 B to B 485." style="width: 335px; max-width: 100%; height: auto;" />
   </figure>
-  <div style="flex: 1 1 240px; color: red;"><strong>RF-S8/S9 wireless receiver.</strong> For S8/S9 series wireless devices: detectors, sirens, keyfobs, sockets and repeaters (see <a href="#911-wireless">Wireless</a>). With it connected, the <strong>Wireless</strong> page works, for up to 42 devices.</div>
+  <div style="flex: 1 1 240px;"><strong>RF-S8/S9 wireless receiver.</strong> For S8/S9 series wireless devices: detectors, sirens, keyfobs, sockets and repeaters (see <a href="#911-wireless">Wireless</a>). With it connected, the <strong>Wireless</strong> page works, for up to 42 devices.</div>
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 1.5rem 0;">
   <figure style="margin: 0; flex: 0 1 340px;">
     <img src="./rs485-rf-c.webp" alt="RF-C8/C9 wireless receiver: SP5 AUX+ (+12 V) to +DC, AUX− to −DC, 485 A to A RS485, 485 B to B RS485." style="width: 335px; max-width: 100%; height: auto;" />
   </figure>
-  <div style="flex: 1 1 240px; color: red;"><strong>RF-C8/C9 wireless receiver.</strong> For C8/C9 series wireless devices: detectors, sirens, keyfobs, sockets and repeaters (see <a href="#911-wireless">Wireless</a>). With it connected, the <strong>Wireless</strong> page works, for up to 42 devices. </div>
+  <div style="flex: 1 1 240px;"><strong>RF-C8/C9 wireless receiver.</strong> For C8/C9 series wireless devices: detectors, sirens, keyfobs, sockets and repeaters (see <a href="#911-wireless">Wireless</a>). With it connected, the <strong>Wireless</strong> page works, for up to 42 devices. </div>
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 1.5rem 0;">
   <figure style="margin: 0; flex: 0 1 340px;">
     <img src="./rs485-rf-lora.webp" alt="RF-LORA receiver: SP5 AUX+ (+12 V) to +DC, AUX− to −DC, 485 A to A 485, 485 B to B 485." style="width: 326px; max-width: 100%; height: auto;" />
   </figure>
-  <div style="flex: 1 1 240px; color: red;"><strong>RF-LORA receiver.</strong> Connects the panel by radio to the <strong>iO-LORA</strong> and <strong>iO8-LORA</strong> expanders and the <strong>PB-LORA</strong> panic button.</div>
+  <div style="flex: 1 1 240px;"><strong>RF-LORA receiver.</strong> Connects the panel by radio to the <strong>iO-LORA</strong> and <strong>iO8-LORA</strong> expanders and the <strong>PB-LORA</strong> panic button.</div>
 </div>
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin: 1.5rem 0;">
   <figure style="margin: 0;">
     <img src="./lora-expanders.webp" alt="LORA expanders: the RF-LORA receiver is wired to the SP5 RS485 bus (AUX+, AUX−, 485 A, 485 B) and connects wirelessly, up to 5000 m, to the iO-LORA expander (1*, own 12 V DC supply), the iO8-LORA expander (2*, own 12–26 V supply) and so on up to PB-LORA (8*)." style="width: 676px; max-width: 100%; height: auto;" />
   </figure>
-  <div style="flex: 1 1 240px; color: red;"><strong>LORA expanders.</strong> The <strong>RF-LORA</strong> receiver on the RS485 bus communicates wirelessly with the expanders, up to 5000 m away. Each expander needs its own power supply: 12 V DC for <strong>iO-LORA</strong>, 12–26 V for <strong>iO8-LORA</strong>. The <strong>PB-LORA</strong> panic button also connects through <strong>RF-LORA</strong> and runs on a 3 V CR123A battery.</div>
+  <div style="flex: 1 1 240px;"><strong>LORA expanders.</strong> The <strong>RF-LORA</strong> receiver on the RS485 bus communicates wirelessly with the expanders, up to 5000 m away. Each expander needs its own power supply: 12 V DC for <strong>iO-LORA</strong>, 12–26 V for <strong>iO8-LORA</strong>. The <strong>PB-LORA</strong> panic button also connects through <strong>RF-LORA</strong> and runs on a 3 V CR123A battery.</div>
 </div>
 
 ### Connecting temperature, voltage and resistance sensors
@@ -462,7 +462,7 @@ After power-up, check the **SIM** LED: 3 or more yellow blinks mean the mobile s
 4.  Change the settings, then tap **Write** to save them to the panel.
 5.  To close the panel in a desktop browser, click **Disconnect from module** at the top of the menu. If there are unsaved changes, the app asks **Leave configuration?**: **Write and leave**, or leave without saving.
 
-**Without internet.** In Chrome or Edge on a computer where the Protegus2 web app has been opened online before, the app opens **Offline Mode – Local Access Only**. Click **Programming mode** (**Connect USB to module**), then **USB Device Configuration**, and choose the panel. Only configuration over USB works offline: configuration over the cloud, firmware updates and **Help** don't. This doesn't work on phones or in the Android app. <span style="color: green;">**[to confirm: how long the offline copy stays usable]**</span>
+**Without internet.** In Chrome or Edge on a computer where the Protegus2 web app has been opened online before, the app opens **Offline Mode – Local Access Only**. Click **Programming mode** (**Connect USB to module**), then **USB Device Configuration**, and choose the panel. Only configuration over USB works offline: configuration over the cloud, firmware updates and **Help** don't. This doesn't work on phones or in the Android app.
 
 Every page of the configurator is described in [Settings in the **Protegus2** app](#settings-in-the-protegus2-app).
 
@@ -490,13 +490,13 @@ Each task below is a complete procedure in the **Protegus2** app. Do the tasks y
 Do this first, before you add zones and users.
 
 1.  Open the configurator (see [Opening the configurator](#opening-the-configurator)).
-2.  In **System options → Access & Permissions**, change the **Full access** and **Limited access** codes. Give the **Limited access** code to installers and set what it allows with the **Limited access permissions**.
+2.  In **System options → Access & Permissions**, change the **Full access**, **Limited access** and **SMS programming** codes. Give the **Limited access** code to installers and set what it allows with the **Limited access permissions**.
 3.  In **System options → System Identity & Behavior**, enter the **Account ID** you got from the monitoring station and an **Object Name**. The Object Name starts every SMS the panel sends.
-4.  Choose the **EOL Resistor Configuration** that matches the resistors in the detectors (see [Resistor values](#resistor-values)).
+4.  In **System options → Wired Zone Resistor Values (EOL Type)**, choose the **EOL Resistor Configuration** that matches the resistors in the detectors (see [Resistor values](#resistor-values)).
 5.  In **Time Settings**, set the **Time zone**, **Daylight saving time** and the **Time synchronization** sources, or press **Set from PC**.
 6.  Tap **Write**.
 
-**Factory settings:** Account ID 0001; **Full access**, **SMS programming** and cloud access codes 123456; **Limited access** (installer) code 654321; the first user's keypad code 1234. <span style="color: orange;">The panel has no factory reset, so change these codes and keep the new ones.</span>
+**Factory settings:** Account ID 0001; **Full access**, **SMS programming** and cloud access codes 123456; **Limited access** code 654321; the first user's keypad code 1234. <span style="color: orange;">The panel has no factory reset, so change these codes and keep the new ones.</span>
 
 ### Reporting to a monitoring station (CMS)
 
@@ -524,12 +524,15 @@ Do this first, before you add zones and users.
 ### Adding wired zones
 
 1.  Wire the detectors to IO1–IO10 or to an **iO-8** / **iO8-LORA** expander (see [Connecting detectors](#connecting-detectors)).
-2.  If you use an expander, connect it to the RS485 bus, then in **Devices & Interfaces → Expanders** choose **Expanders → Scan for new expanders**. Its inputs then appear as terminals, for example **RS485 Garage iO8, 1 I/O**. If the scan does not find the module, choose **Expanders → Add manually** and enter its **Device type**, **Serial number** and **Name**.
+2.  If you use an expander, connect it to the RS485 bus, then in **Devices & Interfaces → Expanders** choose **Expanders → Scan for new expanders**. Its inputs then appear as terminals, for example **RS485 Garage iO-8, 1 I/O**. If the scan does not find the module, choose **Expanders → Add manually** and enter its **Device type**, **Serial number** and **Name**.
 
     <img src="./protegus-app/sp5-popup-expander-add.webp" alt="Protegus2 app, SP5 Add manually popup, with a note to use it only when the automatic scan does not find the module: Device type iO8 expander, Serial number 0C2D3E, Name Hall iO8, and the Cancel and Add expander buttons." class="trik-popup-img" style="border: 1px solid #000;" />
 
 3.  In **Areas and zones → Areas (Partitions)**, tap **+ Add areas** and tick the areas you need. Set their **Entry delay**, **Exit delay** and **Bell time** in the area popup.
 4.  In **Areas and zones → Zones**, tap **+ Add**, then:
+
+    <img src="./protegus-app/sp5-zones-add-desktop-content.webp" alt="Protegus2 app, SP5 Zones page in a desktop browser, with the side menu on the left open at Areas and zones → Zones, and the + Add button outlined in red." style="border: 1px solid #000;" />
+
     - enter the zone's **Name**;
     - choose the terminal in **Assign terminal**;
     - choose the area in **Assign area**;
@@ -539,6 +542,8 @@ Do this first, before you add zones and users.
     <img src="./protegus-app/sp5-popup-zone-edit.webp" alt="Protegus2 app, SP5 zone popup Front door properties: Name Front door, Assign terminal SP5 1 I/O, Assign area Home, Definition Delay, Type EOL, Delay 400 ms, Intelli zone off, Inactivity time 0. Under Zone Behavior: Chime (Entry alert) and Can be bypassed on, Auto bypass on arm (force arm) and Violation reminder off, CID code 134, Report on with CMS and Protegus2 ticked. Reset I/O terminal, Cancel and Save at the bottom." class="trik-popup-img" style="border: 1px solid #000;" />
 
 5.  For two detectors on one terminal, use the arrow next to **+ Add** and choose **Add ATZ zone**.
+
+    <img src="./protegus-app/sp5-zones-add-menu-desktop-content.webp" alt="Protegus2 app, SP5 Zones page in a desktop browser, with the side menu on the left open at Areas and zones → Zones: the arrow next to the + Add button is clicked and its menu is open, showing Add ATZ zone and Add multiple zones. The arrow and Add ATZ zone are outlined in red." style="border: 1px solid #000;" />
 
     <img src="./protegus-app/sp5-popup-zone-atz.webp" alt="Protegus2 app, SP5 ATZ Zone properties popup, which sets up two zones on one terminal: Assign terminal SP5 6 I/O, Type ATZ. Zone A (Zone 9) Office door and Zone B (Zone 10) Office PIR, both in area Home with Definition Instant, Delay 400 and Inactivity time 0, each with its own Zone Behavior link. Reset I/O terminal, Cancel and Save at the bottom." class="trik-popup-img" style="border: 1px solid #000;" />
 
@@ -551,6 +556,9 @@ Do this first, before you add zones and users.
 
 1.  Connect the keypads to AUX and the keypad bus (GRN, YEL) (see [Connecting keypads](#connecting-keypads)).
 2.  In **Devices & Interfaces → Keypads**, tap **Scan for new keypads**.
+
+    <img src="./protegus-app/sp5-keypads-scan-desktop-content.webp" alt="Protegus2 app, SP5 Keypads page in a desktop browser, with the side menu on the left open at Devices &amp; Interfaces → Keypads, and the Scan for new keypads button outlined in red." style="border: 1px solid #000;" />
+
 3.  For each keypad, choose the areas it controls in **Assign area**. Keypads with a serial number starting 51 or 1E control up to 2 areas. Paradox keypads ignore **Assign area** and show only 2 areas, the **K636** only 1 (see [Supported keypads](#supported-keypads)).
 4.  Optionally, tap **Edit** to name the keypad and assign outputs to its utility keys.
 
@@ -564,15 +572,24 @@ Do this first, before you add zones and users.
 
 ### Adding wireless devices
 
-1.  Connect the wireless receiver (**RF-S8/S9** for S8/S9 series devices, **RF-C8/C9** for C8/C9 series devices) to AUX and the RS485 bus.
+1.  Connect the wireless receiver (**RF-S8/S9** for S8/S9 series devices or **RF-C8/C9** for C8/C9 series devices) to AUX and the RS485 bus.
 2.  In **Devices & Interfaces → Expanders**, choose **Expanders → Scan for new expanders**. The receiver must appear in the list.
+
+    <img src="./protegus-app/sp5-expanders-scan-desktop-content.webp" alt="Protegus2 app, SP5 Expanders page in a desktop browser, with the side menu on the left open at Devices &amp; Interfaces → Expanders. The Expanders button menu is open with Scan for new expanders and Add manually; the Expanders button, Scan for new expanders and the wireless receiver row (RF-S8, Wireless receiver, serial 1B7C40, Online) are outlined in red." style="border: 1px solid #000;" />
+
 3.  In **Devices & Interfaces → Wireless**, tap the gear button and set **Sensor lost after**: how long a silent device is reported as lost.
+
+    <img src="./protegus-app/sp5-wireless-gear-desktop-content.webp" alt="Protegus2 app, SP5 Wireless devices page in a desktop browser, with the side menu on the left open at Devices &amp; Interfaces → Wireless, and the gear button next to Scan for new devices outlined in red. Below the device list, the Wireless settings popup that the gear button opens: Sensor lost after 60 min, with the note that a wireless sensor that has sent no signal for this long is treated as lost, and that whether a lost sensor blocks arming is set in System options under Arming Restrictions; Cancel and Save buttons." style="border: 1px solid #000;" />
+
 4.  Disarm all areas and clear any faults. Tap **Scan for new devices**.
+
+    <img src="./protegus-app/sp5-wireless-scan-desktop-content.webp" alt="Protegus2 app, SP5 Wireless devices page in a desktop browser, with the side menu on the left open at Devices &amp; Interfaces → Wireless, and the Scan for new devices button outlined in red." style="border: 1px solid #000;" />
+
 5.  Put the device into pairing mode, as its own instructions describe. The device appears in the list marked **NEW**. Repeat for the other devices. When the scan ends, the app lists the paired devices as **Not Configured**; tap **Done**.
 
     <img src="./protegus-app/sp5-popup-wireless-scan.webp" alt="Protegus2 app, SP5 popup Scan Complete: 1 New Device(s) Added, listing Smart Door/Window sensor, SN 2712847390, marked Not Configured, with a Done button." class="trik-popup-img" style="border: 1px solid #000;" />
 
-6.  Tap a new device and set its zone **Name**, **Assign area** and **Definition**. <span style="color: blue;">The app gives detectors a free zone with the **24 Hour** definition, so change it to what the device protects.</span>
+6.  Tap a new device and set its zone **Name**, **Assign area** and **Definition**. The app gives detectors a free zone with the **24 Hour** definition, so change it to what the device protects.
 
     <img src="./protegus-app/sp5-popup-wireless-config.webp" alt="Protegus2 app, SP5 wireless device Configuration popup for Smart Door/Window sensor, serial 2712847361, signal 86 %, 3.1 V: Name Terrace door, Assign area Home, Definition Delay, Delay 400 ms, a Zone Behavior link, and Delete Sensor, Cancel and Save at the bottom." class="trik-popup-img" style="border: 1px solid #000;" />
 
@@ -585,11 +602,14 @@ Do this first, before you add zones and users.
 ### Adding users, codes and cards
 
 1.  In **Users → User list**, tap **+ Add user**.
+
+    <img src="./protegus-app/sp5-users-add-desktop-content.webp" alt="Protegus2 app, SP5 User list page in a desktop browser, with the side menu on the left open at Users → User list, and the + Add user button outlined in red." style="border: 1px solid #000;" />
+
 2.  On the **General** tab, enter the **Name** and, as needed:
-    - **Keypad code** for keypads;
-    - **RFID / Card number** for a card or tag **[no card reader works with firmware 1.00 yet: keep this line?]**;
     - **Phone number** for SMS and call control;
-    - **Email** for the **Protegus2** app.
+    - **Email** for the **Protegus2** app;
+    - **Keypad code** for keypads;
+    - **RFID / Card number** for a card or tag **[no card reader works with firmware 1.00 yet: keep this line?]**.
 
     <img src="./protegus-app/sp5-popup-user-general.webp" alt="Protegus2 app, SP5 Edit user: Sample user 1 popup on the General tab, with the Active switch on and the tabs General, Permissions, Groups, Validity and Call and SMS. System profile Standard - Regular user, Name Sample user 1, User number 2 (auto-assigned) with a Change number link, Phone number +447700900002, an empty Email, a masked Keypad code and RFID / Card number 4A3B2C1D." class="trik-popup-img" style="border: 1px solid #000;" />
 
@@ -617,7 +637,7 @@ The relay on the board (contacts **NC**, **C**, **NO**; **REL** in the app) can 
 
 The door can then be opened from the **Protegus2** app and from a keypad utility key (see **Keypads**).
 
-The panel has no access control functions yet: Wiegand readers don't work in firmware 1.00.
+<span style="color: red;">The panel has no access control functions yet: Wiegand readers don't work in firmware 1.00.</span>
 
 ### Controlling a gate or lights from Protegus2 and by phone call
 
@@ -642,7 +662,7 @@ The panel has no access control functions yet: Wiegand readers don't work in fir
 ### Setting up a fire zone
 
 1.  Wire the 2-wire smoke detectors to IO9, IO10 or both (see [Connecting fire detectors](#connecting-fire-detectors)).
-2.  In **System options → System Behavior**, turn on **2-wire fire on IO9**, **2-wire fire on IO10** or both.
+2.  In **System options → System Identity & Behavior**, turn on **2-wire fire on IO9**, **2-wire fire on IO10** or both.
 3.  In **Zones**, add a zone on the terminal **SP5 9 I/O - 2-wire fire zone** (or IO10). For a 2-wire fire loop the popup shows only **Name**, **Assign terminal** and **Assign area**; the panel handles the rest.
 4.  In **System options → Arming Restrictions**, decide whether **Fire Loop Trouble** blocks arming.
 5.  Tap **Write**.
@@ -696,14 +716,14 @@ The panel has no access control functions yet: Wiegand readers don't work in fir
 
 ## Maintenance
 
-**Firmware updates.** When newer firmware is available, **Dashboard → Panel info** shows **Update to** and the version. Click it, then **Start update**. The update works over the cloud and over USB, not over Bluetooth, and you must be signed in to Protegus2. The **Firmware Update** window shows each step: downloading, checking, writing the firmware and restarting the panel. Don't power off the panel or close the window until it finishes; configuration changes not yet written are lost. After an update over USB, if the panel doesn't reconnect by itself, click **Select device** and choose it again. When the update is done, the app offers to read the configuration from the panel.
+**Firmware updates.** When newer firmware is available, **Dashboard → Panel info** shows **Update to** and the version. Click it, then **Start update**. The update works over the cloud and over USB, and you must be signed in to Protegus2. The **Firmware Update** window shows each step: downloading, checking, writing the firmware and restarting the panel. Don't power off the panel or close the window until it finishes; configuration changes not yet written are lost. After an update over USB, if the panel doesn't reconnect by itself, click **Select device** and choose it again. When the update is done, the app offers to read the configuration from the panel.
 
 <span style="color: orange;">The panel has no factory reset. Its factory codes are listed under **First start-up** in [Common tasks](#common-tasks).</span>
 
-If the access codes are lost, access will be restored from the **Protegus2** app. **[this function is not in the app yet]**
+<span style="color: red;">If the access codes are lost, access will be restored from the **Protegus2** app. **[this function is not in the app yet]**</span>
 
 !!! question "To confirm"
-    <span style="color: green;">The recommended battery replacement interval.</span>
+    <span style="color: red;">The recommended battery replacement interval.</span>
 
 ## Troubleshooting
 
@@ -712,7 +732,7 @@ If the access codes are lost, access will be restored from the **Protegus2** app
 | Keypad zone does not work with EOL_T, ATZ, ATZ_T or 3EOL | Paradox keypads: NO, NC, EOL; FLEXi keypads: NO, NC, EOL, EOL_T | Change the zone type |
 | A tamper on a fire zone is reported as a fire | **Tamper activation triggers zone** is on | Turn off **Tamper activation triggers zone** in **System options** |
 | A terminal can't be assigned to a zone | It is already used as an output or a sensor | Remove it from **Terminals** or **Sensors** first |
-| The CMS receives no events | Channel, protocol, account number or encryption key | Check **Communication → CMS reporting**, then the connection |
+| The CMS receives no events | Channel, protocol, account number or encryption key | Check **Communication → CMS Reporting**, then the connection |
 | Changes are not saved | The settings were not written | Tap **Write** after changing settings |
 
 ## Settings in the Protegus2 app
@@ -739,7 +759,7 @@ The Dashboard shows the panel's identity, owner and connection state at a glance
 | Last configured | The date and time of the last **Write**. Shown when you are signed in to Protegus2 and the panel holds this time. |
 | Unique ID/IMEI | The panel's Unique ID. Click it to copy it. |
 | Serial number | The panel's serial number. |
-| Firmware | The firmware version, with **Latest** when it is up to date or, when a newer one is available, **Update to** and its version, which starts the update (see **Maintenance**). Over Bluetooth the app shows **Firmware can be updated via USB or cloud connection only**. |
+| Firmware | The firmware version, with **Latest** when it is up to date or, when a newer one is available, **Update to** and its version, which starts the update (see **Maintenance**). |
 | Bootloader | The bootloader version, if the panel reports one. |
 
 #### System information
@@ -777,7 +797,7 @@ The status is read from the panel when you open the Dashboard or the Networks pa
 
 ### System options
 
-System options holds the panel's identity and general behaviour, the access codes, the clock and the troubles that block arming. On desktop the page heading reads **System Options**.
+System options holds the panel's identity and general behavior, the access codes, the clock and the troubles that block arming. On desktop the page heading reads **System Options**.
 
 <img src="./protegus-app/sp5-systemoptions-desktop-content.webp" alt="Protegus2 app, SP5 System Options page in a desktop browser, with four cards. System Identity &amp; Behavior: Account ID 1234, Object Name Sample system, Clear buffer events after reboot and the two 2-wire fire switches off, Power failure delay 300, Call attempts to user 3, Text encoding English, Hang-up call after 30, Prevent event flooding on with 3 repeats within 30 s and resume after 30 min, EOL Resistor Configuration 2k2+2k2+4k7, Tamper activation triggers zone off. Access &amp; Permissions: masked Full access, Limited access and SMS programming codes, Account ID permission on, and the other Limited access permissions, Automation included, set to Read/Write. Time Settings: Time zone UTC +02:00, Time synchronization SIM and LAN, Daylight saving time on, NTP server pool.ntp.org, Periodic time update on with Update interval 10 h, Panel current time 2026-10-07 12:00:00 and a Set from PC button. Arming Restrictions: 13 trouble switches, some on." style="border: 1px solid #000;" />
 
@@ -797,17 +817,17 @@ System options holds the panel's identity and general behaviour, the access code
 | Prevent event flooding (Suspend reporting) | Stops reporting an event that repeats too often. The next two settings set the limits. | on / off |
 | Suspend if the same event repeats more than … within … | Reporting of an event is suspended when it repeats more than this many times within this time. | 0–99 times; 0–99 s |
 | Resume reporting automatically after | When reporting of a suspended event starts again. | 0–99 min |
-| EOL Resistor Configuration | The resistor set for all wired zones with EOL types. See [Resistor values](#resistor-values) for each resistor. | 2k2+2k2+4k7, 1k+1k+2k2, 5k6+5k6+3k3, 5k6+3k3+5k6, 3k3+6k8+3k3, 2k2+4k7+8k2, 10k+10k+5k6, 4k7+4k7+2k2 |
+| EOL Resistor Configuration | Under **Wired Zone Resistor Values (EOL Type)**. The resistor set for all wired zones with EOL types. See [Resistor values](#resistor-values) for each resistor. | 2k2+2k2+4k7, 1k+1k+2k2, 5k6+5k6+3k3, 5k6+3k3+5k6, 3k3+6k8+3k3, 2k2+4k7+8k2, 10k+10k+5k6, 4k7+4k7+2k2 |
 | Tamper activation triggers zone | On: a tamper on a zone also triggers the zone. Off: the tamper reports only a trouble, so a tamper on a fire zone is not reported as a fire. | on / off |
 
 #### Access & Permissions
 
-These codes protect direct configuration of the panel over USB, Bluetooth and Protegus2. The **Limited access permissions** below them set what a user signed in with the **Limited access** code can do on each page. Only a **Full access** user can change them.
+These codes protect direct configuration of the panel over USB and Protegus2. The **Limited access permissions** below them set what a user signed in with the **Limited access** code can do on each page. Only a **Full access** user can change them.
 
 | Setting | What it does | Values |
 |---|---|---|
-| Full access | The administrator code. Gives access to every setting. Hidden when you are signed in with **Limited access**. | up to 6 characters |
-| Limited access | The installer code. What it allows is set by the permissions below. | up to 6 characters |
+| Full access | The **Full access** code. Gives access to every setting. Hidden when you are signed in with **Limited access**. | up to 6 characters |
+| Limited access | The **Limited access** code. What it allows is set by the permissions below. | up to 6 characters |
 | SMS programming | The code for configuring the panel by SMS commands. Not read from the panel when you are signed in with **Limited access**. | up to 6 characters |
 | Account ID | Lets **Limited access** change the **Account ID**. | on / off |
 | Communication | Access to **Networks**, **CMS Reporting** and **Protegus2 reporting**. | Read/Write / Read only / Hidden |
@@ -830,8 +850,8 @@ Some changes also change other pages. With **Limited access**, the app cancels a
 | Time zone | The panel's time zone. | UTC -12:00 to UTC +14:00, 38 zones including half-hour and 45-minute offsets |
 | Time synchronization | Where the panel takes the time from. Select one or more sources. | WiFi, SIM, LAN, Cloud application, CMS1, CMS2 |
 | Daylight saving time | Applies daylight saving time to the panel's clock. | on / off |
-| NTP Server Address (LAN or WiFi) | The time server used when the time is synchronised over LAN or WiFi. | up to 31 characters |
-| Periodic time update | The panel updates its clock at the interval below <span style="color: green;">**[to confirm: from the sources in Time synchronization]**</span>. Turning it on sets **Update interval** to 10 h. | on / off |
+| NTP Server Address (LAN or WiFi) | The time server used when the time is synchronized over LAN or WiFi. | up to 31 characters |
+| Periodic time update | The panel updates its clock at the interval below. Turning it on sets **Update interval** to 10 h. | on / off |
 | Update interval | How often the panel updates its clock. Shown while **Periodic time update** is on. | 1–255 h |
 | Panel current time | Shows the panel's clock, read when the page opens. **N/A** if it can't be read. | read-only |
 | Set from PC | Sets the panel's clock to your computer's time. | button |
@@ -889,11 +909,11 @@ The card lists the connections in the order the panel tries them: **Main path**,
 | Main path | The connection the panel uses first to reach the monitoring station. With its switch off, the app warns **Main path is off. CMS will not receive any reports.** | on / off; SIM / WiFi / Ethernet |
 | Back up | Used when the main path fails. Turning it off also turns off **Fallback back up**; turning it on again restores it. | on / off; SIM / WiFi / Ethernet |
 | Fallback back up | Used when the backup path also fails. Available only while **Back up** is on. | on / off; SIM / WiFi / Ethernet |
-| Switch back to Main path after … min. | How long the panel stays on a backup path before it returns to the main path. Greyed out while **Main path** is off. | 0–255 min |
+| Switch back to Main path after … min. | How long the panel stays on a backup path before it returns to the main path. Grayed out while **Main path** is off. | 0–255 min |
 
 #### Reporting to Cloud
 
-The same, for reporting to Protegus2. The card is greyed out while **Enable cloud service** is off (see **Protegus2 reporting**). With **Main path** off, the app warns that the **Protegus2** app will not receive any reports.
+The same, for reporting to Protegus2. The card is grayed out while **Enable cloud service** is off (see **Protegus2 reporting**). With **Main path** off, the app warns that the **Protegus2** app will not receive any reports.
 
 #### SIM
 
@@ -951,19 +971,19 @@ Menu **Communication → CMS Reporting**. The panel can report to two monitoring
 
 | Setting | What it does | Values |
 |---|---|---|
-| (switch in the card header) | Turns the channel on or off. Off greys out the card. | on / off |
+| (switch in the card header) | Turns the channel on or off. Off grays out the card. | on / off |
 | Communication method: | How the panel reports to this CMS. **SMS** sends every report as an SMS to the station's **Phone number**, for a TRIKDIS SMS receiver. The number and key are shared with the channel's SMS fallback, and no backup channel can be set. | Network / SMS |
 | Communication type | The transport. Choosing **SMS** here is the same as the SMS method. With protocol **TL150**, only **UDP/IP** is offered. | TCP/IP, UDP/IP, SMS |
 | Domain or IP | The CMS receiver's address. | up to 36 characters |
 | Port | The receiver's port. | 0–65535 |
 | Protocol | The reporting protocol. Choosing **TL150** switches the type to UDP/IP. | TRK, SIA DC-09_2012, SIA DC-09_2007, SIA DC-09_IPcom, TL150, TRK8 |
 | Message format | The event code format inside SIA DC-09 messages. Shown for **SIA DC-09_2012** and **SIA DC-09_2007** only. | CID / SIA |
-| Encryption key | The key the receiver uses to decrypt the reports. For **SIA DC-09_2012**, **SIA DC-09_2007** and **TL150**, the switch at the left of the box turns encryption on or off; while it is off, the box and **HEX** are greyed out. **SIA DC-09_IPcom** is always encrypted. | TRK: up to 6 characters. Other protocols: up to 16 characters, or exactly 32 hex digits with **HEX** |
+| Encryption key | The key the receiver uses to decrypt the reports. For **SIA DC-09_2012**, **SIA DC-09_2007** and **TL150**, the switch at the left of the box turns encryption on or off; while it is off, the box and **HEX** are grayed out. **SIA DC-09_IPcom** is always encrypted. | TRK: up to 6 characters. Other protocols: up to 16 characters, or exactly 32 hex digits with **HEX** |
 | HEX | Enter the key as hexadecimal digits (0–9, A–F). Shown for **SIA DC-09_2012**, **SIA DC-09_2007**, **SIA DC-09_IPcom** and **TL150**. | tick box |
 | Phone number | SMS method only. The CMS phone number for SMS reports. It is the same number as the SMS fallback number of this channel. | digits with an optional leading +, up to 23 |
 | Encryption key | SMS method only. The key for SMS reports, shared with the SMS fallback. | up to 16 characters |
 | Backup channel | Opens the backup channel settings. Not available while the channel is off or set to SMS. While closed, it shows a summary: **off**, or the type, protocol and address, for example **TCP/IP · TRK8 · backup.example.com:55555**. | — |
-| Enable backup channel | Turns on the backup channel, which has its own address, port and protocol. Off greys out its settings. | on / off |
+| Enable backup channel | Turns on the backup channel, which has its own address, port and protocol. Off grays out its settings. | on / off |
 | Communication method:, Communication type, Domain or IP, Port, Protocol, Message format, Encryption key, HEX | The backup channel's settings. They work as described above. | as above |
 | Enable fallback SMS channel | Sends the reports by SMS when the network channels fail. Shown when the backup channel's method is **Network**. | on / off |
 | Phone number | The phone number for SMS fallback reports. If the backup channel's method is **SMS**, this is the backup channel's number. | digits with an optional leading +, up to 23 |
@@ -979,7 +999,7 @@ The parallel channel reports the same events to a second CMS, at the same time a
 | Setting | What it does | Values |
 |---|---|---|
 | (switch in the card header) | Turns the parallel channel on or off. | on / off |
-| All other settings | As in **Primary channel**, for the second CMS. The expandable section is also labelled **Backup channel**. | as in Primary channel |
+| All other settings | As in **Primary channel**, for the second CMS. The expandable section is also labeled **Backup channel**. | as in Primary channel |
 
 #### Receiver
 
@@ -1043,8 +1063,8 @@ Menu **Communication → Protegus2 reporting**. Reporting to the **Protegus2** c
 
 | Setting | What it does | Values |
 |---|---|---|
-| (switch in the card header) | **Enable cloud service**: turns on reporting to Protegus2. Off greys out this page and **Reporting to Cloud** on **Networks**. It can be turned off only over USB: over the cloud the app shows **The cloud service can't be turned off remotely. Connect over USB to turn it off.** Over USB it asks **Turn off the cloud service?** first, because the panel can then no longer be reached from the app. | on / off |
-| Cloud access code | The panel's access code for the **Protegus2** cloud. | 6 digits |
+| (switch in the card header) | **Enable cloud service**: turns on reporting to Protegus2. Off grays out this page and **Reporting to Cloud** on **Networks**. It can be turned off only over USB: over the cloud the app shows **The cloud service can't be turned off remotely. Connect over USB to turn it off.** Over USB it asks **Turn off the cloud service?** first, because the panel can then no longer be reached from the app. | on / off |
+| Cloud access code | The panel's access code for the **Protegus2** cloud (default code: 123456). | 6 digits |
 | Report in parallel with CMS | Sends events to Protegus2 at the same time as to the CMS, not only after the CMS has received them. | on / off |
 
 #### Network order
@@ -1108,7 +1128,7 @@ The collapsed section at the bottom of the area popup.
 | Auto-arm | Arms the area automatically after the **Auto-arm time**, regardless of any conditions. If arming fails, the panel reports **Auto arm failed**. | on / off |
 | Auto-arm time | The time for **Auto-arm**. Editable while **Auto-arm** is on; turning **Auto-arm** on sets it to 1 min. | 1–999 min |
 | Arm mode if no exit | If nobody leaves during the exit delay, the area arms in this mode instead of away. | Arm away / Stay / Sleep |
-| Intellizone delay | For zones with **Intelli zone** on: an alarm needs at least two such zones to trigger within this time. | 0–999 s <span style="color: green;">**[to confirm: the firmware notes say 1–255 s; being checked]**</span> |
+| Intellizone delay | For zones with **Intelli zone** on: an alarm needs at least two such zones to trigger within this time. | 0–999 s |
 | Squawk | The siren chirps briefly when the area is armed or disarmed. | on / off |
 | Conditional arming | This area is armed automatically when all the selected areas are armed. If any of them isn't armed, this area stays disarmed. | the other enabled areas |
 
@@ -1181,7 +1201,7 @@ Opens from **+ Add → Add ATZ zone**. Sets up two zones, A and B, on one termin
 
 | Setting | What it does | Values |
 |---|---|---|
-| Assign terminal | The terminal for both zones. Zone B is placed on the paired "- ATZ" terminal. | on-board IO1–IO10, and I/O 1–8 of **iO8** and **iO8-LORA** expanders |
+| Assign terminal | The terminal for both zones. Zone B is placed on the paired "- ATZ" terminal. | on-board IO1–IO10, and I/O 1–8 of **iO-8** and **iO8-LORA** expanders |
 | Type | The circuit type, shared by both zones. | ATZ / ATZ_T |
 | Name | Zone A and zone B each have their own name. Required. | up to 23 characters |
 | Assign area | For each zone. | enabled areas |
@@ -1223,15 +1243,15 @@ The last column shows the **Delay** and **CID code** the app sets when you choos
 
 #### Zone types
 
-The wiring of each type is shown under [Connecting detectors](#connecting-detectors). The resistor values are set in **System options → EOL Resistor Configuration**.
+The wiring of each type is shown under [Connecting detectors](#connecting-detectors). The resistor values are set in **System options → Wired Zone Resistor Values (EOL Type) → EOL Resistor Configuration**.
 
 | Zone source | Name in terminal lists | Types allowed |
 |---|---|---|
 | On-board terminals IO1–IO10 | **SP5 1 I/O** … **SP5 10 I/O** | NO, NC, EOL, EOL_T, ATZ, ATZ_T, 3EOL |
 | Second zone of an on-board ATZ pair | **SP5 *n* I/O - ATZ** | the pair's ATZ type (shown as N/A) |
 | IO9 or IO10 as a 2-wire fire loop | **SP5 9 I/O - 2-wire fire zone**, **SP5 10 I/O - 2-wire fire zone** | none to choose: a fixed 2.2 kΩ end-of-line resistor |
-| **iO8** and **iO8-LORA** expanders, I/O 1–8 | RS485 *expander name*, *n* I/O (second ATZ zone: … - ATZ) | NO, NC, EOL, EOL_T, ATZ, ATZ_T, 3EOL |
-| **iO-LORA** expander | RS485 *expander name* IN | NO, NC, EOL, EOL_T, 3EOL |
+| **iO-8** and **iO8-LORA** expanders, I/O 1–8 | RS485 *expander name*, *n* I/O (second ATZ zone: … - ATZ) | NO, NC, EOL, EOL_T, ATZ, ATZ_T, 3EOL |
+| **iO-LORA** expander | RS485 *expander name* IN | NO, NC |
 | Wireless devices | e.g. Smart Door/Window sensor ID1, Smart Outdoor siren ID3 | NO, NC, EOL or EOL_T. The first three work the same; EOL_T also monitors the detector's tamper. A device learned in the app gets **EOL_T** |
 | Keypad inputs | Keypad *n* IN | Paradox keypads: NO, NC, EOL. FLEXi keypads: NO, NC, EOL, EOL_T |
 
@@ -1251,7 +1271,7 @@ The on-board terminals come first, then a group for each RS485 expander, the wir
 | Terminals → Scan for new devices | Reads the expanders and keypads from the panel again and rebuilds the list. | menu item |
 | Terminals → Print list | Prints the terminal list with the panel's Unique ID. | menu item |
 | Terminal | The terminal's name. | — |
-| Name | The name of the zone, output or sensor on the terminal. Edit it in the cell. **+ Add name** when it has none. | up to 20 characters |
+| Name | The name of the zone, output or sensor on the terminal. Edit it in the cell. **+ Add name** when it has none. | up to 23 characters |
 | Type | What the terminal is used for. A second pill shows a sensor that shares the terminal. | Zone, Output, Sensor, Temperature, Voltage, Resistance, Humidity |
 | Status | Zone: its state. Output: whether it is on. Otherwise --. | OK, Trouble, Violated, Bypassed; ON, OFF |
 | Zone settings | Opens the zone popup (see **Zones**). | link |
@@ -1289,12 +1309,12 @@ Temperature and voltage on an on-board terminal need a terminal with no zone, ou
 | RS485 *name* IN (**iO-LORA**) | yes | — | — | — |
 | RS485 *name* OUT (**iO-LORA**) | — | yes | — | — |
 | RS485 *name* 1W (**iO-LORA**) | — | — | yes | — |
-| RS485 *name*, *n* I/O (**iO8**, **iO8-LORA**) | yes | yes | — | — |
+| RS485 *name*, *n* I/O (**iO-8**, **iO8-LORA**) | yes | yes | — | — |
 | Wireless detectors, repeaters, siren and keypad tamper inputs | yes | — | yes, except S8/S9 series devices | yes |
 | C8/C9 series SH AC plug (… IN and … OUT) | IN | OUT | yes | yes |
 | S8/S9 series Smart Socket | — | yes | — | yes |
 | Keypad *n* IN | yes | — | — | — |
-| Keypad Temperature (keypads with a serial starting 1D) | — | — | yes | — |
+| Keypad Temperature (**FLEXi SK-LCD Touch**, serial starting 1D) | — | — | yes | — |
 
 ### Keypads
 
@@ -1335,7 +1355,7 @@ Under **Global Keypad Parameters**: these settings apply to all connected keypad
 | Duress code type | How a user forms a duress code: their own code with the last digit one higher, or with 0 instead of the first digit. The panel then reports a **Duress alarm**. | Disabled / Higher last digit / Zero instead of first digit |
 | Lock keypad for … min, after … incorrect codes. | Locks the keypad for this long after this many wrong codes. | 0–99 min; 0–20 codes |
 | ARM without code | Users can arm without entering a code. | on / off |
-| 6-digit user code | User codes have 6 digits; off, 4 digits. The **Keypad code** of each user follows this. | on / off |
+| 6-digit user code | User codes have 6 digits; off, 4 digits. Off by default. The **Keypad code** of each user follows this. | on / off |
 
 #### Emergency Alarms
 
@@ -1374,7 +1394,7 @@ The app shows only a keypad's serial; the first two characters decide what it al
 
 ### Expanders
 
-Menu **Devices & Interfaces → Expanders**. Lists the modules on the RS485 bus: input/output expanders, wireless receivers and communicators. The panel recognises connected modules; add them to the list with a scan.
+Menu **Devices & Interfaces → Expanders**. Lists the modules on the RS485 bus: input/output expanders, wireless receivers and communicators. The panel recognizes connected modules; add them to the list with a scan.
 
 <img src="./protegus-app/sp5-expanders-desktop-content.webp" alt="Protegus2 app, SP5 Expanders page in a desktop browser: a Refresh status link, an Expanders button with a drop-down arrow, and two online modules. ID 1, iO8 expander named Garage iO8, serial 0A1B2C, firmware 1.04, 13.7 V. ID 2, RF-S8 named Wireless receiver, serial 1B7C40, firmware 1.02, 13.6 V. RSSI is N/A for both. Each row has a bin icon." style="border: 1px solid #000;" />
 
@@ -1386,7 +1406,7 @@ Menu **Devices & Interfaces → Expanders**. Lists the modules on the RS485 bus:
 | Expanders → Scan for new expanders | Reads the RS485 modules the panel has detected. | menu item |
 | Expanders → Add manually | Opens **Add manually**. | menu item |
 | Status | The module's live state. | Online, Lost, Alarm, Unknown, N/A |
-| ID | The module's RS485 address. | 1–32 |
+| ID | The module's number, given automatically in the order the modules are added. | number |
 | Type | The module type. | see **RS485 module types** |
 | Name | The module's name. Edit it in the cell. | up to 23 characters |
 | Serial number | The module's serial number. | hex |
@@ -1401,19 +1421,19 @@ Use it only when the scan does not find a module. A module added here connects o
 
 | Setting | What it does | Values |
 |---|---|---|
-| Device type | The module type. Required. **RF-LORA**, **RF-C8/C9**, **RF-S8/S9**, **T16** communicator and **T16v2** communicator can be added only once per system. | **iO-LORA** expander, **iO8** expander, **T16** communicator, **RF-LORA**, **RF-C8/C9**, **iO8-LORA** expander, **PB-LORA**, **T16v2** communicator, **RF-S8/S9** |
+| Device type | The module type. Required. **RF-LORA**, **RF-C8/C9**, **RF-S8/S9**, **T16** communicator and **T16v2** communicator can be added only once per system. | **iO-LORA** expander, **iO-8** expander, **T16** communicator, **RF-LORA**, **RF-C8/C9**, **iO8-LORA** expander, **PB-LORA**, **T16v2** communicator, **RF-S8/S9** |
 | Serial number | Printed on the device label. Required. | 6 hex characters, as on the label, e.g. A3F012 |
 | Name | The module's name. If left empty, the slot keeps its current name. | up to 23 characters |
 
 #### RS485 module types
 
-Modules marked "—" under **Add manually** are recognised when the panel reports them. Other module types the panel may report are shown by name only. <span style="color: green;">**[to confirm: which modules are supported with SP5 firmware 1.00]**</span>
+Other module types the panel may report are shown by name only.
 
 | Type shown | Add manually | Once per system | Terminals it adds |
 |---|---|---|---|
 | **iO-LORA** expander | yes | — | 1 input (IN), 1 output (OUT), 1 temperature input (1W) |
-| **iO8** expander | yes | — | 8 I/O, each a zone or an output; ATZ possible |
-| **iO8-LORA** expander | yes | — | as **iO8** expander |
+| **iO-8** expander | yes | — | 8 I/O, each a zone or an output; ATZ possible |
+| **iO8-LORA** expander | yes | — | as **iO-8** expander |
 | **RF-LORA** | yes | yes | none; used for the **iO-LORA** and **iO8-LORA** expanders and the **PB-LORA** panic button |
 | **RF-S8/S9** | yes | yes | none; enables **Wireless** for S8/S9 series wireless devices |
 | **RF-C8/C9** | yes | yes | none; enables **Wireless** for C8/C9 series wireless devices |
@@ -1470,7 +1490,7 @@ When a device is learned, the app sets it up:
 
 #### Configuration: zone
 
-Opens from **Edit**, or from a device in the scan result. The header shows the device type, serial number, signal and battery. Which sections appear depends on the device. **Delete Sensor** at the bottom asks to confirm, then removes the device, resets its zone and releases its output. With **Limited access**, it is cancelled if it would change a page you can't edit.
+Opens from **Edit**, or from a device in the scan result. The header shows the device type, serial number, signal and battery. Which sections appear depends on the device. **Delete Sensor** at the bottom asks to confirm, then removes the device, resets its zone and releases its output. With **Limited access**, it is canceled if it would change a page you can't edit.
 
 | Setting | What it does | Values |
 |---|---|---|
@@ -1506,7 +1526,7 @@ For sirens, keyfobs, the S8/S9 series Smart SOS button and the C8/C9 series wire
 | Key 3 action | Keyfobs, except the S8/S9 series Smart SOS button: what key 3 does. | see the list below |
 | Key 4 action | Keyfobs: what key 4 does. Fixed to **Panic** on the S8/S9 series Smart SOS button. | see the list below |
 
-Key actions: **None**; **Disarm**, **Arm**, **Stay** and **Sleep** for each enabled area; **Panic**; **Silent panic**; **Output level:** and **Output pulse:** for each output with the **Remote control** definition. <span style="color: green;">**[to confirm: whether Output level toggles the output on and off]**</span>
+Key actions: **None**; **Disarm**, **Arm**, **Stay** and **Sleep** for each enabled area; **Panic**; **Silent panic**; **Output level:** and **Output pulse:** for each output with the **Remote control** definition.
 
 #### Receivers and device families
 
@@ -1550,7 +1570,7 @@ Menu **Devices & Interfaces → Sensors**. Lists up to 20 sensors measuring temp
 | Name | The sensor's name. Required. | up to 23 characters |
 | Terminal | The source to measure. A source used by another sensor is not listed. With **Limited access**, it can be changed only when **Terminals** is **Read/Write**. | Disabled, or a free source (see **Sensor sources**) |
 | Assign thermostat | Makes this sensor the trigger of a thermostat. | Disabled, or a thermostat |
-| Temperature units | The unit of the reading and of **Min** and **Max**. Shown for **Temperature** only. <span style="color: green;">**[to confirm: whether the panel converts the values or only the unit shown changes]**</span> | Celsius / Kelvin / Fahrenheit; default Celsius |
+| Temperature units | The unit of the reading and of **Min** and **Max**. Shown for **Temperature** only. | Celsius / Kelvin / Fahrenheit; default Celsius |
 | Value offset | A correction to the measured value. | −12.5 to 12.5, one decimal, in the sensor's unit; default 0 |
 | Value | Under **Min**. The lower limit. | °C, K or °F (**Temperature units**), V or Ω (follows **Type**); −3276.7 to 3276.7, one decimal |
 | Notify when below | Alarm when the value falls below **Min**. | on / off |
@@ -1570,7 +1590,7 @@ Menu **Devices & Interfaces → Sensors**. Lists up to 20 sensors measuring temp
 | **iO-LORA** expander, 1-Wire input | RS485 *expander name* | Temperature | The expander is connected |
 | Wireless device | Wireless Temperature - ID *n* | Temperature | Devices other than S8/S9 series |
 | Wireless device | Wireless Voltage - ID *n* | Voltage | Any wireless device |
-| Keypad with a serial starting 1D | Keypad Temperature - *keypad name* | Temperature | — |
+| **FLEXi SK-LCD Touch** keypad (serial starting 1D) | Keypad Temperature - *keypad name* | Temperature | — |
 
 ### Thermostats
 
@@ -1584,7 +1604,7 @@ Menu **Devices & Interfaces → Thermostats**. A thermostat switches an output w
 |---|---|---|
 | Refresh status | Reads the thermostat states again. | button |
 | + Add | Opens the thermostat popup on the first free thermostat. | button |
-| Status | The thermostat's state, read from the panel <span style="color: green;">**[to confirm: Activated means the output is switched on]**</span>. | Normal, Activated, Lost, Unknown, N/A |
+| Status | The thermostat's state, read from the panel. | Normal, Activated, Lost, Unknown, N/A |
 | Name | The thermostat's name. Edit it in the cell. | up to 23 characters |
 | Mode | Heating or cooling. | Heating / Cooling |
 | Details | The sensor, the target temperature (< for heating, > for cooling) and the output. | — |
@@ -1608,7 +1628,7 @@ Menu **Devices & Interfaces → Thermostats**. A thermostat switches an output w
 
 Outputs have no menu page. The output popup opens from **Terminals**: **Assign function → Assign PGM output** on a free terminal, or **Output settings** on a terminal that already has an output. For a wireless output device (S8/S9 series Smart Socket, C8/C9 series SH AC plug), the same settings are in its **Configuration** popup on **Wireless**. The panel has up to 64 outputs.
 
-Terminals that can be outputs: IO1–IO10 (except a 2-wire fire zone), BELL-, REL, the OUT terminal of **iO-LORA** expanders, I/O 1–8 of **iO8** and **iO8-LORA** expanders, the S8/S9 series Smart Socket and the C8/C9 series SH AC plug.
+Terminals that can be outputs: IO1–IO10 (except a 2-wire fire zone), BELL-, REL, the OUT terminal of **iO-LORA** expanders, I/O 1–8 of **iO-8** and **iO8-LORA** expanders, the S8/S9 series Smart Socket and the C8/C9 series SH AC plug.
 
 #### Output popup
 
@@ -1692,7 +1712,7 @@ The popup title is **Edit user:** and the user's name. The switch at the top mak
 | User number | Assigned automatically. **Change number** lets you pick any free number. | 1–1000 |
 | Phone number | Used for call control and SMS. | up to 19 characters |
 | Email | The user's email for the **Protegus2** app. A user with an email counts as an **App** user. | up to 55 characters |
-| Keypad code | The user's code for keypads. | 6 digits, or 4 when **6-digit user code** is off (see **Keypads**) |
+| Keypad code | The user's code for keypads. | 4 digits, or 6 when **6-digit user code** is on (see **Keypads**) |
 | RFID / Card number | The number of the user's card or tag. | up to 16 hex characters |
 
 #### Edit user: Permissions tab
@@ -1793,7 +1813,7 @@ The popup title is **Edit group:** and the group's name. Enter the **Group name*
 | Valid from | The start of access. A user in several groups gets the earliest start. | date and time |
 | Valid until | The end of access. A user in several groups gets the latest end. | date and time |
 | Assigned to this group | Under **Access schedule**. The schedules that set when members may control the system; they apply to every member. A user in several groups gets the schedules of all of them. With none, control is allowed at any time. | schedules |
-| During schedule | **Allow control** or **Deny control** while an assigned schedule is active, for the group's areas, doors and outputs. A user in several groups is shown **Deny control** only if every group denies <span style="color: green;">**[to confirm: the panel combines groups the same way]**</span>. | Allow control / Deny control |
+| During schedule | **Allow control** or **Deny control** while an assigned schedule is active, for the group's areas, doors and outputs. A user in several groups is shown **Deny control** only if every group denies. | Allow control / Deny control |
 | Open Schedules | Opens **Automation → Schedules**. The group popup closes without saving. | link |
 
 #### Edit group: Call control tab
@@ -1964,6 +1984,8 @@ Opens from **Edit** and **+ Add scene**. The title is **Scene**, with the scene'
 
 <img src="./protegus-app/sp5-popup-scene-gate.webp" alt="Protegus2 app, SP5 Scene popup, switched on: Name Gate by tag or SMS. IF, Trigger when ANY of these conditions are met: When User is RFID tag, Specific user, 2. Sample user 1; OR When SMS received, OPEN GATE. THEN: Output Garage gate, Pulse, 5 s, When ends Do nothing; AND Output Garden lights, Turn ON, When ends Do nothing. + Add condition and + Add action buttons. Remove scene, Cancel and Save at the bottom." class="trik-popup-img" style="border: 1px solid #000;" />
 
+*Example with **ANY**: one of the conditions is enough. The gate opens and the garden lights turn on when user 2 presents an RFID tag or when the SMS OPEN GATE is received.*
+
 | Setting | What it does | Values |
 |---|---|---|
 | (switch in the popup header) | Turns the scene on or off. | on / off |
@@ -1974,7 +1996,7 @@ Opens from **Edit** and **+ Add scene**. The title is **Scene**, with the scene'
 
 The app won't save a scene without a name, a condition and an action, or with a condition or action left incomplete. The message names it, for example **Condition 1: select at least one element or choose "Any (no filter)".**
 
-A condition or action the app does not recognise is shown as **Unsupported condition (type …)** or **Unsupported action (mode …)** and is kept unchanged; you can only remove it.
+A condition or action the app does not recognize is shown as **Unsupported condition (type …)** or **Unsupported action (mode …)** and is kept unchanged; you can only remove it.
 
 #### Conditions
 
@@ -1990,7 +2012,7 @@ A condition reads as a sentence: **When** the source, **Match** and the elements
 | Time, min | For **No movement more than** and **No movement less than**. | 1–32767 min; default 30 |
 | Match | For **RFID tag**: **Specific user** or **Any user**. | Specific user / Any user |
 | User | For **Specific user**: the user, from the active users. If the users haven't been read yet, a **User number** box is shown instead. | 1–1000 |
-| SMS text | For **SMS received**: the text that runs the scene <span style="color: green;">**[to confirm: which senders count, and whether upper and lower case matter]**</span>. | up to 23 characters |
+| SMS text | For **SMS received**: the text that runs the scene. It works only when the SMS comes from a phone number in the user list; upper and lower case must match. | up to 23 characters |
 
 **Momentary conditions.** Most conditions are states that last, such as **Not armed** or a zone in alarm. Six are momentary events: Area **AutoArm**, **AutoDisarm** and **Auto arm failed**, User **RFID tag** and **Unauthorized call**, and **SMS received**. With **ALL**, a scene with a momentary condition runs when that event happens while its other conditions are already met. A scene with two momentary conditions would need both events at the same moment, so in practice it never runs. With **ANY**, any one condition runs the scene, a momentary one included, as in the example below.
 
@@ -2002,20 +2024,22 @@ A condition reads as a sentence: **When** the source, **Match** and the elements
 | Area | Arm, Disarm, Sleep, Stay, Not armed, Not disarmed, Not sleep, Not stay, AutoArm, AutoDisarm, Auto arm failed, No movement more than, No movement less than (movement means a trigger of a zone with the **Delay**, **Delay 2**, **Interior**, **Interior Stay**, **Instant** or **Instant Stay** definition) |
 | Output | Output on, Output off |
 | Schedule | Schedule starts, Schedule stops |
-| Sensors | Alarm start, Alarm stop, Low value start, Low value ends, High value starts, High value restored, Value more than, Value lower than, Sensor lost, Sensor restore. The low and high events are the sensor's **Min** and **Max** alarms <span style="color: green;">**[to confirm: what Alarm start and Alarm stop follow]**</span> |
-| User | RFID tag, Unauthorized call <span style="color: green;">**[to confirm: what counts as an unauthorized call]**</span> |
-| System | AC lost, AC restore, Battery lost, Battery restore, Bell missing, Bell restore, Wi-Fi fail, Wi-Fi restore, LAN fail, LAN restore, SIM fail, SIM restore |
+| Sensors | Alarm start, Alarm stop, Low value start, Low value ends, High value starts, High value restored, Value more than, Value lower than, Sensor lost, Sensor restore. The low and high events are the sensor's **Min** and **Max** alarms. |
+| User | RFID tag, Unauthorized call |
+| System | AC lost, AC restore, Battery lost, Battery restore, Bell missing, Bell restore, WiFi fail, WiFi restore, LAN fail, LAN restore, SIM fail, SIM restore |
 | SMS received | no events; enter the **SMS text** |
 
-#### Actions
+#### Scene
 
 <img src="./protegus-app/sp5-popup-scene-area-ends.webp" alt="Protegus2 app, SP5 Scene popup Garage follows Home: Trigger when ALL; When Area, Any one of, Home, is Arm. THEN Area Garage, Arm, with the When ends list open: Do nothing, Disarm (selected), Arm, Arm Sleep, Arm Stay, Force arm Away." class="trik-popup-img" style="border: 1px solid #000;" />
+
+*Example with **ALL**: every condition must be met. Here there is one condition: when the **Home** area is armed, the **Garage** area is armed too; when the scene ends (Home is disarmed), **When ends** disarms Garage.*
 
 | Setting | What it does | Values |
 |---|---|---|
 | Type | What the action controls. | Output / Area |
 | Output / Area | The output or area. A scene can switch only outputs with the **Remote control** definition, not sirens or other outputs, and only those are listed. Only enabled areas are listed. If an action still names another output or a disabled area, for example in settings read from the panel, the box is left empty: choose one, or the app won't save the scene. | an output or area |
-| Action | For an output: **Turn ON**, **Turn OFF**, **Pulse**, **Toggle**. For an area: **Disarm**, **Arm**, **Arm Sleep**, **Arm Stay**, **Force arm Away**. **Arm** works as a normal arming: if the area has Stay zones and no door is opened during the delay, it arms in Stay or Sleep. **Force arm Away** arms the area in Away whatever the other conditions. The panel doesn't run **Disarm**, or another area action that lowers protection, when the scene is started by a **Zone** condition or by **No movement more than** / **No movement less than**; the popup shows a note when **Disarm** is chosen <span style="color: green;">**[to confirm: which other actions count]**</span>. | see left |
+| Action | For an output: **Turn ON**, **Turn OFF**, **Pulse**, **Toggle**. For an area: **Disarm**, **Arm**, **Arm Sleep**, **Arm Stay**, **Force arm Away**. **Arm** works as a normal arming: if the area has Stay zones and no door is opened during the delay, it arms in Stay or Sleep. **Force arm Away** arms the area in Away whatever the other conditions. The panel doesn't run **Disarm**, or another area action that lowers protection, when the scene is started by a **Zone** condition or by **No movement more than** / **No movement less than**; the popup shows a note when **Disarm** is chosen. | see left |
 | Pulse time, s | For **Pulse**. | 1–65535 s; default 5 |
 | When ends | What to do when the scene ends, which is when its conditions are no longer met. A scene started by a momentary condition ends at once, so use **Pulse** or an area action with it. For an output: **Do nothing** or **Invert / repeat pulse**: after **Turn ON**, **Turn OFF** or **Toggle** the output goes to the opposite state; after **Pulse** the pulse is repeated. For an area: **Do nothing** or one of the area actions. | see left |
 
@@ -2033,7 +2057,7 @@ The app updates the scenes by itself:
 | A user is deleted | An **RFID tag** condition for that user shows the user as not available. A user whose number changes is followed. |
 
 !!! note
-    A condition left with no elements stays in the scene <span style="color: green;">**[to confirm: and never matches]**</span>. The scene can't be saved again until you select an element or remove the condition.
+    If such a change leaves a condition with no elements, the condition stays in the scene. The scene can't be saved again until you select an element or remove the condition.
 
 ### Holidays
 
@@ -2069,21 +2093,21 @@ Opens from **Edit** and **+ Add**. The title is **Holiday**. A new holiday start
 | Start date | The first day. Required. | a date from 2000 to 2255, or Month and Day |
 | End date | The last day. Leave it empty for a one-day holiday. It can't be earlier than **Start date**, except for an annual holiday: its range may cross New Year, for example 24 Dec – 2 Jan. | as Start date |
 
-### Log
+### Event Log
 
-Menu **Diagnostics → Log** <span style="color: green;">**[the beta calls it Event Log; to confirm the released name]**</span>. Reads the panel's event log (up to 5000 events) and shows it newest first. The app reads only when you press **Read**, and only the number of newest events you choose. You can also clear the log here.
+Menu **Diagnostics → Event Log**. Reads the panel's event log (up to 5000 events) and shows it newest first. The app reads only when you press **Read**, and only the number of newest events you choose. You can also clear the log here.
 
 <img src="./protegus-app/sp5-diagnostics-log-panel-desktop-content.webp" alt="Protegus2 app, SP5 Event Log page in a desktop browser after reading 100 events from a test panel: cards Alarm 2, Trouble 3, Arm / Disarm 6, Access 0, Communication 0 and Total events 32, all Today; the search box, Events to read 100, Read, Clear log, the category buttons, Export and Filter by dates; and the event list under the heading Today, 2026-12-07, with Time, Category, Event and Location / User columns, for example 10:10:09 Arm / Disarm Automatic area STAY, Area 2; 10:10:01 PGM Output OFF, PGM 1: SH AC Plug, Scene 1: Scene test 1; 10:10:00 Automation Schedule stopped, Schedule 1." style="border: 1px solid #000;" />
 
-#### Log page
+#### Event Log page
 
 | Setting | What it does | Values |
 |---|---|---|
 | Alarm, Trouble, Arm / Disarm, Access, Communication, Total events | Cards at the top: how many of the read events happened today, per category and in total. | number |
 | Search | Filters the read events by event, category, method, extra text and object names. | text |
 | Events to read | How many of the newest events **Read** fetches. | 100, 500 or 1000; over USB also 2000 and 5000; default 100 |
-| Read | Reads the events from the panel and shows the progress in %. Asks for the **Configuration access code**, unless the configurator is connected with the factory code <span style="color: green;">**[to confirm: whether the Limited access code is accepted]**</span>. You can open other pages while it reads. | button |
-| Clear log | Asks for the administrator code, then deletes all events in the panel. | button |
+| Read | Reads the events from the panel and shows the progress in %. Asks for the **Full access** (or **Limited access**) code, unless the configurator is connected with the factory code. You can open other pages while it reads. | button |
+| Clear log | Asks for the **Full access** code, then deletes all events in the panel. | button |
 | (category buttons) | Show only the chosen categories. Click again to remove one; with none chosen, all are shown. | Alarm, Alarm restore, Wireless, System, Trouble, Trouble restore, Arm / Disarm, Access, Automation, PGM, Communication, Door |
 | Export | Saves the events shown as a CSV file (separated by semicolons). Not in the Android and iPhone apps. | button |
 | (date button) | Shows only events from **Start date** to **End date**, or the last **Day**, **Week** or **Month**. **Filter** applies the dates; **Clear** removes them. | dates |

@@ -259,6 +259,25 @@
       "isolate": true
     },
     {
+      "id": "zones-add-menu",
+      "menu": [
+        "configurators.navigation.areasAndZones",
+        "configurators.navigation.areasAndZonesChildren.zones"
+      ],
+      "route": "areasAndZones/zones",
+      "layouts": [
+        "desktop"
+      ],
+      "onlyApps": [
+        "beta"
+      ],
+      "steps": [
+        {
+          "css": ".button-paddings-icon"
+        }
+      ]
+    },
+    {
       "id": "popup-zone-atz",
       "menu": [
         "configurators.navigation.areasAndZones",
@@ -344,6 +363,25 @@
       "isolate": true
     },
     {
+      "id": "expanders-menu",
+      "menu": [
+        "configurators.navigation.devicesAndInterfaces",
+        "configurators.navigation.devicesAndInterfacesChildren.expanders"
+      ],
+      "route": "devicesAndInterfaces/expanders",
+      "layouts": [
+        "desktop"
+      ],
+      "onlyApps": [
+        "beta"
+      ],
+      "steps": [
+        {
+          "css": ".button-paddings-icon"
+        }
+      ]
+    },
+    {
       "id": "popup-expander-add",
       "menu": [
         "configurators.navigation.devicesAndInterfaces",
@@ -378,6 +416,27 @@
         {
           "fill": "section.overlay input[placeholder=\"e.g. Garage expander\"]",
           "value": "Hall iO8"
+        }
+      ],
+      "crop": "section.overlay > div.content",
+      "isolate": true
+    },
+    {
+      "id": "popup-wireless-settings",
+      "menu": [
+        "configurators.navigation.devicesAndInterfaces",
+        "configurators.navigation.devicesAndInterfacesChildren.wireless"
+      ],
+      "route": "devicesAndInterfaces/wireless",
+      "layouts": [
+        "desktop"
+      ],
+      "onlyApps": [
+        "beta"
+      ],
+      "steps": [
+        {
+          "css": "button.btn-circle, .circle-button, button:has(svg[class*=cog]), button:has(svg[class*=gear]), button:has(svg[class*=settings]), [class*=settings-button]"
         }
       ],
       "crop": "section.overlay > div.content",
