@@ -24,8 +24,9 @@ object. Either way the operator can judge the alarm without opening the site's N
 3. An alarm is sent to the Protegus cloud with a cropped picture of the object, the full camera
    picture, a short preview and a video clip.
 4. In parallel, the alarm can be sent to the monitoring station's receiver over SIA DC-09, with a
-   link to the cropped picture of the detected object in the event's extra data. The clip is
-   viewed in the Protegus app.
+   link to a picture of the detected object in the event's extra data
+   ([What the operator receives](#72-what-the-operator-receives)). The clip is viewed in the
+   Protegus app.
 
 Video is analysed on the device. Only alarms with their pictures and clips leave the site; the
 camera streams do not. Live view, when someone opens it in the app, is a direct connection
@@ -54,17 +55,21 @@ After the cloud copy of the video is deleted, the app fetches it from VideoHub w
 it, which takes a few seconds. After the retention period only the pictures and the preview
 remain.
 
-The monitoring station receives a link to the 300 × 300 cropped picture in the DC-09 extra data,
-not the full picture or the clip. For a very short detection the link can be missing; this is
-normal and not a fault.
+The monitoring station receives only a link to a picture of the detected object (or to a short
+animated preview), not the full picture or the video clip. See
+[What the operator receives](#72-what-the-operator-receives).
 
 ## Planning the installation
 
 ### Network
 
-- VideoHub needs internet access over its LAN cable or Wi-Fi. A static IP address, port forwarding
-  or router changes are not needed on most networks. If VideoHub does not come online on a
-  network with a strict firewall, contact support.
+- VideoHub needs internet access over its LAN cable or Wi-Fi. On most networks nothing has to be
+  changed: no static IP address, port forwarding or router setup.
+- Where the network blocks outgoing connections, allow VideoHub to connect out to port **55000**
+  and to the **protegus.app** domain.
+- Where the network requires a static IP address, set it in the
+  [Bluetooth setup](#32-connecting-by-wi-fi-bluetooth-setup).
+- Live view in the app needs a network that allows direct (peer-to-peer) connections.
 - VideoHub and the cameras must be on the same local network.
 - **Connect VideoHub and the cameras by cable.** Over Wi-Fi VideoHub can receive about 8 camera
   streams at most.
@@ -73,13 +78,12 @@ normal and not a fault.
 
 - Any IP camera or NVR that provides an **RTSP** stream. Dahua, Hikvision, Uniview, Reolink and
   Axis have ready-made stream paths in the app; other makes are added with their own path.
+- Tested with Hikvision, Dahua, Reolink, Hanwha, GeoVision and Imou cameras.
 - **The camera must send H.264.** H.265 is not supported, for detection or for live view. Change
   the camera's encoding to H.264 in its own settings.
 - Use the camera's **sub-stream** for detection and its **main stream** for live view and video
   clips. Detection runs at up to 1280 × 720 and 10 frames per second, so a high-resolution stream
   only adds load.
-- The camera password may contain **only letters and digits** (A–Z, a–z, 0–9). Change it in the
-  camera before adding it, if it has other characters.
 - Cloud-only cameras that have no RTSP stream cannot be used.
 
 ### Placement
@@ -202,7 +206,7 @@ If the camera is not found, add it manually.
     | **Protocol** | `rtsp` |
     | **Camera IP address** | The camera's (or NVR's) address on the local network. |
     | **Port** | RTSP port, usually 554. |
-    | **Camera user name**, **Camera user password** | The camera's login. Letters and digits only. |
+    | **Camera user name**, **Camera user password** | The camera's login. |
     | **Live stream path** | Choose from **Camera streams** (below), or type it. |
 
     You can also paste the camera's full RTSP link, with its login, into the address field: the
@@ -240,6 +244,9 @@ Detection is set per camera, in the camera's settings (**Settings** → **Camera
 Spend most of the time on the masks and the alarm area: in the pilots, most false alarms came from
 things that do not move.
 
+Start with the default **Motion sensitivity** (High) and **Min object size** (Small), indoors and
+outdoors, and change them only if there are too many or too few alarms.
+
 ### Detection options
 
 ![Protegus app camera settings for camera Backyard: address 192.168.1.101, port 554, user admin, Live stream path and Live view resolution 1920x1080; Detection options expanded with FPS 5 FPS, Resolution Auto, Detection mode 'Follow video area state', Detect people and Detect cars ticked, Improve contrast off, Merge simultaneous detections into one on, Motion sensitivity Medium, Min object size Small, Detection stream path, Motion masks 1 and Alarm area 'Zones: 1'.](./protegus-app/vh-popup-camera-edit-desktop.webp)
@@ -248,8 +255,8 @@ things that do not move.
 |---|---|---|
 | **Detection mode** | When the camera raises alarms. | **Off**: never. **On**: always (24 hours). **Follow video area state**: only while VideoHub's area is armed. |
 | **Detect people**, **Detect cars** | Which objects raise an alarm. | on / off each |
-| **Motion sensitivity** | How little movement starts a check. Lower it if there are too many alarms. | Very low, Low, Medium, High, Very high |
-| **Min object size** | Objects smaller than this in the picture are ignored. Raise it to ignore distant movement. | Very small, Small, Medium, Large, Very large |
+| **Motion sensitivity** | How little movement starts a check. Lower it if there are too many alarms. | Very low, Low, Medium, High (default), Very high |
+| **Min object size** | Objects smaller than this in the picture are ignored. Raise it to ignore distant movement. | Very small, Small (default), Medium, Large, Very large |
 | **FPS** | Frames per second analysed. 3–5 is enough for most scenes. | Auto, 2, 3, 4, 5, 7, 10 |
 | **Resolution** | Resolution used for detection. | Auto, 640x360, 960x540, 1280x720 |
 | **Detection stream path** | The camera's sub-stream, used for detection. | path |
@@ -308,12 +315,39 @@ setup template can fill them in when VideoHub is added.
 Use **Backup channel** for a second receiver address, and **Parallel channel** to report to a
 second monitoring station at the same time.
 
+Alarms can also reach the monitoring station through Protegus instead of a direct connection.
+VideoHub has no setting for this: a company administrator sets it up in the Protegus company
+account by creating the company's monitoring station.
+
 ### Zone numbers
 
 Each camera reports to the monitoring station with its own zone number: the **Video zone base**
 (Advanced settings → **Cameras**, default 900) plus the camera's ID: with the default, camera 1 is zone 901.
 Choose a base that does not overlap the zone numbers of an alarm panel reporting on the same
 account.
+
+### What the operator receives
+
+A VideoHub alarm arrives at the monitoring station as a SIA DC-09 event:
+
+| Part of the event | What it holds |
+|---|---|
+| Account | The **Account ID** from **System options**. The message also carries the **Module ID** as a second account number; the two can differ. |
+| Event code | **E730**: a person or a car, with a link to a picture (JPG). **E732**: a person or a car, with a link to a short animated preview (GIF). The code is the same for people and cars; the picture shows which it is. |
+| Zone | The camera's zone number ([Zone numbers](#71-zone-numbers)). |
+| Extra data | The link, in the form `[V<link>]`. A field with the detection's identifier, starting with `I`, may follow it. |
+
+Monitoring software that opens these links shows the picture with the event. Sentinel opens them
+(tested by TRIKDIS), and so do Monas and SoftGuard. Other software that opens picture links from
+DC-09 extra data should work too; Evalink has not been tested.
+
+- For a very short detection the link can be missing. This is normal and not a fault.
+- The full picture and the video clip are not sent to the monitoring station. When VideoHub is in
+  the company's Protegus account, operators open them in
+  [Video events](#82-in-the-protegus-company-account-operators).
+- There is no separate test event. To test, walk in front of a camera while detection is on, and
+  check that the alarm arrives.
+- No event is sent when a camera stops sending video ([Known limits](#12-known-limits)).
 
 ## Viewing alarms
 
@@ -374,7 +408,8 @@ Before leaving the site:
 4. Walk through each camera's view, by day and, for infrared cameras, in the dark. An alarm arrives
    in the app with its pictures and clip, and at the monitoring station with its picture link.
 5. Arm and disarm the area: alarms come only when they should (**Follow video area state**).
-6. The monitoring station received the test event and opened the picture link.
+6. The monitoring station received the walk-test alarm (E730 or E732) on the right account and
+   zone, and opened the picture link.
 
 ## Troubleshooting
 
@@ -383,7 +418,6 @@ Before leaving the site:
 | **Device is offline** when adding | No internet, or wrong Unique ID | Check the Unique ID and the indicators, then the cable; or use [Bluetooth setup](#32-connecting-by-wi-fi-bluetooth-setup). |
 | **No cameras found** | Camera on another network, or RTSP off | Check that the camera is on VideoHub's network and RTSP is enabled; add it manually. |
 | *This is not a valid URL* | A whole link pasted into the path field, or a wrong port | Enter only the path, starting with `/`. |
-| *Special characters are not allowed* | The camera password has symbols | Change the password in the camera to letters and digits. |
 | Live view stays black | Camera sends H.265, or the network blocks direct connections | Set the camera to H.264. Try from another network. |
 | **There was an error downloading the snapshot.** | VideoHub cannot read the camera | Check the camera's address, login and stream path. |
 | Too many alarms | No masks, sensitivity too high, detection always on | See [Masks and the alarm area](#62-masks-and-the-alarm-area) and the table there. |
@@ -418,13 +452,13 @@ settings** (load it into another VideoHub; the file is checked for changes befor
 |---|---|---|
 | **Object Name** | The site name stored on VideoHub. | up to 31 characters |
 | **Account ID** | Account number reported to the monitoring station. | hexadecimal, up to 8 characters |
-| **Module ID** | VideoHub's identifier. | hexadecimal, up to 10 characters |
+| **Module ID** | A second account number sent in SIA DC-09 messages next to the **Account ID**. The two can differ. | hexadecimal, up to 10 characters |
 
 #### Access & Permissions
 
 | Setting | What it does | Values |
 |---|---|---|
-| **Cloud access code** | Access code for configuration through the Protegus cloud. | up to 6 characters |
+| **Cloud access code** | The code Protegus asks for when someone adds VideoHub to the app, as on other TRIKDIS devices. | up to 6 characters |
 | **Full access** | Configuration code with full access. | up to 8 characters; default `12345678` |
 | **Limited access** | Configuration code with limited access. | up to 8 characters |
 
