@@ -29,6 +29,10 @@
 
 **Numbered steps out of order** (the conversion split procedures at screenshots, and each list keeps its source start number, so pages showed 1, 1, 2 or 4, 2; the screenshot callouts are the truth; renumber with `--fix` after reviewing): see `tools/list-numbering/check_list_numbering.py`.
 
+**This repo is public, notes included** (no usage numbers, bug lists or security notes in `projects/` or `NOTES/`; review links are PR previews, not PDFs or hidden pages on main): see `NOTES/agent-lessons/public-repo-notes.md`.
+
+**Protegus app manual and FAQ** (each app fact, its source and who still has to confirm it; the questions for Igoris and Vytautas): see `projects/Protegus/team-questions.md`.
+
 **Protegus app screenshots** (configurator screens from the released web app with sample data, no device or account; the network guard; adding a screen): see `tools/app-screenshots/README.md`, and the `protegus-app-screenshots` skill (`tools/app-screenshots/skill/SKILL.md`).
 
 ## Credentials & API access
