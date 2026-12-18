@@ -337,8 +337,8 @@ A VideoHub alarm arrives at the monitoring station as a SIA DC-09 event:
 | Zone | The camera's zone number ([Zone numbers](#71-zone-numbers)). |
 | Extra data | The link, in the form `[V<link>]`. A field with the detection's identifier, starting with `I`, may follow it. |
 
-Monitoring software that opens these links shows the picture with the event. They have been
-opened in Sentinel (tested), Monas and SoftGuard. Other software that opens picture links from
+Monitoring software that opens these links shows the picture with the event. Sentinel opens them
+(tested by TRIKDIS), and so do Monas and SoftGuard. Other software that opens picture links from
 DC-09 extra data should work too; Evalink has not been tested.
 
 - For a very short detection the link can be missing. This is normal and not a fault.
