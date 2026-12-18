@@ -1529,6 +1529,7 @@ Using Protegus2 users can control their security system remotely. They can also 
         <img src="./protegus-ios.webp" alt="&quot;Get it on iTunes&quot; badge for downloading the Protegus2 iOS app." style="height:50px;">
       </a>
     </div>
+
 2. Log in with your user name and password or register and create a new account.
 
 2.  Click “Add new system” and enter the *CG17*’s IMEI code in the “Unique ID” field. You can find this number on the device or packaging sticker.

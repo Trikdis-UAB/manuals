@@ -1529,6 +1529,7 @@ Los usuarios de Protegus2 pueden controlar su sistema de seguridad de forma remo
         <img src="./protegus-ios.webp" alt="Download on the App Store" style="height:50px;">
       </a>
     </div>
+
 2. Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
 
 2.  De clic en agregar un nuevo sistema e ingrese el número de *CG17* “ID únique/IMEI”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque.
