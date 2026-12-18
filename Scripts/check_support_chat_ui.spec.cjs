@@ -739,6 +739,55 @@ test.describe("Support chat rollout", () => {
     }, undefined, { record: true, sdk: "ready-on-reload", chatTiming: { readyTimeoutMs: 1000 } });
   });
 
+  // A real instant navigation, not a stand-in for document$: Material swaps the page's content and
+  // runs the scripts in it again as new ones without their attributes, so a settings block inside the
+  // content loses its id. Until 2026-12-04 the chat's settings sat there, and after the first click
+  // inside the site the corner button, the home invitation and the section buttons were gone.
+  test("a click inside the site keeps the corner button, the home invitation and the section buttons", async () => {
+    await withPage(async ({ page }) => {
+      const errors = [];
+      page.on("pageerror", (error) => errors.push(error.message));
+      // Instant navigation follows only the sitemap's addresses, and Material takes their protocol and
+      // host from the page but keeps their port (none), so on the test server's port it never starts
+      // and every other test here gets full page loads. This one gets a sitemap with the port in it.
+      let sitemaps = 0;
+      await page.route(`${BASE_URL}/sitemap.xml`, async (route) => {
+        // fetched from Node, which doesn't know the browser's host mapping
+        const response = await route.fetch({ url: route.request().url().replace("//docs.trikdis.com", "//127.0.0.1") });
+        const body = (await response.text()).split("https://docs.trikdis.com/").join(`${BASE_URL}/`);
+        sitemaps += 1;
+        await route.fulfill({ response, body });
+      });
+      // No answer to the consent banner: answering reloads the page. The clicks below are scripted.
+      await page.goto(`${BASE_URL}/en/alarm-communicators/cellular/g16/?chat_preview=1`, { waitUntil: "domcontentloaded" });
+      await page.waitForSelector(LAUNCHER, { state: "visible" });
+      await page.waitForLoadState("networkidle");
+      expect(sitemaps).toBe(1);
+      await page.evaluate(() => { window.__sameDocument = true; });
+
+      // the header logo to the home page
+      await page.evaluate(() => document.querySelector("a.md-header__button.md-logo").click());
+      // the address changes at the click; the home page's content (its invitation slot) comes after
+      await page.waitForURL(`${BASE_URL}/en/`);
+      await page.locator(".trikdocs-chat-invite").waitFor({ state: "attached" });
+      await expect.poll(async () => (await chatState(page)).chat.reason, { timeout: 5000 }).toBe("launcher");
+      await page.locator(".trikdocs-chat-invite").waitFor({ state: "visible" });
+      await page.waitForSelector(LAUNCHER, { state: "visible" });
+
+      // the menu back to a manual
+      await page.evaluate(() => document.querySelector('.md-nav a[href$="alarm-communicators/cellular/g16/"]').click());
+      await page.waitForURL(`${BASE_URL}/en/alarm-communicators/cellular/g16/`);
+      await page.locator(".trikdocs-chat-invite").waitFor({ state: "detached" });
+      await expect.poll(async () => (await chatState(page)).chat.reason, { timeout: 5000 }).toBe("launcher");
+      await page.locator(".trikdocs-chat-ask").first().waitFor({ state: "visible" });
+      await page.waitForSelector(LAUNCHER, { state: "visible" });
+
+      // both were instant navigations (a full load would pass without the fix), and nothing failed
+      expect(await page.evaluate(() => window.__sameDocument)).toBe(true);
+      expect(errors).toEqual([]);
+    });
+  });
+
   test("a section doesn't outlive its page and a language switch relabels the button", async () => {
     await withPage(async ({ page }) => {
       await page.goto(`${BASE_URL}/en/?chat_preview=1`, { waitUntil: "domcontentloaded" });
