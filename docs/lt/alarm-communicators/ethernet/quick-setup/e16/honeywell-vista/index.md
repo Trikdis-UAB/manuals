@@ -85,8 +85,8 @@ Prijunkite centralę prie E16, kaip parodyta žemiau:
 | --- | --- | --- |
 | `+DC` | `5` | Centralės maitinimas |
 | `-DC` | `4` | Centralės žemė |
-| `CLK` | `6` | Klaviatūros magistralė |
-| `DATA` | `7` | Klaviatūros magistralė |
+| `CLK` | `7` | Klaviatūros magistralė |
+| `DATA` | `6` | Klaviatūros magistralė |
 
 <img alt="E16 Honeywell centralės prijungimo schema" src="../images/honeywell.webp" style="width:5.2in;max-width:100%;height:auto;" />
 
