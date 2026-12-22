@@ -21,6 +21,8 @@
 
 **Links to a section** (use the numbered id from the built page; nothing rewrites a link for you, Cyrillic slugs collapse to `3212-tipring`): see `NOTES/agent-lessons/section-anchor-links.md`.
 
+**Instant navigation** (a click inside the site swaps the content and re-creates its scripts without their id, so data a script looks up goes in `<head>`; the local test server never navigates instantly unless the sitemap has the port): see `NOTES/agent-lessons/instant-navigation.md`.
+
 **Swedish manuals (`docs/sv`)** (Sonnet translates page by page, Opus checks; glossary and style from Teletec's Swedish manuals; public since 2026-12-04 after Erik at Teletec settled the terms; apply his further comments glossary first): see `projects/swedish/README.md`, then `TRANSLATION-BRIEF.md`.
 
 **French manuals (`docs/fr`)** (same process as Swedish; Protegus app French strings are the term base; public since 2026-12-04 after Francofa's review; apply further comments glossary first): see `projects/french/README.md`, then `TRANSLATION-BRIEF.md`.

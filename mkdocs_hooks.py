@@ -387,10 +387,22 @@ def _build_chat_config_script(config) -> str:
     return f'<script id="{CHAT_CONFIG_SCRIPT_ID}" type="application/json">{payload}</script>'
 
 
-def _inject_chat_config(html_content: str, config) -> str:
-    if CHAT_CONFIG_SCRIPT_ID in html_content:
-        return html_content
-    return html_content + _build_chat_config_script(config)
+def _inject_chat_config(html: str, config) -> str:
+    """Put the chat's settings in the page's <head>, not in its content.
+
+    Material's instant navigation swaps the content and runs each script in it again as a new
+    one without its attributes, so a settings block there lost its id (and threw a SyntaxError)
+    after the first click inside the site: support-chat.js then hid the corner button, the home
+    invitation and the section buttons (2026-12-04). The head is left alone.
+    """
+    if CHAT_CONFIG_SCRIPT_ID in html:
+        return html
+    script = _build_chat_config_script(config)
+    head_end = html.find("</head>")
+    if head_end == -1:
+        LOGGER.warning("No </head> to put the chat settings in; they go at the end of the page.")
+        return html + script
+    return html[:head_end] + script + html[head_end:]
 
 
 def _page_original_pdf(page) -> Optional[str]:
@@ -827,12 +839,14 @@ def on_page_content(html_content: str, page, config, files):
             _build_quick_setup_product_block(page),
         )
 
-    html_content = _inject_pagefind_search_context_block(
+    return _inject_pagefind_search_context_block(
         html_content,
         _build_pagefind_search_context_block(page, document_title),
     )
 
-    return _inject_chat_config(html_content, config)
+
+def on_post_page(output: str, page, config):
+    return _inject_chat_config(output, config)
 
 
 def _run_pagefind_index(site_dir: Path) -> bool:
