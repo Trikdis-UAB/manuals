@@ -85,8 +85,8 @@ Anslut centralapparaten till E16 enligt kopplingsschemat nedan:
 | --- | --- | --- |
 | `+DC` | `5` | Matning från centralapparaten |
 | `-DC` | `4` | Centralapparatens jord |
-| `CLK` | `6` | Knappsatsbuss |
-| `DATA` | `7` | Knappsatsbuss |
+| `CLK` | `7` | Knappsatsbuss |
+| `DATA` | `6` | Knappsatsbuss |
 
 <img alt="Kopplingsschema: E16:s plintar +DC, –DC, CLK och DATA kopplade till plintarna 5, 4, 7 och 6 (knappsatsbuss) på Honeywell-centralapparaten; +12 V matas från centralapparaten" src="../images/honeywell.webp" style="width:5.2in;max-width:100%;height:auto;" />
 

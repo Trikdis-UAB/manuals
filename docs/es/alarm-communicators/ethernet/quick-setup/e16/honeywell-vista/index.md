@@ -85,8 +85,8 @@ Conecte el panel al E16 como se muestra a continuación:
 | --- | --- | --- |
 | `+DC` | `5` | Alimentación del panel |
 | `-DC` | `4` | Tierra del panel |
-| `CLK` | `6` | Bus de teclado |
-| `DATA` | `7` | Bus de teclado |
+| `CLK` | `7` | Bus de teclado |
+| `DATA` | `6` | Bus de teclado |
 
 <img alt="Diagrama de conexión E16 Honeywell" src="../images/honeywell.webp" style="width:5.2in;max-width:100%;height:auto;" />
 

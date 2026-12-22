@@ -85,8 +85,8 @@ Connect the panel to E16 as shown below:
 | --- | --- | --- |
 | `+DC` | `5` | Panel power |
 | `-DC` | `4` | Panel ground |
-| `CLK` | `6` | Keypad bus |
-| `DATA` | `7` | Keypad bus |
+| `CLK` | `7` | Keypad bus |
+| `DATA` | `6` | Keypad bus |
 
 <img alt="E16 Honeywell panel connection diagram" src="../images/honeywell.webp" style="width:5.2in;max-width:100%;height:auto;" />
 

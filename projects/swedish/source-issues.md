@@ -57,10 +57,13 @@ separately (then the Swedish follows). Fixed items are struck through with the d
   123456 here vs master code 1234 on the LED TouchPad, not explained.
 - **Keypads, LED pages:** "Exit the premises within time delayed"; heading "Entering or changing / User or
   Master codes" has a stray slash.
-- **🔴 Honeywell Vista wiring, needs a colleague (Jaroslav):** the tables and drawings disagree on two
-  pages. GT+ quick setup: table CLK/DATA → 7/8, drawing CLK → 7, DATA → 6. E16 quick setup: table
-  CLK → 6, DATA → 7, drawing CLK → 7, DATA → 6. Both drawings agree with each other. Swedish follows
-  the English tables for now; fix English and Swedish together once confirmed.
+- ~~Honeywell Vista wiring: tables disagree with the drawings~~: fixed 2026-12-02 in EN, LT, ES, RU
+  and SV. The GT+ quick-setup table said CLK/DATA → 7/8 and the E16 quick-setup table CLK → 6,
+  DATA → 7; both drawings, and the drawings in all five main manuals (GET, GT, GT+, G16, E16), show
+  CLK → 7, DATA → 6 (on Honeywell, 6 = Data In, 7 = Data Out). Igoris Šimkevič confirmed by email
+  on 2026-12-02 ("Honeywell Vista: CLK ir DATA gnybtai greito paruošimo puslapiuose"): as the
+  drawing shows, DATA → 6, CLK → 7. His first reply ("6/7") was ambiguous and needed a follow-up
+  question. French copies are on branch agent/french (PR #52) and need the same two edits.
 - **Texecom, Inner Range Inception and Integriti quick setups (GT+):** the wiring diagrams label the
   communicator "E16"; Inception's diagram has Lithuanian wire labels (Juodas, Žalias, Baltas laidas);
   steps 4–6 have no screenshots and other steps borrow the DSC PC images (system name "GT+ DSC").
