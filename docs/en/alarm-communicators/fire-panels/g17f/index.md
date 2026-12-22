@@ -93,7 +93,7 @@ Principle of operation. When an input (zone) of the communicator is violated, th
 | Event memory | Up to 1000 events. |
 | Configuration | Remotely using TrikdisConfig software or locally using USB Mini-B. Remotely using SMS messages. |
 | RS485 bus length | Up to 100 m |
-| Supported modules | iO – expander module;​ /​ iO-WL - iO-MO – iO-WL radio wave transceiver;​ /​ iO-8 - expander module;​ /​ E485 – „Ethernet“ module;​ /​ W485(W17u) – WiFi module;​ /​ iO-LORA – expander module;​ /​ iO8-LORA – expander module;​ /​ **PB-LORA** – panic button;​ /​ **REL-LORA** – expander module;​ /​ **INIM Smartline** - fire alarm control panel;​ /​ **NSC Solution** – fire alarm control panel;​ /​ **C-TEC Cast ZFP** – fire alarm control panel. /​ Fire alarm control panel with **ESPA 4.4.4** protocol. |
+| Supported modules | iO – expander module;​ /​ iO-WL - iO-MO – iO-WL radio wave transceiver;​ /​ iO-8 - expander module;​ /​ E485 – “Ethernet” module;​ /​ W485(W17u) – WiFi module;​ /​ iO-LORA – expander module;​ /​ iO8-LORA – expander module;​ /​ **PB-LORA** – panic button;​ /​ **REL-LORA** – expander module;​ /​ **INIM Smartline** - fire alarm control panel;​ /​ **NSC Solution** – fire alarm control panel;​ /​ **C-TEC Cast ZFP** – fire alarm control panel. /​ Fire alarm control panel with **ESPA 4.4.4** protocol. |
 | Operating environment | Temperature from -10 °C to +50 °C, relative air humidity – up to 80% at +20°C. |
 | Dimensions | 92 x 62 x 25 mm |
 | Weight | 80 g |
@@ -171,17 +171,17 @@ Order the necessary components separately from your local distributor.
 
 ## Quick configuration using *TrikdisConfig* software 
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it*.*
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it*.*
 
 2.  Remove the lid of the G17F using a flat-head screwdriver as shown below:
 
 <img alt="Three line drawings showing how to open the G16 casing with a flat-head screwdriver: prying open the front cover tab, then prying open the side latch, and a close-up of the internal USB Mini-B connector." src="./image5.webp" style="width:6.720138888888889in;height:1.7798611111111111in" />
 
-1.  Connect the G17F to the computer using a USB Mini-B cable.
+3.  Connect the G17F to the computer using a USB Mini-B cable.
 
-2.  Launch TrikdisConfig. The program will automatically recognize the connected device and will automatically open the G17F configuration window.
+4.  Launch TrikdisConfig. The program will automatically recognize the connected device and will automatically open the G17F configuration window.
 
-3.  Click the **Read [F4]** button to see the current parameters of the G17F. If a window requesting the administrator or installer code opens, enter the 6-digit code.
+5.  Click the **Read [F4]** button to see the current parameters of the G17F. If a window requesting the administrator or installer code opens, enter the 6-digit code.
 
 Below we describe the settings you need to edit to make the controller send events to the Protegus2 app or to the Central Monitoring Station (CMS).
 
@@ -343,7 +343,7 @@ Test the system. Activate the fire alarm and check that G17F messages are sent t
 
 G17F communicator settings using TrikdisConfig when connected to the **NSC Solution** fire panel.
 
-1.  Choose the „**NSC Solution“**.
+1.  Choose the “**NSC Solution”**.
 
 2.  The “NSC slave address” must not match the addresses of the connected fire panel modules.
 
@@ -413,41 +413,41 @@ G17F communicator settings using TrikdisConfig when connected to the **C-TEC Cas
 
 <img alt="TrikdisConfig G17F, Modules window. Callout 1 highlights C-TEC Cast ZFP in RS485 modules row 1, named Expander ID1." src="./image33.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
-1.  Enter phone numbers of users who should get messages from the G17F communicator.
+2.  Enter phone numbers of users who should get messages from the G17F communicator.
 
 <img alt="TrikdisConfig G17F, Users & Reporting  Users. Callout 2 highlights user 1, named IT, with a telephone number and the ACK and FW boxes checked." src="./image34.webp" style="width:7.086614173228346in;height:1.5551181102362204in" />
 
-2. Users will get SMS messages and phone calls about events that are ticked. You can add additional CID event codes in the **CID** column. You must enter **SMS text** messages next to new codes. If you want the user to receive messages (or calls) about events, tick the **SMS** (or **Call**) box.
+3. Users will get SMS messages and phone calls about events that are ticked. You can add additional CID event codes in the **CID** column. You must enter **SMS text** messages next to new codes. If you want the user to receive messages (or calls) about events, tick the **SMS** (or **Call**) box.
 
 <img alt="TrikdisConfig, Users & Reporting  SMS for Panel events. For User 1, the visible events have SMS checked and Call unchecked; the table pairs CID codes with SMS text, including E110 and Fire alarm." src="./image35.webp" style="width:7.086614173228346in;height:3.5236220472440944in" />
 
-3. Configure the communication channel if messages should be sent to the CMS receiver.
+4. Configure the communication channel if messages should be sent to the CMS receiver.
 
 <img alt="TrikdisConfig, Reporting to CMS  Primary channel. Callout 4 highlights Communication type Disabled, Domain or IP 0.0.0.0, Port 0, Protocol TRK, a blank Phone number field, and Encryption Key 123456." src="./image36.webp" style="width:7.086614173228346in;height:1.9921259842519685in" />
 
 Install the **ZFPtools** program on your computer. Run the **ZFPtools** program. Turn on the power supply of the fire control panel. Wait until the fire panel software is loaded. Connect the fire panel to the computer using a USB2.0 A-B cable.
 
-4. Open the "**Node View**" tab.
+5. Open the "**Node View**" tab.
 
 <img alt="ZFP Programming Tools, Site Details window. The Node View tab is highlighted for selection." src="./image37.webp" style="width:7.086614173228346in;height:2.8858267716535435in" />
 
-5. Download the fire panel settings to your computer.
+6. Download the fire panel settings to your computer.
 
 <img alt="ZFP Programming Tools, Node View for Panel 1. The Retrieve All Data button is highlighted." src="./image38.webp" style="width:7.086614173228346in;height:3.2755905511811023in" />
 
-6. Enter the code (default code – 4444).
+7. Enter the code (default code – 4444).
 
-2.  Click „OK“.
+8.  Click “OK”.
 
 <img alt="ZFP Programming Tools, Panel Log In window. Enter Access Level 3 Code appears above four empty code boxes; the green check button confirms the entry." src="./image39.webp" style="width:3.047244094488189in;height:1.8070866141732282in" />
 
-3. Select „**BMS Interface**“.
+9. Select “**BMS Interface**”.
 
-2.  Click on the free icon.
+10.  Click on the free icon.
 
 <img alt="ZFP Programming Tools, Node View  Devices. BMS Interface is selected in the Device Palette, and the Edit Devices button is highlighted." src="./image40.webp" style="width:7.086614173228346in;height:4.728346456692913in" />
 
-11. Click „**Edit Devices**“.
+11. Click “**Edit Devices**”.
 
 <img alt="ZFP Programming Tools, Node View  Devices. A BMS Interface occupies device slot 16, and the Edit Devices button is highlighted." src="./image41.webp" style="width:7.086614173228346in;height:2.547244094488189in" />
 
@@ -467,7 +467,7 @@ Install the **ZFPtools** program on your computer. Run the **ZFPtools** program.
 
 17. Enter the code (default code – 4444).
 
-18. Click „OK“.
+18. Click “OK”.
 
 <img alt="ZFP Programming Tools, Panel Log In window. Enter Access Level 3 Code appears above four empty code boxes; the green check button confirms the entry." src="./image44.webp" style="width:3.043307086614173in;height:1.7992125984251968in" />
 
@@ -517,13 +517,13 @@ Schematics for connecting LORA modules.
 
 ### Schematic for connecting the W485 WiFi module 
 
-*G17F* firmware version from 1.08. / The *W485* module sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a WiFi internet router. When WiFi connectivity is available, the *G17F* sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *G17F* sends messages via GPRS. When WiFi connectivity is re-established, the *G17F* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *G17F* is described in chapter 5.5. „„Modules” window”. / You do not need a SIM card, when using the *W485* with the *G17F.*
+*G17F* firmware version from 1.08. / The *W485* module sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a WiFi internet router. When WiFi connectivity is available, the *G17F* sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *G17F* sends messages via GPRS. When WiFi connectivity is re-established, the *G17F* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *G17F* is described in chapter 5.5. “Modules” window”. / You do not need a SIM card, when using the *W485* with the *G17F.*
 
 <img alt="Wiring diagram: G17F to W485. Power supply (12 V DC, 0,5 A) to +DC and -DC of both, joined at junction dots. RS485 connection (up to 100 m): G17F A 485 to W485 A 485, B 485 to B 485." src="./image49.webp" style="width:3.1496062992125986in;height:2.3897637795275593in" />
 
 ### Schematic for connecting the E485 “Ethernet” module 
 
-*G17F* firmware version from 1.08. / The *E485* sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a wired internet connection. Using the *E485* with *G17F*, CMS and *Protegus2* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *G17F* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *G17F* starts sending messages via *E485*. / Configuration of the *E485* module to work with the *G17F* is described in chapter 5.5. „„Modules” window”. / You do not need a SIM card, when using the *E485* with the *G17F.*
+*G17F* firmware version from 1.08. / The *E485* sends messages to the CMS (Central Monitoring Station) and to *Protegus2* using a wired internet connection. Using the *E485* with *G17F*, CMS and *Protegus2* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *G17F* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *G17F* starts sending messages via *E485*. / Configuration of the *E485* module to work with the *G17F* is described in chapter 5.5. “Modules” window”. / You do not need a SIM card, when using the *E485* with the *G17F.*
 
 <img alt="Wiring diagram: G17F to E485. Power supply (12 V DC, 0,5 A): +DC to +DC and -DC to -DC, each joined at a junction dot. RS485 connection (up to 100 m): G17F A 485 to E485 A 485, B 485 to B 485." src="./image50.webp" style="width:3.1496062992125986in;height:2.3897637795275593in" />
 
@@ -542,7 +542,7 @@ To turn on the communicator, you must first provide a power source for the fire 
     "NETWORK" diode, the Cellular signal level is insufficient. We recommend
     choosing a different place for installing the communicator or using a
     more sensitive Cellular antenna. / If the indication is different, search for
-    the explanation in chapter 1.4 "LED indication of operation". / If the
+    the explanation in chapter 1.5 "LED indication of operation". / If the
     G17F's indicator lights are completely inactive, check the power
     supply and connections.
 ## Remote control 
@@ -581,7 +581,7 @@ Using Protegus2, users can see the system’s state and receive notifications ab
 
     4.  Be connected to a network (the "NETWORK" LED must be green solid and
         blink yellow).
-3. Click „Add new system” and enter the *G17F*’s “*Unique ID*” number. It can be found on the device and packaging sticker. After entering the *unique ID*, click the “Next” button.
+3. Click “Add new system” and enter the *G17F*’s “*Unique ID*” number. It can be found on the device and packaging sticker. After entering the *unique ID*, click the “Next” button.
 
 <img alt="Annotated screenshot of the Protegus2 app's &quot;Scan QR code&quot; screen with a callout pointing to the Unique ID/IMEI field explaining where to find the IMEI code, and a red box highlighting the QR code location on a sample product label below." src="./image54.webp" style="width:2.811023622047244in;height:3.8464566929133857in" />
 
@@ -838,7 +838,7 @@ The following settings are only shown when **DC-09_2007** or **DC-09_2012** prot
 
 <img alt="TrikdisConfig Users & Reporting window, SMS for Panel events tab. For User 1, SMS is checked and Call is unchecked for these visible CID events: E110 Fire alarm, E118 Fire pre-alarm state, E380 Detector fault, E323 Line fault, E301 AC loss, E302 Low battery, E311 Missing battery, E305 Panel reset, E372 Zone short, E371 Zone open, E574 Zone disabled, R574 Zone enabled, E604 Test, E320 Sounder fault, R320 Sounder restore and R373 Fault restore. The final visible row, E000, has neither SMS nor Call checked." src="./image61.webp" style="width:7.086614173228346in;height:3.645669291338583in" />
 
-This window will only be displayed if at least one user phone number has been added to the „Users & Reporting“ window*.*
+This window will only be displayed if at least one user phone number has been added to the “Users & Reporting” window*.*
 
 - **Zn** – event’s number on the list.
 
@@ -864,11 +864,11 @@ This window will only be displayed if at least one user phone number has been ad
 
 - **Firmware version** – the firmware version will be shown when the G17F finds the connected module.
 
-**„W485 settings“ tab**
+**“W485 settings” tab**
 
 <img alt="TrikdisConfig Modules window, W485 settings tab: DHCP mode is checked; Static IP, Subnet mask and Default gateway each show 0.0.0.0; Wifi SSID name is TRIKDIS. In SIM parameters, Use dial and SMS when working over internet module is checked, while the other two options are unchecked." src="./image63.webp" style="width:7.086614173228346in;height:2.704724409448819in" />
 
-WiFi module W485 (W17u) settings window „Communicator network settings“ settings group
+WiFi module W485 (W17u) settings window “Communicator network settings” settings group
 
 - **DHCP mode** – WiFi module’s mode for registering to network (manual or automatic). Check the box (automatic registration mode) and the WiFi module will automatically scan the network settings (subnet mask, gateway) and will be assigned an IP address.
 
@@ -882,7 +882,7 @@ WiFi module W485 (W17u) settings window „Communicator network settings“ sett
 
 - **Wifi SSID password** - WiFi network password.
 
-**„SIM parameters“ settings group**
+**“SIM parameters” settings group**
 
 - **Disable indication of the absence of a SIM card** – checking the box will disable the indication of the absence of the SIM card in the G17F controller.
 
@@ -890,13 +890,13 @@ WiFi module W485 (W17u) settings window „Communicator network settings“ sett
 
 - **Disable the use of SIM card mobile data** – checking the box will disable the use of mobile data from the SIM card. Data will only be sent via module W485. If the Wi-Fi network is disconnected, G17F will store data in memory. After restoring the Wi-Fi network, the G17F will send the saved data via the Wi-Fi W485 module***.***
 
-**„E485 settings“ tab**
+**“E485 settings” tab**
 
 <img alt="TrikdisConfig Modules window, E485 settings tab: DHCP mode is checked, and Static IP, Subnet mask and Default gateway each show 0.0.0.0. In SIM parameters, Use dial and SMS when working over internet module is checked; Disable indication of the absence of a SIM card and Disable the use of SIM card mobile data are unchecked." src="./image64.webp" style="width:7.086614173228346in;height:2.094488188976378in" />
 
-„Ethernet“ module E485 settings windows „Communicator network settings“ settings group
+“Ethernet” module E485 settings windows “Communicator network settings” settings group
 
-- **DHCP mode** – „Ethernet“ module’s mode for registering to network (manual or automatic).
+- **DHCP mode** – “Ethernet” module’s mode for registering to network (manual or automatic).
 
 - **Static IP** – static IP address for when manual registering mode is set.
 
@@ -904,7 +904,7 @@ WiFi module W485 (W17u) settings window „Communicator network settings“ sett
 
 - **Default gateway** – gateway address for when manual registering mode is set.
 
-**„SIM parameters“ settings group**
+**“SIM parameters” settings group**
 
 - **Disable indication of the absence of a SIM card** – checking the box will disable the indication of the absence of the SIM card in the G17F controller.
 
@@ -946,7 +946,7 @@ WiFi module W485 (W17u) settings window „Communicator network settings“ sett
 
 <img alt="TrikdisConfig Zones window, SMS & Call reporting tab: User 1 has SMS checked and Call unchecked for the visible zone Event and Restore rows. SMS texts include Zone 1 Alarm, Zone 1 Restore, Zone 2 Alarm, Zone 2 Restore, Zone 3 Alarm, Zone 3 Restore and Zone 4 Alarm." src="./image66.webp" style="width:7.086614173228346in;height:2.3976377952755907in" />
 
-This window will only be displayed if at least one user phone number has been added to the „Users & Reporting“ window*.*
+This window will only be displayed if at least one user phone number has been added to the “Users & Reporting” window*.*
 
 - **Zn** – zone number with an event identification word. Can be “*Event*” or “*Restore*”.
 
@@ -978,7 +978,7 @@ This window will only be displayed if at least one user phone number has been ad
 
 <img alt="TrikdisConfig PGM window, SMS & Call reporting tab: for User 1, PGM 1 Event has SMS text OUT1 ON and PGM 1 Restore has SMS text OUT1 OFF. SMS is checked and Call is unchecked for both rows." src="./image68.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
 
-This window will only be displayed if at least one user phone number has been added to the „Users & Reporting“ window
+This window will only be displayed if at least one user phone number has been added to the “Users & Reporting” window
 
 - **PGM** – the number of output OUT and turn on/off event type (“Event” – output OUT turn on event and “Restore” – OUT turn off event).
 
@@ -1016,7 +1016,7 @@ This window will only be displayed if at least one user phone number has been ad
 
 <img alt="TrikdisConfig G17F System events window, SMS & Call reporting tab. For User 1, SMS is checked for the visible Low power, Power restore, Periodic test, RS485 device fault and restore, and GSM jamming and restore rows. Call is unchecked for all visible rows; SMS and Call are both unchecked for ESPA 4.4.4 text." src="./image70.webp" style="width:7.086614173228346in;height:2.5669291338582676in" />
 
-This window will only be displayed if at least one user phone number has been added to the „Users & Reporting“ window
+This window will only be displayed if at least one user phone number has been added to the “Users & Reporting” window
 
 - **ID** – event’s number on the list and identification word (*Event*, *Restore*).
 

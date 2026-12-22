@@ -9,7 +9,7 @@
 
 The communicator is designed to transmit event messages from the control panel to the CMS (Central Monitoring Station) and the Protegus2 application.
 
-The GT+ cellular communicator can be directly connected to control panels (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) or to a telephone communicator (which supports the Contact ID communication protocol transmitted by DTMF tones) of the control panel.
+The GT+ cellular communicator can be directly connected to control panels (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) or to a telephone communicator (which support Contact ID transmitted by DTMF tones, or SIA FSK) of the control panel.
 
 Communicator transmits full event information to the Central Monitoring Station.
 
@@ -19,7 +19,7 @@ Communicator also works with Protegus2 application. With Protegus2 users can con
 
 **Connects to the control panel's serial or keyboard bus or telephone line (TIP/RING).**
 
-DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID codes.
+DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID or SIA codes.
 
 Sends events to monitoring station receiver:
 
@@ -87,7 +87,7 @@ Sends events to monitoring station receiver:
 
 DSC panels can be connected to the keypad bus only, or to the keypad bus and the TIP/RING terminals together (see 3.2.1).
 
-\*Other manufacturers' control panels connect to the GT+ communicator via the control panel's TIP/RING terminals (which supports the Contact ID communication protocol transmitted by DTMF tones) of the control panel.
+\*Other manufacturers' control panels connect to the GT+ communicator via the control panel's TIP/RING terminals (which support Contact ID transmitted by DTMF tones, or SIA FSK) of the control panel.
 
 ### Communicator model types 
 
@@ -126,7 +126,7 @@ This manual is for 4G communicators.
 
 5.  USB-C port for communicator programming
 
-6.  „RESET” button
+6.  “RESET” button
 
 7.  SIM card slot
 
@@ -204,7 +204,7 @@ This manual is for 4G communicators.
     Order the necessary components separately from your local distributor.
 ## Quick configuration with *TrikdisConfig* software 
 
-1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Open the casing of the GT+ with a flat-head screwdriver as shown below:
 
@@ -247,27 +247,27 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 <img alt="TrikdisConfig 'User reporting' window, PROTEGUS Cloud tab: 'Enable connection' checkbox highlighted and ticked, and 'PROTEGUS Cloud access Code' field highlighted, set to 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-4. Tick the checkbox “**Enable connection**” to the Protegus Cloud.
+5. Tick the checkbox “**Enable connection**” to the Protegus Cloud.
 
-2.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
+6.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
 
 **In “SIM card” window:**
 
 <img alt="TrikdisConfig 'Network settings' window, SIM1 tab: 'SIM card PIN' highlighted, set to 1111; 'APN' highlighted, set to internet; empty 'DNS 1' and 'DNS 2' fields highlighted." src="./image10.webp" style="width:7.086614173228346in;height:3.0393700787401574in" />
 
-3. Enter “**SIM card PIN**” code.
+7. Enter “**SIM card PIN**” code.
 
-2.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
+8.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-3.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+9.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-4.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+10.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click the button **Write [F5]** and disconnect the USB cable.
 
 !!! note
     For more information about other GT+ settings in
-    TrikdisConfig, see chapter 6 „TrikdisConfig window description".
+    TrikdisConfig, see chapter 6 “TrikdisConfig window description”.
 ### Settings for connection with Central Monitoring Station 
 
 **In “System settings” window:**
@@ -278,29 +278,29 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 <img alt="TrikdisConfig 'Panel settings' window: the 'Communication protocol' (TLC) field is highlighted, set to '2. AUTO'." src="./image12.webp" style="width:7.086614173228346in;height:1.5866141732283465in" />
 
-1.  If the communicator is connected to the TIP/RING terminals of the control panel, then you need to make the “**AUTO**” setting.
+2.  If the communicator is connected to the TIP/RING terminals of the control panel, then you need to make the “**AUTO**” setting.
 
 <img alt="TrikdisConfig 'Panel settings' window, Serial Bus section: 'Security panel model' field highlighted, set to '5. PARADOX SP/MG se...'. TLC 'Communication protocol' shows '1. DISABLED'." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. The communicator is connected to the keypad bus or the serial bus of control panel . Select „**Security panel model**” that will be connected to the communicator.
+3. The communicator is connected to the keypad bus or the serial bus of control panel . Select “**Security panel model**” that will be connected to the communicator.
 
 **In “CMS reporting” window settings for “Primary channel”:**
 
 <img alt="TrikdisConfig 'CMS reporting' window, CMS settings tab, Primary channel: 'Communication type' (Disable), 'Protocol', 'Encryption key' (1234567890ABCDEF), 'Domain or IP', 'Port' and 'TCP or UDP' (TCP) fields highlighted. The 'Primary channel Backup' group below, with the same set of fields, is also highlighted." src="./image14.webp" style="width:7.086614173228346in;height:3.3464566929133857in" />
 
-3. **Communication type** - select the **IP** connection method.
+4. **Communication type** - select the **IP** connection method.
 
-2.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GUARD receivers).
+5.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GARD receivers).
 
-3.  **Encryption key** - enter the encryption key that is set in the receiver.
+6.  **Encryption key** - enter the encryption key that is set in the receiver.
 
-4.  **Domain or IP** - enter the receiver’s Domain or IP address.
+7.  **Domain or IP** - enter the receiver’s Domain or IP address.
 
-5.  **Port** - enter receiver’s network port number.
+8.  **Port** - enter receiver’s network port number.
 
-6.  **TCP or UDP** - choose event transmission protocol (**TCP** or **UDP**) in which events should be sent.
+9.  **TCP or UDP** - choose event transmission protocol (**TCP** or **UDP**) in which events should be sent.
 
-7.  (Recommended) Configure “**Primary channel Backup**” settings.
+10.  (Recommended) Configure “**Primary channel Backup**” settings.
 
 **In “SIM card” window:**
 
@@ -318,7 +318,7 @@ After finishing configuration, click **Write [F5]** and disconnect the USB cable
 
 !!! note
     For more information about other GT+ settings in
-    TrikdisConfig, see chapter 6 „TrikdisConfig window description".
+    TrikdisConfig, see chapter 6 “TrikdisConfig window description”.
 ## Installation and wiring 
 
 ### Installation process 
@@ -362,13 +362,15 @@ Following one of the schematics provided below, connect communicator to the cont
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel keypad bus to GT+. RED to +DC, BLK to -DC, YEL to CLK, GRN to DATA." src="./wiring-dsc.webp" width="545" height="480" />
 
 !!! note
-    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.2.1.2.
+    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID or SIA codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.2.1.2.
+
+    A 2-wire smoke detector on the panel's PGM2 terminal (PGM2 option 04) is reported as Contact ID E140, general alarm, not as fire alarm E111. To report it as fire, connect the TIP/RING terminals as well.
 
 ##### Keypad bus and TIP/RING
 
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel to GT+. Keypad bus: RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA. Telephone line communicator terminals: panel TIP to GT+ TIP, panel RING to GT+ RING." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
 
-The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
+The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID or SIA codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
 
 When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GT+ communicator in the “**Panel settings**” window:
 
@@ -494,7 +496,7 @@ To start the communicator, turn on the security control panel’s power supply. 
     to select a different place to install the communicator, or to use a
     more sensitive cellular antenna. / If you see a different LED
     indication, it indicates a certain malfunction. Diagnose it by following
-    the LED indication table in chapter 1.6 "LED indication of
+    the LED indication table in chapter 1.7 "LED indication of
     operation". / If the GT+ indication does not illuminate at all,
     check the power supply and connections.
 ## Programming the control panel 
@@ -618,7 +620,7 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][\*] in keypad.
 
-3.  When using the „**Remote Arm/Disarm**“ function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][\*] .
+3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][\*] .
 
 Exit the programming mode. In keypad press [\*][9][9]
 
@@ -744,7 +746,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/gt-plus-add-system-qr-phone.webp){ .trik-mob-img }
 
-4. Enter the system „**Name**”. Click "**Next**".
+4. Enter the system “**Name**”. Click "**Next**".
 
 ![Protegus2 app 'Add new system' page: Name GT+, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/gt-plus-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -755,14 +757,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a GT+ PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/gt-plus-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/gt-plus-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -814,7 +816,7 @@ After connecting the GT+ and clicking **Read [F4], *TrikdisConfig*** will provid
 | Status | Operating condition |
 | Device | Device type (GT+ should be shown) |
 | SN | Device serial number |
-| BL | Browser version |
+| BL | Bootloader version |
 | FW | Device firmware version |
 | HW | Device hardware version |
 | State | Connection to program type (via USB or remote) |
@@ -846,7 +848,7 @@ When setting up the communicator GT+ there are two levels of access for, the adm
 
 - **Allow installer to change** – the administrator can specify which settings can be changed by the installer.
 
-### „Panel settings“ window 
+### “Panel settings” window 
 
 **“TLC” settings group**
 
@@ -894,7 +896,7 @@ Communication is encoded and password protected. A TRIKDIS receiver is required 
 
 - **Communication type** - select which method for connecting to the monitoring station receiver will be used: **IP**.
 
-- **Protocol** - select in which coding the events should be sent: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GUARD receivers).
+- **Protocol** - select in which coding the events should be sent: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers) , **TL150** (to SUR-GARD receivers).
 
 - **Encryption key** - message encryption key. The key written to the communicator must match the receiver’s key.
 
@@ -1121,7 +1123,7 @@ You can change the Contact ID code for each event, and also the zone and partiti
 
 ### Restoring factory settings 
 
-To restore the communicator's factory settings, you need to click the „**Restore”** button in the TrikdisConfig window.
+To restore the communicator's factory settings, you need to click the “**Restore”** button in the TrikdisConfig window.
 
 <img alt="TrikdisConfig window with the Restore button highlighted in the Default settings group, used to restore factory settings." src="./image58.webp" style="width:7.086614173228346in;height:0.9488188976377953in" />
 
@@ -1199,7 +1201,7 @@ The communicator’s firmware can also be updated or changed manually. After an 
 
 <img alt="TrikdisConfig Firmware window (GT+_M150): empty Open field, Open firmware button, greyed-out Update (F12) button, and a progress bar at 0%." src="./image60.webp" style="width:7.086614173228346in;height:2.5078740157480315in" />
 
-4. Press „**Open firmware**” and select the required firmware file.
+4. Press “**Open firmware**” and select the required firmware file.
 
 2.  Press **Update [F12]**.
 

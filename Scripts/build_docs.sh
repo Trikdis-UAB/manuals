@@ -85,6 +85,9 @@ fi
 echo "Building docs for context='${CONTEXT_VALUE}' with PDFs='${TRIKDOCS_PDF_DOWNLOADS}'."
 
 "${PYTHON_BIN}" generate_homepage.py
+# Every TrikdisConfig direct link in the manuals is the same one (no network; the weekly
+# .github/workflows/trikdisconfig-link.yml checks it against trikdis.com).
+"${PYTHON_BIN}" Scripts/check_trikdisconfig_link.py --offline
 "${PYTHON_BIN}" -m mkdocs build --strict
 quick_setup_product_args=(--site-dir site)
 if [[ "${TRIKDOCS_PDF_DOWNLOADS}" == "1" ]]; then

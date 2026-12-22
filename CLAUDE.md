@@ -21,6 +21,14 @@
 
 **Links to a section** (use the numbered id from the built page; nothing rewrites a link for you, Cyrillic slugs collapse to `3212-tipring`): see `NOTES/agent-lessons/section-anchor-links.md`.
 
+**Swedish manuals (`docs/sv`)** (Sonnet translates page by page, Opus checks; glossary and style from Teletec's Swedish manuals; public since 2026-12-04 after Erik at Teletec settled the terms; apply his further comments glossary first): see `projects/swedish/README.md`, then `TRANSLATION-BRIEF.md`.
+
+**French manuals (`docs/fr`)** (same process as Swedish; Protegus app French strings are the term base; public since 2026-12-04 after Francofa's review; apply further comments glossary first): see `projects/french/README.md`, then `TRANSLATION-BRIEF.md`.
+
+**TrikdisConfig download link** (every "download TrikdisConfig" step carries a direct link to the file trikdis.com's Download button points to, labelled per language; Joy can give it because it is in the manuals. A newly converted manual gets it with `python3 Scripts/check_trikdisconfig_link.py --add <link>`; a weekly workflow checks the link is still the site's and still downloads, and `--fix` rewrites every copy when the site moves the file): see `Scripts/check_trikdisconfig_link.py`.
+
+**Numbered steps out of order or swallowed** (the conversion split procedures at screenshots, and each list keeps its source start number, so pages showed 1, 1, 2 or 4, 2; the screenshot callouts are the truth; renumber with `--fix` after reviewing. A step with no blank line above it can render as text of the block before it: the report flags it as SWALLOWED): see `tools/list-numbering/check_list_numbering.py`.
+
 **Protegus app screenshots** (configurator screens from the released web app with sample data, no device or account; the network guard; adding a screen): see `tools/app-screenshots/README.md`, and the `protegus-app-screenshots` skill (`tools/app-screenshots/skill/SKILL.md`).
 
 ## Credentials & API access

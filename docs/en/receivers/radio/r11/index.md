@@ -108,13 +108,13 @@ Receiver operation is shown by light indication. Operation of light indicators i
 
 | Indicator | Operation | Description |
 |-----------|-----------|-------------|
-| „Network" | Blinking green | Message receiving via radio channel |
-| „Network" | Lighting yellow | Background level of communication channel is exceeded |
+| “Network” | Blinking green | Message receiving via radio channel |
+| “Network” | Lighting yellow | Background level of communication channel is exceeded |
 | "Data" | Lighting green | Unsent messages are still present |
 | "Data" | Lighting green and red simultaneously | Output buffer is overfilled |
-| „Power" | Blinking green | Supply voltage is sufficient |
-| „Power" | Blinking yellow | Supply voltage is low (below 11,5 V) |
-| „Power" | Blinking green and red successively | The only USB port is connected for programming |
+| “Power” | Blinking green | Supply voltage is sufficient |
+| “Power” | Blinking yellow | Supply voltage is low (below 11,5 V) |
+| “Power” | Blinking green and red successively | The only USB port is connected for programming |
 
 ## Preparing receiver for operation
 

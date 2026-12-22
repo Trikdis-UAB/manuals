@@ -1,0 +1,31 @@
+# Weekly: is the TrikdisConfig direct link in the manuals still the one trikdis.com's
+# Download button gives, and does it still serve the installer? (Scripts/check_trikdisconfig_link.py)
+# A failed run means a link to fix: `python3 Scripts/check_trikdisconfig_link.py --fix` when
+# trikdis.com moved the file, or a look at the site when the button itself is broken.
+# "Could not check" (exit 2: trikdis.com or Google unreachable) is not a failure.
+name: TrikdisConfig link
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"  # Mondays 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the link against trikdis.com
+        run: |
+          set +e
+          python3 Scripts/check_trikdisconfig_link.py
+          code=$?
+          if [ "$code" -eq 2 ]; then
+            echo "::notice::Could not reach trikdis.com or the download host; next week's run checks again."
+            exit 0
+          fi
+          exit "$code"

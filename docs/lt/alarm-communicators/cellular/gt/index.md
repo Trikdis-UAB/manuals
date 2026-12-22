@@ -204,7 +204,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
     Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 ## Greitas konfigūravimas su programa *TrikdisConfig* 
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite*.*
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite*.*
 
 2.  Plokščiu atsuktuvu nuimkite GT dangtelį kaip parodyta žemiau:
 
@@ -247,21 +247,21 @@ Kai DSC centralė prijungta ir prie klaviatūros magistralės, ir prie TIP/RING 
 
 <img alt="TrikdisConfig langas „Pranešimai vartotojui“, skirtukas „PROTEGUS servisas“: pažymėtas ir raudonai apibrėžtas laukas „Leisti prisijungti“; laukas „PROTEGUS Cloud prieigos kodas“ užpildytas ir raudonai apibrėžtas." src="./image9.webp" style="width:7.086614173228346in;height:1.952755905511811in" />
 
-4. Pažymėkite varnele „**Leisti prisijungti**“ prie Protegus serviso.
+5. Pažymėkite varnele „**Leisti prisijungti**“ prie Protegus serviso.
 
-2.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456). Svarbu: jei pakeisite kodą naudodami TrikdisConfig, turėsite jį pakeisti ir programėlėje Protegus2.
+6.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456). Svarbu: jei pakeisite kodą naudodami TrikdisConfig, turėsite jį pakeisti ir programėlėje Protegus2.
 
 **Lange „Tinklo nustatymai“:**
 
 <img alt="TrikdisConfig langas „Tinklo nustatymai“, kortelė „SIM1“, grupė „SIM kortelė“: paryškintas užpildytas laukas „SIM kortelės PIN kodas“, „APN“ reikšmė – internet; paryškinti laukai „DNS 1“ ir „DNS 2“ tušti." src="./image10.webp" style="width:7.086614173228346in;height:3.031496062992126in" />
 
-3. Įveskite „**SIM kortelės PIN kodą**“.
+7. Įveskite „**SIM kortelės PIN kodą**“.
 
-2.  Pakeiskite **APN** vardą. **APN** rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
+8.  Pakeiskite **APN** vardą. **APN** rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
 
-3.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+9.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-4.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+10.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
@@ -278,29 +278,29 @@ Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB 
 
 <img alt="TrikdisConfig, langas Centralės sąsaja. Žyma 2 nurodo Tip/Ring sąsajos lauką Komunikacijos protokolas; pasirinkta 2. Dual Tone." src="./image12.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Jei komunikatorius prijungtas prie centralės TIP/RING gnybtų, tuomet reikia nustatyti „**Dual tone**“.
+2.  Jei komunikatorius prijungtas prie centralės TIP/RING gnybtų, tuomet reikia nustatyti „**Dual tone**“.
 
 <img alt="TrikdisConfig, langas Centralės sąsaja. Žyma 3 nurodo Data/CLK sąsajos lauką Centralės modelis; matomas pasirinkimas 5. PARADOX SP/MG se." src="./image13.webp" style="width:7.086614173228346in;height:1.9960629921259843in" />
 
-2. Komunikatorius yra prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. Pasirinkite „**Centralės modelį**“, kuris bus prijungtas prie komunikatoriaus.
+3.  Komunikatorius yra prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. Pasirinkite „**Centralės modelį**“, kuris bus prijungtas prie komunikatoriaus.
 
 Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas“:
 
 <img alt="TrikdisConfig langas „Pranešimai į CSP“, kortelė „CSP nustatymai“, grupė „Pirminis ryšio kanalas“: paryškinti laukai „Ryšio būdas“ – „Išjungtas“, „Protokolas“ – tuščias, „Šifravimo raktas“ – užpildytas, „hex“ – nepažymėtas, „Domenas arba IP“ ir „Prievadas“ – tušti, „TCP ar UDP“ – „TCP“. Žemiau grupėje „Atsarginio kanalo režimas“ paryškinti tie patys laukai. Dešinėje grupėje „Lygiagretusis ryšio kanalas“ laukas „Ryšio būdas“ – „Išjungtas“ ir neparyškintas." src="./image14.webp" style="width:7.086614173228346in;height:3.326771653543307in" />
 
-3. **Ryšio būdas** – pasirinkite **IP** ryšio būdą.
+4.  **Ryšio būdas** – pasirinkite **IP** ryšio būdą.
 
-2.  **Protokolas** – pasirinkite, kuria koduote turėtų būti siunčiami pranešimai: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į SUR-GARD imtuvus).
+5.  **Protokolas** – pasirinkite, kuria koduote turėtų būti siunčiami pranešimai: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į SUR-GARD imtuvus).
 
-3.  **Šifravimo raktas** – įrašykite šifravimo raktą, kuris yra nustatytas imtuve.
+6.  **Šifravimo raktas** – įrašykite šifravimo raktą, kuris yra nustatytas imtuve.
 
-4.  **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
+7.  **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
 
-5.  **Prievadas** – įrašykite imtuvo prievado (*angl. port*) numerį tinkle.
+8.  **Prievadas** – įrašykite imtuvo prievado (*angl. port*) numerį tinkle.
 
-6.  **TCP arba UDP** – pasirinkite, kuriuo protokolu (TCP arba UDP) turėtų būti siunčiami pranešimai.
+9.  **TCP arba UDP** – pasirinkite, kuriuo protokolu (TCP arba UDP) turėtų būti siunčiami pranešimai.
 
-7.  (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
+10. (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
 
 **Lange „Tinklo nustatymai“:**
 
@@ -310,9 +310,9 @@ Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas�
 
 12. Pakeiskite **APN** vardą. Jį rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
 
-13. Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+13. **DNS1** – gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-14. Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+14. **DNS2** – gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
@@ -1133,7 +1133,7 @@ Kitas būdas atkurti gamyklinius nustatymus.
 
 Komunikatoriaus maitinimas įjungtas. Paspauskite ir palaikykite mygtuką „RESET“ komunikatoriaus plokštėje. Laikykite nuspaustą „RESET“ mygtuką 10 sekundžių, kol LED indikatoriai („NETWORK“, „POWER“, „TROUBLE“) išsijungs ir užsidegs indikatorius „POWER“. Atleiskite mygtuką "RESET". Komunikatoriaus gamykliniai nustatymai atkurti.
 
-1.  <span id="_Toc208219790"></span>**Nuotolinis veikimo parametrų nustatymas**
+## Nuotolinis veikimo parametrų nustatymas
 
 !!! note "Pastaba"
     Nuotolinis konfigūravimas veiks tik tuomet, kai GT:
@@ -1147,7 +1147,7 @@ Komunikatoriaus maitinimas įjungtas. Paspauskite ir palaikykite mygtuką „RES
     
     4.  Prisiregistravęs prie tinklo („NETWORK" LED šviečia žaliai ir mirksi
         geltonai).
-2. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
+1. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
 2.  Lauke „**Nuotolinė prieiga“** įveskite komunikatoriaus „*IMEI/Unikalus ID“* numerį. Šį numerį rasite ant įrenginio pakuotės ir nugarėlės lipduko.
 

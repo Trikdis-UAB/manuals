@@ -133,7 +133,7 @@ Sends events to monitoring station receiver:
     
     1.  USB Mini-B cable is required for configuration.
     
-    2.  „CAT-5 Ethernet" cable (maximum 100 m in length).
+    2.  “CAT-5 Ethernet” cable (maximum 100 m in length).
     
     3.  At least 4 wired cable to connect communicator to the security alarm
         system.
@@ -146,17 +146,17 @@ Sends events to monitoring station receiver:
     Missing components order separately from your local distributor.
 ## Quick configuration with *TrikdisConfig* software 
 
-1.  Download configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+1.  Download configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Open the casing of the E16T with a flat-head screwdriver as shown below:
 
 <img alt="Two drawings show a flat-head screwdriver inserted into the small slot at the upper edge of the E16T cover. A left-pointing arrow appears in the first drawing and a downward-pointing arrow beside the screwdriver in the second. A separate detail labels the USB Mini-B connector." src="./image5.webp" style="width:5.503937007874016in;height:1.4803149606299213in" />
 
-1.  Using a USB Mini-B cable connect the E16T to the computer.
+3.  Using a USB Mini-B cable connect the E16T to the computer.
 
-2.  Run TrikdisConfig. The software will automatically recognize the connected communicator and will open a window for configuration. /
+4.  Run TrikdisConfig. The software will automatically recognize the connected communicator and will open a window for configuration. /
 
-3.  Click **Read [F4]** to read the communicator’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
+5.  Click **Read [F4]** to read the communicator’s settings. If requested, enter the Administrator or Installer 6-digit code in the pop-up window.
 
 Below we describe what settings need to be set for the communicator to begin sending events to the Central Monitoring Station and to allow the security control to be controlled with the Protegus app.
 
@@ -191,7 +191,7 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 2.  Select **Security panel model** that will be connected to the communicator.
 
-**In “Reporting” window settings for „Primary“ channel:**
+**In “Reporting” window settings for “Primary” channel:**
 
 <img alt="TrikdisConfig E16T, Reporting window, CMS Reporting tab. Callouts 3-8 show Primary: Enable checked, Remote Host 0.0.0.0, Remote Port 0, TCP or UDP set to TCP, PING Time checked at 30, and a masked Encryption key. Callout 9 groups Backup settings: Enable checked, Remote Host 0.0.0.0, Remote Port 0, TCP, PING Time unchecked at 30, and a masked Encryption key. Callouts 10-14 show TCP protocol TRK03, Encryption enabled unchecked, a zero-filled DC-09 encryption key, and blank DC-09 receiver No. and DC-09 line No. fields." src="./image9.webp" style="width:7.082677165354331in;height:4.059055118110236in" />
 
@@ -368,7 +368,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/e16t-add-system-qr-phone.webp){ .trik-mob-img }
 
-4.  Enter the system „Name”. Click "Next".
+4.  Enter the system “Name”. Click "Next".
 
 ![Protegus2 app 'Add new system' page: Name E16T, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/e16t-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -379,14 +379,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a E16T PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/e16t-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/e16t-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -416,7 +416,7 @@ Follow the instructions below if the security control panel will be controlled w
 
     3.  E16T connected to the Internet (LAN cable connected). The
         "NETWORK" indicator lights up green when there is a connection.
-1.  Download TrikdisConfig from [www.trikdis.lt](http://www.trikdis.lt).
+1.  Download TrikdisConfig from [www.trikdis.lt](http://www.trikdis.lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Make sure the E16T communicator is connected to the Internet and is enabled to Protegus service.
 
@@ -444,7 +444,7 @@ After connecting the E16T and clicking **Read [F4], *TrikdisConfig*** will provi
 | Status    | Operating condition                                |
 | Device    | Device type (E16T should be shown)           |
 | SN        | Device serial number                               |
-| BL        | Browser version                                    |
+| BL        | Bootloader version                                    |
 | FW        | Device firmware version                            |
 | HW        | Device hardware version                            |
 | Status    | Connection to program type (via USB or remote)     |
@@ -466,7 +466,7 @@ After pressing **Read [F4]**, the program will read and show the settings which 
 
 - **Security panel model** – enable/disable DTMF landline interface on the communicator.
 
-**„Ethernet settings” settings group**
+**“Ethernet settings” settings group**
 
 - **Internal MAC -** unique communicator identifier code.
 
@@ -474,7 +474,7 @@ After pressing **Read [F4]**, the program will read and show the settings which 
 
   - If automatic registration is unsuccessful, enter **Internal IP address**, subnet **Mask**, **Gateway** address and **DNS** service manually.
 
-**„Access“ settings group**
+**“Access” settings group**
 
 There are two access levels (administrator and installer) when configuring the E16T communicator:
 
@@ -495,7 +495,7 @@ There are two access levels (administrator and installer) when configuring the E
 !!! note
     Administrator and installer codes must be in six-digit or Latin
     characters.
-**„Output“ settings group**
+**“Output” settings group**
 
 - **OUT type** - choose output operation type from list (Disabled, LAN OK, Communication Trouble, Remote Control)**.**
 
@@ -508,9 +508,9 @@ There are two access levels (administrator and installer) when configuring the E
   - **Level -** a status will change and remain the same until the next command.
 - **Pulse time** – enter time the duration of the pulse, s.. OUT output will be triggered for the set time when the output mode is Pulse.
 
-### „Reporting“ windows 
+### “Reporting” windows 
 
-**„CMS Reporting“ tab**
+**“CMS Reporting” tab**
 
 <img alt="TrikdisConfig E16T Reporting window on the CMS Reporting tab. Primary and Backup are enabled; each shows Remote Host 0.0.0.0, Remote Port 0, TCP, and a masked encryption key. Primary PING Time is enabled at 30; Backup PING Time is unchecked. Settings shows TCP protocol TRK03 and MCI slave address 1. In SIA IP settings, Encryption enabled and Use time stamp are unchecked." src="./image30.webp" style="width:6.940944881889764in;height:4.051181102362205in" />
 
@@ -522,7 +522,7 @@ Messages to the monitoring station are transmitted with encryption and password 
 
 - For connection over IP – software receiver IPcom Windows/Linux, hardware IP/SMS receiver RL14 or multichannel receiver RM14.
 
-**„Primary“ settings group**
+**“Primary” settings group**
 
 - **Enable** – if the checkbox is selected, the main channel for sending event messages to the CMS (central monitoring station) is activated.
 
@@ -536,15 +536,15 @@ Messages to the monitoring station are transmitted with encryption and password 
 
 - **Encryption key** – 6-digit message encryption key. The key written to the communicator must match the receiver’s key.
 
-**„Backup“ settings group**
+**“Backup” settings group**
 
 Enable the backup channel mode to send events via backup channel if connection via primary channel is lost. Backup channel settings are same as described above.
 
-**„Settings“ settings group**
+**“Settings” settings group**
 
 - **TCP protocol** – select in which protocol the events should be sent.
 
-  **„SIA IP parameter“ settings group**
+  **“SIA IP parameter” settings group**
 
 Settings can be changed, when the DC-09_2007 or DC-09_2012 encoding for universal receivers is selected in the TCP protocol field.
 
@@ -560,13 +560,13 @@ Settings can be changed, when the DC-09_2007 or DC-09_2012 encoding for universa
 
 <img alt="TrikdisConfig E16T Reporting window, PROTEGUS service tab. Enable connection is checked, and the Service code field is masked." src="./image31.webp" style="width:6.940944881889764in;height:1.7716535433070866in" />
 
-**„Protegus service“ tab** **“Protegus service” settings group**
+**“Protegus service” tab** **“Protegus service” settings group**
 
 - **Enable connection** - enable Protegus service, E16T will be able to exchange data with Protegus app and to be remotely configured via ***TrikdisConfig*.**
 
 - **Service code -** 6-digit code for connecting to the Protegus app (default - 123456). If the Service code is changed, you will need to enter it, when adding the communicator to Protegus.
 
-### „Event Summary“ windows 
+### “Event Summary” windows 
 
 <img alt="TrikdisConfig E16T Event Summary window. Inputs IN 1 and IN 2 each have Contact ID 132 and Type NO, with Zone No. 001 and 002 respectively; Alarm and Restore are checked for both. The listed internal events—Transmission of the message failed, Periodic test report, System reset, Low Battery, and Battery Restore—have Contact IDs 350, 602, 305, 302, and 302. Their Enable boxes are unchecked. The first four rows are set to Event; Battery Restore is set to Restore." src="./image32.webp" style="width:6.940944881889764in;height:4.051181102362205in" />
 
@@ -576,7 +576,7 @@ Additional sensors can be connected to the communicator inputs. When the sensor 
 
 The event Contact ID codes that will be sent to the CMS and to the Protegus, when the event occurs will be indicated by ticking the checkbox.
 
-**„Input description“ settings group**
+**“Input description” settings group**
 
 - **Partition** – enter the partition number.
 
@@ -590,7 +590,7 @@ The event Contact ID codes that will be sent to the CMS and to the Protegus, whe
 
 - **Enable / Restore** – select **Restore** to receive report when input line will restore.
 
-**„Internal event description“ settings group**
+**“Internal event description” settings group**
 
 - **En** – checked event fields where messages will be sent to CMS and Protegus.
 
@@ -604,7 +604,7 @@ The event Contact ID codes that will be sent to the CMS and to the Protegus, whe
 
 ### Reset factory settings 
 
-To restore the communicator’s factory defaults, you need to click the **Restore** button in the TrikgisConfig window.
+To restore the communicator’s factory defaults, you need to click the **Restore** button in the TrikdisConfig window.
 
 <img alt="TrikdisConfig Default settings section. The Restore button is outlined in red above the Unique ID field." src="./image33.webp" style="width:6.937007874015748in;height:1.062992125984252in" />
 

@@ -15,7 +15,7 @@ Short steps to connect the E16 communicator to Paradox SP/SP+/MG/MG+ panels, con
 
 ## Quick configuration with *TrikdisConfig* software
 
-1. Download **TrikdisConfig** from [www.trikdis.com](http://www.trikdis.com) and install it.
+1. Download **TrikdisConfig** from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 2. Open the E16 casing with a flat-head screwdriver.
 
 ![Open the E16 casing](../../../../e16/image6.webp)

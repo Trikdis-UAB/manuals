@@ -8,7 +8,7 @@
 
 El comunicador está diseñado para transmitir mensajes sobre eventos del panel de control al Centro de Monitoreo y a la aplicación Protegus2.
 
-El comunicador celular GET se puede conectar directamente a los paneles de control (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) o a un comunicador telefónico (que admite el protocolo de comunicación Contact ID transmitido por tonos DTMF) del panel de control.
+El comunicador celular GET se puede conectar directamente a los paneles de control (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) o a un comunicador telefónico (que admite Contact ID transmitido por tonos DTMF o SIA FSK) del panel de control.
 
 Comunicador funciona con la aplicación Protegus2. Con Protegus2 los usuarios pueden controlar su sistema de alarma de forma remota y recibir notificaciones sobre eventos del sistema de seguridad. La aplicación Protegus2 funciona con todos los paneles de control de seguridad de varios fabricantes a los que está conectado el comunicador GET. El comunicador puede transmitir notificaciones de eventos a la CRA y trabajar con Protegus2 simultáneamente.
 
@@ -16,7 +16,7 @@ Comunicador funciona con la aplicación Protegus2. Con Protegus2 los usuarios pu
 
 El comunicador GET se puede conectar al bus serie (Serial bus) o al bus de teclado (Keypad bus) o al comunicador telefónico (TIP/RING) del panel de control.
 
-Los paneles DSC se pueden conectar al mismo tiempo al bus de teclado y a los terminales TIP/RING del panel. El bus de teclado se utiliza para el control y el estado del panel, y los eventos se envían con los códigos Contact ID propios del panel.
+Los paneles DSC se pueden conectar al mismo tiempo al bus de teclado y a los terminales TIP/RING del panel. El bus de teclado se utiliza para el control y el estado del panel, y los eventos se envían con los códigos Contact ID o SIA propios del panel.
 
 Envía eventos al receptor en una CRA:
 
@@ -203,7 +203,7 @@ Este manual es para comunicadores LTE.
     local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig? 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) (en la barra de búsqueda ponga TrikdisConfig) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del GET con el desatornillador de cabeza plana como se muestra a continuación:
 
@@ -227,11 +227,11 @@ A continuación, habrá una descripción de las opciones que necesitan ser confi
 
 <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. Las llamadas destacan Tipo de panel: 6. PARADOX SP+/MG+; Control directo: marcado; y el campo Contraseña de descarga de PC." src="./image8.webp" style="width:7.086614173228346in;height:2.0354330708661417in" />
 
-1.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+2.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
-2.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de seguridad) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
+3.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de seguridad) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
 
-3.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
+4.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
 
 Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**AUTO**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
 
@@ -244,9 +244,9 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 <img alt="TrikdisConfig, ventana «Informes para usuario», pestaña «Servicio PROTEGUS»: dos controles resaltados, la casilla «Activar conexión» (5) marcada y el campo «Código de acceso a Protegus» (6)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-4. Habilitar la conexión a la “**Servicio *Protegus”***.
+5. Habilitar la conexión a la “**Servicio *Protegus”***.
 
-2.  Cambie el “**Código de acceso a** **Protegus*” si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (сontraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2***.
+6.  Cambie el “**Código de acceso a** **Protegus*” si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (сontraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2***.
 
 **En la ventana de la “Configuración de la red”**
 
@@ -254,19 +254,19 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.
 
-3. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
+7. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
 
 <img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «SIM1»: cuatro campos resaltados. «PIN de la tarjeta SIM» (8), «APN» (9) con el valor «internet», «DNS 1» (10) vacío y «DNS 2» (11) vacío." src="./image11.webp" style="width:7.086614173228346in;height:2.8818897637795278in" />
 
 Si tiene una tarjeta SIM (o dos tarjetas SIM) insertada en su dispositivo, debe realizar las siguientes configuraciones:
 
-4. Ingrese el código PIN para la tarjeta SIM.
+8. Ingrese el código PIN para la tarjeta SIM.
 
-2.  Cambie el nombre “**APN”**, el “**APN”** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+9.  Cambie el nombre “**APN”**, el “**APN”** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
 
-3.  **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+10.  **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
 
-4.  **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+11.  **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
 
 **En la ventana de la “CRA informes”**
 
@@ -394,13 +394,13 @@ Siguiendo uno de estos diagramas provistos a continuación, conecte el comunicad
 <img class="wiring-diagram" alt="Diagrama de conexión: bus de datos del panel DSC a GET. RED a +DC (+12V), BLK a -DC, YEL a CLK y GRN a DATA." src="./wiring-dsc.webp" width="503" height="517" />
 
 !!! note "Nota"
-    Solo con el bus de teclado, el comunicador recibe del panel los estados generales de las zonas y no puede distinguir el tipo de zona (incendio, robo, fuga de agua, etc.). Todas las alarmas se envían como alarma general, Contact ID E130, y algunas CRA gestionan estos eventos de forma distinta a la del tipo de zona que realmente se activó. Para enviar los eventos con los códigos Contact ID propios del panel (por ejemplo, E110 para una alarma de incendio), conecte también los terminales TIP/RING; consulte la sección 3.2.1.2.
+    Solo con el bus de teclado, el comunicador recibe del panel los estados generales de las zonas y no puede distinguir el tipo de zona (incendio, robo, fuga de agua, etc.). Todas las alarmas se envían como alarma general, Contact ID E130, y algunas CRA gestionan estos eventos de forma distinta a la del tipo de zona que realmente se activó. Para enviar los eventos con los códigos Contact ID o SIA propios del panel (por ejemplo, E110 para una alarma de incendio), conecte también los terminales TIP/RING; consulte la sección 3.2.1.2.
 
 ##### Bus de teclado y TIP/RING
 
 <img class="wiring-diagram" alt="Diagrama de conexión: panel DSC a GET. Bus de datos: RED a +DC (+12V), BLK a -DC, YEL a CLK y GRN a DATA. Terminales del comunicador telefónico: TIP del panel a TIP de GET y RING del panel a RING de GET." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-El bus de teclado se utiliza para el control y el estado del panel: armado/desarmado remoto y estados de las particiones y las zonas. Los eventos se envían a través del comunicador telefónico del panel conectado a los terminales TIP/RING, por lo que llegan con los códigos Contact ID propios del panel. Mientras se utiliza TIP/RING, los eventos del bus de teclado no se envían por segunda vez.
+El bus de teclado se utiliza para el control y el estado del panel: armado/desarmado remoto y estados de las particiones y las zonas. Los eventos se envían a través del comunicador telefónico del panel conectado a los terminales TIP/RING, por lo que llegan con los códigos Contact ID o SIA propios del panel. Mientras se utiliza TIP/RING, los eventos del bus de teclado no se envían por segunda vez.
 
 Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del panel de control, debe realizar las siguientes configuraciones para el comunicador GET en la ventana “**Configuración del panel**”:
 

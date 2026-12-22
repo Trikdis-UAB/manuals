@@ -145,17 +145,17 @@ Siunčia įvykius į stebėjimo pulto imtuvą:
     Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 ## Greitas konfigūravimas su programa *<u>TrikdisConfig</u>*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite E16T dangtelį kaip parodyta žemiau:
 
 <img alt="Du E16 priekinio dangtelio nuėmimo piešiniai: plokščio atsuktuvo galas įkištas į viršutinę korpuso angą. Viename piešinyje rodyklė nukreipta į kairę, kitame – žemyn. Dešinėje atskirai parodyta USB Mini-B jungtis." src="./image5.webp" style="width:6.192913385826771in;height:1.6653543307086613in" />
 
-1.  Su USB Mini-B kabeliu sujunkite E16T su kompiuteriu.
+3.  Su USB Mini-B kabeliu sujunkite E16T su kompiuteriu.
 
-2.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys E16T konfigūravimo langą.
+4.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys E16T konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas E16T veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas E16T veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
 
 Žemiau aprašome nustatymus, kuriuos reikia pakeisti, kad komunikatorius pradėtų siųsti pranešimus į stebėjimo pultą ir kad apsaugos centralę būtų galima valdyti su Protegus programėle.
 
@@ -417,7 +417,7 @@ Sekite nurodymus žemiau, jei apsaugos centralė bus valdoma su E16T PGM išėji
     
     3.  E16T prijungtas prie interneto (prijungtas LAN kabelis).
         Indikatorius "NETWORK" šviečia žaliai, kai yra ryšys.
-1.  Parsisiųskite programa TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt).
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Įsitikinkite, kad komunikatorius E16T yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus.
 

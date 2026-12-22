@@ -14,7 +14,7 @@ Pasos breves para conectar el comunicador E16 a paneles DSC PowerSeries (PC585, 
 
 ## Configuración rápida con el software *TrikdisConfig*
 
-1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) e instálelo.
+1. Descargue **TrikdisConfig** de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 2. Abra la carcasa del E16 con un destornillador plano.
 
 ![Abrir la carcasa del E16](../../../../e16/image6.webp)

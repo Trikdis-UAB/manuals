@@ -321,11 +321,11 @@ Suraskite parinkčių juostoje Protegus2.
 
 <img alt="Protegus valdiklio pridėjimo ekranas. 4 kairėje: pasirinkite valdiklio 'WP17 Output5' parinkimo mygtuką. 5 dešinėje apačioje: spauskite 'PRIDĖTI VALDIKLĮ'." src="./image38.webp" style="width:2.7559055118110236in;height:2.232283464566929in" />
 
-3. Telefono ekrane atsiras ikona.
+6. Telefono ekrane atsiras ikona.
 
 <img alt="Žyma 6 Protegus 2 valdiklių pasirinkimo lange nurodo „Output5“ valdiklį su įjungimo mygtuku. Po juo „Switch Protegus 2“ rodomas kaip 1 x 1 valdiklis." src="./image39.webp" style="width:2.7559055118110236in;height:3.1141732283464565in" />
 
-4. Pereikite prie normalaus ekrano. Spustelkite ikoną.
+7. Pereikite prie normalaus ekrano. Spustelkite ikoną.
 
 <img alt="Telefono pradžios ekranas. Žyma 7 apibrėžia pilką „Output5“ valdiklį su įjungimo mygtuku šalia Protegus 2 programėlės piktogramos." src="./image40.webp" style="width:2.7559055118110236in;height:1.6456692913385826in" />
 
@@ -333,7 +333,7 @@ Ekrane atsiras apskritimas, kuriame bus atvaizduotas PGM suveikimas.
 
 <img alt="Telefono pradžios ekranas su pilku „Output5“ valdikliu šalia Protegus 2 programėlės piktogramos. Apačioje matomas didelis baltas apskritimas su pilku įjungimo mygtuku ir mažu atnaujinimo simboliu." src="./image41.webp" style="width:2.7559055118110236in;height:2.8818897637795278in" />
 
-5. Kai valdiklis prijungtas prie vartų automatikos su vartų būsenos indikacija, tai ikona atvaizduos atvirų/uždarų vartų būseną.
+8. Kai valdiklis prijungtas prie vartų automatikos su vartų būsenos indikacija, tai ikona atvaizduos atvirų/uždarų vartų būseną.
 
 <img alt="Telefono pradžios ekranas. Žyma 8 apibrėžia „Output5“ valdiklį, kurio įjungimo mygtukas žalias." src="./image42.webp" style="width:2.7559055118110236in;height:1.5393700787401574in" />
 
@@ -341,17 +341,17 @@ Ekrane atsiras apskritimas, kuriame bus atvaizduotas PGM suveikimas.
 
 Su TrikdisConfig galite pakeisti valdiklio GATOR WiFi nustatymus (jei gamyklinių nustatymų nepakanka) pagal žemiau pateiktus programos langų aprašymus.
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke, surinkę „TrikdisConfig“) ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite GATOR WiFi dangtelį, kaip parodyta žemiau:
 
 <img alt="Dviejuose brėžiniuose plokščias atsuktuvas įkištas ties GATOR WiFi dangtelio viršutiniu kraštu. Dešiniajame brėžinyje atsuktuvas juda žemyn, kairiajame dangtelis juda į kairę. Šalia įrenginio pažymėta USB Mini-B jungtis." src="./image43.webp" style="width:6.881889763779528in;height:1.8503937007874016in" />
 
-1.  Su USB Mini-B kabeliu prijunkite GATOR WiFi prie kompiuterio.
+3.  Su USB Mini-B kabeliu prijunkite GATOR WiFi prie kompiuterio.
 
-2.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir automatiškai atidarys GATOR WiFi konfigūravimo langą.
+4.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir automatiškai atidarys GATOR WiFi konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas GATOR WiFi veikimo parametrų reikšmes. Jei reikalaujama, įveskite administratoriaus arba instaliuotojo kodą iššokančiame lange.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas GATOR WiFi veikimo parametrų reikšmes. Jei reikalaujama, įveskite administratoriaus arba instaliuotojo kodą iššokančiame lange.
 
 !!! note "Pastaba"
     Nuspaudus mygtuką **Skaityti [F4]**, programa nuskaitys ir parodys
@@ -679,7 +679,7 @@ Prijunkite GATOR WiFi prie kompiuterio naudodami USB Mini-B kabelį. Valdiklio 
     
     2.  Prisiregistravęs prie Wi-Fi tinklo („**NETWORK**" LED šviečia žaliai
         ir mirksi geltonai).
-1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt).
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Įsitikinkite, kad valdiklis yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus2.
 

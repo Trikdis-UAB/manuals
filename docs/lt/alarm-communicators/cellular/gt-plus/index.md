@@ -8,7 +8,7 @@
 
 Komunikatorius GT+ skirtas perduoti įvykių pranešimus iš centralės į CSP ir Protegus2 programėlę.
 
-GT+ komunikatorių galima tiesiogiai prijungti prie centralės klaviatūros magistralės arba nuosekliosios magistralės (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) arba prie centralės telefono komunikatoriaus (kuris palaiko DTMF tonais perduodamą Contact ID ryšio protokolą).
+GT+ komunikatorių galima tiesiogiai prijungti prie centralės klaviatūros magistralės arba nuosekliosios magistralės (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) arba prie centralės telefono komunikatoriaus (kuris palaiko DTMF tonais perduodamą Contact ID arba SIA FSK).
 
 Komunikatorius perduoda visą informaciją apie įvykius į saugos tarnybos stebėjimo pulto (CSP) imtuvą.
 
@@ -18,7 +18,7 @@ Komunikatorius GT+ taip pat veikia su Protegus2 programėle. Su Protegus2 vartot
 
 Komunikatorius gali būti prijungtas prie centralės duomenų magistralės arba klaviatūros magistralės arba prie centralės telefono komunikatoriaus.
 
-DSC centrales galima prijungti kartu prie klaviatūros magistralės ir prie centralės TIP/RING gnybtų. Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti, o įvykiai siunčiami su pačios centralės Contact ID kodais.
+DSC centrales galima prijungti kartu prie klaviatūros magistralės ir prie centralės TIP/RING gnybtų. Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti, o įvykiai siunčiami su pačios centralės Contact ID arba SIA kodais.
 
 Siunčia įvykius į stebėjimo pulto imtuvą:
 
@@ -86,7 +86,7 @@ Veikia su Protegus2 programėle:
 
 DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu prie klaviatūros magistralės ir TIP/RING gnybtų (žr. p. 3.2.1).
 
-\*Kitų gamintojų centralės prie GT+ komunikatoriaus jungiasi per centralės TIP/RING gnybtus (kuris palaiko DTMF tonais perduodamą Contact ID ryšio protokolą).
+\*Kitų gamintojų centralės prie GT+ komunikatoriaus jungiasi per centralės TIP/RING gnybtus (kuris palaiko DTMF tonais perduodamą Contact ID arba SIA FSK).
 
 ### Komunikatoriaus modelio tipas
 
@@ -204,7 +204,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
     Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 ## Greitas konfigūravimas su programa *TrikdisConfig*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite*.*
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite*.*
 
 2.  Plokščiu atsuktuvu nuimkite GT+ dangtelį kaip parodyta žemiau:
 
@@ -247,21 +247,21 @@ Kai DSC centralė prijungta ir prie klaviatūros magistralės, ir prie TIP/RING 
 
 <img alt="TrikdisConfig GT+_M150 lango Pranešimai vartotojui kortelė PROTEGUS servisas. Pažymėtas langelis Leisti prisijungti; lauke PROTEGUS Cloud prieigos kodas parodyta pavyzdinė reikšmė 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.704724409448819in" />
 
-4. Pažymėkite varnele „**Leisti prisijungti**“ prie Protegus serviso.
+5. Pažymėkite varnele „**Leisti prisijungti**“ prie Protegus serviso.
 
-2.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456). Svarbu: jei pakeisite kodą naudodami TrikdisConfig, turėsite jį pakeisti ir programėlėje Protegus2.
+6.  Pakeiskite prisijungimo prie „**PROTEGUS Cloud prieigos kodą“**, jeigu norite, kad vartotojų prašytų jį suvesti pridedant sistemą Protegus2 programėlėje (gamyklinis – 123456). Svarbu: jei pakeisite kodą naudodami TrikdisConfig, turėsite jį pakeisti ir programėlėje Protegus2.
 
 **Lange „Tinklo nustatymai“:**
 
 <img alt="TrikdisConfig langas „Tinklo nustatymai“, kortelė „SIM1“: pažymėtas laukas „SIM kortelės PIN kodas“; pažymėtas laukas „APN“, įrašyta „internet“; pažymėti tušti laukai „DNS 1“ ir „DNS 2“." src="./image10.webp" style="width:7.086614173228346in;height:3.0196850393700787in" />
 
-3. Įveskite „**SIM kortelės PIN kodą**“.
+7. Įveskite „**SIM kortelės PIN kodą**“.
 
-2.  Pakeiskite **APN** vardą. **APN** rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
+8.  Pakeiskite **APN** vardą. **APN** rasite SIM operatoriaus interneto puslapyje. „Internet” yra universalus ir veikia daugelio operatorių tinkluose.
 
-3.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+9.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-4.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+10.  Gamykliškai nustatytas Google DNS serverio adresas. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB kabelį.
 
@@ -278,29 +278,29 @@ Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB 
 
 <img alt="TrikdisConfig GT+_M150 langas Centralės sąsaja. Tip/Ring sąsajos lauke Komunikacijos protokolas raudonai pažymėta reikšmė 2. AUTO." src="./image12.webp" style="width:7.086614173228346in;height:1.5866141732283465in" />
 
-1.  Jei komunikatorius prijungtas prie centralės TIP/RING gnybtų, tuomet reikia nustatyti „**AUTO**“.
+2.  Jei komunikatorius prijungtas prie centralės TIP/RING gnybtų, tuomet reikia nustatyti „**AUTO**“.
 
 <img alt="TrikdisConfig langas „Centralės sąsaja“, skiltis „Data/CLK sąsaja“: pažymėtas laukas „Centralės modelis“, pasirinkta „5. PARADOX SP/MG se“. Skiltyje „Tip/Ring sąsaja“ laukas „Komunikacijos protokolas“ rodo „1. DISABLED“." src="./image13.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-2. Komunikatorius yra prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. Pasirinkite „**Centralės modelį**“, kuris bus prijungtas prie komunikatoriaus.
+3. Komunikatorius yra prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. Pasirinkite „**Centralės modelį**“, kuris bus prijungtas prie komunikatoriaus.
 
 Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas“:
 
 <img alt="TrikdisConfig langas „Pranešimai į CSP“, kortelė „CSP nustatymai“, skiltis „Pirminis ryšio kanalas“: pažymėti laukai „Ryšio būdas“ („Išjungtas“), „Protokolas“, „Šifravimo raktas“, „Domenas arba IP“, „Prievadas“ ir „TCP ar UDP“ („TCP“). Žemiau taip pat pažymėta „Atsarginio kanalo režimas“ laukų grupė su tais pačiais nustatymais." src="./image14.webp" style="width:7.086614173228346in;height:3.374015748031496in" />
 
-3. **Ryšio būdas** – pasirinkite **IP** ryšio būdą.
+4. **Ryšio būdas** – pasirinkite **IP** ryšio būdą.
 
-2.  **Protokolas** – pasirinkite, kuria koduote turėtų būti siunčiami pranešimai: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į SUR-GARD imtuvus).
+5.  **Protokolas** – pasirinkite, kuria koduote turėtų būti siunčiami pranešimai: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į SUR-GARD imtuvus).
 
-3.  **Šifravimo raktas** – įrašykite šifravimo raktą, kuris yra nustatytas imtuve.
+6.  **Šifravimo raktas** – įrašykite šifravimo raktą, kuris yra nustatytas imtuve.
 
-4.  **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
+7.  **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
 
-5.  **Prievadas** – įrašykite imtuvo prievado (*angl. port*) numerį tinkle.
+8.  **Prievadas** – įrašykite imtuvo prievado (*angl. port*) numerį tinkle.
 
-6.  **TCP arba UDP** – pasirinkite, kuriuo protokolu (TCP arba UDP) turėtų būti siunčiami pranešimai.
+9.  **TCP arba UDP** – pasirinkite, kuriuo protokolu (TCP arba UDP) turėtų būti siunčiami pranešimai.
 
-7.  (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
+10.  (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
 
 **Lange „Tinklo nustatymai“:**
 
@@ -363,13 +363,15 @@ Sujunkite komunikatorių su centrale pagal vieną iš žemiau pateiktų prijungi
 <img class="wiring-diagram" alt="Prijungimo schema: DSC centralės klaviatūros magistralė prijungta prie GT+. RED jungiamas prie +DC, BLK – prie -DC, YEL – prie CLK, GRN – prie DATA." src="./wiring-dsc.webp" width="541" height="480" />
 
 !!! note "Pastaba"
-    Kai prijungta tik klaviatūros magistralė, komunikatorius gauna iš centralės bendras zonų būsenas ir negali atskirti zonos tipo (gaisro, įsilaužimo, vandens nuotėkio ir kt.). Visi aliarmai perduodami kaip bendras aliarmas, Contact ID E130, o kai kurie stebėjimo pultai tokius įvykius apdoroja kitaip nei iš tikrųjų suveikusios zonos tipo įvykius. Kad įvykiai būtų perduodami su pačios centralės Contact ID kodais (pvz., E110 gaisro aliarmui), prijunkite ir TIP/RING gnybtus, žr. p. 3.2.1.2.
+    Kai prijungta tik klaviatūros magistralė, komunikatorius gauna iš centralės bendras zonų būsenas ir negali atskirti zonos tipo (gaisro, įsilaužimo, vandens nuotėkio ir kt.). Visi aliarmai perduodami kaip bendras aliarmas, Contact ID E130, o kai kurie stebėjimo pultai tokius įvykius apdoroja kitaip nei iš tikrųjų suveikusios zonos tipo įvykius. Kad įvykiai būtų perduodami su pačios centralės Contact ID arba SIA kodais (pvz., E110 gaisro aliarmui), prijunkite ir TIP/RING gnybtus, žr. p. 3.2.1.2.
+
+    Dvilaidis dūmų daviklis, prijungtas prie centralės PGM2 gnybto (PGM2 parinktis 04), perduodamas kaip Contact ID E140, bendras aliarmas, o ne kaip gaisro aliarmas E111. Kad jis būtų perduodamas kaip gaisras, prijunkite ir TIP/RING gnybtus.
 
 ##### Klaviatūros magistralė ir TIP/RING
 
 <img class="wiring-diagram" alt="Prijungimo schema: DSC centralė prijungta prie GT+. Klaviatūros magistralė: RED jungiamas prie +DC (+12V), BLK – prie -DC, YEL – prie CLK, GRN – prie DATA. Telefoninio komunikatoriaus gnybtai: centralės TIP jungiamas prie GT+ TIP, centralės RING – prie GT+ RING." src="./wiring-dsc-tip-ring.webp" width="650" height="513" />
 
-Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti: per ją nuotoliniu būdu įjungiama ir išjungiama apsauga, gaunamos sričių ir zonų būsenos. Įvykiai perduodami per centralės telefoninį komunikatorių, prijungtą prie TIP/RING gnybtų, todėl jie siunčiami su pačios centralės Contact ID kodais. Kol naudojami TIP/RING gnybtai, įvykiai iš klaviatūros magistralės antrą kartą nesiunčiami.
+Klaviatūros magistralė naudojama centralei valdyti ir jos būsenai stebėti: per ją nuotoliniu būdu įjungiama ir išjungiama apsauga, gaunamos sričių ir zonų būsenos. Įvykiai perduodami per centralės telefoninį komunikatorių, prijungtą prie TIP/RING gnybtų, todėl jie siunčiami su pačios centralės Contact ID arba SIA kodais. Kol naudojami TIP/RING gnybtai, įvykiai iš klaviatūros magistralės antrą kartą nesiunčiami.
 
 Kai komunikatorius prijungtas prie centralės klaviatūros magistralės ir TIP/RING gnybtų, tuomet lange „**Centralės sąsaja**“ GT+ reikia nustatyti:
 
@@ -1133,7 +1135,7 @@ Kitas būdas atkurti gamyklinius nustatymus.
 
 Komunikatoriaus maitinimas įjungtas. Paspauskite ir palaikykite mygtuką „RESET“ komunikatoriaus plokštėje. Laikykite nuspaustą „RESET“ mygtuką 10 sekundžių, kol LED indikatoriai („NETWORK“, „POWER“, „TROUBLE“) išsijungs ir užsidegs indikatorius „POWER“. Atleiskite mygtuką "RESET". Komunikatoriaus gamykliniai nustatymai atkurti.
 
-1.  <span id="_Toc208219746"></span>**Nuotolinis veikimo parametrų nustatymas**
+## Nuotolinis veikimo parametrų nustatymas
 
 !!! note "Pastaba"
     Nuotolinis konfigūravimas veiks tik tuomet, kai GT+:
@@ -1147,7 +1149,7 @@ Komunikatoriaus maitinimas įjungtas. Paspauskite ir palaikykite mygtuką „RES
     
     4.  Prisiregistravęs prie tinklo („NETWORK" LED šviečia žaliai ir mirksi
         geltonai).
-2. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
+1. Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
 2.  Lauke „**Nuotolinė prieiga“** įveskite komunikatoriaus „*IMEI/Unikalus ID“* numerį. Šį numerį rasite ant įrenginio pakuotės ir nugarėlės lipduko.
 

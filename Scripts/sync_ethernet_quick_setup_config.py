@@ -21,7 +21,7 @@ E16T_FILE = ROOT / "docs/en/alarm-communicators/ethernet/quick-setup/e16t/index.
 
 E16_SECTION = """## Quick configuration with *TrikdisConfig* software
 
-1. Download **TrikdisConfig** from [www.trikdis.com](http://www.trikdis.com) and install it.
+1. Download **TrikdisConfig** from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 2. Open the E16 casing with a flat-head screwdriver.
 
 ![Open the E16 casing](../../../../e16/image6.png)
@@ -86,7 +86,7 @@ After finishing configuration, click **Write [F5]** and disconnect the USB cable
 
 E16T_SECTION = """## Quick configuration with *TrikdisConfig* software
 
-1. Download **TrikdisConfig** from [www.trikdis.com](http://www.trikdis.com) and install it.
+1. Download **TrikdisConfig** from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 2. Open the E16T casing with a flat-head screwdriver.
 
 ![Open the E16T casing](../../../e16t/image5.png)

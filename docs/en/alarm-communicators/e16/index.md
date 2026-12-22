@@ -174,7 +174,7 @@ Sends events to monitoring station receiver:
     Order the necessary components separately from your local distributor.
 ## Quick configuration with *TrikdisConfig* software 
 
-1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Open the casing of the E16 with a flat-head screwdriver as shown below:
 
@@ -249,9 +249,9 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
     If you selected the **DC-09** protocol, additionally enter object, line
     and receiver numbers in the **Settings** tab of the **CMS reporting**
     window.
-7. (Recommended) Configure **Primary channel Backup** settings.
+9. (Recommended) Configure **Primary channel Backup** settings.
 
-2.  (Recommended) Configure **Parallel Channel** and its **Parallel Channel** **Backup** settings.
+10.  (Recommended) Configure **Parallel Channel** and its **Parallel Channel** **Backup** settings.
 
 After finishing configuration, click **Write [F5]** and disconnect the USB cable.
 
@@ -366,7 +366,7 @@ With relay contacts you can control (turn on/off) various electronic appliances.
 
 ### Schematics for connecting iO series expansion modules
 
-If more inputs or outputs need to be connected to the communicator, or if you want to connect a temperature sensor, connect the TRIKDIS iO series wired or wireless output expander. Configuration of expander modules connected to the E16 is described in chapter 6.6 ““RS485 modules” window”.
+If more inputs or outputs need to be connected to the communicator, or if you want to connect a temperature sensor, connect the TRIKDIS iO series wired or wireless output expander. Configuration of expander modules connected to the E16 is described in chapter 6.7 ““RS485 modules” window”.
 
 <img alt="Wiring diagram: control panel to E16, iO, iO-8 and iO-MOD. Power (+12 V): +AUX to each +DC; -AUX to each -DC. RS485: E16 A RS485 to each A (RS485); B RS485 to each B (RS485). Wireless: iO-MOD to iO-WL, up to 300 m. Separate 12-28 V DC, 0,5 A supply to iO-WL +DC and -DC. DS18B20 or DS18S20 sensor: Vdd+ to +5 V, DQ to 1-Wire, COM to COM." src="./image20.webp" style="width:7.0875in;height:3.4944444444444445in" />
 
@@ -381,7 +381,7 @@ To start the communicator, turn on the security control panel’s power supply. 
 !!! note
     If you see a different LED indication, it indicates a certain
     malfunction. Diagnose it by following the LED indication table in
-    chapter 1.5 "LED indication of operation". / If the E16 indication
+    chapter 1.6 "LED indication of operation". / If the E16 indication
     does not illuminate at all, check the power supply and connections.
 ## Programming the control panel 
 
@@ -478,7 +478,7 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 
-3.  When using the „Remote Arm/Disarm“ function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
+3.  When using the “Remote Arm/Disarm” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
 
 Exit the programming mode. In keypad press [\*][9][9]
 
@@ -520,7 +520,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/e16-add-system-qr-phone.webp){ .trik-mob-img }
 
-4.  Enter the system „Name”. Click "Next".
+4.  Enter the system “Name”. Click "Next".
 
 ![Protegus2 app 'Add new system' page: Name E16, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/e16-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -531,14 +531,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a E16 PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/e16-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/e16-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -570,7 +570,7 @@ After connecting the E16 and clicking **Read [F4], *TrikdisConfig*** will provid
 | Status        | Operating condition                                |
 | Device        | Device type (E16 should be shown)            |
 | SN            | Device serial number                               |
-| BL            | Browser version                                    |
+| BL            | Bootloader version                                 |
 | FW            | Device firmware version                            |
 | HW            | Device hardware version                            |
 | Status        | Connection to program type (via USB or remote)     |

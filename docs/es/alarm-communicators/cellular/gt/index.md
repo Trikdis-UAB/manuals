@@ -205,7 +205,7 @@ Este manual es para comunicadores 4G.
     Puede solicitar los materiales necesarios a su proveedor local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig? 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) (en la barra de búsqueda ponga TrikdisConfig) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del GT con el desatornillador de cabeza plana como se muestra a continuación:
 
@@ -229,11 +229,11 @@ A continuación, habrá una descripción de las opciones que necesitan ser confi
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Tipo de panel, cuyo valor visible es 5. PARADOX SP/MG se; la 3 señala la casilla Control directo marcada y la 4 el campo Contraseña de descarga de PC." src="./image8.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-1.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+2.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
-2.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de control) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
+3.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de control) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
 
-3.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
+4.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
 
 Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**Dual tone**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
 
@@ -247,21 +247,21 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 <img alt="TrikdisConfig, «Informes para usuario», pestaña «Servicio PROTEGUS»: casilla «Activar conexión» marcada y resaltada; campo «Código de acceso a Protegus» con un código introducido y resaltado." src="./image9.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-4. Habilitar la conexión a la “**Servicio Protegus**”.
+5. Habilitar la conexión a la “**Servicio Protegus**”.
 
-2.  Cambie el Código de acceso de la nube para iniciar sesión con Protegus si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (contraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
+6.  Cambie el Código de acceso de la nube para iniciar sesión con Protegus si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (contraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
 
 **En la ventana de la “Configuración de la red”**
 
 <img alt="TrikdisConfig, ventana Configuración de la red, pestaña SIM1. Las llamadas 7 a 10 señalan, respectivamente, PIN de la tarjeta SIM con valor 1111, APN con valor internet, DNS 1 vacío y DNS 2 vacío." src="./image10.webp" style="width:7.086614173228346in;height:2.62992125984252in" />
 
-3. Ingrese el código PIN para la tarjeta SIM.
+7. Ingrese el código PIN para la tarjeta SIM.
 
-2.  Cambie el nombre **APN**, el **APN** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+8.  Cambie el nombre **APN**, el **APN** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
 
-3.  **DNS1** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
+9.  **DNS1** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
-4.  **DNS2** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
+10.  **DNS2** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
 Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte el cable USB.
 
@@ -273,35 +273,35 @@ Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte
 
 **En la ventana de “Ajustes del sistema”:**
 
-<img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Protocolo de comunicación en la sección TLC, ajustado a 2. Dual Tone." src="./image11.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
+<img alt="TrikdisConfig para GT_M150, ventana Ajustes del sistema. La llamada 1 señala el campo Número de objeto, con el valor de ejemplo 561234." src="./system-settings-object-id.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
 1.  Ingrese el **Número de objeto** (**No utilice números de objeto FFFE, FFFF**.).
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Protocolo de comunicación en la sección TLC, ajustado a 2. Dual Tone." src="./image11.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**Dual tone**”.
+2.  Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**Dual tone**”.
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 3 resalta Tipo de panel, cuyo valor visible es 5. PARADOX SP/MG se." src="./image12.webp" style="width:7.086614173228346in;height:1.6181102362204725in" />
 
-2. Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+3.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
 En la ventana de opciones de “Ajustes CRA” para el “Canal de comunicación principal”:
 
 <img alt="TrikdisConfig, «CRA informes», pestaña «CRA ajustes»: en «Canal de comunicación principal», «Modo» muestra «Desactivar», «Protocolo» está vacío, «Clave de encriptación» contiene una clave y la casilla «hex» está desmarcada, «Dominio o IP» y «Puerto» están vacíos, y «TCP o UDP» muestra «TCP»; todos estos campos están resaltados. Debajo, «Modo del canal de reserva» repite los mismos campos, también resaltados. A la derecha, «Segundo canal» muestra «Tipo de comunicación» en «Desactivar», sin resaltar." src="./image13.webp" style="width:7.086614173228346in;height:3.3503937007874014in" />
 
-3. **Modo** – seleccione el método de conexión IP.
+4.  **Modo** – seleccione el método de conexión IP.
 
-2.  **Protocolo** – seleccione el tipo de protocolo para mensajes de evento: **TRK8** (para los receptores de TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
+5.  **Protocolo** – seleccione el tipo de protocolo para mensajes de evento: **TRK8** (para los receptores de TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
 
-3.  **Clave de encriptación** – Ingrese la llave de encriptación que está establecida en el receptor.
+6.  **Clave de encriptación** – Ingrese la llave de encriptación que está establecida en el receptor.
 
-4.  **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
+7.  **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
 
-5.  **Puerto** – ingrese el número de puerto de la red del receptor.
+8.  **Puerto** – ingrese el número de puerto de la red del receptor.
 
-6.  **TCP o UDP** – elija un protocolo de transmisión de evento (TCP o UDP, en donde se transmitirán los eventos.
+9.  **TCP o UDP** – elija un protocolo de transmisión de evento (TCP o UDP, en donde se transmitirán los eventos.
 
-7.  (Recomendado) Realice ajustes para el “**Modo del canal de reserva**”.
+10. (Recomendado) Realice ajustes para el “**Modo del canal de reserva**”.
 
 **En la ventana de “Configuración de la red”:**
 

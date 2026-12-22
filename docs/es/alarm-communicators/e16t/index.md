@@ -149,17 +149,17 @@ Funciona con la aplicación Protegus:
 
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig? 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) (en la barra de búsqueda ponga TrikdisConfig) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del E16T con el desatornillador de cabeza plana como se muestra a continuación:
 
 <img alt="Dos dibujos muestran un desatornillador de cabeza plana introducido en la pequeña ranura del borde superior de la cubierta del E16T. En el primer dibujo aparece una flecha hacia la izquierda y, en el segundo, una flecha hacia abajo junto al desatornillador. Un detalle separado etiqueta el conector USB Mini-B." src="./image6.webp" style="width:5.503937007874016in;height:1.4803149606299213in" />
 
-1.  Usando el cable USB mini-B conecte el E16T a la computadora.
+3.  Usando el cable USB mini-B conecte el E16T a la computadora.
 
-2.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el comunicador conectado y abrirá una ventana para su configuración.
+4.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el comunicador conectado y abrirá una ventana para su configuración.
 
-3.  De clic en **Leer [F4]** para leer la información sobre los parámetros del comunicador e ingrese el código del Administrador o del Instalador en la ventana saliente.
+5.  De clic en **Leer [F4]** para leer la información sobre los parámetros del comunicador e ingrese el código del Administrador o del Instalador en la ventana saliente.
 
 A continuación, habrá una descripción de las opciones que necesitan ser configurados para el comunicador, para que este empiece a enviar notificaciones al CRA y para permitir que el control de seguridad sea controlado por la app de Protegus.
 

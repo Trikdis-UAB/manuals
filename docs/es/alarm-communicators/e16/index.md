@@ -173,7 +173,7 @@ Funciona con la aplicación Protegus2:
     local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig?
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) (en la barra de búsqueda ponga TrikdisConfig) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del E16 con el desatornillador de cabeza plana como se muestra a continuación:
 
@@ -248,9 +248,9 @@ En la ventana de opciones de “CRA ajustes” para el “Canal de comunicación
 !!! note "Nota"
     SI usted seleccione el protocolo DC-09, adicionalmente en la pestaña de
     Opciones ingrese los números del objeto, línea y receptor.
-7. (Recomendado) Configure las opciones de respaldo del canal primario.
+9. (Recomendado) Configure las opciones de respaldo del canal primario.
 
-2.  (Recomendado) Configure el canal paralelo y su configuración de canal de respaldo paralelo.
+10.  (Recomendado) Configure el canal paralelo y su configuración de canal de respaldo paralelo.
 
 Cuando la configuración esté lista, de clic en **Escribir [F5]** y desconecte el cable USB.
 

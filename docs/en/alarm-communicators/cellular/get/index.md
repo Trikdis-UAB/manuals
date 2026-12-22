@@ -8,7 +8,7 @@
 
 The communicator is designed to transmit event messages from the control panel to the CMS (Central Monitoring Station) and the Protegus2 application.
 
-Cellular/Ethernet communicator GET can be directly connected to DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell control panels. The communicator can also be connected to the telephone communicators (which supports the Contact ID communication protocol transmitted by DTMF tones) of control panels.
+Cellular/Ethernet communicator GET can be directly connected to DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell control panels. The communicator can also be connected to the telephone communicators (which support Contact ID transmitted by DTMF tones, or SIA FSK) of control panels.
 
 Communicator transmits full event information to the Central Monitoring Station.
 
@@ -18,7 +18,7 @@ Communicator works with Protegus2 application. With Protegus2 users can control 
 
 **Connects to the control panel's serial or keyboard bus or telephone line (TIP/RING).**
 
-DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID codes.
+DSC panels can be connected to the keypad bus and the panel's TIP/RING terminals together. The keypad bus is used for control and panel status, and events are reported with the panel's own Contact ID or SIA codes.
 
 Sends events to monitoring station receiver:
 
@@ -224,7 +224,7 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
 === "TrikdisConfig"
 
-    1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) (type “TrikdisConfig” in the search field) and install it.
+    1.  Download **TrikdisConfig** configuration software from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
     2.  Open the casing of the communicator with a flat-head screwdriver as shown below:
 
@@ -297,9 +297,9 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
     <img alt="TrikdisConfig software, User reporting window, PROTEGUS Cloud tab, two highlighted fields: Enable connection (5) checkbox ticked, PROTEGUS Cloud access Code (6) set to 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9606299212598426in" />
 
-    4. Tick the checkbox “**Enable connection”** to the Protegus Cloud.
+    5. Tick the checkbox “**Enable connection”** to the Protegus Cloud.
 
-    2.  Change the “**PROTEGUS Cloud access Code”** for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456).
+    6.  Change the “**PROTEGUS Cloud access Code”** for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456).
 
     **In “Network settings” window:**
 
@@ -307,17 +307,17 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
     These settings must be made if the communicator is connected to a LAN network.
 
-    3. Check “**Use DHCP”** the box so that the communicator automatically reads the computer network settings (subnet mask, gateway) and is assigned an IP address.
+    7. Check “**Use DHCP”** the box so that the communicator automatically reads the computer network settings (subnet mask, gateway) and is assigned an IP address.
 
     <img alt="TrikdisConfig software, Network settings window, SIM1 tab, four highlighted fields: SIM card PIN (8) set to 1111, APN (9) set to 'internet', DNS 1 (10) and DNS 2 (11) left blank." src="./image11.webp" style="width:7.086614173228346in;height:2.9173228346456694in" />
 
     These settings must be made if the SIM (or two SIM cards) card is inserted into the communicator.
 
-    4. Enter “**SIM card PIN”** code.
+    8. Enter “**SIM card PIN”** code.
 
-    2.  Change “**APN”** name. “**APN”** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
+    9.  Change “**APN”** name. “**APN”** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-    3.  **DNS1, DNS2**: Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+    10.  **DNS1, DNS2**: Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
     **In “CMS reporting” window:**
 
@@ -344,7 +344,7 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
         - **Communication type**: **IP**.
         - **Domain or IP** and **Port** of the receiver.
         - **TCP or UDP**.
-        - **Protocol**: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GUARD receivers).
+        - **Protocol**: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GARD receivers).
         - The encryption key that is set in the receiver: **TRK encryption key** for TRK protocols; for DC-09, turn on **Enable encryption key** and enter the **DC-09 encryption key**.
 
     4.  (Recommended) Set up the **Backup channel** the same way.
@@ -383,7 +383,7 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
     4. **Communication type** - select the **IP** connection method.
 
-    2.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GUARD receivers).
+    2.  **Protocol** - select the protocol type for event messages: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GARD receivers).
 
     3.  **Encryption key** - enter the encryption key that is set in the receiver.
 
@@ -474,13 +474,13 @@ Following one of the schematics provided below, connect communicator to the cont
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel keypad bus to GET. RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note
-    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.3.1.2.
+    With the keypad bus only, the communicator receives general zone states from the panel and cannot tell the zone type (fire, burglary, water leak, etc.). All alarms are reported as a general alarm, Contact ID E130, and some monitoring stations handle these events differently from the zone type that was actually triggered. To report events with the panel's own Contact ID or SIA codes (for example E110 for a fire alarm), connect the TIP/RING terminals as well, see 3.3.1.2.
 
 ##### Keypad bus and TIP/RING
 
 <img class="wiring-diagram" alt="Wiring diagram: DSC panel to GET. Keypad bus: RED to +DC (+12V), BLK to -DC, YEL to CLK, GRN to DATA. Telephone line communicator terminals: panel TIP to GET TIP, panel RING to GET RING." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
+The keypad bus is used for control and panel status: remote arm/disarm, partition and zone states. Events are reported through the panel's dialer connected to the TIP/RING terminals, so they are sent with the panel's own Contact ID or SIA codes. Events from the keypad bus are not sent a second time while TIP/RING is used.
 
 When connecting the communicator to the keypad bus and the TIP/RING terminals of the control panel, you must make the following settings for the GET communicator in the “**Panel settings**” window:
 
@@ -569,7 +569,7 @@ The communicator is connected to the telephone communicator (TIP/RING terminals)
 
 ### Schematics for input connection 
 
-The communicator has 2 universal input / output terminals that can be set to input IN mode. NC, NO, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL circuits can be connected to the input terminal. The input type can be changed in the TrikdisConfig window „**IN/OUT” -> “Type”**, or in the Protegus app under **Advanced settings → IN/OUT**, terminal **1** or **2** **→ Type**.
+The communicator has 2 universal input / output terminals that can be set to input IN mode. NC, NO, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL circuits can be connected to the input terminal. The input type can be changed in the TrikdisConfig window “**IN/OUT” -> “Type”**, or in the Protegus app under **Advanced settings → IN/OUT**, terminal **1** or **2** **→ Type**.
 
 Connect the input according to the selected input type (NO, NC, NC/EOL, NO/EOL, NO/DEOL, NC/DEOL), as shown in the schemes below:
 
@@ -596,7 +596,7 @@ To start the communicator, turn on the security control panel’s power supply. 
     recommend to select a different place to install the communicator, or to
     use a more sensitive cellular antenna. / If you see a different LED
     indication, it indicates a certain malfunction. Diagnose it by following
-    the LED indication table in chapter 1.6 "LED indication of
+    the LED indication table in chapter 1.7 "LED indication of
     operation". / If the GET indication does not illuminate at all,
     check the power supply and connections.
 ## Programming the control panel 
@@ -720,7 +720,7 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 
-3.  When using the „Remote Arm/Disarm“ function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
+3.  When using the “Remote Arm/Disarm” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
 
 Exit the programming mode. In keypad press [\*][9][9].
 
@@ -848,7 +848,7 @@ With Protegus2 users will be able to control their alarm system remotely. They w
 
 ![Protegus2 app 'Scan QR code' page for adding a system: empty Unique ID/IMEI field, OR, a Scan QR Code button, the note 'Scan the QR code or fill in the text field.' and a drawing of the product label with its QR code highlighted. Buttons: Cancel, Next.](./protegus-app/get-add-system-qr-phone.webp){ .trik-mob-img }
 
-4. Enter the system „**Name**”. Click "**Next**".
+4. Enter the system “**Name**”. Click "**Next**".
 
 ![Protegus2 app 'Add new system' page: Name GET, a Background colour circle and Time zone Europe/Vilnius. Buttons: Cancel, Next.](./protegus-app/get-add-system-details-phone.webp){ .trik-mob-img }
 
@@ -859,14 +859,14 @@ With Protegus2 users will be able to control their alarm system remotely. They w
     has to be set to keyswitch mode.
 Follow the instructions below if the security control panel will be controlled with a GET PGM output, turning on/off the control panel keyswitch zone.
 
-1.  Click „**Continue**“.
+1.  Click “**Continue**”.
 
 ![Protegus2 app page 'The system is not controlled remotely': a communicator drawing beside a puzzled person, 'What do you need to know!' and the note that the output must be connected to the security system input terminal and Protegus2 configured to arm or disarm the system. Button: Continue.](./protegus-app/get-add-system-indirect-phone.webp){ .trik-mob-img }
 
 2. Enter “**Area name**”. Enable PGM output control using the Protegus2 application.
 3. Select “**Pulse**” or “**Level**”, depending on how the keyswitch zone type is configured. If necessary, you can change the "**Pulse**" interval.
 
-4.  Click „**Save**“.
+4.  Click “**Save**”.
 
 ![Protegus2 app 'Add new area' page: Area number 1, Area name Home, 'Autoarm this area when arming area' Not used, 'Autodisarm when disarming area' off, 'Control with Protegus2' on, Assigned Output PGM1, Pulse selected with Pulse interval in seconds 3, Level not selected. Buttons: Cancel, Save.](./protegus-app/get-add-system-area-phone.webp){ .trik-mob-img }
 
@@ -1014,7 +1014,7 @@ The communicator is connected to the control panel via a Serial Bus.
 
 Events can be sent over several channels of communication. The primary and parallel communication channels can operate simultaneously, this way the communicator can send events to two receivers at the same time. Backup channels can be assigned for both primary and parallel channels, which will be used when the connection via the primary or parallel channel is interrupted.
 
-Communication is encoded and password protected. With the TRK protocols, a TRIKDIS receiver is required for receiving and sending event information to the monitoring programs (DC-09 and TL150 are for universal and SUR-GUARD receivers, see **Protocol** below):
+Communication is encoded and password protected. With the TRK protocols, a TRIKDIS receiver is required for receiving and sending event information to the monitoring programs (DC-09 and TL150 are for universal and SUR-GARD receivers, see **Protocol** below):
 
 - **For connection over IP** - software receiver IPcom Windows/Linux, hardware IP/SMS receiver RL14 or multichannel receiver RM14.
 
@@ -1041,7 +1041,7 @@ Communication is encoded and password protected. With the TRK protocols, a TRIKD
 
 - **Communication type** - select the method of communication with the monitoring station receiver (**IP).**
 
-- **Protocol** - select in which coding the events should be sent: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GUARD receivers).
+- **Protocol** - select in which coding the events should be sent: **TRK8** (to TRIKDIS receivers), **DC-09_2007** or **DC-09_2012** (to universal receivers), **TL150** (to SUR-GARD receivers).
 
 - **Encryption key** (**TRK encryption key**; for DC-09 protocols, **Enable encryption key** and **DC-09 encryption key**, with **HEX** for a key in hexadecimal) - message encryption key. The key written to the communicator must match the receiver’s key. In the Protegus app, the TRK encryption key takes up to 6 characters and the DC-09 encryption key up to 16 (32 in HEX).
 
