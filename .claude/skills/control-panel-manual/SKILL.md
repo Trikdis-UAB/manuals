@@ -12,6 +12,14 @@ anything for another panel: copy its structure and tone, not its facts.
 Read `agents.md` first (repo rules: verification, PR or `main`, deploy). Also
 `NOTES/agent-lessons/who-confirms-product-facts.md` (who answers what).
 
+## Before the first edit: check that you can push
+
+Run `git push --dry-run origin HEAD` on the manual's branch. If it is refused, tell the person now,
+not after the work is done. A cloud session (**Cloud** in the desktop app, or claude.ai/code in a
+browser) can't push here, because the Claude GitHub App isn't installed on the organization. Ask them
+to start a new session in the Claude desktop app's **Code** tab with **Local** selected and to sign in
+to GitHub with their own account. (Dec 2026: a finished SP5 review had to be emailed as a patch.)
+
 ## Page structure
 
 H2 sections, in this order:
