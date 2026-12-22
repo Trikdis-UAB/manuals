@@ -1478,6 +1478,7 @@ Med Protegus2 kan användarna styra sitt larmsystem på distans. De kan också s
         <img src="./protegus-ios.webp" alt="Märket ”Get it on iTunes” för att ladda ned iOS-appen Protegus2." style="height:50px;">
       </a>
     </div>
+
 2. Logga in med ditt användarnamn och lösenord, eller registrera dig och skapa ett nytt konto.
 
 2.  Tryck på ”Add new system” och ange *CG17*:s IMEI-kod i fältet ”Unique ID”. Numret finns på enheten och på etiketten på förpackningen.

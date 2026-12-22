@@ -200,6 +200,45 @@ def scan(lines: list[str], offset: int, indent: int, section: str, runs: list[Ru
     flush_runs()
 
 
+def swallowed_items(path: Path) -> list[tuple[int, str]]:
+    """Numbered steps that do not render as steps because no blank line
+    separates them from the block above. Checked against Python-Markdown with
+    the site's extensions: a step line directly under an image line, a bold
+    line, plain text, a bullet, an HTML block or a later paragraph of the step
+    before it is kept as text of that block ("swallowed": CG17 "2. Log in" ran
+    into step 1 after the app-store badges). Directly under a nested numbered
+    list it becomes an item of that nested list ("nested"). Directly under an
+    item's own first paragraph, a heading or a note it is fine."""
+    lines = path.read_text(encoding="utf-8").split("\n")
+    out = []
+    in_fence = False
+    for i, ln in enumerate(lines):
+        if FENCE.match(ln):
+            in_fence = not in_fence
+        if in_fence or i == 0 or not OL_ITEM.match(ln) or not lines[i - 1].strip():
+            continue
+        if HEADING.match(lines[i - 1]) or lines[i - 1].lstrip().startswith("|"):
+            continue
+        s = i - 1  # first line of the paragraph directly above
+        while s > 0 and lines[s - 1].strip():
+            s -= 1
+        opener = lines[s]
+        if OL_ITEM.match(opener) or HEADING.match(opener) or CONTAINER.match(opener):
+            continue  # the item's own paragraph (tight list), or a heading / note
+        if opener.startswith("    "):
+            # Indented: belongs to whatever unindented block is above.
+            k = s - 1
+            while k >= 0 and (not lines[k].strip() or lines[k].startswith("    ")):
+                k -= 1
+            if k >= 0 and CONTAINER.match(lines[k]):
+                continue  # last paragraph of a note or tab ends at the step: fine
+            if OL_ITEM.match(opener[4:]) and not opener[4:].startswith(" "):
+                out.append((i + 1, "nested"))
+                continue
+        out.append((i + 1, "swallowed"))
+    return out
+
+
 def check_file(path: Path) -> list[Run]:
     lines = path.read_text(encoding="utf-8").split("\n")
     runs: list[Run] = []
@@ -286,6 +325,10 @@ def main() -> int:
             flag = "STRICT" if strict else "loose"
             detail = "; ".join(p + ("" if st else "*") for p, st in probs)
             print(f"{page}:{first}\t{flag}\t{run.section[:50]}\t{run.rendered()}\t{detail}")
+    for page in iter_pages(args.targets):
+        for ln, kind in swallowed_items(page):
+            total += 1
+            print(f"{page}:{ln}\t{kind.upper()}\tno blank line above this step; add one")
     print(f"# {total} section(s) with out-of-order numbers "
           "(I image, B bold heading, T text, N note/tab; * = across text or a note)", file=sys.stderr)
     return 0

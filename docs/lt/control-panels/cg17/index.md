@@ -828,7 +828,8 @@ Kontaktinių raktų registravimas su skaitytuvu TM17.
 
 5.  Norint ištrinti visus raktus (ir pagrindinį), reikia palaikyti **„Pagrindinį raktą“** priglaudus prie skaitytuvo ne trumpiau 20 s.
 
-    Kontaktinių raktų registravimas su iButton raktų skaitytuvu.
+Kontaktinių raktų registravimas su iButton raktų skaitytuvu.
+
 1.  Jei „iButton raktai“ sąrašas tuščias, pirmas priregistruotas raktas įrašomas į pirmąją sąrašo eilutę ir jam priskiriama „**Pagrindinio rakto“** funkcija.
 
 2.  Norint įjungti kontaktinių raktų registravimo režimą, reikia „**Pagrindinį raktą**“ priglausti prie raktų skaitytuvo ir palaikyti jį ne trumpiau nei 10 sekundžių.
@@ -1539,6 +1540,7 @@ Su Protegus2 vartotojai galės valdyti savo signalizaciją nuotoliniu būdu. Jie
         <img src="./protegus-ios.webp" alt="Download on the App Store" style="height:50px;">
       </a>
     </div>
+
 2. Prisijunkite savo vartotojo vardu ir slaptažodžiu arba registruokitės ir susikurkite naują paskyrą.
 
 2.  Paspauskite „Pridėti sistemą“ ir įveskite *CG17* „Unikalus ID“ numerį. Šį numerį rasite ant gaminio arba pakuotės lipduko.
