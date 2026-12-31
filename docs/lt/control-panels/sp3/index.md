@@ -18,7 +18,7 @@ Neradote atsakymo į savo klausimą? Susisiekite el. paštu [support@trikdis.lt]
 
 ## Aprašymas
 
-Apsaugos centralė *“FLEXi” SP3 – tai apsaugos ir gaisro signalizavimo sistema, kurioje, priklausomai nuo aparatinės įrangos revizijos, integruotas WiFi modulis, 2G/4G mobiliojo ryšio modemas ir (arba) laidinio LAN tinklo jungtis. Centralė leidžia sukurti į 8 sritis sugrupuotų 64 laidinių ir bevielių zonų sistemą. Patalpų apsaugą galima valdyti tiek nuotoliniu būdu (su mobiliąja programa Protegus2, SMS, skambučiu), tiek klaviatūromis ir RFID. Informacija apie sistemos būklę gali būti siunčiama į saugos tarnybos centralizuoto stebėjimo pultą (CSP) ir objekto šeimininkui į programėlę Protegus2* per WiFi ir (arba) per mobiliojo interneto tinklus, jei įdėta SIM kortelė.
+Apsaugos centralė *“FLEXi” SP3 – tai apsaugos ir gaisro signalizavimo sistema, kurioje, priklausomai nuo aparatinės įrangos revizijos, integruotas WiFi modulis, 2G/4G mobiliojo ryšio modemas ir (arba) laidinio LAN tinklo jungtis. Centralė leidžia sukurti į 8 sritis sugrupuotų 64 laidinių ir bevielių zonų sistemą. Patalpų apsaugą galima valdyti tiek nuotoliniu būdu (su mobiliąja programa Protegus2, SMS, skambučiu), tiek klaviatūromis ir RFID. Informacija apie sistemos būklę gali būti siunčiama į saugos tarnybos centralizuoto stebėjimo pultą (CSP) ir objekto šeimininkui į programėlę Protegus2* per WiFi, laidinį LAN tinklą ir (arba) mobiliojo interneto tinklą (jei įdėta SIM kortelė), priklausomai nuo aparatinės įrangos revizijos.
 
 **Kada rekomenduojame rinktis centralę *“FLEXi” SP3*?**
 
@@ -109,7 +109,7 @@ Pranešimų perdavimas į saugos tarnybos centralizuoto stebėjimo pultą (CSP):
 | Sirenos išėjimas \[BELL\] | 1 A |
 | Išėjimas \[LED\] | 0,1 A |
 | PGM išėjimas | 0,1 A |
-| WiFi modulis | Integruotas, kai aparatinės įrangos revizija prasideda 1, 2, 3E, 5 arba 8 (pvz., SP3_1xxx, SP3_8xxx). Kai revizija prasideda 3L, 4 arba 6, WiFi nėra; yra laidinio LAN tinklo jungtis |
+| WiFi modulis | Integruotas, kai aparatinės įrangos revizija prasideda 1, 2, 3E, 5 arba 8 (pvz., SP3_1xxx, SP3_8xxx). Kai revizija prasideda 3L, 4 arba 6, WiFi nėra. Laidinio LAN tinklo jungtis yra, kai revizija prasideda 3E, 3L, 4 arba 6 |
 | WiFi dažnis, protokolas, šifravimo tipas | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixed |
 | WiFi tinklo konfigūracijos tipas | DHCP arba rankinis |
 | SIM kortelė | 1 vnt., NANO dydžio |
@@ -118,7 +118,7 @@ Pranešimų perdavimas į saugos tarnybos centralizuoto stebėjimo pultą (CSP):
 | 4G modemo dažniai „FLEXi” SP3_24S /​ Lotynų Amerika /​ Australija /​ Naujoji Zelandija | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
 | 4G modemo dažniai „FLEXi” SP3_24A /​ Šiaurės Amerika | B2/​B4/​B12 |
 | Pranešimų siuntimo parinktys | Į dviejų skirtingų saugos tarnybų pagrindinius ir atsarginius imtuvus;​ Į Protegus debesiją ir į iOS/​Android Protegus2 mobiliąsias programas;​ SMS žinutės (iki aštuonių numerių);​ Skambučiai su įrašytu balsu (iki aštuonių numerių. Apsaugos centralei SP3_12xx su programinės įrangos versija iki 1.13 imtinai). |
-| Įvykių pranešimų perdavimo kanalai | GPRS arba 4G, WiFi, LAN (moduliu E485), SMS, Balso skambutis (iki aštuonių numerių. Apsaugos centralei SP3_12xx su programinės įrangos versija iki 1.13 imtinai), VHF/​UHF radijo ryšiu (siųstuvu T16), Sigfox (moduliu SF485) |
+| Įvykių pranešimų perdavimo kanalai | GPRS arba 4G, WiFi, LAN (integruotas, kai aparatinės įrangos revizija prasideda 3E, 3L, 4 arba 6, arba su moduliu E485), SMS, Balso skambutis (iki aštuonių numerių. Apsaugos centralei SP3_12xx su programinės įrangos versija iki 1.13 imtinai), VHF/​UHF radijo ryšiu (siųstuvu T16), Sigfox (moduliu SF485) |
 | Ryšio su CSP protokolai | TCP /​ IP arba UDP /​ IP, arba SMS |
 | Įvykių kodavimas | Contact ID kodai |
 | Pranešimų šifravimas | TRK AES 128, SIA IP AES 128 |

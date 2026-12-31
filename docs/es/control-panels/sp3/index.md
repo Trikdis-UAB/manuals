@@ -16,7 +16,7 @@
 
 ## Descripción
 
-El panel de control *„FLEXi“ SP3* es el procesador de un sistema de alarma contra incendios y de allanamiento (a las instalaciones). Según la revisión de hardware, incorpora un módulo WiFi, un módem celular 2G o 4G y/o una conexión LAN por cable. El panel de control permite agrupar 64 zonas alámbricas e inalámbricas en un sistema de 8 particiones. Los usuarios pueden cambiar los modos de protección para estas áreas de forma remota (por ejemplo, a través de la aplicación móvil Protegus2, SMS, llamadas telefónicas) y mediante el uso de varios dispositivos que permiten la identificación personal (por ejemplo, teclados alámbricos e inalámbricos, llaves electrónicas, tarjetas RFID, etc.). Después de cualquier evento del sistema, se enviará un informe a la estación central de monitoreo (CRA) y/o a la aplicación Protegus2 del usuario a través de redes de internet usando WiFi, y/o a través de redes móviles usando una tarjeta SIM.
+El panel de control *„FLEXi“ SP3* es el procesador de un sistema de alarma contra incendios y de allanamiento (a las instalaciones). Según la revisión de hardware, incorpora un módulo WiFi, un módem celular 2G o 4G y/o una conexión LAN por cable. El panel de control permite agrupar 64 zonas alámbricas e inalámbricas en un sistema de 8 particiones. Los usuarios pueden cambiar los modos de protección para estas áreas de forma remota (por ejemplo, a través de la aplicación móvil Protegus2, SMS, llamadas telefónicas) y mediante el uso de varios dispositivos que permiten la identificación personal (por ejemplo, teclados alámbricos e inalámbricos, llaves electrónicas, tarjetas RFID, etc.). Después de cualquier evento del sistema, se enviará un informe a la estación central de monitoreo (CRA) y/o a la aplicación Protegus2 del usuario a través de WiFi, de la red LAN por cable y/o de la red móvil (si hay una tarjeta SIM insertada), según la revisión de hardware.
 
 **¿Cuándo recomendamos implementar el panel de control „FLEXi“ SP3?**
 
@@ -109,7 +109,7 @@ Transmite informes a la estación central de monitoreo (CRA) de la compañía de
 | Salida de sirena [BELL] | 1 A |
 | Salida [LED] | 0.1 A |
 | Salida PGM | 0.1 A |
-| Módulo WiFi | Incorporado en las revisiones de hardware que empiezan por 1, 2, 3E, 5 u 8 (por ejemplo, SP3_1xxx, SP3_8xxx). Las revisiones que empiezan por 3L, 4 o 6 no tienen WiFi; tienen una conexión LAN por cable |
+| Módulo WiFi | Incorporado en las revisiones de hardware que empiezan por 1, 2, 3E, 5 u 8 (por ejemplo, SP3_1xxx, SP3_8xxx). Las revisiones que empiezan por 3L, 4 o 6 no tienen WiFi. Las que empiezan por 3E, 3L, 4 o 6 tienen una conexión LAN por cable |
 | Frecuencia WiFi, protocolo, tipo de cifrado | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixto |
 | Tipo de configuración de red WiFi | DHCP o manual |
 | Tarjeta SIM | 1, tamaño NANO |
@@ -118,7 +118,7 @@ Transmite informes a la estación central de monitoreo (CRA) de la compañía de
 | Frecuencias de módem 4G „FLEXi” SP3_24S /​ América Latina /​ Australia /​ Nueva Zelanda | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
 | Frecuencias de módem 4G „FLEXi” SP3_24A /​ Norteamérica | B2/​B4/​B12 |
 | Direcciones de transmisión de informes | A receptores principales y de respaldo de 2 compañías de seguridad diferentes;​ Al servidor en la nube de Protegus, a aplicación móvil Protegus2 en iOS/​Android;​ A 8 teléfonos móviles a través de mensajes SMS. Llama a 8 teléfonos móviles. Si un usuario responde la llamada, se anuncia el evento mediante voz (Para panel de seguridad SP3_12xx con versión de firmware hasta la 1.13 inclusive). |
-| Canales de transmisión de informes de eventos | GPRS o 4G, WiFi, LAN (con módulo E485), SMS, Llamada de voz (Para panel de seguridad SP3_12xx con versión de firmware hasta la 1.13 inclusive), ondas de radio VHF/​UHF (con transmisor T16) |
+| Canales de transmisión de informes de eventos | GPRS o 4G, WiFi, LAN (incorporada en las revisiones de hardware que empiezan por 3E, 3L, 4 o 6, o con módulo E485), SMS, Llamada de voz (Para panel de seguridad SP3_12xx con versión de firmware hasta la 1.13 inclusive), ondas de radio VHF/​UHF (con transmisor T16) |
 | Protocolos para conexión a CRA | TCP /​ IP o UDP /​ IP, o SMS |
 | Codificación de eventos | Códigos Contact ID |
 | Cifrado de Informe | TRK AES 128, SIA IP AES 128 |
