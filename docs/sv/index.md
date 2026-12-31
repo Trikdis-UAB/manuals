@@ -33,5 +33,5 @@ class: language-home
 
 ### Användbara länkar
 
-- [Trikdis support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } – skicka ett ärende eller kontakta supporten.
+- [Trikdis support](https://trikdis.com/en/contacts/){: target="_blank" rel="noopener" } – kontakta supporten.
 - [Hitta en återförsäljare](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } – kontakta en regional partner för utbildning och certifiering.

@@ -36,5 +36,5 @@ class: language-home
 
 ### Recursos útiles
 
-- [Soporte Trikdis](https://www.trikdis.com/es/solicitud-de-soporte/){: target="_blank" rel="noopener" } — abre un ticket o contacta con soporte.
-- [Encontrar un distribuidor](https://www.trikdis.com/es/distribuidores/){: target="_blank" rel="noopener" } — contacta con un socio regional para formación y certificación.
+- [Soporte Trikdis](https://trikdis.com/es/contactos/){: target="_blank" rel="noopener" } — contacta con soporte.
+- [Encontrar un distribuidor](https://trikdis.com/es/socios/){: target="_blank" rel="noopener" } — contacta con un socio regional para formación y certificación.

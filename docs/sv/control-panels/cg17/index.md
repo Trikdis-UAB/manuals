@@ -581,7 +581,7 @@ När du har gjort ändringarna klickar du på **Write [F5]**. Vänta tills uppda
 
 ## Inställning av parametrar med programvaran *TrikdisConfig* 
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Ta bort locket på CG17 med en spårskruvmejsel enligt bilden nedan:
 
@@ -1697,7 +1697,7 @@ Styra utgångar OUT med telefonsamtal:
 
 ### Fjärrstyrning med TrikdisConfig
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Kontrollera att centralapparaten är ansluten till internet. Tjänsten ”Protegus cloud” måste vara aktiverad.
 

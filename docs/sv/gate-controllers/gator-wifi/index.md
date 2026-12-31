@@ -342,7 +342,7 @@ En cirkel som visar när PGM-utgången är påslagen visas på skärmen.
 
 Med TrikdisConfig kan du ändra inställningarna för GATOR WiFi enligt beskrivningarna av programfönstren nedan.
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Ta av locket på GATOR WiFi med en platt skruvmejsel enligt bilden nedan:
 

@@ -592,7 +592,7 @@ After making the changes click **Write [F5]**. Wait for the update to complete.
 
 ## Setting parameters using *TrikdisConfig* software 
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Remove the lid of the CG17 using a flat-head screwdriver as shown below:
 
@@ -1753,7 +1753,7 @@ Controlling outputs OUT using phone calls:
 
 ### Remote control with TrikdisConfig
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Make sure the control panel is connected to the internet. The “Protegus cloud” service must be enabled.
 

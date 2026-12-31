@@ -36,5 +36,5 @@ class: language-home
 
 ### Полезные ресурсы
 
-- [Поддержка Trikdis](https://www.trikdis.com/ru/podderzhka/){: target="_blank" rel="noopener" } — создайте запрос или свяжитесь со службой поддержки.
-- [Найти дистрибьютора](https://www.trikdis.com/ru/distribyutory/){: target="_blank" rel="noopener" } — свяжитесь с региональным партнёром по обучению и сертификации.
+- [Поддержка Trikdis](https://trikdis.com/en/contacts/){: target="_blank" rel="noopener" } — свяжитесь со службой поддержки.
+- [Найти дистрибьютора](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } — свяжитесь с региональным партнёром по обучению и сертификации.

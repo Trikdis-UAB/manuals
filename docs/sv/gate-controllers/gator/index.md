@@ -125,7 +125,7 @@ Användare kan styra enheten med appen Protegus2, med telefonsamtal och med SMS.
 | TROUBLE | 1 blinkning | Inget SIM-kort isatt |
 | TROUBLE | 2 blinkningar | SIM-kortets PIN-kod är felaktig |
 | TROUBLE | 3 blinkningar | Det går inte att ansluta till mobilnätet |
-| TROUBLE | 4 blinkningar | Det går inte att ansluta till GATOR eller till den primära IP-mottagaren |
+| TROUBLE | 4 blinkningar | Det går inte att ansluta till Protegus2 eller till den primära IP-mottagaren |
 | TROUBLE | 5 blinkningar | Det går inte att ansluta till backup-IP-mottagaren |
 | TROUBLE | 6 blinkningar | Den interna klockan är inte inställd |
 | TROUBLE | 7 blinkningar | Matningsspänningen är otillräcklig |
@@ -316,7 +316,7 @@ Styrenheten svarar och låter användaren styra utgångarna med ett telefonsamta
 
 | DTMF-kod | Funktion | Beskrivning |
 |-----------|----------|-------------|
-| OUTPUT*STATE# | Styrning av utgång | Kommando för att styra en utgång (slå på/stänga av; slå på/stänga av under pulstiden). OUTPUT – numret på utgången som styrs. STATE – styrkommando: 0 – stänga av utgången; 1 – slå på utgången; 2 – stänga av utgången under pulstiden; 3 – slå på utgången under pulstiden; (utgångens pulstid kan ställas in med programmet TrikdisConfig, i tabellen Input/Output settings) # – tecken som avslutar kommandot. T.ex. (slå på utgång 5): 5*1# T.ex. (slå på ingång 4 under pulstiden): 4*3# |
+| OUTPUT*STATE# | Styrning av utgång | Kommando för att styra en utgång (slå på/stänga av; slå på/stänga av under pulstiden). OUTPUT – numret på utgången som styrs. STATE – styrkommando: 0 – stänga av utgången; 1 – slå på utgången; 2 – stänga av utgången under pulstiden; 3 – slå på utgången under pulstiden; (utgångens pulstid kan ställas in med programmet TrikdisConfig, i tabellen Input/Output settings) # – tecken som avslutar kommandot. T.ex. (slå på utgång 5): 5*1# T.ex. (slå på utgång 4 under pulstiden): 4*3# |
 | # | Tecken som avslutar kommandot | Om du gjorde ett misstag när du slog kommandot, slå # och ange styrkommandot på nytt. |
 
 ### Styrning med molntjänsten *Protegus2* Cloud 
@@ -531,7 +531,7 @@ Lista över SMS-konfigureringskommandon
 
 Med TrikdisConfig kan du ändra styrenhetens inställningar (om de förvalda inställningarna inte räcker) enligt beskrivningarna av programfönstren nedan.
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Ta av styrenhetens lock med en platt skruvmejsel enligt bilden nedan:
 

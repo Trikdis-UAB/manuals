@@ -125,7 +125,7 @@ Users can control controller with Protegus2 application, telephone calls and SMS
 | TROUBLE | 1 blink | No SIM card inserted |
 | TROUBLE | 2 blinks | The PIN code of the SIM card is incorrect |
 | TROUBLE | 3 blinks | Unable to connect to Cellular network |
-| TROUBLE | 4 blinks | Unable to connect to GATOR or to the primary IP receiver |
+| TROUBLE | 4 blinks | Unable to connect to Protegus2 or to the primary IP receiver |
 | TROUBLE | 5 blinks | Unable to connect to the backup IP receiver |
 | TROUBLE | 6 blinks | Internal clock is not set |
 | TROUBLE | 7 blinks | The power supply voltage is insufficient |
@@ -315,7 +315,7 @@ Controller answers and allows to control the outputs with a phone call the user 
 
 | DTMF code | Function | Description |
 |-----------|----------|-------------|
-| OUTPUT*STATE# | Output control | Output control command (turn on/turn off; turn on/turn off for pulse time). OUTPUT – number of the controlled output. STATE – control command: 0 – turn off output; 1 – turn on output; 2 – turn off output for pulse time; 3 – turn on output for pulse time; (output pulse time can be set using the TrikdisConfig program, in the Input/Output settings table) # - control command end symbol. E.g. (turn on output 5): 5*1# E.g. (turn on input 4 for pulse time): 4*3# |
+| OUTPUT*STATE# | Output control | Output control command (turn on/turn off; turn on/turn off for pulse time). OUTPUT – number of the controlled output. STATE – control command: 0 – turn off output; 1 – turn on output; 2 – turn off output for pulse time; 3 – turn on output for pulse time; (output pulse time can be set using the TrikdisConfig program, in the Input/Output settings table) # - control command end symbol. E.g. (turn on output 5): 5*1# E.g. (turn on output 4 for pulse time): 4*3# |
 | # | Command end symbol | If you made a mistake writing a command, dial # and enter the control command again. |
 
 ### Control using *Protegus2* Cloud 
@@ -529,7 +529,7 @@ SMS configuration command list
 
 With TrikdisConfig you can change the controller’s settings (if default settings are not enough) according to the program window descriptions below.
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Using a flat-head screwdriver, remove the controller’s lid as shown below:
 
