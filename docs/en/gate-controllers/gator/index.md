@@ -992,7 +992,7 @@ The settings are identical to those of the main communication channel.
 
 === "Protegus app"
 
-    Open **Advanced settings → Users → Users**. The app reads the user list from the controller the first time you open it. Tap a user or an empty row to open its settings; after a search, clear the search first, because the rows it finds do not open. **Delete** clears the user’s details and turns the user off. Before you give that row to someone else, check **Assigned to schedules** and **Automatic call control**: the app does not clear them.
+    Open **Advanced settings → Users → Users**. The app reads the user list from the controller the first time you open it. Tap a user or an empty row to open its settings. If you have searched the list, clear the search first. **Delete** clears the user’s details and turns the user off. Before you give that row to someone else, check its **Assigned to schedules** and **Automatic call control** too.
 
     ![Protegus app, Users list: Unauthorised access, Import users, sort and search buttons; administrator 1A John Smith and empty rows 2A to 7A on a grey background; users 11 Emma Brown and 12 Peter Green, then empty rows from 13.](./protegus-app/gator-users-phone.webp){ .trik-mob-img }
 
