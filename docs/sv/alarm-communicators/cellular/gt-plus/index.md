@@ -207,7 +207,7 @@ Denna manual gäller 4G-larmsändare.
 
 2.  Öppna kapslingen på GT+ med en spårskruvmejsel enligt bilden nedan:
 
-    <img alt="Linjeritning som visar hur larmsändarens kapsling öppnas med en spårskruvmejsel: sätt in den i övre skarven nära antennen och bänd utåt, sätt sedan in den i nedre skarven och bänd nedåt. En detaljbild visar USB-C-portens läge vid kretskortets kant." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+    <img alt="Tre linjeritningar som visar hur GT+-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB-C-kontakten sitter på kretskortet." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
 3.  Anslut GT+ till datorn med en USB-C-kabel.
 
@@ -258,9 +258,9 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 8.  Ändra **APN**-namnet. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-9.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+9.  **DNS1** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-10.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+10.  **DNS2** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -309,9 +309,9 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 
 12. Ändra **APN**-namnet. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-13. Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+13. **DNS1** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-14. Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+14. **DNS2** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -443,7 +443,7 @@ Följ detta schema om centralapparaten ska tillkopplas/frånkopplas med en PGM-u
     ställas in i driftläget OUT (PGM). Utgångarna (OUT) kan styra
     två områden i säkerhetssystemet. Om du vill styra systemet på
     detta sätt avmarkerar du **Remote Arm/Disarm** i TrikdisConfig, i fönstret
-    ”**System settings**”. Apparna Protegus2 måste
+    ”**Panel settings**”. Apparna Protegus2 måste
     konfigureras med de inställningar som beskrivs i avsnitt 5.2 ”Ytterligare
     inställningar för tillkoppling/frånkoppling av systemet med centralapparatens
     nyckelbrytarsektion”.
@@ -564,7 +564,7 @@ Du kan också programmera med en knappsats ansluten till centralapparaten:
 
 2.  Tryck direkt därefter på tangenten [9].
 
-3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode**” (”**UDL passcode**” måste stämma överens med GT+-larmsändarens ”**PC login password**”**).**
+3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode**” (”**UDL passcode**” måste stämma överens med GT+-larmsändarens ”**Security panel PC download password**”**).**
 
 4.  Tryck på [Yes] och lämna programmeringsläget genom att trycka på [Menu].
 
@@ -617,9 +617,9 @@ Följ dessa steg för centralapparaterna **Honeywell Ademco Vista-20** och **Hon
 
 1.  Gå in i programmeringsläget. Ange installatörskoden [4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
 
-2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][\*] på knappsatsen.
+2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][#] på knappsatsen.
 
-3.  När funktionen „**Remote Arm/Disarm**“ används, tillåt användning av den andra AUI-adressen. Tryck [\*][1][8][9][1][\*] på knappsatsen.
+3.  När funktionen „**Remote Arm/Disarm**“ används, tillåt användning av den andra AUI-adressen. Tryck [\*][1][8][9][1][1][#] på knappsatsen.
 
 Lämna programmeringsläget. Tryck [\*][9][9] på knappsatsen
 

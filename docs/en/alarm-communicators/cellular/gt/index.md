@@ -210,7 +210,7 @@ This manual is for 4G communicators.
 
 2.  Open the casing of the GT with a flat-head screwdriver as shown below:
 
-    <img alt="Line drawing showing how to open the GT case with a flat-head screwdriver: insert it at the top seam near the antenna and pry outward, then insert it at the bottom seam and pry downward. A detail view shows the USB-C port location on the PCB edge." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+    <img alt="Three line drawings showing how to open the GT case with a flat-head screwdriver: push the tip into the slot at the top edge of the case, then press the handle down to lever the case open. The last drawing shows where the USB-C connector is on the circuit board." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
 3.  Using a USB-C cable connect the GT to the computer.
 
@@ -249,7 +249,7 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 6.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
 
-**In “SIM card” window:**
+**In “Network settings” window:**
 
 <img alt="TrikdisConfig software, Network settings tab, SIM1 sub-tab, SIM card group: 'SIM card PIN' set to 1111 (highlighted), 'APN' set to internet (highlighted), 'DNS 1' and 'DNS 2' fields empty (both highlighted)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
@@ -257,9 +257,9 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 8.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-9.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+9.  **DNS1** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-10.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+10.  **DNS2** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click the button **Write \[F5\]** and disconnect the USB cable.
 
@@ -300,9 +300,9 @@ After finishing configuration, click the button **Write \[F5\]** and disconnect 
 
 10. (Recommended) Configure “**Primary channel Backup**” settings.
 
-**In “SIM card” window:**
+**In “Network settings” window:**
 
-<img alt="TrikdisConfig software, Network settings tab, SIM1 sub-tab: 'APN' set to internet (highlighted), 'Login' field empty (highlighted), 'DNS 2' field empty (highlighted), 'Preferred operator' field empty (highlighted)." src="./image15.webp" style="width:7.086614173228346in;height:3.059055118110236in" />
+<img alt="TrikdisConfig 'Network settings' window, SIM1 tab: 'SIM card PIN' highlighted, set to 1111; 'APN' highlighted, set to internet; empty 'DNS 1' and 'DNS 2' fields highlighted." src="./image15.webp" style="width:7.086614173228346in;height:3.059055118110236in" />
 
 11. Enter “**SIM card PIN**” code.
 
@@ -435,7 +435,9 @@ The Paradox control panel must be programmed to transmit events to the CMS and f
 Follow this schematic if the control panel will be armed/disarmed with a GT PGM output turning on/off the panel’s keyswitch zone.
 
 !!! note
-    GT communicator has 2 universal input / output terminals that can be set to the OUT (PGM) operating mode. The outputs (OUT) can control two areas of the security system. If you want to control the system in this way, in TrikdisConfig, in the “**System settings**” window, uncheck **Remote Arm/Disarm**. The Protegus2 apps must be configured with the settings described in chapter 5.2 “Additional settings to arm/disarm the system using the control panel’s keyswitch zone”. The communicator is connected to the keypad bus or serial bus of the control panel. / Arming/disarming the panel via keyswitch zone.
+    GT communicator has 2 universal input / output terminals that can be set to the OUT (PGM) operating mode. The outputs (OUT) can control two areas of the security system. If you want to control the system in this way, in TrikdisConfig, in the “**Panel settings**” window, uncheck **Remote Arm/Disarm**. The Protegus2 apps must be configured with the settings described in chapter 5.2 “Additional settings to arm/disarm the system using the control panel’s keyswitch zone”.
+
+The communicator is connected to the keypad bus or serial bus of the control panel. / Arming/disarming the panel via keyswitch zone.
 
 <img alt="Wiring diagram: control panel to GT, arming through the keyswitch zones. Keypad bus or serial: RED (+12V) to +DC, BLK to -DC, YEL to CLK, GRN to DATA. Zones (keyswitch): 1-st Area to 1 I/O, 2-nd Area to 2 I/O. GT TIP, RING, A RS485 and B RS485 are not connected." src="./image24.webp" style="width:3.7100076552930883in;height:2.2700043744531935in" />
 
@@ -543,7 +545,7 @@ Also, you can program with a keypad connected to the security control panel:
 
 2.  Press the \[9\] key immediately afterwards.
 
-3.  Press \[7\]\[6\], and then \[2\]. Enter the 4-digit “**UDL** **passcode**” (“**UDL passcode**” must match the GT communicator’s “**PC login password**”**).**
+3.  Press \[7\]\[6\], and then \[2\]. Enter the 4-digit “**UDL** **passcode**” (“**UDL passcode**” must match the GT communicator’s “**Security panel PC download password**”**).**
 
 4.  Press \[Yes\] and leave the programming mode by pressing \[Menu\].
 
@@ -596,9 +598,9 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 1.  Enter the programming mode. Enter the installer code \[4\]\[1\]\[1\]\[2\] and after that \[8\]\[0\]\[0\] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons \[\*\] and \[#\] at the same time (this method can be used when programming mode was exited by pressing in keypad \[\*\]\[9\]\[8\] ).
 
-2.  Turn on the sending of Contact ID events via LRR. Press \[\*\]\[2\]\[9\]\[1\]\[\*\] in keypad.
+2.  Turn on the sending of Contact ID events via LRR. Press \[\*\]\[2\]\[9\]\[1\]\[#\] in keypad.
 
-3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press \[\*\]\[1\]\[8\]\[9\]\[1\]\[\*\] .
+3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press \[\*\]\[1\]\[8\]\[9\]\[1\]\[1\]\[#\] .
 
 Exit the programming mode. In keypad press \[\*\]\[9\]\[9\]
 
@@ -842,7 +844,7 @@ When the communicator is connected to keypad bus or serial bus of the control pa
 
 - **Event coding protocol** - specify the data transfer protocol.
 
-- Select the **Security panel type** that will be connected to the communicator.
+- Select the **Security panel model** that will be connected to the communicator.
 
 - **Remote Arm/Disarm** - when the checkbox is selected, the GT will directly control the control panel remotely. This setting will be visible only for directly controlled panels. For direct control of the control panels you need to change the panel settings, as described in section 4.1 “Programming of control panels when the communicator is connected to the keypad bus or serial bus”.
 
@@ -944,7 +946,7 @@ You can change the texts for SMS messages of default events, change the contact 
 
 <img alt="TrikdisConfig 'Control by SMS' tab: Reply text table mapping Command done to 'Command OK', Wrong password to 'Wrong Access Code', Wrong command to 'Wrong Command', Wrong data to 'Wrong Data'; Tel numbers for control by SMS table with empty Tel 1-4 entries." src="./image50.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-You can send an SMS command to the GT communicator, which will activate the output or send information about the communicator. Find the control commands in chapter see the referenced section “see the referenced section”.
+You can send an SMS command to the GT communicator, which will activate the output or send information about the communicator. Find the control commands in the section “SMS command list”.
 
 - **Reply text** - SMS text that the user receives after sending an SMS command. SMS text can be edited.
 

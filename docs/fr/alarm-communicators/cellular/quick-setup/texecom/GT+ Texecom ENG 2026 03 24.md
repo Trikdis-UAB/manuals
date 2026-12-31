@@ -32,7 +32,7 @@ Les centrales Texecom doivent être programmées à la fois pour la lecture des 
 
 1. Dans **Wintex**, ouvrez **Communication Options** et allez dans l’onglet **Options**.
 2. Saisissez le **UDL passcode** à 4 chiffres.
-3. Vérifiez que le **UDL passcode** est identique au mot de passe de connexion PC du transmetteur (PC login password) utilisé pour la commande à distance.
+3. Vérifiez que le **UDL passcode** est identique au champ **Security panel PC download password** du transmetteur, utilisé pour la commande à distance.
 4. Si vous programmez depuis un clavier, saisissez le code installateur à 4 chiffres et appuyez sur **[Menu]** pour accéder à la programmation.
 5. Appuyez sur **[9]**, puis sur **[7][6][2]**, et saisissez le **UDL passcode** à 4 chiffres.
 6. Appuyez sur **[Yes]** et quittez la programmation en appuyant sur **[Menu]**.

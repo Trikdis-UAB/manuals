@@ -228,7 +228,7 @@ Vous pouvez définir ces paramètres dans l’application Protegus ou dans Trikd
 
     2.  Ouvrez le boîtier du transmetteur avec un tournevis plat, comme indiqué ci-dessous :
 
-        <img alt="Dessin au trait montrant comment ouvrir le boîtier du transmetteur avec un tournevis plat : l'insérer dans la jointure supérieure près de l'antenne et faire levier vers l'extérieur, puis l'insérer dans la jointure inférieure et faire levier vers le bas. Un détail indique l'emplacement du port USB-C au bord de la carte." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065616in" />
+        <img alt="Trois dessins au trait montrant comment ouvrir le boîtier du GET avec un tournevis plat : introduire la pointe dans la fente du bord supérieur du boîtier, puis abaisser le manche pour faire levier et ouvrir le boîtier. Le dernier dessin montre l’emplacement du connecteur USB-C sur la carte électronique." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065616in" />
 
     3.  Raccordez le transmetteur à l’ordinateur avec un câble USB-C.
 
@@ -664,7 +664,7 @@ Vous pouvez aussi programmer avec un clavier raccordé à la centrale d’alarme
 
 2.  Appuyez aussitôt sur la touche [9].
 
-3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL passcode** à 4 chiffres (il doit correspondre au **PC login password** du transmetteur GET).
+3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL passcode** à 4 chiffres (il doit correspondre au **Security panel PC download password** du transmetteur GET).
 
 4.  Appuyez sur [Yes] et quittez la programmation en appuyant sur [Menu].
 

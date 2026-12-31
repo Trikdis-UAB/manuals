@@ -89,7 +89,7 @@ Denna manual gäller dessa G16T-modeller:
 
 - G16T_341x – version 3, 4G-modem, 1 SIM.
 
-- G16_3M10 – version 3, 1 SIM, modem för LTE CatM1 och EGPRS.
+- G16T_3M1x – version 3, 1 SIM, modem för LTE CatM1 och EGPRS.
 
 ### Specifikationer 
 
@@ -210,7 +210,7 @@ Denna manual gäller dessa G16T-modeller:
 
 2.  Öppna kapslingen på G16T med en spårskruvmejsel enligt bilden nedan:
 
-    <img alt="Tre linjeritningar som visar hur G16:s kapsling öppnas med en spårskruvmejsel: bänd upp fliken på framsidan, bänd sedan upp spärren på sidan, samt en detaljbild av den invändiga USB Mini-B-kontakten." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+    <img alt="Tre linjeritningar som visar hur G16T-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB Mini-B-kontakten sitter på kretskortet." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Anslut G16T till datorn med en USB Mini-B-kabel.
 
@@ -566,7 +566,7 @@ Som lösenord används **Administrator code** för kommandona *INFO, RESET, OUTP
 | RESET |  | Starta om enheten. T.ex.: 123456 RESET |
 | OUTPUT1 | ON | Slå på OUTPUT1. T.ex.: 123456 OUTPUT1 ON |
 | OUTPUT1 | OFF | Stäng av OUTPUT1. T.ex.: 123456 OUTPUT1 OFF |
-| OUTPUT1 | PULSE=tttt | Slå på utgången i pulsläge under det angivna tidsintervallet (sek). / ”tttt” är pulsens längd i sekunder, angiven med fyra siffror. / T.ex.: 123456 OUTPUT2 PULSE=0002 |
+| OUTPUT1 | PULSE=tttt | Slå på utgången i pulsläge under det angivna tidsintervallet (sek). / ”tttt” är pulsens längd i sekunder, angiven med fyra siffror. / T.ex.: 123456 OUTPUT1 PULSE=0002 |
 | CONNECT | Protegus=ON | Aktivera åtkomst till tjänsten Protegus. T.ex.: 123456 CONNECT PROTEGUS=ON |
 | CONNECT | Protegus=OFF | Avaktivera åtkomst till tjänsten Protegus. T.ex.: 123456 CONNECT PROTEGUS=OFF |
 | CONNECT | IP=0.0.0.0:8000 | Ange IP-adress och portnummer för primärkanalen. / T.ex.: 123456 CONNECT IP=192.120.120.255:8000 |
@@ -574,7 +574,7 @@ Som lösenord används **Administrator code** för kommandona *INFO, RESET, OUTP
 | CONNECT | APN=Internet | Ange APN-namn. T.ex.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Ange APN-användare. T.ex.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Ange APN-lösenord. T.ex.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Avaktivera gränssnittet för fast telefonlinje (1 – avaktiverat; 2 – aktiverat). / T.ex.: 123456 CONNECT CP=2 |
+| CONNECT | CP= | Aktivera eller avaktivera gränssnittet för fast telefonlinje (1 – avaktiverat; 2 – aktiverat). / T.ex.: 123456 CONNECT CP=2 |
 
 Du kan begränsa från vilka telefonnummer larmsändaren accepterar kommandon. Se avsnitt 6.4, fönstret ”User reporting”, fliken ”Control by SMS”.
 
@@ -756,7 +756,7 @@ Du kan skicka SMS-kommandon till larmsändaren som styr utgången eller ändrar 
 
 - **Reply text** - SMS-text som användaren får efter att ha skickat ett SMS-kommando. SMS-texten kan redigeras.
 
-- **Tel numbers for remote control by SMS** - du kan ange telefonnummer från vilka larmsändaren accepterar kommandon.
+- **Tel numbers for control by SMS** - du kan ange telefonnummer från vilka larmsändaren accepterar kommandon.
 
 !!! note "Obs!"
     Om inget telefonnummer är angivet accepterar enheten kommandon från vilket

@@ -227,7 +227,7 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
     2.  Öppna larmsändarens kapsling med en spårskruvmejsel enligt bilden nedan:
 
-        <img alt="Linjeritning som visar hur larmsändarens kapsling öppnas med en spårskruvmejsel: sätt in den i övre skarven nära antennen och bänd utåt, sätt sedan in den i nedre skarven och bänd nedåt. En detaljbild visar USB-C-portens läge vid kretskortets kant." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+        <img alt="Tre linjeritningar som visar hur GET-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB-C-kontakten sitter på kretskortet." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
     3.  Anslut larmsändaren till datorn med en USB-C-kabel.
 
@@ -664,7 +664,7 @@ Du kan också programmera med en knappsats ansluten till centralapparaten:
 
 2.  Tryck direkt därefter på tangenten [9].
 
-3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode”** (”**UDL passcode”** måste stämma överens med GET-larmsändarens ”**PC login password”**).
+3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode”** (”**UDL passcode”** måste stämma överens med GET-larmsändarens ”**Security panel PC download password”**).
 
 4.  Tryck på [Yes] och lämna programmeringsläget genom att trycka på [Menu].
 

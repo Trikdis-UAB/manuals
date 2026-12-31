@@ -419,7 +419,7 @@ Also, you can program with a keypad connected to the security control panel:
 
 2.  Press the [9] key immediately afterwards.
 
-3.  Press [7][6], and then [2]. Enter the 4-digit **UDL** **passcode** (**UDL passcode** must match the E16 communicator’s **PC login password).**
+3.  Press [7][6], and then [2]. Enter the 4-digit **UDL** **passcode** (**UDL passcode** must match the E16 communicator’s **Security panel PC download password).**
 
 4.  Press [Yes] and leave the programming mode by pressing [Menu].
 

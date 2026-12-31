@@ -212,7 +212,7 @@ Denna manual gäller 2G/3G/4G-larmsändare.
 
 2.  Öppna kapslingen på G16 med en spårskruvmejsel enligt bilden nedan:
 
-    <img alt="Tre linjeritningar som visar hur G16:s kapsling öppnas med en spårskruvmejsel: bänd upp fliken på framsidan, bänd sedan upp spärren på sidan, samt en detaljbild av den invändiga USB Mini-B-kontakten." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+    <img alt="Tre linjeritningar som visar hur G16-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB Mini-B-kontakten sitter på kretskortet." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Anslut G16 till datorn med en USB Mini-B-kabel.
 
@@ -499,7 +499,7 @@ Du kan också programmera med en knappsats ansluten till centralapparaten:
 
 2.  Tryck direkt därefter på tangenten [9].
 
-3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga **UDL passcode** (**UDL passcode** måste stämma överens med G16-larmsändarens **PC login password**).
+3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga **UDL passcode** (**UDL passcode** måste stämma överens med G16-larmsändarens **Security panel PC download password**).
 
 4.  Tryck på [Yes] och lämna programmeringsläget genom att trycka på [Menu].
 
@@ -662,9 +662,8 @@ Som lösenord används **Administrator code** för kommandona *INFO, RESET, OUTP
 | CONNECT | APN=Internet | Ange APN-namn. T.ex.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Ange APN-användare. T.ex.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Ange APN-lösenord. T.ex.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Välj centralapparat i en lista. |
-| CONNECT | DIR= | T.ex. (tilldela G16 centralapparaten Paradox SP6000, som har nummer 4 i listan): 123456 CONNECT CP=4 |
-| CONNECT |  | Direktstyrningens 4-siffriga lösenord, eller OFF för att avaktivera den. / T.ex. (ange direktstyrningens 4-siffriga lösenord 1122): 123456 CONNECT DIR=1122 |
+| CONNECT | CP= | Välj centralapparat i en lista.<br>T.ex. (tilldela G16 centralapparaten Paradox SP6000, som har nummer 4 i listan): 123456 CONNECT CP=4 |
+| CONNECT | DIR= | Direktstyrningens 4-siffriga lösenord, eller OFF för att avaktivera den. / T.ex. (ange direktstyrningens 4-siffriga lösenord 1122): 123456 CONNECT DIR=1122 |
 
 Du kan begränsa från vilka telefonnummer larmsändaren accepterar kommandon. Se avsnitt 6.4, fönstret ”User reporting”, fliken ”Control by SMS”.
 

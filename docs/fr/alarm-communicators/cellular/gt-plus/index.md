@@ -206,7 +206,7 @@ Ce manuel concerne les transmetteurs 4G.
 
 2.  Ouvrez le boîtier du GT+ avec un tournevis plat, comme indiqué ci-dessous :
 
-    <img alt="Dessin au trait montrant comment ouvrir le boîtier du GT avec un tournevis plat : l’introduire dans la jointure supérieure près de l’antenne et faire levier vers l’extérieur, puis l’introduire dans la jointure inférieure et faire levier vers le bas. Une vue de détail montre l’emplacement du port USB-C sur le bord de la carte électronique." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+    <img alt="Trois dessins au trait montrant comment ouvrir le boîtier du GT+ avec un tournevis plat : introduire la pointe dans la fente du bord supérieur du boîtier, puis abaisser le manche pour faire levier et ouvrir le boîtier. Le dernier dessin montre l’emplacement du connecteur USB-C sur la carte électronique." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
 3.  À l’aide d’un câble USB-C, raccordez le GT+ à l’ordinateur.
 
@@ -246,7 +246,7 @@ Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/
 
 6.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs doivent le saisir lors de l’ajout du système dans l’application Protegus2 (mot de passe par défaut : 123456). Important : si vous modifiez le code dans TrikdisConfig, vous devez aussi le modifier dans l’application Protegus2.
 
-**Dans la fenêtre SIM card :**
+**Dans la fenêtre Network settings :**
 
 <img alt="Fenêtre « Network settings » de TrikdisConfig, onglet SIM1 : SIM card PIN est mis en évidence, réglé sur 1111 ; APN est mis en évidence, réglé sur internet ; les champs DNS 1 et DNS 2, vides, sont mis en évidence." src="./image10.webp" style="width:7.086614173228346in;height:3.0393700787401574in" />
 
@@ -254,9 +254,9 @@ Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/
 
 8.  Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-9.  Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+9.  **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-10.  Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+10.  **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et débranchez le câble USB.
 
@@ -297,7 +297,7 @@ Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et dé
 
 10.  (Recommandé) Configurez les paramètres du groupe **Primary channel Backup**.
 
-**Dans la fenêtre SIM card :**
+**Dans la fenêtre Network settings :**
 
 <img alt="Fenêtre « Network settings » de TrikdisConfig, onglet SIM1 : SIM card PIN est mis en évidence, réglé sur 1111 ; APN est mis en évidence, réglé sur internet ; les champs DNS 1 et DNS 2, vides, sont mis en évidence." src="./image15.webp" style="width:7.086614173228346in;height:3.031496062992126in" />
 
@@ -305,9 +305,9 @@ Une fois la configuration terminée, cliquez sur le bouton **Write [F5]** et dé
 
 12. Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-13. Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+13. **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-14. Le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+14. **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les paramètres IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur **Write [F5]** et débranchez le câble USB.
 
@@ -440,7 +440,7 @@ Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du GT+
     Le transmetteur GT+ a 2 bornes universelles d’entrée/sortie qui peuvent
     être réglées en mode OUT (PGM). Les sorties (OUT) peuvent commander
     deux partitions du système de sécurité. Si vous voulez commander le système de
-    cette façon, dans TrikdisConfig, dans la fenêtre **System settings**,
+    cette façon, dans TrikdisConfig, dans la fenêtre **Panel settings**,
     décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être
     configurées avec les paramètres décrits au chapitre 5.2 « Paramètres
     supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ».
@@ -559,7 +559,7 @@ Vous pouvez aussi programmer avec un clavier raccordé à la centrale d’alarme
 
 2.  Appuyez aussitôt sur la touche [9].
 
-3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL passcode** à 4 chiffres (le **UDL passcode** doit correspondre au **PC login password** du transmetteur GT+).
+3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL passcode** à 4 chiffres (le **UDL passcode** doit correspondre au **Security panel PC download password** du transmetteur GT+).
 
 4.  Appuyez sur [Yes] et quittez la programmation en appuyant sur [Menu].
 
@@ -612,9 +612,9 @@ Suivez ces étapes pour les centrales **Honeywell Ademco Vista-20** et **Honeywe
 
 1.  Entrez en programmation. Saisissez le code installateur [4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. 50 secondes après la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
 
-2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][\*] sur le clavier.
+2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][#] sur le clavier.
 
-3.  Si vous utilisez la fonction **Remote Arm/Disarm**, autorisez l’utilisation de la 2e adresse AUI. Sur le clavier, appuyez sur [\*][1][8][9][1][\*] .
+3.  Si vous utilisez la fonction **Remote Arm/Disarm**, autorisez l’utilisation de la 2e adresse AUI. Sur le clavier, appuyez sur [\*][1][8][9][1][1][#] .
 
 Quittez la programmation. Sur le clavier, appuyez sur [\*][9][9]
 
@@ -862,7 +862,7 @@ Lorsque le transmetteur est raccordé au Keybus ou au bus série de la centrale,
 
 - **Event coding protocol** : indiquez le protocole de transmission des données.
 
-- Sélectionnez le **Security panel type** de la centrale qui sera raccordée au transmetteur.
+- Sélectionnez le **Security panel model** de la centrale qui sera raccordée au transmetteur.
 
 - **Remote Arm/Disarm** : lorsque la case est cochée, le GT+ commande directement la centrale à distance. Ce paramètre n’apparaît que pour les centrales commandées directement. Pour la commande directe des centrales, vous devez modifier les paramètres de la centrale, comme décrit à la section 4 « Programmation de la centrale ».
 

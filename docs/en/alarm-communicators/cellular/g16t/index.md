@@ -89,7 +89,7 @@ This manual applies to these G16T models:
 
 - G16T_341x – version 3, 4G modem, 1 SIM.
 
-- G16_3M10 – 3 version, 1 SIM, LTE CatM1 & EGPRS modem.
+- G16T_3M1x – version 3, 1 SIM, LTE CatM1 & EGPRS modem.
 
 ### Specifications 
 
@@ -211,7 +211,7 @@ This manual applies to these G16T models:
 
 2.  Open the casing of the G16T with a flat-head screwdriver as shown below:
 
-<img alt="Three line drawings showing how to open the G16 casing with a flat-head screwdriver: prying open the front cover tab, then prying open the side latch, and a close-up of the internal USB Mini-B connector." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+<img alt="Three line drawings showing how to open the G16T case with a flat-head screwdriver: push the tip into the slot at the top edge of the case, then press the handle down to lever the case open. The last drawing shows where the USB Mini-B connector is on the circuit board." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Using a USB Mini-B cable connect the G16T to the computer.
 
@@ -405,13 +405,13 @@ If more inputs or outputs need to be connected to the communicator, or if you wa
 
 ### Schematic for connecting the *W485* WiFi module 
 
-The *W485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a WiFi internet router. When WiFi connectivity is available, the *G16T* sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *G16T* sends messages via GPRS. When WiFi connectivity is re-established, the *G16T* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *G16T* is described in chapter 6.6. “RS485 modules” window”. / Insert SIM card into the communicator *G16T* for *E485* to work.
+The *W485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a WiFi internet router. When WiFi connectivity is available, the *G16T* sends event messages via the *W485* module. When WiFi connectivity is disrupted, the *G16T* sends messages via GPRS. When WiFi connectivity is re-established, the *G16T* returns to sending messages via *W485*. / Configuration of the *W485* WiFi module to work with the *G16T* is described in chapter 6.6. “RS485 modules” window. / Insert SIM card into the communicator *G16T* for *W485* to work.
 
 <img alt="Wiring diagram: external power supply (12V DC, 0.5A) to G16T +DC and -DC, shared via junction dots down to W485 +DC and -DC. RS485 connection (up to 100m): G16T A 485 to W485 A 485, G16T B 485 to W485 B 485." src="./image20.webp" style="width:2.9325054680664917in;height:2.1975043744531932in" />
 
 ### Schematic for connecting the E485 “Ethernet” module 
 
-The *E485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a wired internet connection. Using the *E485* with *G16T*, CMS and *Protegus* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *G16T* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *G16T* starts sending messages via *E485*. / Configuration of the *E485* Ethernet module to work with the *G16T* is described in chapter 6.6. “RS485 modules” window”. / Insert SIM card into the communicator *G16T* for *E485* to work.
+The *E485* module sends messages to the CMS (Central Monitoring Station) and to Protegus using a wired internet connection. Using the *E485* with *G16T*, CMS and *Protegus* messages are sent over wired Internet and mobile Internet is not used. If a wired internet connectivity is disrupted, the *G16T* sends messages via the mobile Internet. When the wired Internet connectivity is re-established, *G16T* starts sending messages via *E485*. / Configuration of the *E485* Ethernet module to work with the *G16T* is described in chapter 6.6. “RS485 modules” window. / Insert SIM card into the communicator *G16T* for *E485* to work.
 
 <img alt="Wiring diagram: external power supply (12V DC, 0.5A) to G16T +DC and -DC, shared via junction dots down to E485 +DC and -DC. RS485 connection (up to 100m): G16T A 485 to E485 A 485, G16T B 485 to E485 B 485." src="./image21.webp" style="width:2.9600054680664916in;height:2.2300043744531934in" />
 
@@ -583,7 +583,7 @@ For password use the **Administrator code** for *INFO, RESET, OUTPUT1, CONNECT* 
 | RESET |  | Restart the device. E.g.: 123456 RESET |
 | OUTPUT1 | ON | Turn on the OUTPUT1. E.g.: 123456 OUTPUT1 ON |
 | OUTPUT1 | OFF | Turn off the OUTPUT1. E.g.: 123456 OUTPUT1 OFF |
-| OUTPUT1 | PULSE=tttt | Turn on the output in impulse mode, for the specified time interval (sec). / “tttt” is the time duration of impulse in seconds, described in four digits. / E.g.: 123456 OUTPUT2 PULSE=0002 |
+| OUTPUT1 | PULSE=tttt | Turn on the output in impulse mode, for the specified time interval (sec). / “tttt” is the time duration of impulse in seconds, described in four digits. / E.g.: 123456 OUTPUT1 PULSE=0002 |
 | CONNECT | Protegus=ON | Enable access to Protegus service. E.g.: 123456 CONNECT PROTEGUS=ON |
 | CONNECT | Protegus=OFF | Disable access to Protegus service E.g.: 123456 CONNECT PROTEGUS=OFF |
 | CONNECT | IP=0.0.0.0:8000 | Set primary channel IP address and Port number. / E.g.: 123456 CONNECT IP=192.120.120.255:8000 |
@@ -591,7 +591,7 @@ For password use the **Administrator code** for *INFO, RESET, OUTPUT1, CONNECT* 
 | CONNECT | APN=Internet | Set APN name. E.g.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Set APN user. E.g.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Set APN password. E.g.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Disable the landline interface (1 - Disabled; 2 - Enabled). / E.g.: 123456 CONNECT CP=2 |
+| CONNECT | CP= | Enable or disable the landline interface (1 - Disabled; 2 - Enabled). / E.g.: 123456 CONNECT CP=2 |
 
 You can restrict the phone numbers from which the communicator will accept the commands. See chapter **6.4 “User reporting” window**, **“Control by SMS” tab**.
 
@@ -769,7 +769,7 @@ You can send SMS commands to the communicator that will control the output or ch
 
 - **Reply text** – SMS text that the user receives after sending an SMS command. SMS text can be edited.
 
-- **Tel numbers for remote control by SMS –** you can enter phone numbers from which the communicator will accept commands.
+- **Tel numbers for control by SMS –** you can enter phone numbers from which the communicator will accept commands.
 
 !!! note
     If no phone number is entered, the device will accept commands from any
@@ -912,7 +912,7 @@ In the table, you can assign Contact ID event and restore codes to the RS485 dat
     You must configure the G16T to send messages to CMS and
     Protegus, see chapters 2.2 "Settings for connection with Central
     Monitoring Station" and 2.1 "Settings for connection with Protegus
-    app". / **Insert SIM card into the communicator *G16T* for *W485* to
+    app". / **Insert SIM card into the communicator *G16T* for *E485* to
     work.**
 ### “Event summary” window 
 

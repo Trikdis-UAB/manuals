@@ -213,7 +213,7 @@ This manual is for 2G/3G/4G communicators.
 
 2.  Open the casing of the G16 with a flat-head screwdriver as shown below:
 
-    <img alt="Three line drawings showing how to open the G16 casing with a flat-head screwdriver: prying open the front cover tab, then prying open the side latch, and a close-up of the internal USB Mini-B connector." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+    <img alt="Three line drawings showing how to open the G16 case with a flat-head screwdriver: push the tip into the slot at the top edge of the case, then press the handle down to lever the case open. The last drawing shows where the USB Mini-B connector is on the circuit board." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Using a USB Mini-B cable connect the G16 to the computer.
 
@@ -229,7 +229,7 @@ Below we describe what settings need to be set for the communicator to begin sen
 
 <img alt="TrikdisConfig 'System settings' window, with numbered callouts. 1 Security panel model dropdown: '5. PARADOX SP4000, S...'. 2 Remote Arm/Disarm checkbox, ticked. 3 Security panel PC download password field: 0000. Also shown: Object ID 1111, Administrator code 123456, Installer code 654321." src="./image9.webp" style="width:7.086614173228346in;height:1.7834645669291338in" />
 
-1.  Select **Panel type** that will be connected to the communicator.
+1.  Select **Security panel model** that will be connected to the communicator.
 
 2.  Select **Remote Arm/Disarm** if you want users to be able to control the panel in Protegus2 app with their keypad code. This setting is only shown for directly controlled panels.
 
@@ -517,7 +517,7 @@ Also, you can program with a keypad connected to the security control panel:
 
 2.  Press the [9] key immediately afterwards.
 
-3.  Press [7][6], and then [2]. Enter the 4-digit **UDL** **passcode** (**UDL passcode** must match the G16 communicator’s **PC login password).**
+3.  Press [7][6], and then [2]. Enter the 4-digit **UDL** **passcode** (**UDL passcode** must match the G16 communicator’s **Security panel PC download password).**
 
 4.  Press [Yes] and leave the programming mode by pressing [Menu].
 
@@ -681,9 +681,8 @@ For password use the **Administrator code** for *INFO, RESET, OUTPUTx, CONNECT* 
 | CONNECT | APN=Internet | Set APN name. E.g.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Set APN user. E.g.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Set APN password. E.g.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Select security control panel from a list. |
-| CONNECT | DIR= | E.g. (assign control panel Paradox SP6000 that is number 4 on the list to the G16): 123456 CONNECT CP=4 |
-| CONNECT |  | Direct control 4-digit password or OFF to disable it. / E.g. (enter the direct control 4-digit password 1122): 123456 CONNECT DIR=1122 |
+| CONNECT | CP= | Select security control panel from a list.<br>E.g. (assign control panel Paradox SP6000 that is number 4 on the list to the G16): 123456 CONNECT CP=4 |
+| CONNECT | DIR= | Direct control 4-digit password or OFF to disable it. / E.g. (enter the direct control 4-digit password 1122): 123456 CONNECT DIR=1122 |
 
 You can restrict the phone numbers from which the communicator will accept the commands. See chapter 6.4 “User reporting” window, “Control by SMS” tab.
 
@@ -717,7 +716,7 @@ After pressing **Read [F4]**, the program will read and show the settings which 
 
 - **Object ID** – if the events will be sent to the CMS (Central Monitoring Station), enter the account number provided by the CMS (4 characters hexadecimal number, 0-9, A-F. **Do not use FFFE, FFFF Object ID**).
 
-- Select the **Security panel type** that will be connected to the communicator.
+- Select the **Security panel model** that will be connected to the communicator.
 
 - **Remote Arm/Disarm** - when the checkbox is selected, the G16 will directly control the control panel remotely. This setting will be visible only for directly controlled panels. For direct control of the control panels you need to change the panel settings, as described in section 4 “Programming the control panel”.
 
