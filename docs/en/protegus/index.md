@@ -37,6 +37,15 @@ If the system's owner invited you, use the link in the invitation email instead;
 4. **Create a password**: at least 8 characters, with a digit, an uppercase and a lowercase letter.
 5. **Enter your name**. It is shown in the system's event and user lists.
 
+<span id="older-protegus"></span>
+
+### If you used the older Protegus app
+
+This manual is about Protegus2. The older Protegus is a separate service with its own accounts, and Protegus2 calls it **Europe v1**. Your account and systems there don't appear in Protegus2 by themselves:
+
+1. Create a Protegus2 account. Use the same email address as in the older app: Protegus2 checks it when you move a device.
+2. Add each device again; see [The device is in Europe v1 or another region](#other-region).
+
 <span id="log-in"></span>
 
 ### Log in
@@ -201,10 +210,25 @@ Then tap **Retry**. On a phone, a Wi-Fi device such as the FLEXi SP3 can be conn
 | Invalid Unique ID/IMEI | The ID is mistyped or too short. |
 | System already exists. | The device is already registered in Protegus. Ask its owner to hand it over or invite you. |
 | Access denied. Unable to add new system. Device with provided unique ID belongs to a different company. | The device belongs to a security company's account. Contact that company. |
-| This device is used by system … in North America. Only the owner of that system can move it here | The device is registered in another Protegus region. Its owner must move it. |
+| This device is used by system … in …. Only the owner of that system can move it here. | The device is registered in another Protegus region or in the older Protegus. See [below](#other-region). |
+| This device is currently working in …, but we could not verify its owner there. | The other region didn't answer. Try again later. |
+| Device is currently working in …, however we cannot transfer it here due to unsupported firmware version | The device's firmware is too old to be moved. See [below](#other-region). |
 | Invalid Protegus2 service access code. Please change it in 'System information'. | The service access code doesn't match the device's. |
 | Device has no areas, please contact your installer. | The panel reported no areas. |
 | Some data could not be read. Your "PC Download" code may be incorrect. | The communicator couldn't read the panel; check the PC download code in the device settings. |
+
+<span id="other-region"></span>
+
+#### The device is in Europe v1 or another region
+
+Protegus runs in separate regions: **Europe v2**, **North America v2** and **Asia v2**. **Europe v1** is the older Protegus. A device works in one of them at a time. If yours is connected to another one, the app says so when you add the device:
+
+- **You own its system there, with the same email address.** The app opens **Transfer device**: "Your device is currently working in" and the region's name, and "There is an active system" with the system's name. Tap **Transfer**. The device moves to your region and you add it as a new system. The old system stops working.
+- **The system there belongs to someone else, or to your other email address.** The app says "Only the owner of that system can move it here." Log in to Protegus2 with the owner's email address, or ask the owner to delete the system in the other region first. Then add the device again.
+- **Nobody has a system for it there.** The app moves the device by itself while you add it.
+- **"… we cannot transfer it here due to unsupported firmware version".** Update the device's firmware (see the device's manual), then add it again. If there is no newer firmware, [write to support](#support-ticket).
+
+If a system you already have goes offline because its device is connected to another region, the home screen asks "Your device is in another region, would you like to transfer it into your current region?" Tap **Yes**.
 
 <span id="home-screen"></span>
 
@@ -342,6 +366,15 @@ For up to five minutes after an alarm, the area shows **Take action**, if the pa
 
 An area can arm or disarm other areas with it: **Autoarm this area when arming area** and **Autodisarm when disarming area** are set in the area's settings. An area with linked areas shows a chain icon. If a linked area can't change state, the app lists it under **Failed areas** with the reason.
 
+<span id="arming-schedule"></span>
+
+### Can the app arm the system at a set time?
+
+The app has no timer of its own. A schedule has to be set in the device that does the arming:
+
+- **FLEXi SP3 control panel:** yes, in **Advanced settings → System options → Schedulers**. Each schedule has an area, a time, the days of the week and an action (arm, stay, sleep or disarm). See **Schedulers** in the SP3 manual's [System options](../control-panels/sp3/index.md#52-system-options).
+- **A communicator (GET, GT, GT+, E16 and others) on another make of panel:** the communicator can't arm on a schedule. If the panel has automatic arming, set it up in the panel; see the panel's own manual. The app then shows the area as armed.
+
 <span id="arming-fails"></span>
 
 ### Why does arming or disarming fail?
@@ -359,6 +392,31 @@ The app shows the reason. The panel-side messages can differ slightly by panel.
 | You do not have permission to perform this operation. | Your user may not control this area. | Ask the system's owner for the right. |
 | The operation is currently in progress. Wait for it to finish. | Another command to this system is still running. | Wait, then try again. |
 | No internet connection, or Connection is unstable. Request sent 3 times but still failed. Please try again. | Your phone can't reach Protegus. | Check the phone's internet connection. |
+
+<span id="sos"></span>
+
+### The SOS button
+
+**SOS** on the home screen sends a panic alarm from your phone. It is a service of the security company, not of the device, so most systems don't have it. The button appears only if all of these are true:
+
+- the system belongs to a company in Protegus, and the company has switched the panic button on;
+- the company has given your account the right to use it;
+- the system has areas (GATOR gate controllers don't have the button).
+
+If you don't see **SOS** and want it, ask the company that looks after your system.
+
+To send an alarm:
+
+1. Tap **SOS**.
+2. **The system has one area:** "SOS will be sent after" counts down 4 seconds, then the alarm is sent. Tap **Cancel** to stop it.
+   **It has more than one:** the app asks you to **Choose area**. The alarm is sent as soon as you tap an area, without a countdown.
+3. "SOS has been sent" confirms it.
+
+The company decides what happens next: the panic event can be recorded in the system's events and sent to its monitoring station. The button doesn't call the emergency number, and it doesn't switch on the siren. If there is danger, call the emergency number yourself.
+
+**Your location.** If **Send GPS with SOS click** is on in **System information**, the phone app sends your location with the alarm. The phone asks for permission to use the location; without it, the alarm is sent without a location.
+
+To sound the siren, use the control panel's own panic function: a panic button, or the panic keys on the keypad. For the FLEXi SP3, see **Panic alarm type** in its manual, under [Modules](../control-panels/sp3/index.md#55-modules).
 
 <span id="outputs"></span>
 
@@ -575,6 +633,15 @@ If you don't see it, ask the system's owner to switch on **Can access adv. setti
 
 Other devices' manuals describe the settings in TrikdisConfig. The app shows the same settings under the same names.
 
+**Schedules and holidays.** They are in the device's settings, not on the home screen:
+
+| Device | In Advanced settings |
+|---|---|
+| FLEXi SP3 | **System options → Schedulers**, and **System options → Holidays** |
+| GATOR | **IN/OUT → Scheduler** for the outputs, **IN/OUT → Holidays** for the holiday dates and hours, and **Users → Scheduler** for the times when users may control the gate |
+
+On the GATOR, a holiday changes a schedule only if the schedule uses it: open the schedule and choose its **Holiday mode**. Tap **Write** to save the changes to the device.
+
 <span id="users"></span>
 
 ## Users and permissions
@@ -604,6 +671,14 @@ Open the menu (☰) and tap **Users**, or open **Settings → Users**.
 On most devices the app writes the user to the device itself, so the device must be online. If the app writes the code to the control panel (**Program panel code**), it first asks for the panel's **Master code**, and the system must be disarmed.
 
 If the email isn't registered in Protegus yet, the person receives an invitation; see [You were invited to a system](#invited).
+
+<span id="user-limits"></span>
+
+### More phone numbers, and how many users a system can have
+
+Each user has one **Phone number**. To let a second number open a gate by a call, add another user with that number; the email can stay empty.
+
+The device, not the app, limits how many users a system can have. The limits are in each device's manual, for example 40 user codes on the FLEXi SP3 and 1000 user phone numbers on the GATOR. When there is no free place, the app says "Users list is full": delete a user you no longer need. The limit can't be raised in the app.
 
 <span id="user-permissions"></span>
 
@@ -808,11 +883,14 @@ For that period the installer can see and change the whole system, as you can. T
 
 | Problem | Where to look |
 |---|---|
+| The app doesn't open, or keeps loading | [The app doesn't load](#not-loading) |
 | Can't log in, or "Wrong password." | [Log in](#log-in), [Forgot your password](#reset-password) |
 | Lost the phone with the authenticator app | [Two-factor authentication](#two-factor) |
 | The system isn't in my app | [Getting a system into the app](#get-a-system) |
+| The device is in "Europe v1" or another region | [The device is in Europe v1 or another region](#other-region) |
 | "Incorrect keypad code" | [The keypad code](#arming-keypad-code) |
 | An area won't arm or disarm | [Why does arming or disarming fail?](#arming-fails) |
+| No **SOS** button | [The SOS button](#sos) |
 | An output doesn't switch | [Why does switching an output fail?](#outputs-fail) |
 | The system shows **Offline** | [When the system is offline](#offline) |
 | "Invalid Protegus2 service access code" | [System information](#system-information) |
@@ -823,3 +901,15 @@ For that period the installer can see and change the whole system, as you can. T
 | A user can't be added or changed | [Messages about users](#user-messages) |
 | Which code does the app want? | [Which code is which](#codes) |
 | Still stuck | [Write to support](#support-ticket) |
+
+<span id="not-loading"></span>
+
+### The app doesn't load
+
+If the phone app stays on the loading screen or a blank page:
+
+1. Open [web.protegus.app](https://web.protegus.app) in the phone's browser and log in. You can use your system there while you fix the app.
+2. **It doesn't open in the browser either:** the phone has no working internet connection. Try another one, for example mobile data instead of Wi-Fi.
+3. **It opens in the browser:** the problem is in the phone app. Close the app completely and open it again. Then check in the phone's settings that Protegus may use mobile data, and update the app in Google Play or the App Store.
+4. If that doesn't help, delete the app and install it again. You will have to log in again, so have your password ready. Your systems stay in your account.
+5. Still not loading? Write to [support@trikdis.lt](mailto:support@trikdis.lt) with your phone's model and its Android or iOS version.
