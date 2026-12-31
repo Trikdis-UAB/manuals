@@ -1389,7 +1389,7 @@ Länka elektroniska nycklar med läsaren CZ-Dallas.
 
 - **ID** – modulens nummer i listan.
 
-- **Module** – välj den modul som används (modulerna iO, iO-WL, TM17, iO-8, RF-SH, E485 T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) i modullistan.
+- **Module** – välj den modul som används (modulerna iO, iO-WL, TM17, iO-8, RF-SH, E485, T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) i modullistan.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Serial number</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (i TrikdisConfig: </span><strong>Serial No.</strong><span class="trik-term-note">)</span></span></span> – obligatoriskt serienummer i hexadecimal form (0–9, A–F), som anges på etiketterna på modulens kapsling och förpackning.
 

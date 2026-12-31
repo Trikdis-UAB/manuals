@@ -227,7 +227,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | MOD | Green solid | Connected to WiFi network. |
 | PWR | Green blinking | No operational problems. |
 | PWR | 1 red flash | No SIM card detected |
-| PWR | 2 red flashes | The PIN card of the SIM card is incorrect |
+| PWR | 2 red flashes | The PIN code of the SIM card is incorrect |
 | PWR | 3 red flashes | Unable to connect to Cellular network |
 | PWR | 4 red flashes | Unable to connect to CMS receiver using channel 1 |
 | PWR | 5 red flashes | Unable to connect to CMS receiver using channel 2 |
@@ -624,7 +624,7 @@ To turn on the control panel, first you need to turn on its power supply. The co
 
 - The PWR diode must blink in green – this indicates that the power supply voltage is sufficient;
 
-- The NET diode must be green solid and periodically blink in yellow no less than 3 times – the green color indicates that the SIM card is successfully registered on the mobile network, while the number of green flashes indicate the mobile signal strength.
+- The NET diode must be green solid and periodically blink in yellow no less than 3 times – the green color indicates that the SIM card is successfully registered on the mobile network, while the number of yellow flashes indicates the mobile signal strength.
 
 !!! note
     Sufficient mobile network strength is 3 (three yellow flashes of the NET
@@ -755,7 +755,7 @@ Controlling outputs OUT and alarm system partitions using phone calls:
 |----|----|----|
 | *[1][area no][#]* | Arm selected alarm system area | E.g. (arm area 2): 12# |
 | *[2][ area no][#]* | Disarm selected alarm system area | E.g. (disarm area 2): 22# |
-| *[3][output no][#][stay no]* | Control selected output OUT | Controls a specified output OUT. / State: / *[0]* – output turned off; / *[1]* – output turned on; / *[2]* – turned off for pulse time; / *[3]* – turned on for pulse time; / (pulse time is specified using TrikdisConfig software, in the “PGM” window) / E.g. (set output 1OUT to “on” state): 31#1 / E.g. (set output 2OUT to “on” state for **Pulse time** specified in the TrikdisConfig “PGM” table): 32#3 |
+| *[3][output no][#][state no]* | Control selected output OUT | Controls a specified output OUT. / State: / *[0]* – output turned off; / *[1]* – output turned on; / *[2]* – turned off for pulse time; / *[3]* – turned on for pulse time; / (pulse time is specified using TrikdisConfig software, in the “PGM” window) / E.g. (set output 1OUT to “on” state): 31#1 / E.g. (set output 2OUT to “on” state for **Pulse time** specified in the TrikdisConfig “PGM” table): 32#3 |
 | *[4][#][recording number][#]* | Start recording of selected sound file | E.g. (start voice recording 1): 4#1# |
 | *[5]* | Listen (1-5) to the voice recording just made | E.g.: ***5*** |
 | *[6]* | Save the voice recording | E.g.: ***6*** |
@@ -865,7 +865,7 @@ When the **Read [F4]** button is clicked, the program will read and display the 
 
 **Settings group “SIM”**
 
-- Enter the **SIM card PIN.** If the PIN code is disabled for the specific SIM card, do not change the the default code.
+- Enter the **SIM card PIN.** If the PIN code is disabled for the specific SIM card, do not change the default code.
 
   - **APN** – network service provider’s mobile internet access point name. You must enter the APN if event messages will have to be sent to Protegus cloud or to the CMS using mobile internet.
 - If required by the GPRS network service provider, enter the APN username and password in the fields **Login** and **Password**.
@@ -1373,7 +1373,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 - **Medical alarm type** – specify what the alarm will sound (**Audible** / **Silent** / **Disabled**) if the **Medical alarm** function keys on the keypad are pressed. When the **Audible** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will sound an audible alarm on the keypad and turn on the siren. When the **Silent** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will turn off the audible alarms. If set to **Disabled** alarm messages are not sent to Protegus2 and CMS.
 
-- **Fire alarm type** - specify what the alarm will sound (**Audible** / **Silent** / **Disabled**) if the **Fire alarm** function keys on the keypad are pressed. When the **Audible** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will sound an audible alarm on the keypad and turn on the siren. When the **Silent** alarm is set, alarm messages are sent to the Protegu2s and the CMS, and the control panel will turn off the audible alarms. If set to **Disabled** alarm messages are not sent to Protegus2 and CMS.
+- **Fire alarm type** - specify what the alarm will sound (**Audible** / **Silent** / **Disabled**) if the **Fire alarm** function keys on the keypad are pressed. When the **Audible** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will sound an audible alarm on the keypad and turn on the siren. When the **Silent** alarm is set, alarm messages are sent to Protegus2 and the CMS, and the control panel will turn off the audible alarms. If set to **Disabled** alarm messages are not sent to Protegus2 and CMS.
 
 - **Low voltage reader (1IO/2IO)** – turn it on to change the communication protocol between the control panel and the reader if the connected RFID reader is not working.
 
@@ -1407,7 +1407,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 - **ID** – module’s number on the list.
 
-- **Module** – choose the module being used (modules iO, iO-WL, TM17, iO-8, RF-SH, E485 T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) from the module list.
+- **Module** – choose the module being used (modules iO, iO-WL, TM17, iO-8, RF-SH, E485, T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) from the module list.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Serial number</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Serial No.</strong><span class="trik-term-note">)</span></span></span> – mandatory serial number in hexadecimal (0–9, A–F), given on stickers on the module’s casing and packaging.
 
@@ -1872,7 +1872,7 @@ This tab will only be shown if there is at least one user phone number in the *[
 
 - <span class="trik-term"><span class="trik-term-app"><strong>If</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Factor/Factor No.</strong><span class="trik-term-note">)</span></span></span> – choose what event (Zone, Sensor, Jamming, Sensor lost, iButton, Arm, Disarm, SMS received, Zone(follow), Stay, Sleep, AC lost, Low battery, Zone tamper) will turn on the output OUT.
 
-  - Schedules can be assign to an output OUT. The schedule shows when the output should be turned on. Up to 10 different schedules can be prepared in <span class="trik-term"><span class="trik-term-app"><strong>Schedulers</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Scheduler tab</strong><span class="trik-term-note">)</span></span></span>.
+  - Schedules can be assigned to an output OUT. The schedule shows when the output should be turned on. Up to 10 different schedules can be prepared in <span class="trik-term"><span class="trik-term-app"><strong>Schedulers</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Scheduler tab</strong><span class="trik-term-note">)</span></span></span>.
 
 - **Start when** – an additional condition for turning on the output OUT, depending on the event.
 

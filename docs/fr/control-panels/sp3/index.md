@@ -1386,7 +1386,7 @@ Association de clés électroniques avec le lecteur CZ-Dallas.
 
 - **ID** : numéro du module dans la liste.
 
-- **Module** : choisissez dans la liste le module utilisé (modules iO, iO-WL, TM17, iO-8, RF-SH, E485 T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8).
+- **Module** : choisissez dans la liste le module utilisé (modules iO, iO-WL, TM17, iO-8, RF-SH, E485, T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8).
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Numéro de série</strong> (Serial number)</span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig : </span><strong>Serial No.</strong><span class="trik-term-note">)</span></span></span> : numéro de série obligatoire, en hexadécimal (0–9, A–F), indiqué sur les étiquettes du boîtier et de l’emballage du module.
 
