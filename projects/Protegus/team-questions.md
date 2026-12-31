@@ -292,3 +292,6 @@ New questions (Lithuanian, for the next message to Igoris; not sent):
 
 4. Kurie įrenginiai ir programinės įrangos versijos dar veikia su senąja „Protegus“ programėle, ir ar naujas įrenginys joje dar gali būti užregistruotas? (Klientas klausė apie E16T.)
 5. Ar įvykių sąraše matyti, kuris naudotojas atidarė vartus ar įjungė išėjimą? (Klausė montuotojas.)
+
+Independent check (2026-12-31): two rounds by a different model against the released source, 21 and 13 notes. Applied, except
+that the region names stay: they come from the live public region list. "Europe v1 is the older Protegus" still waits for Igoris.

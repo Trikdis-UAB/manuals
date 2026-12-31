@@ -224,12 +224,12 @@ Then tap **Retry**. On a phone, a Wi-Fi device such as the FLEXi SP3 can be conn
 Protegus runs in separate regions: **Europe v2**, **North America v2** and **Asia v2**. **Europe v1** is the older Protegus. A device works in one of them at a time. If yours is connected to another one, the app finds out when you add the device:
 
 - **You own its system there, with the same email address.** If the app opens **Transfer device**, check the region under "Your device is currently working in" and the system under "There is an active system", then tap **Transfer** and finish adding the device as a new system. The old system stops working once the device has moved.
-- **The system there is under another email address of yours.** Log in to Protegus2 with that address (create an account with it if you need to), then add the device.
-- **The system there belongs to someone else.** The app says "Only the owner of that system can move it here." Ask the owner to delete the system there, then add the device again. If a company looks after the system, ask the company.
-- **Nobody has a system for it there.** The app tries to move the device by itself while you add it. The device must be online.
-- **"… we cannot transfer it here due to unsupported firmware version".** Check the device's manual for how to update the firmware, update it and add the device again. If there is no newer firmware, or the message comes back, [write to support](#support-ticket).
+- **The system there is under another email address of yours.** Log in to Protegus2 with that address, in the region where you want to use the device, then add the device. If you have no account there with that address, create one.
+- **The system there belongs to someone else.** The app says "Only the owner of that system can move it here." Ask the owner to delete the system there, then add the device again. The app says the same if the system has no owner and stayed with a company: ask the company.
+- **Nobody has a system for it there.** The app tries to move the device by itself while you add it. The device must be online, and its firmware must support the move.
+- **"… we cannot transfer it here due to unsupported firmware version".** If there is newer firmware for the device, update it as the device's manual describes and add the device again. If there isn't, or the message comes back, [write to support](#support-ticket).
 
-If a system you already have is offline and Protegus finds its device online in another region, the home screen asks "Your device is in another region, would you like to transfer it into your current region?" Tap **Yes** if you want to use it here, then wait up to a minute for the system to come online.
+If a system you already have is offline and Protegus finds its device online in another region, the home screen asks "Your device is in another region, would you like to transfer it into your current region?" Tap **Yes** if you want to use it here. The app waits up to a minute for the system to come online. If the move fails, try again later or [write to support](#support-ticket).
 
 <span id="home-screen"></span>
 
@@ -373,7 +373,7 @@ An area can arm or disarm other areas with it: **Autoarm this area when arming a
 
 The app has no timer of its own. The schedule has to be set in the control panel:
 
-- **FLEXi SP3:** open **Advanced settings → System options → Schedulers**. Set the area, the time, the days of the week and the action (arm, stay, sleep or disarm), switch the schedule on and tap **Write**. You need the right to open **Advanced settings**, and the panel must be online with firmware 1.12 or later. See **Schedulers** in the SP3 manual's [System options](../control-panels/sp3/index.md#52-system-options).
+- **FLEXi SP3:** open **Advanced settings → System options → Schedulers**. Set the area, the time, the days of the week and the action (arm, stay, sleep or disarm), switch the schedule on and tap **Write**. You need **Edit** permission for **Advanced settings**, and the panel must be online with firmware 1.12 or later. See **Schedulers** in the SP3 manual's [System options](../control-panels/sp3/index.md#52-system-options).
 - **Another make of panel with a GET, GT, GT+ or E16 communicator:** check the panel's own manual for automatic arming and set it up in the panel. The app shows the area as armed when the panel reports it.
 
 <span id="arming-fails"></span>
@@ -404,17 +404,17 @@ The app shows the reason. The panel-side messages can differ slightly by panel.
 **SOS** on the home screen sends a panic request from your phone to Protegus. A security company can switch it on for the systems it looks after. You see the button only if:
 
 - your system belongs to a company in Protegus that has switched SOS on;
-- your account has the right to use it, and, if you work for the company, your membership there is active;
-- the system has areas, and you can see at least one of them (GATOR gate controllers don't have the button).
+- your account has the right to use it, and, if your account belongs to a company, your membership there is active;
+- the system has areas (GATOR gate controllers don't have the button).
 
-If you don't see **SOS** and want it, ask the company that looks after your system.
+If you don't see **SOS** and want it, or if nothing happens when you tap it, ask the company that looks after your system. To send an SOS, your account needs access to at least one area.
 
 1. Tap **SOS**.
 2. **You see one area:** "SOS will be sent after" counts down 4 seconds, then the app sends the request. Tap **Cancel** before that to stop it.
    **You see several areas:** the app asks you to **Choose area** and sends the request as soon as you tap one, without a countdown.
-3. "SOS has been sent" means that Protegus has accepted the request. It doesn't mean that someone has seen it. The company's settings decide whether it is recorded as an event and passed on to a monitoring station; ask the company how it responds.
+3. "SOS has been sent" means that Protegus has accepted the request. It doesn't mean that someone has seen it. Whether it is listed in the events and whether it goes to a monitoring station are two separate settings of the company; ask the company how it responds.
 
-**Your location.** If **Send GPS with SOS click** is on in **System information**, the phone app can report your location as soon as you tap **SOS**, even if you then cancel. The phone may ask for permission to use the location first.
+**Your location.** If **Send GPS with SOS click** is on in **System information** (some accounts see it as **System features → SOS with GPS**), the phone app can report your location as soon as you tap **SOS**, even if you then cancel. The phone may ask for permission to use the location first.
 
 **The siren.** The **SOS** button doesn't switch it on. The control panel's own panic function does, if it is set to an audible alarm. For the FLEXi SP3 keypad, see **Panic alarm type** in the SP3 manual, under [Modules](../control-panels/sp3/index.md#55-modules).
 
@@ -640,7 +640,7 @@ Other devices' manuals describe the settings in TrikdisConfig. The app shows the
 | FLEXi SP3 | **System options → Schedulers**, and **System options → Holidays** |
 | GATOR | **IN/OUT → Scheduler** for the outputs, **IN/OUT → Holidays** for the holiday dates and hours, and **Users → Scheduler** for the times when users may control the gate |
 
-On the GATOR, holidays affect an output schedule only if the schedule uses them: open the schedule and choose its **Holiday mode**. A schedule works only where it is assigned: an output schedule to an output, a user schedule to a user. Tap **Write** to save the changes to the device.
+On the GATOR, switch the holiday on under **IN/OUT → Holidays**, then open the output schedule and choose its **Holiday mode**. To use the holiday's own hours, also turn on **When holidays arrives** there. A schedule works only where it is assigned: an output schedule to an output, a user schedule to a user. Tap **Write** to save the changes to the device.
 
 <span id="users"></span>
 
@@ -676,9 +676,9 @@ If the email isn't registered in Protegus yet, the person receives an invitation
 
 ### More phone numbers, and how many users a system can have
 
-**A second phone number for opening a gate by a call.** On a GATOR with a SIM card, each user has one **Phone number or RFID code**. Add another user for the second number, switch the user on and allow the output that opens the gate. If this user only calls and doesn't use the app, leave **Email** empty.
+**A second phone number for opening a gate by a call.** On a GATOR with a SIM card, each user has one **Phone number or RFID code**. Add another user for the second number and allow the output that opens the gate. If the user may control more than one output, also select the gate's output under **Automatic call control**, in **Advanced settings → Users**. If this user only calls and doesn't use the app, leave **Email** empty.
 
-**How many users.** The device sets the limit, so it can't be raised in the app. It is in the device's manual: for example, 40 user codes on the FLEXi SP3, and 1000 user phone numbers and 7 administrators on the GATOR with a SIM card. When the list is full, the app shows a message such as "Users list is full", or **+** can't be tapped. Delete a user you no longer need. Administrators and supervisors can have limits of their own.
+**How many users.** The device sets the limit, so it can't be raised in the app. It is in the device's manual: for example, 40 user codes on the FLEXi SP3, and 1000 user phone numbers and 7 administrators on the GATOR with a SIM card. When the list is full, the app shows a message such as "Users list is full", or **+** can't be tapped. Delete a user you no longer need. Administrators and supervisors have limits of their own: free a place of the kind the message names.
 
 <span id="user-permissions"></span>
 
@@ -908,7 +908,7 @@ For that period the installer can see and change the whole system, as you can. T
 
 If the phone app stays on the loading screen or a blank page:
 
-1. Open [web.protegus.app](https://web.protegus.app) in the phone's browser and log in as you usually do. If it works, you can use your systems there for now.
+1. Open [web.protegus.app](https://web.protegus.app) in the phone's browser, choose your region and log in. If it works, you can use your systems there for now. (**Sign in with Apple** is only in the iPhone app; if that is how you log in, just check that the page opens.)
 2. **It doesn't open in the browser either:** try another internet connection, for example mobile data instead of Wi-Fi.
 3. **It opens in the browser:** close the phone app completely and open it again. Check in the phone's settings that Protegus may use mobile data, and look for an update in Google Play or the App Store.
 4. If that doesn't help, delete the app and install it again. Your systems stay in your account, but you will have to log in again, so first make sure that you can (the browser in step 1 is a good test).
