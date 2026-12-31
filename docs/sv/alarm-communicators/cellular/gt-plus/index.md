@@ -443,7 +443,7 @@ Följ detta schema om centralapparaten ska tillkopplas/frånkopplas med en PGM-u
     ställas in i driftläget OUT (PGM). Utgångarna (OUT) kan styra
     två områden i säkerhetssystemet. Om du vill styra systemet på
     detta sätt avmarkerar du **Remote Arm/Disarm** i TrikdisConfig, i fönstret
-    ”**System settings**”. Apparna Protegus2 måste
+    ”**Panel settings**”. Apparna Protegus2 måste
     konfigureras med de inställningar som beskrivs i avsnitt 5.2 ”Ytterligare
     inställningar för tillkoppling/frånkoppling av systemet med centralapparatens
     nyckelbrytarsektion”.
@@ -617,9 +617,9 @@ Följ dessa steg för centralapparaterna **Honeywell Ademco Vista-20** och **Hon
 
 1.  Gå in i programmeringsläget. Ange installatörskoden [4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
 
-2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][\*] på knappsatsen.
+2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][#] på knappsatsen.
 
-3.  När funktionen „**Remote Arm/Disarm**“ används, tillåt användning av den andra AUI-adressen. Tryck [\*][1][8][9][1][\*] på knappsatsen.
+3.  När funktionen „**Remote Arm/Disarm**“ används, tillåt användning av den andra AUI-adressen. Tryck [\*][1][8][9][1][1][#] på knappsatsen.
 
 Lämna programmeringsläget. Tryck [\*][9][9] på knappsatsen
 

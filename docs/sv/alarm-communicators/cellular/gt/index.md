@@ -434,7 +434,7 @@ Paradox-centralapparaten måste programmeras för att skicka händelser till lar
 Följ detta schema om centralapparaten ska tillkopplas/frånkopplas med en PGM-utgång på GT som slår på/av centralapparatens nyckelbrytarsektion.
 
 !!! note "Obs!"
-    GT-larmsändaren har 2 universella ingångs-/utgångsplintar som kan ställas in i driftläget OUT (PGM). Utgångarna (OUT) kan styra två områden i säkerhetssystemet. Om du vill styra systemet på detta sätt avmarkerar du ”**Remote Arm/Disarm**” i TrikdisConfig, i fönstret ”**System settings**”. Apparna Protegus2 måste konfigureras med de inställningar som beskrivs i avsnitt 5.2 ”Ytterligare inställningar för tillkoppling/frånkoppling av systemet med centralapparatens nyckelbrytarsektion”. Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. / Tillkoppling/frånkoppling av centralapparaten via nyckelbrytarsektion.
+    GT-larmsändaren har 2 universella ingångs-/utgångsplintar som kan ställas in i driftläget OUT (PGM). Utgångarna (OUT) kan styra två områden i säkerhetssystemet. Om du vill styra systemet på detta sätt avmarkerar du ”**Remote Arm/Disarm**” i TrikdisConfig, i fönstret ”**Panel settings**”. Apparna Protegus2 måste konfigureras med de inställningar som beskrivs i avsnitt 5.2 ”Ytterligare inställningar för tillkoppling/frånkoppling av systemet med centralapparatens nyckelbrytarsektion”. Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. / Tillkoppling/frånkoppling av centralapparaten via nyckelbrytarsektion.
 
 <img alt="Kopplingsschema: centralapparat till GT, tillkoppling via nyckelbrytarsektionerna. Knappsatsbuss eller seriell port: RED (+12V) till +DC, BLK till -DC, YEL till CLK, GRN till DATA. Sektioner (nyckelbrytare): 1-st Area till 1 I/O, 2-nd Area till 2 I/O. GT:s plintar TIP, RING, A RS485 och B RS485 är inte anslutna." src="./image24.webp" style="width:3.7100076552930883in;height:2.2700043744531935in" />
 
@@ -595,9 +595,9 @@ Följ dessa steg för centralapparaterna **Honeywell Ademco Vista-20** och **Hon
 
 1.  Gå in i programmeringsläget. Ange installatörskoden \[4\]\[1\]\[1\]\[2\] och därefter \[8\]\[0\]\[0\] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna \[\*\] och \[#\] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka \[\*\]\[9\]\[8\] på knappsatsen).
 
-2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck \[\*\]\[2\]\[9\]\[1\]\[\*\] på knappsatsen.
+2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck \[\*\]\[2\]\[9\]\[1\]\[#\] på knappsatsen.
 
-3.  När funktionen ”**Remote Arm/Disarm**” används, tillåt användning av den andra AUI-adressen. Tryck \[\*\]\[1\]\[8\]\[9\]\[1\]\[\*\] på knappsatsen.
+3.  När funktionen ”**Remote Arm/Disarm**” används, tillåt användning av den andra AUI-adressen. Tryck \[\*\]\[1\]\[8\]\[9\]\[1\]\[1\]\[#\] på knappsatsen.
 
 Lämna programmeringsläget. Tryck \[\*\]\[9\]\[9\] på knappsatsen.
 
@@ -942,7 +942,7 @@ Du kan ändra texterna i SMS-meddelandena för förvalda händelser, ändra Cont
 
 <img alt="TrikdisConfig, fliken Control by SMS: tabellen Reply text som kopplar Command done till ”Command OK”, Wrong password till ”Wrong Access Code”, Wrong command till ”Wrong Command” och Wrong data till ”Wrong Data”; tabellen Tel numbers for control by SMS med tomma poster Tel 1–4." src="./image50.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-Du kan skicka ett SMS-kommando till GT-larmsändaren, som aktiverar utgången eller skickar information om larmsändaren. Styrkommandona finns i avsnitt: se det angivna avsnittet ”see the referenced section”.
+Du kan skicka ett SMS-kommando till GT-larmsändaren, som aktiverar utgången eller skickar information om larmsändaren. Styrkommandona finns i avsnittet ”Lista över SMS-kommandon”.
 
 - **Reply text** - SMS-text som användaren får efter att ha skickat ett SMS-kommando. SMS-texten kan redigeras.
 

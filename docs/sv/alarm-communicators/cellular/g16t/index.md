@@ -89,7 +89,7 @@ Denna manual gäller dessa G16T-modeller:
 
 - G16T_341x – version 3, 4G-modem, 1 SIM.
 
-- G16_3M10 – version 3, 1 SIM, modem för LTE CatM1 och EGPRS.
+- G16T_3M1x – version 3, 1 SIM, modem för LTE CatM1 och EGPRS.
 
 ### Specifikationer 
 
@@ -566,7 +566,7 @@ Som lösenord används **Administrator code** för kommandona *INFO, RESET, OUTP
 | RESET |  | Starta om enheten. T.ex.: 123456 RESET |
 | OUTPUT1 | ON | Slå på OUTPUT1. T.ex.: 123456 OUTPUT1 ON |
 | OUTPUT1 | OFF | Stäng av OUTPUT1. T.ex.: 123456 OUTPUT1 OFF |
-| OUTPUT1 | PULSE=tttt | Slå på utgången i pulsläge under det angivna tidsintervallet (sek). / ”tttt” är pulsens längd i sekunder, angiven med fyra siffror. / T.ex.: 123456 OUTPUT2 PULSE=0002 |
+| OUTPUT1 | PULSE=tttt | Slå på utgången i pulsläge under det angivna tidsintervallet (sek). / ”tttt” är pulsens längd i sekunder, angiven med fyra siffror. / T.ex.: 123456 OUTPUT1 PULSE=0002 |
 | CONNECT | Protegus=ON | Aktivera åtkomst till tjänsten Protegus. T.ex.: 123456 CONNECT PROTEGUS=ON |
 | CONNECT | Protegus=OFF | Avaktivera åtkomst till tjänsten Protegus. T.ex.: 123456 CONNECT PROTEGUS=OFF |
 | CONNECT | IP=0.0.0.0:8000 | Ange IP-adress och portnummer för primärkanalen. / T.ex.: 123456 CONNECT IP=192.120.120.255:8000 |

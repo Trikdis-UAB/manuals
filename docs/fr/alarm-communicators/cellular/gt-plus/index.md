@@ -440,7 +440,7 @@ Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du GT+
     Le transmetteur GT+ a 2 bornes universelles d’entrée/sortie qui peuvent
     être réglées en mode OUT (PGM). Les sorties (OUT) peuvent commander
     deux partitions du système de sécurité. Si vous voulez commander le système de
-    cette façon, dans TrikdisConfig, dans la fenêtre **System settings**,
+    cette façon, dans TrikdisConfig, dans la fenêtre **Panel settings**,
     décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être
     configurées avec les paramètres décrits au chapitre 5.2 « Paramètres
     supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ».
@@ -612,9 +612,9 @@ Suivez ces étapes pour les centrales **Honeywell Ademco Vista-20** et **Honeywe
 
 1.  Entrez en programmation. Saisissez le code installateur [4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. 50 secondes après la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
 
-2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][\*] sur le clavier.
+2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][#] sur le clavier.
 
-3.  Si vous utilisez la fonction **Remote Arm/Disarm**, autorisez l’utilisation de la 2e adresse AUI. Sur le clavier, appuyez sur [\*][1][8][9][1][\*] .
+3.  Si vous utilisez la fonction **Remote Arm/Disarm**, autorisez l’utilisation de la 2e adresse AUI. Sur le clavier, appuyez sur [\*][1][8][9][1][1][#] .
 
 Quittez la programmation. Sur le clavier, appuyez sur [\*][9][9]
 

@@ -674,9 +674,8 @@ Comme mot de passe, utilisez le **code administrateur** pour les commandes *INFO
 | CONNECT | APN=Internet | Définit le nom de l’APN. P. ex. : 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Définit l’utilisateur de l’APN. P. ex. : 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Définit le mot de passe de l’APN. P. ex. : 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Sélectionne la centrale d’alarme dans une liste. |
-| CONNECT | DIR= | P. ex. (affecter au G16 la centrale Paradox SP6000, qui porte le numéro 4 dans la liste) : 123456 CONNECT CP=4 |
-| CONNECT |  | Mot de passe de commande directe à 4 chiffres, ou OFF pour la désactiver. / P. ex. (saisir le mot de passe de commande directe à 4 chiffres 1122) : 123456 CONNECT DIR=1122 |
+| CONNECT | CP= | Sélectionne la centrale d’alarme dans une liste.<br>P. ex. (affecter au G16 la centrale Paradox SP6000, qui porte le numéro 4 dans la liste) : 123456 CONNECT CP=4 |
+| CONNECT | DIR= | Mot de passe de commande directe à 4 chiffres, ou OFF pour la désactiver. / P. ex. (saisir le mot de passe de commande directe à 4 chiffres 1122) : 123456 CONNECT DIR=1122 |
 
 Vous pouvez restreindre les numéros de téléphone dont le transmetteur accepte les commandes. Voir le chapitre 6.4 Fenêtre « User reporting », onglet « Control by SMS ».
 

@@ -89,7 +89,7 @@ This manual applies to these G16T models:
 
 - G16T_341x – version 3, 4G modem, 1 SIM.
 
-- G16_3M10 – 3 version, 1 SIM, LTE CatM1 & EGPRS modem.
+- G16T_3M1x – 3 version, 1 SIM, LTE CatM1 & EGPRS modem.
 
 ### Specifications 
 
@@ -583,7 +583,7 @@ For password use the **Administrator code** for *INFO, RESET, OUTPUT1, CONNECT* 
 | RESET |  | Restart the device. E.g.: 123456 RESET |
 | OUTPUT1 | ON | Turn on the OUTPUT1. E.g.: 123456 OUTPUT1 ON |
 | OUTPUT1 | OFF | Turn off the OUTPUT1. E.g.: 123456 OUTPUT1 OFF |
-| OUTPUT1 | PULSE=tttt | Turn on the output in impulse mode, for the specified time interval (sec). / “tttt” is the time duration of impulse in seconds, described in four digits. / E.g.: 123456 OUTPUT2 PULSE=0002 |
+| OUTPUT1 | PULSE=tttt | Turn on the output in impulse mode, for the specified time interval (sec). / “tttt” is the time duration of impulse in seconds, described in four digits. / E.g.: 123456 OUTPUT1 PULSE=0002 |
 | CONNECT | Protegus=ON | Enable access to Protegus service. E.g.: 123456 CONNECT PROTEGUS=ON |
 | CONNECT | Protegus=OFF | Disable access to Protegus service E.g.: 123456 CONNECT PROTEGUS=OFF |
 | CONNECT | IP=0.0.0.0:8000 | Set primary channel IP address and Port number. / E.g.: 123456 CONNECT IP=192.120.120.255:8000 |
@@ -912,7 +912,7 @@ In the table, you can assign Contact ID event and restore codes to the RS485 dat
     You must configure the G16T to send messages to CMS and
     Protegus, see chapters 2.2 "Settings for connection with Central
     Monitoring Station" and 2.1 "Settings for connection with Protegus
-    app". / **Insert SIM card into the communicator *G16T* for *W485* to
+    app". / **Insert SIM card into the communicator *G16T* for *E485* to
     work.**
 ### “Event summary” window 
 

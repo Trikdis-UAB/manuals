@@ -435,7 +435,7 @@ La centrale Paradox doit être programmée pour transmettre les événements au 
 Suivez ce schéma si la centrale est armée/désarmée par une sortie PGM du GT qui active/désactive la zone clé de la centrale.
 
 !!! note
-    Le transmetteur GT a 2 bornes universelles d’entrée/sortie qui peuvent être réglées en mode OUT (PGM). Les sorties (OUT) peuvent commander deux partitions du système de sécurité. Si vous voulez commander le système de cette façon, dans TrikdisConfig, dans la fenêtre **System settings**, décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être configurées avec les paramètres décrits au chapitre 5.2 « Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ». Le transmetteur est raccordé au Keybus ou au bus série de la centrale. / Armement/désarmement de la centrale par la zone clé.
+    Le transmetteur GT a 2 bornes universelles d’entrée/sortie qui peuvent être réglées en mode OUT (PGM). Les sorties (OUT) peuvent commander deux partitions du système de sécurité. Si vous voulez commander le système de cette façon, dans TrikdisConfig, dans la fenêtre **Panel settings**, décochez **Remote Arm/Disarm**. Les applications Protegus2 doivent être configurées avec les paramètres décrits au chapitre 5.2 « Paramètres supplémentaires pour armer/désarmer le système avec la zone clé de la centrale ». Le transmetteur est raccordé au Keybus ou au bus série de la centrale. / Armement/désarmement de la centrale par la zone clé.
 
 <img alt="Schéma de raccordement : centrale vers le GT, armement par les zones clés. Keybus ou bus série : RED (+12V) vers +DC, BLK vers -DC, YEL vers CLK, GRN vers DATA. Zones (à clé) : 1re partition vers I/O 1, 2e partition vers I/O 2. Les bornes TIP, RING, A RS485 et B RS485 du GT ne sont pas raccordées." src="./image24.webp" style="width:3.7100076552930883in;height:2.2700043744531935in" />
 
@@ -596,9 +596,9 @@ Suivez ces étapes pour les centrales **Honeywell Ademco Vista-20** et **Honeywe
 
 1.  Entrez en programmation. Saisissez le code installateur \[4\]\[1\]\[1\]\[2\] puis \[8\]\[0\]\[0\] . Autre méthode : mettez la centrale sous tension. Dans les 50 secondes qui suivent la mise sous tension, appuyez en même temps sur les touches \[\*\] et \[#\] (cette méthode s’utilise lorsque la programmation a été quittée par \[\*\]\[9\]\[8\] sur le clavier).
 
-2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur \[\*\]\[2\]\[9\]\[1\]\[\*\] sur le clavier.
+2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur \[\*\]\[2\]\[9\]\[1\]\[#\] sur le clavier.
 
-3.  Si vous utilisez la fonction **Remote Arm/Disarm**, autorisez l’utilisation de la 2e adresse AUI. Sur le clavier, appuyez sur \[\*\]\[1\]\[8\]\[9\]\[1\]\[\*\] .
+3.  Si vous utilisez la fonction **Remote Arm/Disarm**, autorisez l’utilisation de la 2e adresse AUI. Sur le clavier, appuyez sur \[\*\]\[1\]\[8\]\[9\]\[1\]\[1\]\[#\] .
 
 Quittez la programmation. Sur le clavier, appuyez sur \[\*\]\[9\]\[9\]
 

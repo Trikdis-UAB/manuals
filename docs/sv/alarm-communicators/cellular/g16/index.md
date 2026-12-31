@@ -662,9 +662,8 @@ Som lösenord används **Administrator code** för kommandona *INFO, RESET, OUTP
 | CONNECT | APN=Internet | Ange APN-namn. T.ex.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Ange APN-användare. T.ex.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Ange APN-lösenord. T.ex.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Välj centralapparat i en lista. |
-| CONNECT | DIR= | T.ex. (tilldela G16 centralapparaten Paradox SP6000, som har nummer 4 i listan): 123456 CONNECT CP=4 |
-| CONNECT |  | Direktstyrningens 4-siffriga lösenord, eller OFF för att avaktivera den. / T.ex. (ange direktstyrningens 4-siffriga lösenord 1122): 123456 CONNECT DIR=1122 |
+| CONNECT | CP= | Välj centralapparat i en lista.<br>T.ex. (tilldela G16 centralapparaten Paradox SP6000, som har nummer 4 i listan): 123456 CONNECT CP=4 |
+| CONNECT | DIR= | Direktstyrningens 4-siffriga lösenord, eller OFF för att avaktivera den. / T.ex. (ange direktstyrningens 4-siffriga lösenord 1122): 123456 CONNECT DIR=1122 |
 
 Du kan begränsa från vilka telefonnummer larmsändaren accepterar kommandon. Se avsnitt 6.4, fönstret ”User reporting”, fliken ”Control by SMS”.
 

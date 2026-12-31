@@ -435,7 +435,7 @@ The Paradox control panel must be programmed to transmit events to the CMS and f
 Follow this schematic if the control panel will be armed/disarmed with a GT PGM output turning on/off the panel’s keyswitch zone.
 
 !!! note
-    GT communicator has 2 universal input / output terminals that can be set to the OUT (PGM) operating mode. The outputs (OUT) can control two areas of the security system. If you want to control the system in this way, in TrikdisConfig, in the “**System settings**” window, uncheck **Remote Arm/Disarm**. The Protegus2 apps must be configured with the settings described in chapter 5.2 “Additional settings to arm/disarm the system using the control panel’s keyswitch zone”. The communicator is connected to the keypad bus or serial bus of the control panel. / Arming/disarming the panel via keyswitch zone.
+    GT communicator has 2 universal input / output terminals that can be set to the OUT (PGM) operating mode. The outputs (OUT) can control two areas of the security system. If you want to control the system in this way, in TrikdisConfig, in the “**Panel settings**” window, uncheck **Remote Arm/Disarm**. The Protegus2 apps must be configured with the settings described in chapter 5.2 “Additional settings to arm/disarm the system using the control panel’s keyswitch zone”. The communicator is connected to the keypad bus or serial bus of the control panel. / Arming/disarming the panel via keyswitch zone.
 
 <img alt="Wiring diagram: control panel to GT, arming through the keyswitch zones. Keypad bus or serial: RED (+12V) to +DC, BLK to -DC, YEL to CLK, GRN to DATA. Zones (keyswitch): 1-st Area to 1 I/O, 2-nd Area to 2 I/O. GT TIP, RING, A RS485 and B RS485 are not connected." src="./image24.webp" style="width:3.7100076552930883in;height:2.2700043744531935in" />
 
@@ -596,9 +596,9 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 1.  Enter the programming mode. Enter the installer code \[4\]\[1\]\[1\]\[2\] and after that \[8\]\[0\]\[0\] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons \[\*\] and \[#\] at the same time (this method can be used when programming mode was exited by pressing in keypad \[\*\]\[9\]\[8\] ).
 
-2.  Turn on the sending of Contact ID events via LRR. Press \[\*\]\[2\]\[9\]\[1\]\[\*\] in keypad.
+2.  Turn on the sending of Contact ID events via LRR. Press \[\*\]\[2\]\[9\]\[1\]\[#\] in keypad.
 
-3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press \[\*\]\[1\]\[8\]\[9\]\[1\]\[\*\] .
+3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press \[\*\]\[1\]\[8\]\[9\]\[1\]\[1\]\[#\] .
 
 Exit the programming mode. In keypad press \[\*\]\[9\]\[9\]
 
@@ -944,7 +944,7 @@ You can change the texts for SMS messages of default events, change the contact 
 
 <img alt="TrikdisConfig 'Control by SMS' tab: Reply text table mapping Command done to 'Command OK', Wrong password to 'Wrong Access Code', Wrong command to 'Wrong Command', Wrong data to 'Wrong Data'; Tel numbers for control by SMS table with empty Tel 1-4 entries." src="./image50.webp" style="width:7.086614173228346in;height:1.9566929133858268in" />
 
-You can send an SMS command to the GT communicator, which will activate the output or send information about the communicator. Find the control commands in chapter see the referenced section “see the referenced section”.
+You can send an SMS command to the GT communicator, which will activate the output or send information about the communicator. Find the control commands in the section “SMS command list”.
 
 - **Reply text** - SMS text that the user receives after sending an SMS command. SMS text can be edited.
 

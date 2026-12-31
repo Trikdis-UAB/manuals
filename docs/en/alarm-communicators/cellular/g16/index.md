@@ -681,9 +681,8 @@ For password use the **Administrator code** for *INFO, RESET, OUTPUTx, CONNECT* 
 | CONNECT | APN=Internet | Set APN name. E.g.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Set APN user. E.g.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Set APN password. E.g.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Select security control panel from a list. |
-| CONNECT | DIR= | E.g. (assign control panel Paradox SP6000 that is number 4 on the list to the G16): 123456 CONNECT CP=4 |
-| CONNECT |  | Direct control 4-digit password or OFF to disable it. / E.g. (enter the direct control 4-digit password 1122): 123456 CONNECT DIR=1122 |
+| CONNECT | CP= | Select security control panel from a list.<br>E.g. (assign control panel Paradox SP6000 that is number 4 on the list to the G16): 123456 CONNECT CP=4 |
+| CONNECT | DIR= | Direct control 4-digit password or OFF to disable it. / E.g. (enter the direct control 4-digit password 1122): 123456 CONNECT DIR=1122 |
 
 You can restrict the phone numbers from which the communicator will accept the commands. See chapter 6.4 “User reporting” window, “Control by SMS” tab.
 

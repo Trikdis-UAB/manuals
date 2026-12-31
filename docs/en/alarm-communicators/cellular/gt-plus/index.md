@@ -443,7 +443,7 @@ Follow this schematic if the control panel will be armed/disarmed with a GT+ PGM
     GT+ communicator has 2 universal input / output terminals that can
     be set to the OUT (PGM) operating mode. The outputs (OUT) can control
     two areas of the security system. If you want to control the system in
-    this way, in TrikdisConfig, in the "**System settings**" window,
+    this way, in TrikdisConfig, in the "**Panel settings**" window,
     uncheck **Remote Arm/Disarm**. The Protegus2 apps must be
     configured with the settings described in chapter 5.2 "Additional
     settings to arm/disarm the system using the control panel's keyswitch
@@ -618,9 +618,9 @@ Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vist
 
 1.  Enter the programming mode. Enter the installer code [4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
 
-2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][\*] in keypad.
+2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 
-3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][\*] .
+3.  When using the “**Remote Arm/Disarm**” function, allow to use the 2nd AUI address. In keypad press [\*][1][8][9][1][1][#] .
 
 Exit the programming mode. In keypad press [\*][9][9]
 

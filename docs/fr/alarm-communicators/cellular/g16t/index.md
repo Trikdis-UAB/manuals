@@ -89,7 +89,7 @@ Ce manuel concerne les modèles G16T suivants :
 
 - G16T_341x : version 3, modem 4G, 1 carte SIM.
 
-- G16_3M10 : version 3, 1 carte SIM, modem LTE CatM1 et EGPRS.
+- G16T_3M1x : version 3, 1 carte SIM, modem LTE CatM1 et EGPRS.
 
 ### Caractéristiques techniques 
 
@@ -577,7 +577,7 @@ Comme mot de passe, utilisez le **code administrateur** pour les commandes *INFO
 | RESET |  | Redémarre l’appareil. P. ex. : 123456 RESET |
 | OUTPUT1 | ON | Active OUTPUT1. P. ex. : 123456 OUTPUT1 ON |
 | OUTPUT1 | OFF | Désactive OUTPUT1. P. ex. : 123456 OUTPUT1 OFF |
-| OUTPUT1 | PULSE=tttt | Active la sortie en mode impulsion, pendant l’intervalle de temps indiqué (en secondes). / « tttt » est la durée de l’impulsion en secondes, exprimée sur quatre chiffres. / P. ex. : 123456 OUTPUT2 PULSE=0002 |
+| OUTPUT1 | PULSE=tttt | Active la sortie en mode impulsion, pendant l’intervalle de temps indiqué (en secondes). / « tttt » est la durée de l’impulsion en secondes, exprimée sur quatre chiffres. / P. ex. : 123456 OUTPUT1 PULSE=0002 |
 | CONNECT | Protegus=ON | Active l’accès au service Protegus. P. ex. : 123456 CONNECT PROTEGUS=ON |
 | CONNECT | Protegus=OFF | Désactive l’accès au service Protegus. P. ex. : 123456 CONNECT PROTEGUS=OFF |
 | CONNECT | IP=0.0.0.0:8000 | Définit l’adresse IP et le numéro de port du canal principal. / P. ex. : 123456 CONNECT IP=192.120.120.255:8000 |
@@ -906,7 +906,7 @@ Dans le tableau, vous pouvez affecter des codes d’événement et de rétabliss
     Vous devez configurer le G16T pour qu’il envoie des messages au centre de télésurveillance et à
     Protegus, voir les chapitres 2.2 « Paramètres de connexion au centre de
     télésurveillance » et 2.1 « Paramètres de connexion à l’application
-    Protegus ». / **Insérez une carte SIM dans le transmetteur *G16T* pour que le *W485*
+    Protegus ». / **Insérez une carte SIM dans le transmetteur *G16T* pour que le *E485*
     fonctionne.**
 ### Fenêtre « Event summary » 
 
