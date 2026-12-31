@@ -253,7 +253,7 @@ Puede hacer estos ajustes en la aplicación Protegus o en TrikdisConfig; cada se
 
     4.  Para el control directo de los paneles Paradox, ingrese la **Contraseña de descarga de PC**; para los paneles Texecom, la **Contraseña UDL del panel de seguridad**. Debe coincidir con la contraseña ingresada en el panel de control.
 
-    5.  **Informes de usuarios → Nube**: active **Activado** y cambie el **Código de acceso a la nube** si desea que se pida a los usuarios cuando agreguen el sistema a la aplicación Protegus (de fábrica, 123456).
+    5.  **Informes de usuarios → Nube**: active el interruptor **Activado** y cambie el **Código de acceso a la nube** si desea que se pida a los usuarios cuando agreguen el sistema a la aplicación Protegus (de fábrica, 123456).
 
     6.  **Configuración de la red → LAN** (comunicador conectado a una red LAN): active **Usar DHCP**.
 
@@ -344,7 +344,7 @@ Puede hacer estos ajustes en la aplicación Protegus o en TrikdisConfig; cada se
 
     2.  **Configuración del panel → TLF** (conexión a TIP/RING): en **Modelo de panel de seguridad**, seleccione **AUTO**. O bien **Configuración del panel → Bus de datos** (conexión al bus de teclado o al bus serie): en **Modelo de panel de control**, seleccione el modelo de su panel.
 
-    3.  **Reportando al CRA → Configuración de CRA → Canal Principal**: active **Activado** y configure:
+    3.  **Reportando al CRA → Configuración de CRA → Canal Principal**: active el interruptor **Activado** y configure:
         - **Tipo de comunicación**: **IP**.
         - **Dominio o IP** y **Puerto** del receptor.
         - **TCP o UDP**.
@@ -971,7 +971,7 @@ Nota: Si el campo " **Sólo un administrador puede restaurar** " está marcado y
 - **Permitir que el instalador cambie** – el administrador establece qué parámetros podrá cambiar el instalador: **Número de cuenta**, **CRA informe** (**Informes de CRA**), **Informes para el usuario** (**Informes de usuarios**), **Tarjeta SIM** y **Resumen del incidente** (**Resumen del evento**).
 
 !!! note "Acceso del instalador en la aplicación Protegus"
-    Cuando el comunicador se abre con el código de instalador, la aplicación Protegus oculta **Código de administrador** y **Solo Administrador puede restaurar**, y muestra los ajustes que el administrador no permitió cambiar en modo de solo lectura. En la aplicación, el permiso **Tarjeta SIM** también se aplica a los ajustes de **LAN**, y cuando los números de cuenta están en la configuración de CRA (véase más arriba), dependen del permiso **Informes de CRA**.
+    Cuando se accede a los ajustes del comunicador con el código de instalador, la aplicación Protegus oculta **Código de administrador** y **Solo Administrador puede restaurar**, y muestra los ajustes que el administrador no permitió cambiar en modo de solo lectura. En la aplicación, el permiso **Tarjeta SIM** también se aplica a los ajustes de **LAN**, y cuando los números de cuenta están en la configuración de CRA (véase más arriba), dependen del permiso **Informes de CRA**.
 
 !!! note "Nota"
     Los códigos de Administrador y de Instalador deben consistir de 6
@@ -1036,7 +1036,7 @@ La comunicación está codificada y está protegida por una contraseña. El rece
 
 === "Protegus app"
 
-    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Configuración de CRA** y, a continuación, **Canal Principal**, **Canal de Respaldo** o **Canal Paralelo** (**Canal Primario Paralelo**, **Canal de Respaldo Paralelo**). Active **Activado** para que se muestren los ajustes del canal.
+    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Configuración de CRA** y, a continuación, **Canal Principal**, **Canal de Respaldo** o **Canal Paralelo** (**Canal Primario Paralelo**, **Canal de Respaldo Paralelo**). Active el interruptor **Activado** para que se muestren los ajustes del canal.
 
     ![Aplicación Protegus, «Reportando al CRA → Configuración de CRA»: Modo de informe, Canal Principal, Canal de Respaldo y Canal Paralelo.](./protegus-app/get-reporting-cms-phone.webp){ .trik-mob-img }
 
@@ -1077,7 +1077,7 @@ Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuan
 
 === "Protegus app"
 
-    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Ajustes** (prueba, ping, tiempos del canal de respaldo, números de receptor y de línea) y **Reportando al CRA → Configuración de CRA → Modo de informe** (orden de las conexiones).
+    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Ajustes** (prueba, ping, número de intentos antes de pasar al canal de respaldo y tiempo para volver de él, números de receptor y de línea) y **Reportando al CRA → Configuración de CRA → Modo de informe** (orden de las conexiones).
 
     <span class="trik-mob-pair">
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Reportando al CRA → Ajustes» en un GET con hardware x1x1: «Habilitar Test» activado, Período de Test 24 h 0 min, «Habilitar Ping» activado, Período de IP ping 3 min 0 s, Informes de copia de seguridad después: 3 intentos, Regresar de copia de seguridad después: 1 min 0 s, Nº de cuenta del dispositivo 0123456789, Nº de receptor 01, Nº de línea 1." src="./protegus-app/get-reporting-settings-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x1</span></span>

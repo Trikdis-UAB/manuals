@@ -252,7 +252,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 
     4.  Paradox centralių tiesioginiam valdymui užpildykite laukelį **PC atsisiuntimo slaptažodis**, o Texecom centralių – **Apsaugos centralės UDL slaptažodis**. Slaptažodis turi sutapti su slaptažodžiu, kuris įvestas centralėje.
 
-    5.  **Vartotojų pranešimai → Debesija**: įjunkite **Įjungta** ir pakeiskite kodą laukelyje **Debesijos prieigos kodas**, jei norite, kad vartotojų prašytų jį įvesti pridedant sistemą programėlėje Protegus (gamyklinis – 123456).
+    5.  **Vartotojų pranešimai → Debesija**: įjunkite jungiklį **Įjungta** ir pakeiskite kodą laukelyje **Debesijos prieigos kodas**, jei norite, kad vartotojų prašytų jį įvesti pridedant sistemą programėlėje Protegus (gamyklinis – 123456).
 
     6.  **Tinklo nustatymai → LAN** (komunikatorius prijungtas prie LAN tinklo): įjunkite **Naudoti DHCP**.
 
@@ -346,14 +346,14 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 
     2.  **Centralės nustatymai → TLF** (prijungta prie TIP/RING gnybtų): parametrui **Apsaugos centralės modelis** pasirinkite **AUTO**. Arba **Centralės nustatymai → Serijinė magistralė** (prijungta prie klaviatūros magistralės arba nuosekliosios magistralės): parametrui **Apsaugos centralės modelis** pasirinkite savo centralės modelį.
 
-    3.  **Perdavimas į CSP → CSP nustatymai → Pagrindinis kanalas**: įjunkite **Įjungta** ir nustatykite:
+    3.  **Perdavimas į CSP → CSP nustatymai → Pagrindinis kanalas**: įjunkite jungiklį **Įjungta** ir nustatykite:
         - **Komunikacijos tipas**: **IP**.
         - Imtuvo **Domenas ar IP adresas** ir **Prievadas (port)**.
         - **TCP ar UDP**.
         - **Protokolas**: **TRK8** (į TRIKDIS imtuvus), **DC-09_2007** arba **DC-09_2012** (į universalius imtuvus), **TL150** (į imtuvus SUR-GARD).
-        - Imtuve nustatytas šifravimo raktas: TRK protokolams – **TRK šifravimo raktas**; DC-09 protokolams įjunkite **Įgalinti šifravimo raktą** ir įveskite **DC-09 šifravimo raktas**.
+        - Imtuve nustatytas šifravimo raktas: TRK protokolams – **TRK šifravimo raktas**; DC-09 protokolams įjunkite jungiklį **Įgalinti šifravimo raktą** ir užpildykite laukelį **DC-09 šifravimo raktas**.
 
-    4.  (Rekomenduojama) Tokiu pačiu būdu nustatykite **Atsarginis kanalas**.
+    4.  (Rekomenduojama) Tokiu pačiu būdu nustatykite atsarginį kanalą (**Atsarginis kanalas**).
 
     5.  **Perdavimas į CSP → CSP nustatymai → Raportavimo rėžimas**: nustatykite **Pagrindinis tipas**, **Backup type** ir **Backup type 2**.
 
@@ -957,7 +957,7 @@ Daugumą toliau aprašytų GET nustatymų galima keisti programėlėje Protegus 
 - **Instaliuotojui leisti keisti** (**Gali keisti instaliuotojas**) – administratorius gali nustatyti, kuriuos parametrus galės keisti instaliuotojas: **Objekto numeris** (**Vartotojo numeris**), **Pranešimai į CSP** (**CSP pranešimai**), **Pranešimai vartotojui** (**Vartotojų pranešimai**), **SIM kortelė** ir **Įvykių aprašas** (**Pranešimų santrauka**).
 
 !!! note "Montuotojo prieiga programėlėje Protegus"
-    Kai komunikatorius atidaromas su montuotojo kodu (**Instaliuotojo kodas**), programėlė Protegus nerodo parametrų **Administratoriaus kodas** ir **Atkurti gali tik administratorius**, o nustatymus, kurių administratorius neleido keisti, rodo tik peržiūrai. Programėlėje leidimas **SIM kortelė** galioja ir **LAN** nustatymams, o kai objekto numeriai yra CSP nustatymuose (žr. aukščiau), jiems galioja leidimas **CSP pranešimai**.
+    Prisijungus prie komunikatoriaus nustatymų su montuotojo kodu (**Instaliuotojo kodas**), programėlė Protegus nerodo parametrų **Administratoriaus kodas** ir **Atkurti gali tik administratorius**, o nustatymus, kurių administratorius neleido keisti, rodo tik peržiūrai. Programėlėje leidimas **SIM kortelė** galioja ir **LAN** nustatymams, o kai objekto numeriai yra CSP nustatymuose (žr. aukščiau), jiems galioja leidimas **CSP pranešimai**.
 
 ### Langas “Centralės sąsaja”
 
@@ -991,7 +991,7 @@ Komunikatorius yra prijungtas prie centralės telefoninio komunikatoriaus gnybt�
 
 - **Dial tone dažnis** (**Rinkimo tono dažnis**) – dažnis, kuriuo komunikatorius palaiko ryšį su centrale per telefoninį komunikatorių.
 
-    Programėlės Protegus lange **TLF** dar yra jungiklis **Rinkimo tonas įjungtas**, kuriuo šis tonas įjungiamas arba išjungiamas; **Rinkimo tono dažnis** galima keisti tik tada, kai jis įjungtas.
+    Programėlės Protegus lange **TLF** dar yra jungiklis **Rinkimo tonas įjungtas**, kuriuo šis tonas įjungiamas arba išjungiamas; parametrą **Rinkimo tono dažnis** galima keisti tik tada, kai jis įjungtas.
 
 **Parinkčių grupė „Data/CLK sąsaja“**
 
@@ -1019,7 +1019,7 @@ Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodž
 
 === "Protegus app"
 
-    Programėlėje Protegus: **Išplėstiniai nustatymai → Perdavimas į CSP → CSP nustatymai**, tada **Pagrindinis kanalas**, **Atsarginis kanalas** arba **Lygiagretus kanalas** (**Lygiagretus pagrindinis kanalas**, **Lygiagretus atsarginis kanalas**). Įjunkite **Įjungta**, kad būtų rodomi kanalo nustatymai.
+    Programėlėje Protegus: **Išplėstiniai nustatymai → Perdavimas į CSP → CSP nustatymai**, tada **Pagrindinis kanalas**, **Atsarginis kanalas** arba **Lygiagretus kanalas** (**Lygiagretus pagrindinis kanalas**, **Lygiagretus atsarginis kanalas**). Įjunkite jungiklį **Įjungta**, kad būtų rodomi kanalo nustatymai.
 
     ![Programėlė Protegus, „Perdavimas į CSP → CSP nustatymai“: Raportavimo rėžimas, Pagrindinis kanalas, Atsarginis kanalas ir Lygiagretus kanalas.](./protegus-app/get-reporting-cms-phone.webp){ .trik-mob-img }
 
@@ -1060,7 +1060,7 @@ Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodž
 
 === "Protegus app"
 
-    Programėlėje Protegus: **Išplėstiniai nustatymai → Perdavimas į CSP → Nustatymai** (testas, PING, perėjimo į atsarginį kanalą laikas, imtuvo ir linijos numeriai) ir **Perdavimas į CSP → CSP nustatymai → Raportavimo rėžimas** (ryšio tipų eilės tvarka).
+    Programėlėje Protegus: **Išplėstiniai nustatymai → Perdavimas į CSP → Nustatymai** (testas, PING, po kiek nesėkmingų bandymų pereiti į atsarginį kanalą ir kada iš jo grįžti, imtuvo ir linijos numeriai) ir **Perdavimas į CSP → CSP nustatymai → Raportavimo rėžimas** (ryšio tipų eilės tvarka).
 
     <span class="trik-mob-pair">
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Programėlė Protegus, „Perdavimas į CSP → Nustatymai“, kai GET aparatinė įranga x1x1: „Įgalinti testus“ įjungta, Testų laikas 24 h 0 min, „Įgalinti PING“ įjungta, IP PING laikas 3 min 0 s, Atsarginiai pranešimai po 3 bandymų, Grįžimas iš atsarginio kanalo po 1 min 0 s, Modulio vartotojo ID nr. 0123456789, Imtuvo Nr. 01, Linijos Nr. 1." src="./protegus-app/get-reporting-settings-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Aparatinė įranga x1x1</span></span>
@@ -1069,7 +1069,7 @@ Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodž
 
     ![Programėlė Protegus, „CSP nustatymai → Raportavimo rėžimas“: Pagrindinis tipas – LAN, Backup type – SIM, Backup type 2 – Išjungta, Ryšio kanalo testas – 1 diena 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
 
-    Prie laikotarpių programėlėje yra jungikliai: **Įgalinti testus** įjungia **Testų laikas**, **Įgalinti PING** – **IP PING laikas**. **Ryšio kanalo testas** įjungiamas jungikliu **Įjungta**, kuris atsiranda paspaudus šį nustatymą. Lange **Raportavimo rėžimas** ryšio tipai vadinami **LAN**, **SIM** (SIM1) ir **SIM2**.
+    Prie laikotarpių programėlėje yra jungikliai: **Įgalinti testus** įjungia testų siuntimą (periodas – **Testų laikas**), **Įgalinti PING** – PING signalų siuntimą (periodas – **IP PING laikas**). **Ryšio kanalo testas** įjungiamas jungikliu **Įjungta**, kuris atsiranda paspaudus šį nustatymą. Lange **Raportavimo rėžimas** ryšio tipai vadinami **LAN**, **SIM** (SIM1) ir **SIM2**.
 
 === "TrikdisConfig"
 
@@ -1177,7 +1177,7 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
     ![Programėlė Protegus, „Tinklo nustatymai → SIM“ (langas „SIM kortelė“): SIM kortelės PIN, APN – internet, Prisijungti, Slaptažodis, SIM ICCID, DNS1, DNS2 ir išjungtas „Uždrausti ryšį, kai aptiktas tarptinklinis ryšys“.](./protegus-app/get-network-sim-phone.webp){ .trik-mob-img }
 
-    Programėlė Protegus GET komunikatoriui **Numatytasis operatorius** nerodo; vietoj jo šiame lange yra jungiklis **Uždrausti ryšį, kai aptiktas tarptinklinis ryšys**. Jei aparatinės įrangos revizija yra M15, o programinės įrangos versija 1.17 arba naujesnė, lange **SIM** dar yra **Karta** ir **Dažniai**: jie apriboja, kokią mobiliojo ryšio technologiją ir dažnių juostas naudoja komunikatorius.
+    Programėlėje Protegus GET komunikatoriaus parametro **Numatytasis operatorius** nėra; vietoj jo šiame lange yra jungiklis **Uždrausti ryšį, kai aptiktas tarptinklinis ryšys**. Jei aparatinės įrangos revizija yra M15, o programinės įrangos versija 1.17 arba naujesnė, lange **SIM** dar yra **Karta** ir **Dažniai**: jie apriboja, kokią mobiliojo ryšio technologiją ir dažnių juostas naudoja komunikatorius.
 
 === "TrikdisConfig"
 

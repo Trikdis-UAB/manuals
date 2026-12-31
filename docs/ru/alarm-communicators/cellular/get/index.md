@@ -958,7 +958,7 @@ GSM/Ethernet коммуникатор GET может быть напрямую �
 - **Установщику разрешено менять** (**Allow installer to change**) – администратор устанавливает, какие параметры сможет менять установщик: объектовый номер (**Account number**), сообщения на ПЦН (**CMS reporting**), сообщения пользователю (**User reporting**), SIM-карту (**SIM card**) и описание событий (**Event summary**).
 
 !!! note "Доступ установщика в приложении Protegus"
-    Если коммуникатор открыт с кодом установщика, приложение Protegus не показывает **Administrator code** и **Only an administrator can restore**, а настройки, которые администратор не разрешил менять, показывает только для просмотра. В приложении разрешение **SIM card** действует и для настроек **LAN**, а если объектовые номера находятся в настройках ПЦН (см. выше), для них действует разрешение **CMS reporting**.
+    Если вы вошли в настройки коммуникатора с кодом установщика, приложение Protegus не показывает **Administrator code** и **Only an administrator can restore**, а настройки, которые администратор не разрешил менять, показывает только для просмотра. В приложении разрешение **SIM card** действует и для настроек **LAN**, а если объектовые номера находятся в настройках ПЦН (см. выше), для них действует разрешение **CMS reporting**.
 
 ### Окно „Panel settings“ 
 
@@ -1061,7 +1061,7 @@ GSM/Ethernet коммуникатор GET может быть напрямую �
 
 === "Protegus app"
 
-    В приложении Protegus: **Advanced settings → Reporting to CMS → Settings** (тест, PING, время перехода на резервный канал, номера приемника и линии) и **Reporting to CMS → CMS settings → Reporting mode** (порядок типов связи).
+    В приложении Protegus: **Advanced settings → Reporting to CMS → Settings** (тест, PING, число попыток до перехода на резервный канал и время возврата из него, номера приемника и линии) и **Reporting to CMS → CMS settings → Reporting mode** (порядок типов связи).
 
     <span class="trik-mob-pair">
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Приложение Protegus, „Reporting to CMS → Settings“, GET с аппаратной версией x1x1: „Enable test“ включено, Test period 24 h 0 min, „Enable ping“ включено, IP ping period 3 min 0 s, Backup reporting after 3 attempts, Return from Backup after 1 min 0 s, Device account No. 0123456789, Receiver No. 01, Line No. 1." src="./protegus-app/get-reporting-settings-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Аппаратная версия x1x1</span></span>
@@ -1070,7 +1070,7 @@ GSM/Ethernet коммуникатор GET может быть напрямую �
 
     ![Приложение Protegus, „CMS settings → Reporting mode“: Main type – LAN, Backup type – SIM, Backup type 2 – Disabled, Communication path test – 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
 
-    Рядом с периодами в приложении есть переключатели: **Enable test** включает **Test period**, **Enable ping** – **IP ping period**. **Communication path test** включается переключателем **Enabled**, который появляется при нажатии на эту настройку. В окне **Reporting mode** типы связи называются **LAN**, **SIM** (SIM1) и **SIM2**.
+    Рядом с периодами в приложении есть переключатели: **Enable test** включает отправку тестов (период – **Test period**), **Enable ping** – отправку PING сигналов (период – **IP ping period**). **Communication path test** включается переключателем **Enabled**, который появляется при нажатии на эту настройку. В окне **Reporting mode** типы связи называются **LAN**, **SIM** (SIM1) и **SIM2**.
 
 === "TrikdisConfig"
 
