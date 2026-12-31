@@ -261,3 +261,34 @@ the Delete system question.
 
 Not claimed: whether the language follows the account to another phone; the text of a wrong Master code (the table
 shows a dash).
+
+## Topics from the December support chats (drafted 2026-12-31)
+
+A review of 114 December chats found app questions the draft didn't answer. Added: the older Protegus and Europe v1
+(1.2, 2.3.3), arming at a set time (4.6), the SOS button (4.8), more phone numbers and user limits (8.3), where the
+schedules and holidays are (7.5), the app doesn't load (12.1).
+
+Sources: released front-end `origin/master_eu` 71a867e9 (2026-12-02: SOS button and its pop-up, who sees it, the
+add-system and home-screen region checks, the GATOR and SP3 configurator menus), the label packs of 2026-12-08, the
+public region list, and the API docs (`systems/send-sos.md`, `company/panic-button-settings.md`,
+`systems/get-system-info-new.md`, `systems/transfer-device.md`, `systems/user.md`).
+
+Read from source:
+- SOS: shown for a company's system when the company has switched the panic button on and the account has the right to
+  use it; not on the GATOR family. One area: 4-second countdown with Cancel. Several areas: sent on tapping the area,
+  no countdown. The server records a panic event and, if the company set it up, forwards it to its monitoring station.
+- Regions: the messages and the Transfer device page; the owner check compares email addresses.
+- A panel user record has one phone number, and any one of name, phone, email or code is enough to save it.
+
+Not read from source, so Igoris must confirm:
+- "Protegus2 calls it Europe v1": that Europe v1 is the older Protegus. Inferred from the region version numbers and the
+  two customer chats.
+- "The button doesn't call the emergency number, and it doesn't switch on the siren": the API docs list only the event
+  and the monitoring station.
+- "To let a second number open a gate by a call, add another user with that number": follows from the user record.
+- The five steps under "The app doesn't load" are general advice, not from code.
+
+New questions (Lithuanian, for the next message to Igoris; not sent):
+
+4. Kurie įrenginiai ir programinės įrangos versijos dar veikia su senąja „Protegus“ programėle, ir ar naujas įrenginys joje dar gali būti užregistruotas? (Klientas klausė apie E16T.)
+5. Ar įvykių sąraše matyti, kuris naudotojas atidarė vartus ar įjungė išėjimą? (Klausė montuotojas.)
