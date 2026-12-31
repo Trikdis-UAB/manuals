@@ -919,7 +919,7 @@ Daugumą toliau aprašytų GET nustatymų galima keisti programėlėje Protegus 
 
 === "Protegus app"
 
-    Programėlėje Protegus: **Išplėstiniai nustatymai → Sistemos nustatymai → Bendri sistemos nustatymai** (objekto numeriai, laiko nustatymas) ir **Sistemos nustatymai → Prieiga** (kodai ir instaliuotojo teisės).
+    Programėlėje Protegus: **Išplėstiniai nustatymai → Sistemos nustatymai → Bendri sistemos nustatymai** (objekto numeriai, laiko nustatymas) ir **Sistemos nustatymai → Prieiga** (kodai ir montuotojo teisės).
 
     Kur yra **Objekto ID nr.** ir **Modulio vartotojo ID nr.**, priklauso nuo aparatinės ir programinės įrangos versijos. Jei aparatinės įrangos versija yra x1x1, o programinės įrangos versija 1.31 arba naujesnė, jie yra languose **Perdavimas į CSP → CSP nustatymai → Pagrindinis kanalas** (**Pagrindinės paskyros Nr.**; lygiagrečiajame kanale – **Paralelinės paskyros Nr.**) ir **Perdavimas į CSP → Nustatymai** (**Modulio vartotojo ID nr.**), o lange **Bendri sistemos nustatymai** lieka tik **Laiko nustatymas**. Kitais atvejais jie yra lange **Bendri sistemos nustatymai**.
 
@@ -956,8 +956,8 @@ Daugumą toliau aprašytų GET nustatymų galima keisti programėlėje Protegus 
 
 - **Instaliuotojui leisti keisti** (**Gali keisti instaliuotojas**) – administratorius gali nustatyti, kuriuos parametrus galės keisti instaliuotojas: **Objekto numeris** (**Vartotojo numeris**), **Pranešimai į CSP** (**CSP pranešimai**), **Pranešimai vartotojui** (**Vartotojų pranešimai**), **SIM kortelė** ir **Įvykių aprašas** (**Pranešimų santrauka**).
 
-!!! note "Instaliuotojo prieiga programėlėje Protegus"
-    Kai komunikatorius atidaromas su instaliuotojo kodu, programėlė Protegus nerodo parametrų **Administratoriaus kodas** ir **Atkurti gali tik administratorius**, o nustatymus, kurių administratorius neleido keisti, rodo tik peržiūrai. Programėlėje leidimas **SIM kortelė** galioja ir **LAN** nustatymams, o kai objekto numeriai yra CSP nustatymuose (žr. aukščiau), jiems galioja leidimas **CSP pranešimai**.
+!!! note "Montuotojo prieiga programėlėje Protegus"
+    Kai komunikatorius atidaromas su montuotojo kodu (**Instaliuotojo kodas**), programėlė Protegus nerodo parametrų **Administratoriaus kodas** ir **Atkurti gali tik administratorius**, o nustatymus, kurių administratorius neleido keisti, rodo tik peržiūrai. Programėlėje leidimas **SIM kortelė** galioja ir **LAN** nustatymams, o kai objekto numeriai yra CSP nustatymuose (žr. aukščiau), jiems galioja leidimas **CSP pranešimai**.
 
 ### Langas “Centralės sąsaja”
 
