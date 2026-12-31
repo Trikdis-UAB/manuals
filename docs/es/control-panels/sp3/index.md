@@ -342,7 +342,7 @@ La siguiente imagen muestra las dimensiones de la placa y sus orificios de monta
     Seguridad Clase III.
 #### Recomendaciones para configurar los parámetros del panel de control
 
-1.  Consulta el capítulo 5 "Configuración de parámetros en TrikdisConfig" para información sobre cómo conectarse al panel para configurarlo.
+1.  Consulta el capítulo 5 "[Configuración de parámetros](#5-configuracion-de-parametros)" para información sobre cómo conectarse al panel para configurarlo.
 
 2.  Configuración del sistema:
 
@@ -771,17 +771,33 @@ Control de salidas OUT y particiones del sistema de alarma con llamadas telefón
 
 Una señal de audio acompaña al principio y al final de la grabación del archivo de audio. Tiempo de grabación de archivos de audio 15 seg. Una señal de audio acompaña al final de la reproducción de audio. El final de la grabación de audio se indica mediante una señal audible. Otras acciones solo se pueden tomar cuando se escucha la señal audible.
 
-## Configuración de parámetros con el software *TrikdisConfig*
+## Configuración de parámetros <span id="5-configuracion-de-parametros-con-el-software-trikdisconfig"></span>
 
-1.  Descarga el software de configuración TrikdisConfig desde <u>www.trikdis.com/</u> ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálalo.
+La mayoría de los ajustes de este capítulo se pueden cambiar en la aplicación Protegus o en TrikdisConfig. Para qué sirve cada ajuste se explica una sola vez. Donde aparece el selector Protegus app | TrikdisConfig hay pasos para las dos herramientas, y los ajustes se nombran como en la herramienta elegida. Lo que solo existe en una de ellas está indicado. Solo con TrikdisConfig se puede restablecer la configuración predeterminada, actualizar el firmware, configurar los avisos por SMS y llamada a los usuarios sobre zonas, salidas PGM y eventos del sistema, cambiar los textos SMS de los eventos y activar el PING por SMS.
 
-2.  Conecta el „FLEXi” SP3 a una computadora con un cable USB Mini-B.
+=== "Protegus app"
 
-    **Nota:** Si se conecta el „FLEXi” SP3 a una computadora con un cable USB mientras está encendido y en funcionamiento, el „FLEXi” SP3 dejará de realizar las funciones del panel de control y cambiará al modo de programación.
+    **Antes de configurar con la aplicación.** El panel debe estar conectado a internet y añadido a una cuenta de Protegus2 (consulta [Vincular el „FLEXi“ SP3 a la cuenta Protegus2](#41-vincular-el-flexi-sp3-a-la-cuenta-protegus2)), y su firmware debe ser la versión 1.12 o posterior. Con una versión anterior, la aplicación avisa de que no es compatible y no muestra el botón **Leer**. Un panel que todavía no tiene conexión se configura primero por USB con TrikdisConfig. Si añades el panel desde el teléfono y la aplicación no lo encuentra conectado, solo ofrece configurar su WiFi desde el teléfono cuando la revisión empieza por 1, 2, 3E o 52. Las placas SP3_8xx (versión SP3_8…, por ejemplo SP3_8E74), que sustituyen a las SP3_1xx, todavía no están en las listas de revisiones de la aplicación. En estas placas la aplicación no muestra los grupos **SIM** y **Parámetros de la red WiFi** ni ofrece configurar el WiFi desde el teléfono, así que configura esos ajustes con TrikdisConfig.
 
-3.  Inicia el software de configuración TrikdisConfig. El programa reconocerá automáticamente el dispositivo conectado y abrirá automáticamente la ventana de configuración del „FLEXi” SP3.
+    1. En la aplicación Protegus, abre el sistema y ve a **Ajustes → Ajustes avanzados**. La primera vez, la aplicación advierte de que una configuración incorrecta puede hacer que el sistema deje de funcionar; confirma que quieres continuar.
+    2. Toca **Leer** para leer los ajustes del panel. Si el código de administrador no es el de fábrica, la aplicación pide el código de acceso.
+    3. Cambia los ajustes, vuelve a **Ajustes avanzados** y toca **Escribir** para guardarlos en el panel.
 
-4.  Haz clic **en Leer [F4]** para consultar los parámetros actuales del „FLEXi” SP3. Si aparece una ventana emergente, ingresa el código de *administrador* o *instalador*.
+    En la parte superior de cada ventana se ve el panel conectado: **ID Único**, versión (**SP3_1E74** es la revisión 1E74), **Serie**, **Boot** y **Firmware**.
+
+    ![Aplicación Protegus, «Ajustes avanzados», „FLEXi“ SP3: tarjeta del panel con ID Único, SP3_1E74, número de serie 000123, Boot 1.02 y Firmware 1.23; botones Leer y Escribir; menús Opciones del sistema, Informes al CRA, Usuario & Informes, Módulos, Inalámbrico, Zonas, PGM, Sensores, Eventos del sistema y Log de eventos.](./protegus-app/sp3-menu-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    1.  Descarga el software de configuración TrikdisConfig desde <u>www.trikdis.com/</u> ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálalo.
+
+    2.  Conecta el „FLEXi” SP3 a una computadora con un cable USB Mini-B.
+
+        **Nota:** Si se conecta el „FLEXi” SP3 a una computadora con un cable USB mientras está encendido y en funcionamiento, el „FLEXi” SP3 dejará de realizar las funciones del panel de control y cambiará al modo de programación.
+
+    3.  Inicia el software de configuración TrikdisConfig. El programa reconocerá automáticamente el dispositivo conectado y abrirá automáticamente la ventana de configuración del „FLEXi” SP3.
+
+    4.  Haz clic **en Leer [F4]** para consultar los parámetros actuales del „FLEXi” SP3. Si aparece una ventana emergente, ingresa el código de *administrador* o *instalador*.
 
 ### Descripción de la barra de estado de TrikdisConfig
 
@@ -805,13 +821,29 @@ Cuando se hace clic en el botón **Leer [F4]**, el programa leerá y mostrará l
 
 ### Ventana "Opciones de Sistema"
 
-**Pestaña "Sistema general"**
+**Sistema general**
 
-<img alt="TrikdisConfig, Opciones de sistema, pestaña Sistema General. En General se muestran Objeto ID: 0001, Período de test: 1 día(s) y 0 h, y Comenzar test en: 13:30; en SIM, APN: internet; en Ajustes de hora, Zona horaria: +2, Horario de verano activado y Retraso por fallo de alimentación, s: 300." src="./image53.webp" style="width:7.086614173228346in;height:4.043307086614173in" />
+=== "Protegus app"
+
+    Abre **Opciones del sistema → Sistema general**.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Opciones del sistema → Sistema general», parte superior: tarjeta del panel; grupo «General» con Nº de cuenta 0001, Nombre del objeto SP3 security77, Período de test 1 día 0 h, Comenzar test en 13:30, Borrar eventos después del reinicio activado, Idioma del texto alfabeto cirílico, Suspender informes de eventos 10 eventos iguales, Restaurar informes de eventos después de 1 min, EOL typo 2k2+2k2+4k7, Prueba de ruta de comunicación 1 día, Salida LED para sensor de incendio de 2Wire desactivada y Retraso de falla de AC 300 s." src="./protegus-app/sp3-systemoptions-general-1-phone.webp" /><span class="trik-mob-pair__caption">General</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Opciones del sistema → Sistema general», parte inferior: grupo «SIM» con Operador preferido vacío, PIN de la tarjeta SIM 1234, APN internet y Acceso, Contraseña e ICCID bloqueado vacíos; grupo «Ajustes de hora» con los botones Tiempo de lectura y Fijar tiempo, Tiempo del módulo N/A, Zona horaria +2 h 0 min, Tiempo de actualización mediante Módem GSM y Horario de verano activado." src="./protegus-app/sp3-systemoptions-general-2-phone.webp" /><span class="trik-mob-pair__caption">SIM, Ajustes de hora</span></span>
+    </span>
+
+    En la aplicación, **Nombre del objeto** admite hasta 19 caracteres y **Retraso de falla de AC** está en el grupo **General**. **Fijar tiempo** escribe de inmediato la hora del teléfono en el panel. El grupo **SIM** aparece cuando la revisión empieza por 1, 2, 52, 4 o 6, salvo 10 y 20. **Operador preferido** funciona a partir del firmware 1.21. Los ajustes «Cuántas área SMS» y «Llamada» de TrikdisConfig no están en la aplicación.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Sistema general"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, Opciones de sistema, pestaña Sistema General. En General se muestran Objeto ID: 0001, Período de test: 1 día(s) y 0 h, y Comenzar test en: 13:30; en SIM, APN: internet; en Ajustes de hora, Zona horaria: +2, Horario de verano activado y Retraso por fallo de alimentación, s: 300." src="./image53.webp" style="width:7.086614173228346in;height:4.043307086614173in" />
 
 **Grupo de configuraciones "General"**
 
-- Si los informes se enviarán al CRA, ingresa el **Objeto ID** (número hexadecimal de 4 símbolos, 0-9, A-F) proporcionado por el CRA. (**No utilice números de objeto FFFE, FFFF.**).
+- Si los informes se enviarán al CRA, ingresa el <span class="trik-term"><span class="trik-term-app"><strong>Nº de cuenta</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Objeto ID</strong><span class="trik-term-note">)</span></span></span> (número hexadecimal de 4 símbolos, 0-9, A-F) proporcionado por el CRA. (**No utilice números de objeto FFFE, FFFF.**).
 
 - **Nombre del objeto** – se incluirá en los informes enviados a través de mensajes SMS (se pueden utilizar hasta 20 símbolos, letras y números).
 
@@ -819,17 +851,17 @@ Cuando se hace clic en el botón **Leer [F4]**, el programa leerá y mostrará l
 
 - **Comenzar test en** – marca la casilla y especifica la hora en que se deben enviar los informes de prueba.
 
-- **Cuántas área SMS** – los modos de protección actuales de las áreas especificadas se incluirán en el informe de prueba periódico.
+- **Cuántas área SMS** – los modos de protección actuales de las áreas especificadas se incluirán en el informe de prueba periódico. *Solo en TrikdisConfig.*
 
 - **Borrar eventos después del reinicio** – si la casilla está marcada, todos los informes de eventos no enviados en la memoria intermedia se eliminarán si se reinicia el panel de control.
 
 - **Idioma de texto** – se utilizarán símbolos específicos del idioma seleccionado en los mensajes SMS.
 
-- Es posible **Suspender informe de eventos cuando**... suceden **mismos eventos por**...
+- <span class="trik-term"><span class="trik-term-app"><strong>Suspender informes de eventos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Suspender informe de eventos cuando…</strong><span class="trik-term-note">)</span></span></span> – establece cuántas veces debe repetirse el mismo evento, y en cuántos segundos, para que se dejen de enviar informes sobre él.
 
-- **Restaurar eventos después de reporte** – establece el tiempo después del cual se cancelará la suspensión de informes de eventos. El tiempo puede ser de 0 a 999 minutos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Restaurar informes de eventos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Restaurar eventos después de reporte</strong><span class="trik-term-note">)</span></span></span> – establece el tiempo después del cual se cancelará la suspensión de informes de eventos. El tiempo puede ser de 0 a 999 minutos.
 
-- **Llamada** – cuando se produzca un evento, el „FLEXi“ SP3 llamará al usuario(s) tantas veces como se configure. Si la llamada es rechazada o respondida, el „FLEXi“ SP3 dejará de llamar. La duración de una llamada es de 20 segundos.
+- **Llamada** – cuando se produzca un evento, el „FLEXi“ SP3 llamará al usuario(s) tantas veces como se configure. Si la llamada es rechazada o respondida, el „FLEXi“ SP3 dejará de llamar. La duración de una llamada es de 20 segundos. *Solo en TrikdisConfig.*
 
 - **EOL tipo** – especificar los valores nominales de las resistencias conectadas a los sensores (EOL – End Of Line. RT+R1+R2. Resistencia RT - sabotaje; resistencia R1 - sensor Nr.1; resistencia R2 - sensor Nr.2).
 
@@ -842,35 +874,50 @@ Cuando se hace clic en el botón **Leer [F4]**, el programa leerá y mostrará l
 - Ingresa el **PIN de la tarjeta SIM**. Si el código PIN está deshabilitado para la tarjeta SIM, no cambies el código predeterminado.
 
   - **APN** – nombre del punto de acceso a internet móvil del proveedor de servicios. Debes ingresar el APN si los mensajes de eventos deberán enviarse a la nube de Protegus o al CRA a través de internet móvil.
-- Si el proveedor de servicios de la red GPRS lo requiere, ingresa el nombre de usuario y la contraseña del APN en los campos **Usuario** y **Contraseña**.
+- Si el proveedor de servicios de la red GPRS lo requiere, ingresa el nombre de usuario y la contraseña del APN en los campos <span class="trik-term"><span class="trik-term-app"><strong>Acceso</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Usuario</strong><span class="trik-term-note">)</span></span></span> y **Contraseña**.
 
-- **Locked ICCID** - ingrese el número ICCID de la tarjeta SIM si desea que el panel de control funcione solo con esta tarjeta SIM.
+- <span class="trik-term"><span class="trik-term-app"><strong>ICCID bloqueado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Locked ICCID</strong><span class="trik-term-note">)</span></span></span> - ingrese el número ICCID de la tarjeta SIM si desea que el panel de control funcione solo con esta tarjeta SIM.
 
 - **Operador preferido** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNS.
 
 **Grupo de configuraciones “Ajustes de hora”**
 
-Puedes configurar la hora haciendo clic en el botón **Establecer hora de PC**. Si se elige **Desactivado** en el campo **Tiempo de Sincronización**, se configurará la hora de la computadora para el panel de control. Si se elige un módem o un servidor en el campo **Tiempo de Sincronización**, el panel de control sincronizará su hora de acuerdo con ese módem o servidor.
+Puedes configurar la hora haciendo clic en el botón <span class="trik-term"><span class="trik-term-app"><strong>Fijar tiempo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Establecer hora de PC</strong><span class="trik-term-note">)</span></span></span>. Si se elige <span class="trik-term"><span class="trik-term-app"><strong>Deshabilitado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Desactivado</strong><span class="trik-term-note">)</span></span></span> en el campo <span class="trik-term"><span class="trik-term-app"><strong>Tiempo de actualización mediante</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo de Sincronización</strong><span class="trik-term-note">)</span></span></span>, el panel de control usará la hora de la computadora (en la aplicación, la del teléfono) que se escribe con este botón. Si se elige un módem o un servidor en el campo <span class="trik-term"><span class="trik-term-app"><strong>Tiempo de actualización mediante</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo de Sincronización</strong><span class="trik-term-note">)</span></span></span>, el panel de control sincronizará su hora de acuerdo con ese módem o servidor.
 
-- **Zona horaria (horas)** – especifica la zona horaria de tu país. Por ejemplo, si el panel de control se instalará en Lituania, ingresa **+2**.
+- <span class="trik-term"><span class="trik-term-app"><strong>Zona horaria</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Zona horaria (horas)</strong><span class="trik-term-note">)</span></span></span> – especifica la zona horaria de tu país. Por ejemplo, si el panel de control se instalará en Lituania, ingresa **+2**.
 
-- **Tiempo establecido** – especifica un servidor para sincronizar el reloj interno del „FLEXi“ SP3. La sincronización se produce después de encender el panel de control.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tiempo de actualización mediante</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo establecido</strong><span class="trik-term-note">)</span></span></span> – especifica un servidor para sincronizar el reloj interno del „FLEXi“ SP3. La sincronización se produce después de encender el panel de control.
 
 - **Horario de verano** – si marca la casilla, el reloj interno del panel de control cambiará automáticamente al horario de verano o invierno.
 
-- **Retraso de falla de alimentación, s** - en el caso de un corte de energía eléctrica, se enviará una notificación de corte de energía después del tiempo de retraso especificado. Cuando se restablezca la tensión de alimentación, se enviará una notificación de la recuperación de la tensión de alimentación después del retardo de tiempo especificado.
+- <span class="trik-term"><span class="trik-term-app"><strong>Retraso de falla de AC</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Retraso de falla de alimentación, s</strong><span class="trik-term-note">)</span></span></span> - en el caso de un corte de energía eléctrica, se enviará una notificación de corte de energía después del tiempo de retraso especificado. Cuando se restablezca la tensión de alimentación, se enviará una notificación de la recuperación de la tensión de alimentación después del retardo de tiempo especificado.
 
-**Pestaña "Particiones"**
+**Áreas (particiones)**
 
-<img alt="TrikdisConfig, Opciones de sistema, pestaña Particiones. Particiones habilitadas: 8. Area 1 tiene Entrada 10, Salir 60 y Sirena 300; Area 2 a Area 8 tienen Entrada 30, Salir 30 y Sirena 120. En Interruptor, Area 3 indica Pulso y las demás, Nivel." src="./image54.webp" style="width:7.086614173228346in;height:2.8070866141732282in" />
+=== "Protegus app"
 
-- **Particiones habilitadas** – ingresa el número de partes independientes en las que se dividirá el sistema de alarma.
+    Abre **Opciones del sistema → Áreas** y toca un área.
 
-- **Nombre de partición** – ingresa el nombre de la partición.
+    ![Aplicación Protegus, «Opciones del sistema → Áreas»: Áreas habilitadas 8 y la lista de Area 1 a Area 8.](./protegus-app/sp3-systemoptions-areas-phone.webp){ .trik-mob-img }
 
-- **Entrada** – tiempo para ingresar a una *Zona con retardo*, caminar hacia un teclado y desactivar el sistema de alarma. El tiempo puede estar entre 0 y 999 segundos.
+    ![Aplicación Protegus, ventana de un área: Nombre del área Area 1, Retraso de Entrada 10, Retraso de Salida 45, Sirena 300, Sonido, Re-ARM y Force ARM desactivados, Interruptor de llave Nivel y Tamper Siempre audible.](./protegus-app/sp3-systemoptions-area-phone.webp){ .trik-mob-img }
 
-- **Salir** – tiempo para salir de las instalaciones en una *Zona con retardo* después de ingresar el código de activación del sistema de alarma usando un teclado. El tiempo puede estar entre 0 y 999 segundos. Si el sistema de alarma se activa de forma remota, por ejemplo, través de la aplicación móvil Protegus2, el sistema no contará el tiempo de salida y se activará de inmediato.
+    Si la revisión empieza por 4 o 6 y el firmware es 1.15 o posterior, la aplicación también muestra **Armar después**: el tiempo, en minutos, que pasa desde que se desarma el sistema hasta que vuelve a armarse solo (con 2, a los dos minutos). Con 0, el sistema no se arma solo.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Particiones"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, Opciones de sistema, pestaña Particiones. Particiones habilitadas: 8. Area 1 tiene Entrada 10, Salir 60 y Sirena 300; Area 2 a Area 8 tienen Entrada 30, Salir 30 y Sirena 120. En Interruptor, Area 3 indica Pulso y las demás, Nivel." src="./image54.webp" style="width:7.086614173228346in;height:2.8070866141732282in" />
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Áreas habilitadas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Particiones habilitadas</strong><span class="trik-term-note">)</span></span></span> – ingresa el número de partes independientes en las que se dividirá el sistema de alarma.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Nombre del área</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Nombre de partición</strong><span class="trik-term-note">)</span></span></span> – ingresa el nombre de la partición.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Retraso de Entrada</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Entrada</strong><span class="trik-term-note">)</span></span></span> – tiempo para ingresar a una *Zona con retardo*, caminar hacia un teclado y desactivar el sistema de alarma. El tiempo puede estar entre 0 y 999 segundos.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Retraso de Salida</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Salir</strong><span class="trik-term-note">)</span></span></span> – tiempo para salir de las instalaciones en una *Zona con retardo* después de ingresar el código de activación del sistema de alarma usando un teclado. El tiempo puede estar entre 0 y 999 segundos. Si el sistema de alarma se activa de forma remota, por ejemplo, través de la aplicación móvil Protegus2, el sistema no contará el tiempo de salida y se activará de inmediato.
 
 - **Sirena** –duración de la sirena una vez que se activa la alarma. El tiempo puede estar entre 0 y 999 segundos.
 
@@ -878,37 +925,61 @@ Puedes configurar la hora haciendo clic en el botón **Establecer hora de PC**. 
 
 - **Re-ARM** – marca esta casilla si requieres que el sistema vuelva a activar automáticamente el sistema de alarma después de que el sistema se desarmó de forma remota, pero la *Zona con retardo* no se rompió durante el tiempo de entrada establecido.
 
-- **Force-ARM** – marca esta casilla para permitir cambiar el sistema al modo de protección (ARM) incluso si se rompen las *zonas Stay*, siempre que no se rompa la *Zona de entrada*.
+- <span class="trik-term"><span class="trik-term-app"><strong>Force ARM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Force-ARM</strong><span class="trik-term-note">)</span></span></span> – marca esta casilla para permitir cambiar el sistema al modo de protección (ARM) incluso si se rompen las *zonas Stay*, siempre que no se rompa la *Zona de entrada*.
 
 - **Interruptor de llave** – elige de qué manera - Pulso o Nivel - se debe activar una *zona Keyswitch* para que el sistema habilite o deshabilite la protección de las instalaciones.
 
-- **Tamper** – elige el tipo de reacción (silencioso, sonoro cuando está activado, siempre sonoro) cuando el sistema detecta un evento de sabotaje del sensor. "Silencioso": los destinatarios recibirán informes de eventos, pero la sirena no se encenderá; "Sonoro cuando está activado": los destinatarios recibirán informes de eventos, pero la sirena se encenderá solo si el evento ocurre cuando el sistema está activado; "Siempre sonoro": los destinatarios recibirán informes de eventos y la sirena se encenderá incluso cuando el sistema de alarma esté desactivado.
+- **Tamper** – elige el tipo de reacción (<span class="trik-term"><span class="trik-term-app"><strong>Silencio / Audible cuando está armado / Siempre audible</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>silencioso / sonoro cuando está activado / siempre sonoro</strong><span class="trik-term-note">)</span></span></span>) cuando el sistema detecta un evento de sabotaje del sensor. <span class="trik-term"><span class="trik-term-app"><strong>Silencio</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Silencioso</strong><span class="trik-term-note">)</span></span></span>: los destinatarios recibirán informes de eventos, pero la sirena no se encenderá; <span class="trik-term"><span class="trik-term-app"><strong>Audible cuando está armado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sonoro cuando está activado</strong><span class="trik-term-note">)</span></span></span>: los destinatarios recibirán informes de eventos, pero la sirena se encenderá solo si el evento ocurre cuando el sistema está activado; <span class="trik-term"><span class="trik-term-app"><strong>Siempre audible</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Siempre sonoro</strong><span class="trik-term-note">)</span></span></span>: los destinatarios recibirán informes de eventos y la sirena se encenderá incluso cuando el sistema de alarma esté desactivado.
 
-**Pestaña "Agendario"**
+**Agendario**
 
-<img alt="TrikdisConfig, Opciones de sistema, pestaña Agendario. Las filas visibles tienen Habilitar desmarcado, Partición 1, Hora 00:00, Acción Desarmar, días de la semana desmarcados, Festivos Deshabilitado y Grupo de festivos Ninguno." src="./image55.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
+=== "Protegus app"
+
+    Abre **Opciones del sistema → Agendario**. Toca la hora de un horario para cambiarla. Con la flecha se despliegan el área, la acción, los ajustes de festivos y los días de la semana.
+
+    ![Aplicación Protegus, «Opciones del sistema → Agendario», primeras filas de la lista: 22:00, activado, de lunes a viernes, Armar; 07:00, activado, de lunes a viernes, Desarmar; después, filas 00:00 desactivadas, Desarmar.](./protegus-app/sp3-systemoptions-schedulers-phone.webp){ .trik-mob-img }
+
+    **Habilitado solo cuando no está armado** funciona a partir del firmware 1.15. En **Grupo de festivos**, **Ninguno** significa cualquier grupo de festivos.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Agendario"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, Opciones de sistema, pestaña Agendario. Las filas visibles tienen Habilitar desmarcado, Partición 1, Hora 00:00, Acción Desarmar, días de la semana desmarcados, Festivos Deshabilitado y Grupo de festivos Ninguno." src="./image55.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
 
 En esta tabla, puedes organizar escenarios para activar y desactivar automáticamente el sistema de seguridad eligiendo diferentes días de la semana y días festivos.
 
 - **Habilitar** – activa la programación para cuando se activara y desactivara automáticamente el sistema.
 
-- **Partición** – especifica la partición afectada por la programación específica.
+- <span class="trik-term"><span class="trik-term-app"><strong>Área</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Partición</strong><span class="trik-term-note">)</span></span></span> – especifica la partición afectada por la programación específica.
 
 - **Hora** – establece la hora en que se debe realizar la acción específica.
 
-- **Not Armed** - marque la casilla y la acción programada se realizará solo si el panel de control no está armado en modo AWAY.
+- <span class="trik-term"><span class="trik-term-app"><strong>Habilitado solo cuando no está armado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Not Armed</strong><span class="trik-term-note">)</span></span></span> - marque la casilla y la acción programada se realizará solo si el panel de control no está armado en modo AWAY.
 
-- **Acción** – configura el modo de protección (Disarm/Arm/Sleep/Stay) al que el sistema cambiará automáticamente a la hora especificada.
+- **Acción** – configura el modo de protección (<span class="trik-term"><span class="trik-term-app"><strong>Desarmar / Armar / Sleep / Stay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Disarm/Arm/Sleep/Stay</strong><span class="trik-term-note">)</span></span></span>) al que el sistema cambiará automáticamente a la hora especificada.
 
 - **Lunes, ...Domingo** – marca los días de la semana en los que el tiempo y el modo de protección establecidos serán válidos.
 
-- **Festivos** – establece el comportamiento de la programación durante días festivos (Desactivado/Ignorar en festivos/Adicional en festivos/Solo festivos). Desactivo (Disabled): no tomar en cuenta festivos. Ignorar en días festivos (Ignore on holidays): no aplica el horario durante los días festivos. Adicional en festivos (Additional when holidays): realiza una acción adicional durante los festivos. Solo festivos (Only holidays): aplica el horario durante los festivos.
+- **Festivos** – establece el comportamiento de la programación durante días festivos (<span class="trik-term"><span class="trik-term-app"><strong>Desactivado / Ignorar en Festivos / Adicional cuando Festivos / Solo Festivos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Desactivado / Ignorar en festivos / Adicional en festivos / Solo festivos</strong><span class="trik-term-note">)</span></span></span>). <strong>Desactivado</strong>: no tomar en cuenta festivos. <strong>Ignorar en festivos</strong>: no aplica el horario durante los días festivos. <span class="trik-term"><span class="trik-term-app"><strong>Adicional cuando Festivos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Adicional en festivos</strong><span class="trik-term-note">)</span></span></span>: realiza una acción adicional durante los festivos. <strong>Solo festivos</strong>: aplica el horario durante los festivos.
 
-- **Grupo de festivos** –especifica un grupo de festivos (Any - Cualquiera/1/2/3/4) que la programación considere festivos. Si se elige " Any", la programación funcionará en modo festivo durante cualquier día festivo activo.
+- **Grupo de festivos** –especifica un grupo de festivos (<span class="trik-term"><span class="trik-term-app"><strong>Ninguno</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Any (Cualquiera)</strong><span class="trik-term-note">)</span></span></span>/1/2/3/4) que la programación considere festivos. Si se elige <span class="trik-term"><span class="trik-term-app"><strong>Ninguno</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Any</strong><span class="trik-term-note">)</span></span></span>, la programación funcionará en modo festivo durante cualquier día festivo activo.
 
-**Pestaña "Festivos"**
+**Festivos**
 
-<img alt="TrikdisConfig, Opciones de sistema, pestaña Festivos. En las cuatro filas visibles, Habilitar está marcado, Fecha de inicio y Fecha de finalización muestran 01.01.2000, y Grupo 1 a Grupo 4 están desmarcados." src="./image56.webp" style="width:7.086614173228346in;height:1.736220472440945in" />
+=== "Protegus app"
+
+    Abre **Opciones del sistema → Festivos**. Toca una fecha para cambiarla. Con la flecha se elige el grupo de festivos, del 1 al 4.
+
+    ![Aplicación Protegus, «Opciones del sistema → Festivos», primeras filas de la lista: del 26-12-24 al 26-12-26, activado, Grupo 1; después, filas del 00-01-01 al 00-01-01, activadas, Grupo ninguno.](./protegus-app/sp3-systemoptions-holidays-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **Pestaña "Festivos"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, Opciones de sistema, pestaña Festivos. En las cuatro filas visibles, Habilitar está marcado, Fecha de inicio y Fecha de finalización muestran 01.01.2000, y Grupo 1 a Grupo 4 están desmarcados." src="./image56.webp" style="width:7.086614173228346in;height:1.736220472440945in" />
 
 - **Habilitar** –marca esta casilla para habilitar los festivos.
 
@@ -916,23 +987,47 @@ En esta tabla, puedes organizar escenarios para activar y desactivar automática
 
 - **Fecha de finalización** – establece la fecha de finalización de los festivos. Si los festivos duran solo un día, esta fecha debe coincidir con la **Fecha de inicio**.
 
-- **Grupo 1, Grupo 2, Grupo 3, Grupo 4** – combinar los festivos en grupos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Grupo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Grupo 1, Grupo 2, Grupo 3, Grupo 4</strong><span class="trik-term-note">)</span></span></span> – combinar los festivos en grupos.
 
-**Pestaña "Problemas de sistema"**
+**Problemas del sistema**
 
-<img alt="TrikdisConfig, ventana «Opciones de sistema», pestaña «Problemas del sistema». La tabla enumera los fallos desde «Fallo de AC» hasta «Fallo Antimasking»; todas las casillas «Restringir ARM» están desmarcadas." src="./image57.webp" style="width:7.086614173228346in;height:2.984251968503937in" />
+=== "Protegus app"
+
+    Abre **Opciones del sistema → Problemas del sistema** y activa **Restringir ARM** en los fallos que deban impedir el armado.
+
+    ![Aplicación Protegus, «Opciones del sistema → Problemas del sistema»: 13 fallos, de «Falla de AC» a «Fallo de antienmascaramiento», cada uno con el interruptor Restringir ARM, todos desactivados.](./protegus-app/sp3-systemoptions-troubles-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **Pestaña "Problemas de sistema"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «Opciones de sistema», pestaña «Problemas del sistema». La tabla enumera los fallos desde «Fallo de AC» hasta «Fallo Antimasking»; todas las casillas «Restringir ARM» están desmarcadas." src="./image57.webp" style="width:7.086614173228346in;height:2.984251968503937in" />
 
 Si se marca al menos un campo de falla interna del panel de control, entonces el panel de control no podrá armarse si esta falla está presente.
 
-**Pestaña "Acceso"**
+**Acceso**
 
-<img alt="TrikdisConfig, Opciones de sistema, pestaña Acceso. Códigos de acceso muestra Código de administrador: 123456, Contraseña SMS y Código de instalador. En Permisos de instalador, Objeto ID y Tarjeta SIM están marcados; Configuración de área y los menús visibles están en Editable." src="./image58.webp" style="width:7.086614173228346in;height:3.1102362204724407in" />
+=== "Protegus app"
+
+    Abre **Opciones del sistema → Acceso**.
+
+    ![Aplicación Protegus, «Opciones del sistema → Acceso»: Código de administrador, SMS código y Código de instalador con los códigos ocultos; Permisos de instalador: Puede cambiar Nº de cuenta. activado; Configuración de área y todos los menús, de usuarios a eventos del sistema, en Editable.](./protegus-app/sp3-systemoptions-access-phone.webp){ .trik-mob-img }
+
+    El ajuste **Puede cambiar Nº de cuenta** es un interruptor; en **Configuración de área** y en cada menú se elige **Editable**, **Visible** u **Oculto**. **Código de administrador** y **SMS código** solo los ve el administrador. El permiso del instalador para cambiar los ajustes de la tarjeta SIM se configura solo con TrikdisConfig.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Acceso"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, Opciones de sistema, pestaña Acceso. Códigos de acceso muestra Código de administrador: 123456, Contraseña SMS y Código de instalador. En Permisos de instalador, Objeto ID y Tarjeta SIM están marcados; Configuración de área y los menús visibles están en Editable." src="./image58.webp" style="width:7.086614173228346in;height:3.1102362204724407in" />
 
 **Grupo de configuración "Códigos de acceso"**
 
 - **Código de administrador** – *(código predeterminado: 123456)* proporciona acceso total a la configuración (el código debe ser de 6 símbolos de longitud; puede consistir en letras y/o números latinos).
 
-- **Contraseña SMS** – *(contraseña predeterminada: 123456)* se utiliza para controlar el sistema de forma segura vía mensajes SMS. Por razones de seguridad, modifícala a una contraseña de 6 símbolos que solamente usted conozca.
+- <span class="trik-term"><span class="trik-term-app"><strong>SMS código</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Contraseña SMS</strong><span class="trik-term-note">)</span></span></span> – *(contraseña predeterminada: 123456)* se utiliza para controlar el sistema de forma segura vía mensajes SMS. Por razones de seguridad, modifícala a una contraseña de 6 símbolos que solamente usted conozca.
 
 - **Código de instalador** – *(código predeterminado: 654321)* da acceso a instaladores para configurar el sistema. Por razones de seguridad, modifícala a un código de 6 símbolos que solamente usted conozca.
 
@@ -947,9 +1042,30 @@ Si se marca al menos un campo de falla interna del panel de control, entonces el
 
 ### Ventana "Informes a CRA" 
 
-**Pestaña "Informes"**
+**Informes**
 
-<img alt="TrikdisConfig, Informes a CRA, pestaña Informes. Canal principal y Canal de respaldo tienen Tipo de comunicación Deshabilitado; Canal paralelo y Canal paralelo de reserva tienen TCP/IP. Los cuatro muestran Protocolo TRK, Puerto 0 y los campos Dominio o IP, Número de teléfono y Clave de encriptación." src="./image59.webp" style="width:7.086614173228346in;height:3.838582677165354in" />
+=== "Protegus app"
+
+    Abre **Informes al CRA → Informes**. Cada canal se activa con el interruptor **Activado**. El grupo **Canal de respaldo** aparece al activar el canal principal, y **Canal de respaldo paralelo**, al activar el paralelo.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Informes al CRA → Informes», parte superior: tarjeta del panel; Canal principal activado, Tipo de comunicación TCP/IP, Dominio o IP receiver.example.com, Puerto 55555, Protocolo SIA DC-09_2012, SIA DCS activado, Habilitar encriptación activado, Clave de encriptación oculta y La clave es HEX desactivado." src="./protegus-app/sp3-reporting-1-phone.webp" /><span class="trik-mob-pair__caption">Canal principal</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Informes al CRA → Informes», parte inferior: Canal de respaldo y Canal paralelo, los dos desactivados, Puerto 0, Protocolo TRK y Clave de encriptación oculta." src="./protegus-app/sp3-reporting-2-phone.webp" /><span class="trik-mob-pair__caption">Canales de respaldo y paralelo</span></span>
+    </span>
+
+    - **Tipo de comunicación**: TCP/IP o UDP/IP; con el protocolo TL150, solo UDP/IP.
+    - **Protocolo**: TRK, SIA DC-09_2012, SIA DC-09_2007, SIA DC-09_IPcom y, a partir del firmware 1.14, TL150.
+    - Con TRK, **Clave de encriptación** tiene 6 caracteres. Con los demás protocolos, la aplicación muestra **Habilitar encriptación**, **Clave de encriptación** y **La clave es HEX**: con la encriptación activada, la clave tiene 16 caracteres, o 32 caracteres hexadecimales si **La clave es HEX** está activado. Una clave más corta se completa con ceros.
+    - **SIA DCS** aparece con los protocolos SIA DC-09. Si está activado, el panel envía a la CRA mensajes SIA, para lo que se necesita un receptor SIA o IPcom.
+
+    Los informes a la CRA por SMS y los números de teléfono del segundo canal de respaldo se configuran solo con TrikdisConfig.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Informes"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, Informes a CRA, pestaña Informes. Canal principal y Canal de respaldo tienen Tipo de comunicación Deshabilitado; Canal paralelo y Canal paralelo de reserva tienen TCP/IP. Los cuatro muestran Protocolo TRK, Puerto 0 y los campos Dominio o IP, Número de teléfono y Clave de encriptación." src="./image59.webp" style="width:7.086614173228346in;height:3.838582677165354in" />
 
 Panel de control envía mensajes a la consola de monitoreo a través de Internet (IP) o mensajes SMS.
 
@@ -973,13 +1089,13 @@ Las comunicación SMS es particularmente útil como canal de respaldo, porque fu
 
 - **Protocolo** – **TRK** para transferencia de datos utilizando receptores Trikdis, **SIA DC-09** para receptores IP capaces de recibir informes de eventos transmitidos en protocolos SIA DC-09.
 
-- **Núm. de teléfono** – (solo para mensajes SMS) ingresa el número de teléfono de un receptor TRIKDIS SMS. El número de teléfono debe comenzar con el código internacional del país (por ejemplo, 370xxxxxxxx).
+- **Núm. de teléfono** – (solo para mensajes SMS) ingresa el número de teléfono de un receptor TRIKDIS SMS. El número de teléfono debe comenzar con el código internacional del país (por ejemplo, 370xxxxxxxx). *Solo en TrikdisConfig.*
 
 - **Clave de encriptación** – clave de encriptación de 6 dígitos y que debe coincidir con la clave de encriptación del receptor CRA.
 
 Si se establecen los parámetros para el canal paralelo (parallel channel), los informes se enviarán utilizando ambos canales simultáneamente. Ambos canales no se pueden configurar para el mismo receptor.
 
-**Grupos de configuración "Canal de respaldo 2" y "Canal paralelo de reserva 2"**
+**Grupos de configuración "Canal de respaldo 2" y "Canal paralelo de reserva 2"** *Solo en TrikdisConfig.*
 
 Los mensajes SMS de respaldo son enviados cuando no pueden ser transmitidos a través del principal y el paralelo canal, y también a través del canal de respaldo. Es especialmente útil porque funciona aun cuando no hay conexión IP en la red móvil del operador.
 
@@ -989,23 +1105,45 @@ Las notificaciones SMS serán enviadas al CRA del receptor SMS: 1) Inmediatament
 
 - **Núm. de teléfono** – (solo para mensajes SMS) ingresa el número de teléfono de un receptor TRIKDIS SMS. El número de teléfono debe comenzar con el código internacional del país (por ejemplo, 370xxxxxxxx).
 
-**Pestaña "Ajustes"**
+**Ajustes de los informes**
 
-<img alt="TrikdisConfig, ventana Informes a CRA, pestaña Ajustes. En Configuraciones, Regresar al Primario después: 5 min; Periodo de Ping por IP: 60 s, activado; Ir al canal de reserva después de: 3 intentos; DNS1: 8.8.8.8; DNS2: 1.1.1.1. En Modo de informe, CRA y Protegus usan WiFi como tipo principal y SIM como reserva. En la red del comunicador, DHCP modo está activado y se muestran los campos de nombre y contraseña WiFi." src="./image60.webp" style="width:7.086614173228346in;height:3.8818897637795278in" />
+=== "Protegus app"
 
-**Grupo de configuración "Configuraciones"**
+    Abre **Informes al CRA → Ajustes**.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Informes al CRA → Ajustes», parte superior: tarjeta del panel; grupo «Ajustes» con Regresar a Primario después 5 min, Ping de IP habilitado activado, Período de Ping por IP 60 s, Informes de copia de seguridad después 3 intentos, DNS1 8.8.8.8, DNS2 1.1.1.1, Nº de cuenta en SIA DC-09 0001, Nº de receptor SIA DC-09 1, Nº de línea SIA DC-09 1 y Hora local en SIA desactivada." src="./protegus-app/sp3-reporting-settings-1-phone.webp" /><span class="trik-mob-pair__caption">Ajustes</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Informes al CRA → Ajustes», parte inferior: Modo de informe: para CRA y Protegus2, Tipo principal WiFi, Backup type SIM y Backup type 2 desactivado; Radio T16 (RS485) desactivado; Volver a principal (ambos canales) 10 min; Parámetros de la red WiFi: WiFi SSID nombre Sample-WiFi, contraseña, DHCP modo activado, IP estática, Máscara de subred y Puerta de enlace predeterminada 0.0.0.0." src="./protegus-app/sp3-reporting-settings-2-phone.webp" /><span class="trik-mob-pair__caption">Modo de informe, Parámetros de la red WiFi</span></span>
+    </span>
+
+    El envío de PING se activa con el interruptor **Ping de IP habilitado**. Lo que se puede elegir en **Modo de informe** depende de la revisión del panel:
+
+    - 10 y 20: no hay SIM.
+    - 3E y 3L: **LAN (ethernet)** en lugar de SIM; 3E no tiene **LAN (RS485)** y 3L no tiene WiFi.
+    - 4 y 6: **LAN (ethernet)** en lugar de WiFi.
+
+    El nombre y la contraseña de la red WiFi están en el grupo **Parámetros de la red WiFi**, junto con los ajustes de DHCP e IP (revisiones que empiezan por 1, 2, 3E o 5). En las revisiones que empiezan por 3E, 3L, 4 o 6 hay un grupo **Parámetros LAN** con los ajustes de DHCP e IP de la red cableada y, en el grupo **Ajustes**, el interruptor **Indicación de problema de LAN**. Con él activado, un LED de la placa del panel indica los problemas de la red LAN. El evento de problema de LAN se envía aunque esté desactivado. El período de PING por SMS y los parámetros SIM no están en la aplicación.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Ajustes"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana Informes a CRA, pestaña Ajustes. En Configuraciones, Regresar al Primario después: 5 min; Periodo de Ping por IP: 60 s, activado; Ir al canal de reserva después de: 3 intentos; DNS1: 8.8.8.8; DNS2: 1.1.1.1. En Modo de informe, CRA y Protegus usan WiFi como tipo principal y SIM como reserva. En la red del comunicador, DHCP modo está activado y se muestran los campos de nombre y contraseña WiFi." src="./image60.webp" style="width:7.086614173228346in;height:3.8818897637795278in" />
+
+<strong>Grupo de configuración "</strong><span class="trik-term"><span class="trik-term-app"><strong>Ajustes</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Configuraciones</strong><span class="trik-term-note">)</span></span></span><strong>"</strong>
 
 - **Regresar al Primario después** – período de tiempo después del cual el „FLEXi“ SP3 intentará recuperar la conexión utilizando el canal primario, en minutos.
 
 - **Período de Ping por IP** – período para enviar señales PING para verificar la conectividad en el canal GPRS, en segundos. Para habilitar estas señales, marca la casilla.
 
-- **SMS Ping período** – período para enviar señales PING para verificar la conectividad en el canal SMS, en minutos. Para habilitar estas señales, marca la casilla.
+- **SMS Ping período** – período para enviar señales PING para verificar la conectividad en el canal SMS, en minutos. Para habilitar estas señales, marca la casilla. *Solo en TrikdisConfig.*
 
-- **Ir al canal de reserva después de** – ingresa cuántos intentos fallidos de enviar mensajes utilizando el canal primario deben pasar antes de cambiar al *canal de* *respaldo*.
+- <span class="trik-term"><span class="trik-term-app"><strong>Informes de copia de seguridad después</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Ir al canal de reserva después de</strong><span class="trik-term-note">)</span></span></span> – ingresa cuántos intentos fallidos de enviar mensajes utilizando el canal primario deben pasar antes de cambiar al *canal de* *respaldo*.
 
 - **DNS1, DNS2** – direcciones del servidor DNS.
 
-- **ID de objeto en SIA DC-09** – especifica el número de objeto.
+- <span class="trik-term"><span class="trik-term-app"><strong>Nº de cuenta en SIA DC-09</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ID de objeto en SIA DC-09</strong><span class="trik-term-note">)</span></span></span> – especifica el número de objeto.
 
 - **Núm. de receptor SIA DC-09** – especifica el número del receptor.
 
@@ -1018,18 +1156,18 @@ Las notificaciones SMS serán enviadas al CRA del receptor SMS: 1) Inmediatament
     direcciones DNS coincidan con las admitidas por su ISP.
 **Grupo de configuración "Modo de informe"**
 
-Se establece el orden preferido de envío de mensajes a través de los canales CRA y al Protegus2. Los tipos de canales de comunicación se establecen en orden. Si no es posible establecer una conexión a través del canal de comunicación principal, se realiza la transición al canal de comunicación de respaldo, etc. Si el tipo de conexión de respaldo logró transmitir el mensaje al CRA, se intentará el tipo de conexión "**Regresar a principal**" después del intervalo de tiempo especificado.
+Se establece el orden preferido de envío de mensajes a través de los canales CRA y al Protegus2. Los tipos de canales de comunicación se establecen en orden. Si no es posible establecer una conexión a través del canal de comunicación principal, se realiza la transición al canal de comunicación de respaldo, etc. Si el tipo de conexión de respaldo logró transmitir el mensaje al CRA, se intentará el tipo de conexión <span class="trik-term"><span class="trik-term-app"><strong>Volver a principal (ambos canales)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Regresar a principal</strong><span class="trik-term-note">)</span></span></span> después del intervalo de tiempo especificado.
 
-- **Tipo principal** – selecciona un tipo de conexión (SIM, WiFi, LAN (E485)) con el receptor CRA y Protegus2.
+- **Tipo principal** – selecciona un tipo de conexión (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LAN (E485)</strong><span class="trik-term-note">)</span></span></span>) con el receptor CRA y Protegus2.
 
-- **Tipo de reserva** – selecciona un tipo de conexión (SIM, WiFi, LAN (E485)) con el receptor CRA y Protegus2.
+- <span class="trik-term"><span class="trik-term-app"><strong>Backup type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tipo de reserva</strong><span class="trik-term-note">)</span></span></span> – selecciona un tipo de conexión (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LAN (E485)</strong><span class="trik-term-note">)</span></span></span>) con el receptor CRA y Protegus2.
 
-- **Tipo de reserva 2** – seleccione un tipo de conexión (SIM, WiFi, LAN (E485)) con el receptor CRA y Protegus2.
+- <span class="trik-term"><span class="trik-term-app"><strong>Backup type 2</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tipo de reserva 2</strong><span class="trik-term-note">)</span></span></span> – seleccione un tipo de conexión (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LAN (E485)</strong><span class="trik-term-note">)</span></span></span>) con el receptor CRA y Protegus2.
 
-- **Radio T16 /SF485** – marca esta casilla si el transmisor T16 se utilizará para transmitir información. El transmisor T16 funciona como un canal de conectividad de respaldo si se utiliza al menos uno de los otros métodos de conexión (SIM, WiFi, LAN (E485)). Si no existen otros métodos de conexión, será el principal. El *T16* solo se puede usar para enviar informes al CRA.
-- **Regresar a principal (ambos canales)** – período de tiempo después del cual el „FLEXi“ SP3 intentará recuperar la conexión utilizando el canal primario, en minutos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Radio T16 /SF485</strong><span class="trik-term-note">)</span></span></span> – marca esta casilla si el transmisor T16 se utilizará para transmitir información. El transmisor T16 funciona como un canal de conectividad de respaldo si se utiliza al menos uno de los otros métodos de conexión (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LAN (E485)</strong><span class="trik-term-note">)</span></span></span>). Si no existen otros métodos de conexión, será el principal. El *T16* solo se puede usar para enviar informes al CRA.
+- <span class="trik-term"><span class="trik-term-app"><strong>Volver a principal (ambos canales)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Regresar a principal (ambos canales)</strong><span class="trik-term-note">)</span></span></span> – período de tiempo después del cual el „FLEXi“ SP3 intentará recuperar la conexión utilizando el canal primario, en minutos.
 
-**Grupo de configuración "Parámetros de la red del comunicador"**
+<strong>Grupo de configuración "</strong><span class="trik-term"><span class="trik-term-app"><strong>Parámetros de la red WiFi</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Parámetros de la red del comunicador</strong><span class="trik-term-note">)</span></span></span><strong>"</strong>
 
 - **DHCP modo** – modo para registrarse en la red WiFi (manual o automática). Marca la casilla y el panel de control del „FLEXi“ SP3 leerá automáticamente la configuración de red (máscara de subred, puerta de enlace) y se le asignará automáticamente una dirección IP (modo de registro automático).
 
@@ -1037,13 +1175,13 @@ Se establece el orden preferido de envío de mensajes a través de los canales C
 
 - **Máscara de subred** – máscara de subred para el modo de registro manual.
 
-- **Por defecto gateway** – puerta de enlace para el modo de registro manual.
+- <span class="trik-term"><span class="trik-term-app"><strong>Puerta de enlace predeterminada</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Por defecto gateway</strong><span class="trik-term-note">)</span></span></span> – puerta de enlace para el modo de registro manual.
 
 - **WiFi SSID nombre** – nombre de la red WiFi (a la que se conectará el panel de control „FLEXi“ SP3).
 
 - **WiFi SSID contraseña** – contraseña de red WiFi.
 
-**Grupo de configuración "Parámetros SIM"**
+**Grupo de configuración "Parámetros SIM"** *Solo en TrikdisConfig.*
 
 - **Desactivar la indicación de la ausencia de una tarjeta SIM** – cuando se marca la casilla, el panel de control „FLEXi“ SP3 no mostrará una indicación de que no hay una tarjeta SIM insertada. Márcala cuando el panel de control funcione sin tarjeta SIM.
 
@@ -1054,37 +1192,60 @@ Se establece el orden preferido de envío de mensajes a través de los canales C
 <a id="Users_window"></a>
 ### Ventana "Usuarios y Reportes"
 
-**Pestaña "Usuarios"**
+**Usuarios**
 
-<img alt="TrikdisConfig, ventana «Usuarios y Reportes», pestaña «Usuarios». La tabla «Usuarios y reportes al usuario» contiene los campos «Nombre», «Núm. de teléfono», «Correo electrónico», «Código», «Tag código» y «Áreas», seguidos de casillas de opciones de reporte." src="./image61.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
+=== "Protegus app"
+
+    Abre **Usuario &amp; Informes → Usuarios** y toca un usuario. Los usuarios del 1 al 8 llevan una **A** en la lista: solo ellos reciben avisos por SMS y llamada, por eso solo ellos tienen el ajuste **Redireccionar mensajes SMS de remitentes desconocidos**.
+
+    ![Aplicación Protegus, «Usuario & Informes → Usuarios»: en la lista, 1A John Smith, 2A Emma Jones, 3A Cleaner, de 4A a 8A vacíos sobre fondo gris y, después, los usuarios 9 a 13 vacíos.](./protegus-app/sp3-users-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, usuario John Smith con el botón Borrar: Nombre John Smith, Número de teléfono +447700900123, Correo electrónico john.smith@example.com, Código del teclado oculto, Código de Tag 000000000000, Puede controlar áreas 1,2; activados Puede armar el sistema, Puede desarmar el sistema, Puede controlar remotamente PGM y Usuario recibe mensajes de respuesta del módulo; abajo, Redireccionar mensajes SMS de remitentes desconocidos.](./protegus-app/sp3-user-phone.webp){ .trik-mob-img }
+
+    **Nombre** admite hasta 18 caracteres y **Código de Tag**, hasta 12 caracteres hexadecimales. **Código del teclado** tiene 4 dígitos, o 6 si el firmware es 1.24 o posterior y **Código de usuario de 6 dígitos** está activado en **Módulos → Teclados**. Si otro usuario ya tiene ese correo electrónico, la aplicación avisa.
+
+    El botón **Borrar** elimina el nombre, el teléfono, el correo electrónico, los códigos de teclado y de llave y las áreas del usuario, y desactiva **Puede armar el sistema**, **Puede desarmar el sistema** y **Puede controlar remotamente PGM**. **Usuario recibe mensajes de respuesta del módulo** y **Redireccionar mensajes SMS de remitentes desconocidos** se quedan como estaban: compruébalos cuando pongas a otra persona en el mismo lugar.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Usuarios"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «Usuarios y Reportes», pestaña «Usuarios». La tabla «Usuarios y reportes al usuario» contiene los campos «Nombre», «Núm. de teléfono», «Correo electrónico», «Código», «Tag código» y «Áreas», seguidos de casillas de opciones de reporte." src="./image61.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
 
 **Grupo de configuración "Usuarios y reportes al usuario"**
 
 - **Nombre** – del usuario. Estos nombres se utilizarán en mensajes SMS de eventos.
 
-- **Núm. de teléfono** – el número de teléfono del usuario que se utilizará para controlar el sistema de alarma de forma remota y recibirá mensajes SMS. Los números deben comenzar con el código internacional del país. Los primeros 8 números de teléfono recibirán informes utilizando mensajes y llamadas telefónicas.
+- <span class="trik-term"><span class="trik-term-app"><strong>Número de teléfono</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Núm. de teléfono</strong><span class="trik-term-note">)</span></span></span> – el número de teléfono del usuario que se utilizará para controlar el sistema de alarma de forma remota y recibirá mensajes SMS. Los números deben comenzar con el código internacional del país. Los primeros 8 números de teléfono recibirán informes utilizando mensajes y llamadas telefónicas.
 
 - **Correo electronico** – ingresa el correo electrónico del usuario, así el usuario será invitado a Protegus2 para controlar el sistema.
 
-- **Código** – el código de activado y desactivado del sistema de alarma asignado al usuario.
+- <span class="trik-term"><span class="trik-term-app"><strong>Código del teclado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Código</strong><span class="trik-term-note">)</span></span></span> – el código de activado y desactivado del sistema de alarma asignado al usuario.
 
-- **Tag código** – ingresa el número de identificación de una tarjeta RFID, un mando RFID o una llave electrónica iButton.
+- <span class="trik-term"><span class="trik-term-app"><strong>Código de Tag</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tag código</strong><span class="trik-term-note">)</span></span></span> – ingresa el número de identificación de una tarjeta RFID, un mando RFID o una llave electrónica iButton.
 
-- **Áreas** – las áreas que el usuario específico puede controlar.
+- <span class="trik-term"><span class="trik-term-app"><strong>Puede controlar áreas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Áreas</strong><span class="trik-term-note">)</span></span></span> – las áreas que el usuario específico puede controlar.
 
-- **A** – marca la casilla si deseas permitir al usuario ACTIVAR la alarma.
+- <span class="trik-term"><span class="trik-term-app"><strong>Puede armar el sistema</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>A</strong><span class="trik-term-note">)</span></span></span> – marca la casilla si deseas permitir al usuario ACTIVAR la alarma.
 
-- **D** – marque la casilla si deseas permitir que el usuario DESACTIVE la alarma.
+- <span class="trik-term"><span class="trik-term-app"><strong>Puede desarmar el sistema</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>D</strong><span class="trik-term-note">)</span></span></span> – marque la casilla si deseas permitir que el usuario DESACTIVE la alarma.
 
-- **PGM** – si la casilla está marcada, el usuario puede llamar al „FLEXi“ SP3 y activar o desactivar las salidas OUT deseadas con tonos DTMF.
+- <span class="trik-term"><span class="trik-term-app"><strong>Puede controlar remotamente PGM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, el usuario puede llamar al „FLEXi“ SP3 y activar o desactivar las salidas OUT deseadas con tonos DTMF.
 
-- **ACK** – si la casilla está marcada, el „FLEXi“ SP3 enviará al usuario mensajes SMS con **texto de respuesta SMS** sobre la finalización de los comandos recibidos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Usuario recibe mensajes de respuesta del módulo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ACK</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, el „FLEXi“ SP3 enviará al usuario mensajes SMS con **texto de respuesta SMS** sobre la finalización de los comandos recibidos.
 
-- **FWD** – si la casilla está marcada, los mensajes SMS recibidos de no-usuarios del sistema (por ejemplo, saldo de la cuenta de la tarjeta SIM, mensajes promocionales aleatorios, etc.) se reenviarán al usuario.
+- <span class="trik-term"><span class="trik-term-app"><strong>Redireccionar mensajes SMS de remitentes desconocidos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>FWD</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, los mensajes SMS recibidos de no-usuarios del sistema (por ejemplo, saldo de la cuenta de la tarjeta SIM, mensajes promocionales aleatorios, etc.) se reenviarán al usuario.
 
 #### Vinculación de llaves RFID (tarjetas)
 
-Puedes agregar llaves (tarjetas) RFID ingresando sus números ID en el campo Tag código en *TrikdisConfig*. Haz clic en el botón Escribir [F5] para escribir la lista de llaves (tarjeta) RFID en el panel de control.
+=== "Protegus app"
+
+    Abre **Usuario &amp; Informes → Usuarios**, toca un usuario, escribe el número ID de la llave (tarjeta) RFID en **Código de Tag** y toca **Ajustes avanzados → Escribir**.
+
+=== "TrikdisConfig"
+
+    Puedes agregar llaves (tarjetas) RFID ingresando sus números ID en el campo Tag código en *TrikdisConfig*. Haz clic en el botón Escribir [F5] para escribir la lista de llaves (tarjeta) RFID en el panel de control.
 
 --8<-- "es/faq/index.md:sp3-wiegand-reader-door-output"
 
@@ -1120,21 +1281,46 @@ Vinculación de llaves electrónicas con el lector CZ-Dallas.
     El propósito de la llave maestra es de vincular otras llaves
     electrónicas. Si utilizas la llave maestra para los comandos
     ACTIVAR/DESACTIVAR, su ejecución tendrá un retraso.
-**Pestaña "Protegus"**
 
-<img alt="TrikdisConfig, ventana Usuarios y Reportes, pestaña Protegus. En Aplicación en la Nube están marcadas Activar conexión e Informes paralelos; Código de acceso a la Nube muestra 123456." src="./image63.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
+**Protegus2**
+
+=== "Protegus app"
+
+    Abre **Usuario &amp; Informes → Protegus2**.
+
+    ![Aplicación Protegus, «Usuario & Informes → Protegus2»: Habilitar el servicio en la nube Protegus2 activado, Habilitar informes paralelos activado y Protegus2 código de acceso a la nube oculto.](./protegus-app/sp3-users-cloud-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **Pestaña "Protegus"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana Usuarios y Reportes, pestaña Protegus. En Aplicación en la Nube están marcadas Activar conexión e Informes paralelos; Código de acceso a la Nube muestra 123456." src="./image63.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
 
 **Grupo de configuración "Aplicación en la Nube"**
 
-- **Activar conexión** – habilita el servicio en la nube de Protegus, el „FLEXi“ SP3 podrá intercambiar datos con la aplicación Protegus2 y será posible configurar el panel de control de forma remota utilizando TrikdisConfig.
+- <span class="trik-term"><span class="trik-term-app"><strong>Habilitar el servicio en la nube Protegus2</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Activar conexión</strong><span class="trik-term-note">)</span></span></span> – habilita el servicio en la nube de Protegus, el „FLEXi“ SP3 podrá intercambiar datos con la aplicación Protegus2 y será posible configurar el panel de control de forma remota utilizando TrikdisConfig.
 
-- **Informes paralelos** – marque la casilla para que los mensajes se envíen simultáneamente a través del canal principal (al CRA) y a Protegus2.
+- <span class="trik-term"><span class="trik-term-app"><strong>Habilitar informes paralelos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Informes paralelos</strong><span class="trik-term-note">)</span></span></span> – marque la casilla para que los mensajes se envíen simultáneamente a través del canal principal (al CRA) y a Protegus2.
 
-- **Código de acceso a la Nube** – código de 6 dígitos para conectarse con Protegus2 (por defecto esta es – 123456).
+- <span class="trik-term"><span class="trik-term-app"><strong>Protegus2 código de acceso a la nube</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Código de acceso a la Nube</strong><span class="trik-term-note">)</span></span></span> – código de 6 dígitos para conectarse con Protegus2 (por defecto esta es – 123456).
 
-**Pestaña "SMS Textos de respuesta"**
+**Textos de respuesta SMS**
 
-<img alt="TrikdisConfig, ventana Usuarios y Reportes, pestaña SMS textos de respuesta. La tabla Texto de respuesta SMS permite editar la columna Texto de SMS para respuestas como Comando ejecutado, Contraseña errónea, Alarma de zona y Salida ON." src="./image64.webp" style="width:7.086614173228346in;height:2.4606299212598426in" />
+=== "Protegus app"
+
+    Abre **Usuario &amp; Informes → Textos de respuesta SMS** y toca la respuesta cuyo texto quieras cambiar.
+
+    ![Aplicación Protegus, «Usuario & Informes → Textos de respuesta SMS»: Comando hecho, Command done; Contraseña incorrecta, Wrong password; Comando equivocado, Wrong command; Datos erróneos, Wrong data.](./protegus-app/sp3-users-sms-phone.webp){ .trik-mob-img }
+
+    La aplicación solo tiene estas cuatro respuestas. Los textos sobre el estado de las zonas y salidas se cambian solo con TrikdisConfig.
+
+=== "TrikdisConfig"
+
+    **Pestaña "SMS Textos de respuesta"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana Usuarios y Reportes, pestaña SMS textos de respuesta. La tabla Texto de respuesta SMS permite editar la columna Texto de SMS para respuestas como Comando ejecutado, Contraseña errónea, Alarma de zona y Salida ON." src="./image64.webp" style="width:7.086614173228346in;height:2.4606299212598426in" />
 
 **Grupo de configuración "Textos de respuesta SMS"**
 
@@ -1142,19 +1328,39 @@ Vinculación de llaves electrónicas con el lector CZ-Dallas.
 
 ### Ventana "Módulos" 
 
-**Pestaña "Teclados"**
+**Teclados**
 
-<img alt="TrikdisConfig, ventana Módulos, pestaña Teclados. La tabla muestra ocho filas con ID, Serial, Tipo de teclado, Áreas y Eliminar. A la derecha, Parámetros del teclado muestra un tipo cuyo texto visible comienza «Paradox/Proteg…», Rápido ARM activado, 3 códigos incorrectos hasta el bloqueo y Temporizador de bloqueo de 1 min." src="./image65.webp" style="width:7.086614173228346in;height:3.688976377952756in" />
+=== "Protegus app"
 
-- **Serie (Serial)** – el número de serie del teclado detectado automáticamente por el panel de control. Para eliminar un teclado, ingresa ceros.
+    Abre **Módulos → Teclados**. Arriba está el grupo **Configuración del teclado** y debajo, la lista **Teclados** con los teclados que ha encontrado el panel, su tipo y su número de serie. Toca un teclado para elegir las áreas que controla o para quitarlo con **Borrar**.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Módulos → Teclados», parte superior: tarjeta del panel; Configuración del teclado: Tipo de teclado Paradox/Protegus, Wiegand adicional en 1IO/2IO desactivado, Duress tipo de código 0 en lugar del primer dígito, Rapido ARM activado, Códigos incorrectos hasta que se bloqueo 3, Temporizador del bloque 1 min, Tipo alarma de pánico, Tipo alarma médica y Tipo alarma de incendio en Silencioso, Lector de bajo voltaje (1IO/2IO) desactivado y en gris, Usar huella digital, No cambies el juego de caracteres y Pitido de entrada personalizado desactivados." src="./protegus-app/sp3-keypads-1-phone.webp" /><span class="trik-mob-pair__caption">Configuración del teclado</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Módulos → Teclados», parte inferior: en la lista, el teclado FLEXi LCD Button 52001A3C y siete lugares vacíos 00000000." src="./protegus-app/sp3-keypads-2-phone.webp" /><span class="trik-mob-pair__caption">Lista de teclados</span></span>
+    </span>
+
+    ![Aplicación Protegus, teclado FLEXi LCD Button con el botón Borrar: Serie 52001A3C, Area 1 y Area 2 activadas, de Area 3 a Area 8 desactivadas y el botón Ok.](./protegus-app/sp3-keypad-phone.webp){ .trik-mob-img }
+
+    En la aplicación se puede elegir entre estos tipos de teclado: **Desactivado**, **Paradox/Protegus**, **Lector Wiegand** y **Crow CR Icon/LCD (ST)**. Crow no se ofrece cuando la revisión termina en 4 y el firmware es 1.18 o posterior. Los interruptores de áreas de un teclado aparecen con el tipo Crow y, si la revisión termina en 4 y el firmware es 1.19 o posterior, en los teclados cuyo número de serie empieza por 52, 51, 1E o 1D.
+
+    **Código de usuario de 6 dígitos** funciona a partir del firmware 1.24; **Lector de bajo voltaje (1IO/2IO)**, **Usar huella digital** y **No cambies el juego de caracteres**, a partir del 1.15; **Pitido de entrada personalizado**, a partir del 1.17. **Lector de bajo voltaje (1IO/2IO)** solo se puede cambiar con **Wiegand adicional en 1IO/2IO** activado.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Teclados"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana Módulos, pestaña Teclados. La tabla muestra ocho filas con ID, Serial, Tipo de teclado, Áreas y Eliminar. A la derecha, Parámetros del teclado muestra un tipo cuyo texto visible comienza «Paradox/Proteg…», Rápido ARM activado, 3 códigos incorrectos hasta el bloqueo y Temporizador de bloqueo de 1 min." src="./image65.webp" style="width:7.086614173228346in;height:3.688976377952756in" />
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Serie</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Serie (Serial)</strong><span class="trik-term-note">)</span></span></span> – el número de serie del teclado detectado automáticamente por el panel de control. Para eliminar un teclado, ingresa ceros.
 
 - **Tipo de teclado** – tipo de teclado, detectado automáticamente por el panel de control.
 
 - **Áreas** - puede especificar qué áreas podrá controlar el teclado (solo válido para los siguientes teclados: FLEXi SK LCD, FLEXi SK LED, SK LCD Button, SK LED Button).
 
-- **Eliminar** - botón para eliminar el teclado de la lista.
+- <span class="trik-term"><span class="trik-term-app"><strong>Borrar</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Eliminar</strong><span class="trik-term-note">)</span></span></span> - botón para eliminar el teclado de la lista.
 
-**Grupo de configuración "Parámetros del teclado"**
+<strong>Grupo de configuración "</strong><span class="trik-term"><span class="trik-term-app"><strong>Configuración del teclado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Parámetros del teclado</strong><span class="trik-term-note">)</span></span></span><strong>"</strong>
 
 - **Tipo de teclado** – especifica el tipo de teclado (Crow CR16, Paradox LED, lector Wiegand) conectado al panel de control (terminales GRN, YEL).
 
@@ -1170,23 +1376,38 @@ Vinculación de llaves electrónicas con el lector CZ-Dallas.
 
 - **Temporizador de bloqueo** – ingresa el tiempo durante el cual el teclado estará bloqueado.
 
-- **Tipo de alarma de pánico** – especificar qué alarma (**Audible** / **Silenciosa** / **Desactivada**) suena cuando presiona las teclas de función **Panic Alarm** en el teclado. Cuando se configura la alarma **Audible**, los mensajes de alarma se envían a Protegus2 y a la CRA (centro de recepción de alarmas), y el panel de alarma hace sonar una alarma audible en el teclado y enciende la sirena. Cuando se configura la alarma **Silenciosa**, los mensajes de alarma se envían a Protegus2 y a la CRA, y el panel de alarma silencia las señales audibles. Si el valor se establece en **Desactivado**, los mensajes de alarma no se enviarán a Protegus2 ni a la CRA.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tipo alarma de pánico</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tipo de alarma de pánico</strong><span class="trik-term-note">)</span></span></span> – especificar qué alarma (<span class="trik-term"><span class="trik-term-app"><strong>Audible / Silencioso / Desactivado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Audible / Silenciosa / Desactivada</strong><span class="trik-term-note">)</span></span></span>) suena cuando presiona las teclas de función **Panic Alarm** en el teclado. Cuando se configura la alarma **Audible**, los mensajes de alarma se envían a Protegus2 y a la CRA (centro de recepción de alarmas), y el panel de alarma hace sonar una alarma audible en el teclado y enciende la sirena. Cuando se configura la alarma **Silenciosa**, los mensajes de alarma se envían a Protegus2 y a la CRA, y el panel de alarma silencia las señales audibles. Si el valor se establece en **Desactivado**, los mensajes de alarma no se enviarán a Protegus2 ni a la CRA.
 
-- **Tipo de alarma médica** – especificar qué alarma (**Audible** / **Silenciosa** / **Desactivada**) sonará la alarma cuando se presionen las teclas de función de **Alarma Médica** en el teclado. Cuando la alarma **Audible** está configurada, los mensajes de alarma se envían a Protegus2 ya la CRA, y el panel de seguridad hace sonar una alarma audible en el teclado y enciende la sirena. Cuando se establece la alarma **Silenciosa**, los mensajes de alarma se envían a Protegus ya la CRA, y el panel de alarma deshabilitará las señales audibles. Si el valor se establece en **Desactivado**, los mensajes de alarma no se enviarán a Protegus2 ni a la CRA.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tipo alarma médica</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tipo de alarma médica</strong><span class="trik-term-note">)</span></span></span> – especificar qué alarma (<span class="trik-term"><span class="trik-term-app"><strong>Audible / Silencioso / Desactivado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Audible / Silenciosa / Desactivada</strong><span class="trik-term-note">)</span></span></span>) sonará la alarma cuando se presionen las teclas de función de **Alarma Médica** en el teclado. Cuando la alarma **Audible** está configurada, los mensajes de alarma se envían a Protegus2 ya la CRA, y el panel de seguridad hace sonar una alarma audible en el teclado y enciende la sirena. Cuando se establece la alarma **Silenciosa**, los mensajes de alarma se envían a Protegus ya la CRA, y el panel de alarma deshabilitará las señales audibles. Si el valor se establece en **Desactivado**, los mensajes de alarma no se enviarán a Protegus2 ni a la CRA.
 
-- **Tipo de alarma de incendio** - especificar qué alarma (**Audible** / **Silenciosa** / **Desabilitado**) sonará cuando presione las teclas de función de **Alarma de Incendio** en el teclado. Cuando la alarma **Audible** está configurada, los mensajes de alarma se envían a Protegus2 ya la CRA, y el panel de seguridad hace sonar una alarma audible en el teclado y enciende la sirena. Cuando se establece la alarma **Silenciosa**, los mensajes de alarma se envían a Protegus2 ya la CRA, y el panel de alarma deshabilitará las señales audibles. Si el valor se establece en **Desabilitado**, los mensajes de alarma no se enviarán a Protegus2 ni a la CRA.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tipo alarma de incendio</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tipo de alarma de incendio</strong><span class="trik-term-note">)</span></span></span> - especificar qué alarma (<span class="trik-term"><span class="trik-term-app"><strong>Audible / Silencioso / Desactivado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Audible / Silenciosa / Desabilitado</strong><span class="trik-term-note">)</span></span></span>) sonará cuando presione las teclas de función de **Alarma de Incendio** en el teclado. Cuando la alarma **Audible** está configurada, los mensajes de alarma se envían a Protegus2 ya la CRA, y el panel de seguridad hace sonar una alarma audible en el teclado y enciende la sirena. Cuando se establece la alarma **Silenciosa**, los mensajes de alarma se envían a Protegus2 ya la CRA, y el panel de alarma deshabilitará las señales audibles. Si el valor se establece en **Desabilitado**, los mensajes de alarma no se enviarán a Protegus2 ni a la CRA.
 
 - **Lector de bajo voltaje (1IO/2IO)** – marque la casilla para cambiar el protocolo de comunicación entre el panel de control y el lector si el lector RFID conectado no funciona.
 
 - **Usar huella digital** – marque la casilla si se conectará un lector de huellas dactilares con protocolo Wiegand 26/34.
 
-- **Do cambies el juego de caracteres** - marque la casilla para no cambiar la codificación de texto de los nombres de zonas y particiones para el teclado SK-LCD TouchPad.
+- <span class="trik-term"><span class="trik-term-app"><strong>No cambies el juego de caracteres</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Do cambies el juego de caracteres</strong><span class="trik-term-note">)</span></span></span> - marque la casilla para no cambiar la codificación de texto de los nombres de zonas y particiones para el teclado SK-LCD TouchPad.
 
 - **Pitido de entrada personalizado** - marque la casilla y el pitido del teclado de retardo de entrada será intermitente.
 
-**Pestaña "RS485 módulos"**
+**Módulos RS485**
 
-<img alt="TrikdisConfig, ventana «Módulos», pestaña «RS485 módulos». La lista desplegable «Módulo» está abierta y muestra opciones como «Expansor iO», «E485 módulo» y «RF-LORA receiver»." src="./image66.webp" style="width:7.086614173228346in;height:3.6338582677165356in" />
+=== "Protegus app"
+
+    Abre **Módulos → RS485 módulos** y toca un módulo o, para añadir uno nuevo, una fila libre **&lt;Añadir módulo&gt;**. Con el firmware 1.23 o posterior, **Actualizar** muestra la intensidad de la señal y la tensión de alimentación de cada módulo.
+
+    ![Aplicación Protegus, «Módulos → RS485 módulos»: botón Actualizar; RF-LORA 0A13F7, señal 92 %, 12.1 V; iO-8 expansor 0B2C51, 78 %, 12 V; E485 módulo 0C3D82, señal N/A, 12 V; y cinco filas libres para añadir módulos.](./protegus-app/sp3-rs485-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, ventana del segundo módulo: Módulo iO-8 expansor, Firmware versión 1.10, Número de serie 0B2C51, Nombre del expansor Garage y el botón Ok.](./protegus-app/sp3-rs485-module-phone.webp){ .trik-mob-img }
+
+    Los módulos que se pueden elegir dependen de la revisión y del firmware del panel. Los comunicadores E485, SF485, RF-S8/S9 y PSTN solo se pueden añadir una vez cada uno. **Área asignada** solo aparece en el lector TM17.
+
+=== "TrikdisConfig"
+
+    **Pestaña "RS485 módulos"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «Módulos», pestaña «RS485 módulos». La lista desplegable «Módulo» está abierta y muestra opciones como «Expansor iO», «E485 módulo» y «RF-LORA receiver»." src="./image66.webp" style="width:7.086614173228346in;height:3.6338582677165356in" />
 
 **Grupo de configuración "Módulos RS485"**
 
@@ -1196,15 +1417,26 @@ Vinculación de llaves electrónicas con el lector CZ-Dallas.
 
 - **Núm. de serie** – número requerido de 6 dígitos que aparece en las etiquetas adhesivas en el marco y el embalaje del módulo.
 
-- **Área** – asigna el módulo a un área (el TM17 mostrará el estado del área a la que está asignado y también los estados de las zonas asignadas a la misma área).
+- <span class="trik-term"><span class="trik-term-app"><strong>Área asignada</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Área</strong><span class="trik-term-note">)</span></span></span> – asigna el módulo a un área (el TM17 mostrará el estado del área a la que está asignado y también los estados de las zonas asignadas a la misma área).
 
-- **Nombre** – puedes darle un nombre al módulo.
+- <span class="trik-term"><span class="trik-term-app"><strong>Nombre del expansor</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Nombre</strong><span class="trik-term-note">)</span></span></span> – puedes darle un nombre al módulo.
 
 - **Versión de firmware** – cuando el „FLEXi“ SP3 encuentra el módulo conectado se mostrará la versión de su firmware.
 
-**Pestaña "E485 configuraciones"**
+**Ajustes del E485**
 
-<img alt="TrikdisConfig, ventana «Módulos», pestaña «E485 configuraciones». En «Configuración de la red del comunicador», «DHCP modo» está marcado; «IP estática», «Máscara de subred» y «Por defecto gateway» muestran 0.0.0.0." src="./image67.webp" style="width:7.086614173228346in;height:2.106299212598425in" />
+=== "Protegus app"
+
+    En la aplicación, los ajustes de red del E485 están en la ventana del propio comunicador: abre **Módulos → RS485 módulos** y toca **E485 módulo**.
+
+    ![Aplicación Protegus, ventana del tercer módulo: Módulo E485 módulo, Firmware versión 1.02, Número de serie 0C3D82, Nombre del expansor E485, DHCP modo activado, IP estática, Máscara de subred y Puerta de enlace predeterminada 0.0.0.0 y el botón Ok.](./protegus-app/sp3-rs485-e485-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **Pestaña "E485 configuraciones"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «Módulos», pestaña «E485 configuraciones». En «Configuración de la red del comunicador», «DHCP modo» está marcado; «IP estática», «Máscara de subred» y «Por defecto gateway» muestran 0.0.0.0." src="./image67.webp" style="width:7.086614173228346in;height:2.106299212598425in" />
 
 **Grupo de configuración "Configuración de la red del comunicador"**
 
@@ -1214,11 +1446,23 @@ Vinculación de llaves electrónicas con el lector CZ-Dallas.
 
 - **Máscara de subred** – máscara de subred para el modo de registro manual.
 
-- **Por defecto gateway** – puerta de enlace para el modo de registro manual.
+- <span class="trik-term"><span class="trik-term-app"><strong>Puerta de enlace predeterminada</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Por defecto gateway</strong><span class="trik-term-note">)</span></span></span> – puerta de enlace para el modo de registro manual.
 
 ### Ventana "Sensores inalámbricos" 
 
-<img alt="TrikdisConfig, ventana Sensores inalámbricos, pestaña Sensores. La tabla muestra los campos ID, Tipo de dispositivo, Núm. de serie, Área, Usuario Tecla3, Tecla4 y Configurar; las filas visibles tienen Tipo de dispositivo: Deshabilitado." src="./image68.webp" style="width:7.086614173228346in;height:1.7519685039370079in" />
+=== "Protegus app"
+
+    Abre **Inalámbrico**. La lista muestra la tensión de la batería y la intensidad de la señal de cada dispositivo inalámbrico; toca un dispositivo para ver sus ajustes. Para leer los niveles actuales de batería y señal, toca **Actualizar** (el botón no aparece si la revisión termina en 1).
+
+    ![Aplicación Protegus, «Inalámbrico», pestaña «Sensores»: aviso de que los ajustes han cambiado y hay que escribirlos; botones Aprender y Actualizar; 1 Corner Pir 403117, 3.05 V, 86 %; 2 Magnet 403542, 3.10 V, 72 %; 3 Smoke 404018, 3.00 V, 64 %; 4 Remote control 405233, 2.95 V, 78 %; lugares 5 a 11 libres (Disabled).](./protegus-app/sp3-wireless-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, ventana del sensor inalámbrico Corner Pir: Dispositivo Corner Pir, Número de serie 403117, RSSI 86 %, Batería 3.05 V, Habilitar LED activado, Sleep tiempo 10 s, Sensibilidad PIR1 10, Recuento de pulsos PIR1 3 y el botón Ok.](./protegus-app/sp3-wireless-device-phone.webp){ .trik-mob-img }
+
+    El botón **Actualizar** solo lee estos niveles. Aunque después la aplicación indique que los ajustes han cambiado, no hace falta escribir nada en el panel. Los ajustes de un dispositivo dependen de su tipo. Si la revisión termina en 4 y el firmware es 1.19 o posterior, la aplicación muestra además **Tiempo de supervisión (min)**, de 30 a 2880 minutos. Si en ese tiempo el panel no recibe ninguna señal de un sensor inalámbrico, envía el evento de fallo *RF device lost* (Contact ID 381) y, cuando el sensor vuelve a responder, *RF device restore*.
+
+=== "TrikdisConfig"
+
+    <img alt="TrikdisConfig, ventana Sensores inalámbricos, pestaña Sensores. La tabla muestra los campos ID, Tipo de dispositivo, Núm. de serie, Área, Usuario Tecla3, Tecla4 y Configurar; las filas visibles tienen Tipo de dispositivo: Deshabilitado." src="./image68.webp" style="width:7.086614173228346in;height:1.7519685039370079in" />
 
 Con el módulo RF-LORA conectado, el „FLEXi“ SP3 puede utilizar sensores inalámbricos, sirenas y llaveros de "**Maximum**".
 
@@ -1226,146 +1470,178 @@ Con el módulo RF-LORA conectado, el „FLEXi“ SP3 puede utilizar sensores ina
 
 El panel de seguridad „FLEXi“ SP3 se actualiza a la versión de firmware 4 (SP3_xxx4_0121.fw) (versión de firmware 1.21 o superior) para que funcione con los sensores y sirenas inalámbricos "**Maximum**". Es necesario conectar un transceptor inalámbrico RF-LORA al panel.
 
-1.  Encienda la fuente de alimentación del panel de control **„*FLEXi” SP3***.
+=== "Protegus app"
 
-2.  Espere 1 minuto.
+    1. Enciende el panel „FLEXi“ SP3 y espera 1 minuto.
+    2. En la aplicación Protegus, abre **Ajustes → Ajustes avanzados** y toca **Leer**.
+    3. Abre **Módulos → RS485 módulos**. Si **RF-LORA** está en la lista, tócalo: si aparece **Firmware versión**, el módulo ya está registrado y no hay que hacer nada más.
+    4. Si RF-LORA no está en la lista, toca **&lt;Añadir módulo&gt;**, elige **RF-LORA** en **Módulo**, escribe el número de serie del RF-LORA en **Número de serie** (está en el dispositivo y en la etiqueta del embalaje) y toca **Ok**.
+    5. Toca **Ajustes avanzados → Escribir**.
+    6. Espera 1 minuto a que el „FLEXi“ SP3 y el RF-LORA se conecten y toca **Leer**.
+    7. En **Módulos → RS485 módulos**, toca la fila del RF-LORA. Si aparece **Firmware versión**, el módulo está registrado.
 
-3.  Ejecuta ***TrikdisConfig**.*
+=== "TrikdisConfig"
 
-4.  Conecte el **„*FLEXi” SP3*** a su computadora con un cable USB Mini-B.
+    1.  Encienda la fuente de alimentación del panel de control **„*FLEXi” SP3***.
 
-5.  En la lista de módulos debe aparecer “**RF-LORA receiver**”, y también se indicará el número de serie y la versión del firmware. Si ve la versión de firmware del transceptor RF-LORA, puede omitir los pasos 6 a 14.
+    2.  Espere 1 minuto.
 
-<img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra un RF-LORA receiver registrado en Expander ID1, área 1, con versión de firmware RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
+    3.  Ejecuta ***TrikdisConfig**.*
 
-6. Si “**RF-LORA receiver**” no se indica en la lista, entonces debe seleccionar “**RF-LORA receiver**” en la lista.
+    4.  Conecte el **„*FLEXi” SP3*** a su computadora con un cable USB Mini-B.
 
-2.  En el **„Núm. de Serie”** campo, ingrese el número de serie del dispositivo RF-LORA. El número de serie se puede encontrar en el dispositivo y en la etiqueta del embalaje.
+    5.  En la lista de módulos debe aparecer “**RF-LORA receiver**”, y también se indicará el número de serie y la versión del firmware. Si ve la versión de firmware del transceptor RF-LORA, puede omitir los pasos 6 a 14.
 
-<img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra RF-LORA receiver en Expander ID1, área 1, mientras se edita el campo Núm. de Serie." src="./image70.webp" style="width:7.086614173228346in;height:1.7322834645669292in" />
+        <img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra un RF-LORA receiver registrado en Expander ID1, área 1, con versión de firmware RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
 
-8. Haga clic en **Escribir [F5]**.
+    6. Si “**RF-LORA receiver**” no se indica en la lista, entonces debe seleccionar “**RF-LORA receiver**” en la lista.
 
-9.  Desconecte el cable USB Mini-B.
+    7.  En el **„Núm. de Serie”** campo, ingrese el número de serie del dispositivo RF-LORA. El número de serie se puede encontrar en el dispositivo y en la etiqueta del embalaje.
 
-10.  Espere 1 minuto para que el **„*FLEXi” SP3 y el RF-LORA*** se conecten.
+        <img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra RF-LORA receiver en Expander ID1, área 1, mientras se edita el campo Núm. de Serie." src="./image70.webp" style="width:7.086614173228346in;height:1.7322834645669292in" />
 
-11.  Conecte el cable USB Mini-B a “FLEXi” SP3.
+    8. Haga clic en **Escribir [F5]**.
 
-12.  Haga clic en **Leer [F4]**.
+    9.  Desconecte el cable USB Mini-B.
 
-13.  La versión de firmware del RF-LORA aparecerá en la ventana **„Módulos”**.
+    10.  Espere 1 minuto para que el **„*FLEXi” SP3 y el RF-LORA*** se conecten.
 
-<img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra un RF-LORA receiver registrado en Expander ID1, área 1, con versión de firmware RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
+    11.  Conecte el cable USB Mini-B a “FLEXi” SP3.
 
-14. El módulo RF-LORA ahora está vinculado al “FLEXi” SP3.
+    12.  Haga clic en **Leer [F4]**.
 
-15. Desconecte el cable USB Mini-B.
+    13.  La versión de firmware del RF-LORA aparecerá en la ventana **„Módulos”**.
 
-16. Haga clic en **„Desconectar**.
+        <img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. La primera fila, resaltada en rojo, muestra un RF-LORA receiver registrado en Expander ID1, área 1, con versión de firmware RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7244094488188977in" />
 
-<img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. El botón Desconectar está resaltado en rojo; la tabla inferior muestra el módulo RF-LORA receiver registrado." src="./image71.webp" style="width:7.086614173228346in;height:1.7283464566929134in" />
+    14. El módulo RF-LORA ahora está vinculado al “FLEXi” SP3.
 
-17. Espere 1 minuto.
+    15. Desconecte el cable USB Mini-B.
+
+    16. Haga clic en **„Desconectar**.
+
+        <img alt="TrikdisConfig, ventana Módulos, pestaña RS485 módulos. El botón Desconectar está resaltado en rojo; la tabla inferior muestra el módulo RF-LORA receiver registrado." src="./image71.webp" style="width:7.086614173228346in;height:1.7283464566929134in" />
+
+    17. Espere 1 minuto.
 
 #### Registro remoto de sensores inalámbricos 
 
-Mediante TrikdisConfig, conéctese de forma remota al panel de control **„*FLEXi” SP3***.
+=== "Protegus app"
 
-!!! note
-    La configuración remota solo funcionará cuando **„*FLEXi" SP3***:
-    
-    1.  Se debe insertar una tarjeta SIM activada y se debe ingresar o
-        deshabilitar el código PIN, o el panel de control debe estar
-        conectado a una red WiFi.
-    
-    2.  Si se usa una tarjeta SIM, el internet móvil está activado en ella.
-    
-    3.  El servicio en la nube de Protegus debe estar habilitado.
-    
-    4.  La alimentación debe estar encendida (el LED **„PWR"** debe estar
-        parpadeando en verde).
-    
-    5.  Debe estar conectado a la red (el LED **„NET"** debe estar verde
-        fijo y amarillo parpadeando).
-En la sección **„Acceso remoto”** ingrese el número **„ID único”** del panel de control. Este número se puede encontrar en el dispositivo y en la etiqueta del empaque.
+    La aplicación siempre se conecta al panel a distancia, así que el panel debe estar conectado a internet.
 
-<img alt="TrikdisConfig, sección «Удаленный доступ». El campo «Уникальный №» y el botón «Конфигурировать» están resaltados para conectarse a un panel de control." src="./image72.webp" style="width:7.086614173228346in;height:2.1181102362204722in" />
+    1. Inserta las baterías en los sensores inalámbricos. El módulo RF-LORA debe estar al menos a 1 m de los sensores.
+    2. Abre **Inalámbrico** y toca **Aprender**. La aplicación muestra **Modo de aprendizaje** y el indicador “**DATA/TROUBLE**” del módulo RF-LORA parpadea en verde/rojo. Si la aplicación avisa de que la operación se ha cancelado, comprueba que todas las áreas estén desarmadas y que el sistema no tenga fallos, y vuelve a intentarlo.
+    3. Presiona el botón “**TAMPER**” del sensor.
 
-Haga clic en **„Configuración”**.
+        <img alt="Dibujo de la parte posterior de un sensor inalámbrico abierto. Una flecha roja etiquetada «Tamper» señala el interruptor antisabotaje con resorte situado cerca de la esquina superior izquierda." src="./image76.webp" style="width:1.7733366141732283in;height:2.37667104111986in" />
 
-En la ventana recién abierta, haga clic en **Leer [F4]**. Si es necesario, introduzca el código de administrador o instalador.
+    4. Cuando la aplicación encuentre el sensor («Se encontró un nuevo dispositivo»), elige una zona libre en **Seleccionar zona** y su función en **Seleccionar definición de zona**. Con otros dispositivos, como una sirena o un llavero, puede que tengas que elegir una salida, un área o un usuario en lugar de una zona.
+    5. Para añadir otro sensor, presiona su botón “**TAMPER**” y elige también su zona y su definición.
+    6. Toca **Dejar de aprender** y después **Ajustes avanzados → Escribir**.
+    7. En **Zonas**, comprueba que los sensores estén asignados a las zonas y áreas correctas.
 
-Vaya a la ventana **„Sensores inalámbricos”**.
+    Para eliminar un dispositivo inalámbrico, ábrelo en **Inalámbrico**, elige **Desactivado** en **Dispositivo**, toca **Ok** y después **Ajustes avanzados → Escribir**.
 
-<img alt="TrikdisConfig, ventana «Sensores inalámbricos». La tabla «Sensores» muestra dispositivos «Deshabilitado», con los botones «Emparejamiento de sensor» y «Actualizar» encima." src="./image73.webp" style="width:7.086614173228346in;height:1.7322834645669292in" />
+=== "TrikdisConfig"
 
-Haga clic en el botón **„Emparejamiento de sensor”**.
+    Mediante TrikdisConfig, conéctese de forma remota al panel de control **„*FLEXi” SP3***.
 
-<img alt="TrikdisConfig, ventana «Sensores inalámbricos», pestaña «Sensores». La tabla muestra dispositivos «Deshabilitado», con los botones «Emparejamiento de sensor» y «Actualizar» encima." src="./image74.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+    !!! note
+        La configuración remota solo funcionará cuando **„*FLEXi" SP3***:
 
-Todos los sensores inalámbricos se pueden vincular simultáneamente. Inserte la batería (CR2) en el sensor inalámbrico (PIR, contacto magnético, sensor de inundación, sensor de humo (CR123A batería), sirena).
+        1.  Se debe insertar una tarjeta SIM activada y se debe ingresar o
+            deshabilitar el código PIN, o el panel de control debe estar
+            conectado a una red WiFi.
 
-Al registrar sensores, el módulo *RF-LORA* debe estar al menos a 1 m de los sensores.
+        2.  Si se usa una tarjeta SIM, el internet móvil está activado en ella.
 
-1.  El indicador “**DATA/TROUBLE**” en el módulo **RF- LORA** parpadeará en verde/rojo.
+        3.  El servicio en la nube de Protegus debe estar habilitado.
 
-2.  Módulo RF-LORA: cambia al modo de aprendizaje. TrikdisConfig abrirá la ventana de enlace del sensor.
+        4.  La alimentación debe estar encendida (el LED **„PWR"** debe estar
+            parpadeando en verde).
 
-<img alt="TrikdisConfig, ventana Modo de emparejamiento. Un indicador de espera acompaña el mensaje que pide insertar las baterías en el nuevo sensor y esperar a que se complete la inicialización; debajo aparece el botón para dejar de emparejar." src="./image75.webp" style="width:3.7401574803149606in;height:2.3031496062992125in" />
+        5.  Debe estar conectado a la red (el LED **„NET"** debe estar verde
+            fijo y amarillo parpadeando).
+    En la sección **„Acceso remoto”** ingrese el número **„ID único”** del panel de control. Este número se puede encontrar en el dispositivo y en la etiqueta del empaque.
 
-3. Presione el botón „**TAMPER**” en el sensor.
+    <img alt="TrikdisConfig, sección «Удаленный доступ». El campo «Уникальный №» y el botón «Конфигурировать» están resaltados para conectarse a un panel de control." src="./image72.webp" style="width:7.086614173228346in;height:2.1181102362204722in" />
 
-<img alt="Dibujo de la parte posterior de un sensor inalámbrico abierto. Una flecha roja etiquetada «Tamper» señala el interruptor antisabotaje con resorte situado cerca de la esquina superior izquierda." src="./image76.webp" style="width:1.7733366141732283in;height:2.37667104111986in" />
+    Haga clic en **„Configuración”**.
 
-4. En el módulo RF-LORA, el indicador “**DATA/TROUBLE**” se volverá verde por un corto tiempo (esto significa que el sensor está registrado). Después de unos segundos, el indicador “**DATA/TROUBLE**” comenzará a parpadear en verde/rojo nuevamente.
+    En la ventana recién abierta, haga clic en **Leer [F4]**. Si es necesario, introduzca el código de administrador o instalador.
 
-2.  Se abrirá una nueva ventana en TrikdisConfig. El sensor debe tener asignado un **„Número de zona”** y una **„Definición de zona”**.
+    Vaya a la ventana **„Sensores inalámbricos”**.
 
-3.  Haga clic en **„Guardar”**.
+    <img alt="TrikdisConfig, ventana «Sensores inalámbricos». La tabla «Sensores» muestra dispositivos «Deshabilitado», con los botones «Emparejamiento de sensor» y «Actualizar» encima." src="./image73.webp" style="width:7.086614173228346in;height:1.7322834645669292in" />
 
-<img alt="TrikdisConfig, ventana Se encontró un nuevo dispositivo. Se detectó un PIR de esquina; Número de zona está establecido en 1 y Definición de zona en Instantaneo. Los campos y el botón Guardar están resaltados en rojo." src="./image77.webp" style="width:3.0708661417322833in;height:2.1811023622047245in" />
+    Haga clic en el botón **„Emparejamiento de sensor”**.
 
-7. El sensor inalámbrico está incluido en la lista de sensores.
+    <img alt="TrikdisConfig, ventana «Sensores inalámbricos», pestaña «Sensores». La tabla muestra dispositivos «Deshabilitado», con los botones «Emparejamiento de sensor» y «Actualizar» encima." src="./image74.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
 
-8.  Si necesita agregar el siguiente sensor, presione el botón "**TAMPER**" en el sensor. Y realice los ajustes descritos anteriormente.
+    Todos los sensores inalámbricos se pueden vincular simultáneamente. Inserte la batería (CR2) en el sensor inalámbrico (PIR, contacto magnético, sensor de inundación, sensor de humo (CR123A batería), sirena).
 
-9.  Haga clic en **„Dejar de emparejamiento”** para completar el registro de sensores inalámbricos.
+    Al registrar sensores, el módulo *RF-LORA* debe estar al menos a 1 m de los sensores.
 
-<img alt="TrikdisConfig, ventana Modo de emparejamiento. Se encontró un nuevo dispositivo, identificado como PIR de esquina; están resaltados el aviso y el botón Dejar de emparejamiento." src="./image78.webp" style="width:3.7401574803149606in;height:2.6535433070866143in" />
+    1.  El indicador “**DATA/TROUBLE**” en el módulo **RF- LORA** parpadeará en verde/rojo.
 
-10. Haga clic en „**Sí**” para que los sensores se escriban en el panel de control **„*FLEXi” SP3*** o „**No**” si desea ajustar los parámetros de manera adicional.
+    2.  Módulo RF-LORA: cambia al modo de aprendizaje. TrikdisConfig abrirá la ventana de enlace del sensor.
 
-<img alt="TrikdisConfig, ventana Guardar configuración. Pregunta si se quieren guardar nuevos parámetros en el módulo; está resaltado el botón Yes." src="./image79.webp" style="width:2.7559055118110236in;height:1.1929133858267718in" />
+        <img alt="TrikdisConfig, ventana Modo de emparejamiento. Un indicador de espera acompaña el mensaje que pide insertar las baterías en el nuevo sensor y esperar a que se complete la inicialización; debajo aparece el botón para dejar de emparejar." src="./image75.webp" style="width:3.7401574803149606in;height:2.3031496062992125in" />
 
-Espera unos minutos. Haga clic en **LEER [F4]**.
+    3. Presione el botón „**TAMPER**” en el sensor.
 
-TrikdisConfig mostrará una lista de sensores inalámbricos registrados en la ventana **„Sensores inalámbricos”**. El campo "**Núm. de serie**" contendrá el número de serie.
+        <img alt="Dibujo de la parte posterior de un sensor inalámbrico abierto. Una flecha roja etiquetada «Tamper» señala el interruptor antisabotaje con resorte situado cerca de la esquina superior izquierda." src="./image76.webp" style="width:1.7733366141732283in;height:2.37667104111986in" />
 
-<img alt="TrikdisConfig, ventana Sensores inalámbricos. La primera fila resaltada muestra ID 1 y Tipo de dispositivo PIR de esquina; la columna Núm. de serie contiene el identificador del sensor." src="./image80.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
+    4. En el módulo RF-LORA, el indicador “**DATA/TROUBLE**” se volverá verde por un corto tiempo (esto significa que el sensor está registrado). Después de unos segundos, el indicador “**DATA/TROUBLE**” comenzará a parpadear en verde/rojo nuevamente.
 
-Verifique que los sensores estén correctamente asignados a las **„Zonas”** y **„Áreas”** del panel de control (ventana **„Zonas”**).
+    5.  Se abrirá una nueva ventana en TrikdisConfig. El sensor debe tener asignado un **„Número de zona”** y una **„Definición de zona”**.
 
-<img alt="TrikdisConfig, ventana Zonas, pestaña Configuraciones de zonas. La fila resaltada de Zona 1 muestra Entrada Inalámbrico PIR, Área 1 y Tipo EOL_T." src="./image81.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+    6.  Haga clic en **„Guardar”**.
 
-Si establece el tipo de zona **EOL-T**, se habilitará el modo de monitoreo de manipulación del sensor.
+        <img alt="TrikdisConfig, ventana Se encontró un nuevo dispositivo. Se detectó un PIR de esquina; Número de zona está establecido en 1 y Definición de zona en Instantaneo. Los campos y el botón Guardar están resaltados en rojo." src="./image77.webp" style="width:3.0708661417322833in;height:2.1811023622047245in" />
 
-Haga clic en **Escribir [F5]** después de realizar los cambios.
+    7. El sensor inalámbrico está incluido en la lista de sensores.
 
-!!! note
-    Para eliminar sensores inalámbricos de la memoria del **„*FLEXi" SP3***:
-    
-    1.  Ejecuta ***TrikdisConfig**.*
-    
-    2.  Conecte el **„*FLEXi" SP3*** a una computadora mediante un cable USB
-        Mini-B o conéctese al **„*FLEXi" SP3*** de forma remota. Haga clic
-        en el botón **Leer [F4]**.
-    
-    3.  En la ventana de TrikdisConfig **„Sensores inalámbricos"**, en
-        la columna **„Tipo de dispositivo"**, seleccione **„Deshabilitado"**
-        en lugar del sensor inalámbrico que desea eliminar y haga clic en
-        **Escribir [F5]**. El sensor inalámbrico ahora se elimina de la
-        memoria del **„*FLEXi" SP3***.
+    8.  Si necesita agregar el siguiente sensor, presione el botón "**TAMPER**" en el sensor. Y realice los ajustes descritos anteriormente.
+
+    9.  Haga clic en **„Dejar de emparejamiento”** para completar el registro de sensores inalámbricos.
+
+        <img alt="TrikdisConfig, ventana Modo de emparejamiento. Se encontró un nuevo dispositivo, identificado como PIR de esquina; están resaltados el aviso y el botón Dejar de emparejamiento." src="./image78.webp" style="width:3.7401574803149606in;height:2.6535433070866143in" />
+
+    10. Haga clic en „**Sí**” para que los sensores se escriban en el panel de control **„*FLEXi” SP3*** o „**No**” si desea ajustar los parámetros de manera adicional.
+
+        <img alt="TrikdisConfig, ventana Guardar configuración. Pregunta si se quieren guardar nuevos parámetros en el módulo; está resaltado el botón Yes." src="./image79.webp" style="width:2.7559055118110236in;height:1.1929133858267718in" />
+
+    Espera unos minutos. Haga clic en **LEER [F4]**.
+
+    TrikdisConfig mostrará una lista de sensores inalámbricos registrados en la ventana **„Sensores inalámbricos”**. El campo "**Núm. de serie**" contendrá el número de serie.
+
+    <img alt="TrikdisConfig, ventana Sensores inalámbricos. La primera fila resaltada muestra ID 1 y Tipo de dispositivo PIR de esquina; la columna Núm. de serie contiene el identificador del sensor." src="./image80.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
+
+    Verifique que los sensores estén correctamente asignados a las **„Zonas”** y **„Áreas”** del panel de control (ventana **„Zonas”**).
+
+    <img alt="TrikdisConfig, ventana Zonas, pestaña Configuraciones de zonas. La fila resaltada de Zona 1 muestra Entrada Inalámbrico PIR, Área 1 y Tipo EOL_T." src="./image81.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+
+    Si establece el tipo de zona **EOL-T**, se habilitará el modo de monitoreo de manipulación del sensor.
+
+    Haga clic en **Escribir [F5]** después de realizar los cambios.
+
+    !!! note
+        Para eliminar sensores inalámbricos de la memoria del **„*FLEXi" SP3***:
+
+        1.  Ejecuta ***TrikdisConfig**.*
+
+        2.  Conecte el **„*FLEXi" SP3*** a una computadora mediante un cable USB
+            Mini-B o conéctese al **„*FLEXi" SP3*** de forma remota. Haga clic
+            en el botón **Leer [F4]**.
+
+        3.  En la ventana de TrikdisConfig **„Sensores inalámbricos"**, en
+            la columna **„Tipo de dispositivo"**, seleccione **„Deshabilitado"**
+            en lugar del sensor inalámbrico que desea eliminar y haga clic en
+            **Escribir [F5]**. El sensor inalámbrico ahora se elimina de la
+            memoria del **„*FLEXi" SP3***.
+
 #### Registro de sensores inalámbricos sin acceso remoto 
 
 Todos los sensores inalámbricos se pueden vincular simultáneamente. Inserte la batería (CR2) en el sensor inalámbrico (PIR, contacto magnético, sensor de inundación, sensor de humo (CR123A batería), sirena). **Al registrar sensores, el módulo *RF-LORA* debe estar al menos a 1 m de los sensores.**
@@ -1381,9 +1657,9 @@ Todos los sensores inalámbricos se pueden vincular simultáneamente. Inserte la
 5.  Suelte el botón "**LEARN**".
 
 6.  Un indicador parpadeante “**DATA/TROUBLE**” indica que el RF-LORA está en modo de registro de dispositivo inalámbrico.
-1.  Presione el botón „TAMPER” en el sensor.
+7.  Presione el botón „TAMPER” en el sensor.
 
-<img alt="Dibujo de la parte posterior de un sensor inalámbrico abierto. Una flecha roja etiquetada «Tamper» señala el interruptor antisabotaje con resorte situado cerca de la esquina superior izquierda." src="./image76.webp" style="width:1.7733366141732283in;height:2.37667104111986in" />
+    <img alt="Dibujo de la parte posterior de un sensor inalámbrico abierto. Una flecha roja etiquetada «Tamper» señala el interruptor antisabotaje con resorte situado cerca de la esquina superior izquierda." src="./image76.webp" style="width:1.7733366141732283in;height:2.37667104111986in" />
 
 8. En el módulo RF-LORA, el indicador “**DATA/TROUBLE**” se volverá verde por un corto tiempo (esto significa que el sensor está registrado).
 
@@ -1393,39 +1669,65 @@ Todos los sensores inalámbricos se pueden vincular simultáneamente. Inserte la
 
 11.  Para completar el registro de sensores inalámbricos, debe presionar y mantener presionado el botón “**LEARN**” hasta que el indicador “**DATA/TROUBLE**” deje de parpadear en verde/rojo. Suelte el botón "**LEARN**". El transceptor RF-LORA ha salido del modo de registro.
 
-12.  Conecte el cable USB Mini-B al “FLEXi” SP3.
+Después, comprueba el resultado:
 
-13.  Ejecute TrikdisConfig. Presione el botón **Leer [F4].**
+=== "Protegus app"
 
-14.  TrikdisConfig mostrará una lista de sensores inalámbricos registrados en la ventana **„Sensores inalámbricos”**. El campo "**Núm. de serie**" contendrá el número de serie.
+    1. Toca **Ajustes avanzados → Leer** (el panel debe estar conectado a internet).
+    2. Abre **Inalámbrico**: los dispositivos registrados aparecen en la lista.
+    3. En **Zonas**, comprueba que los sensores estén asignados a las zonas y áreas correctas.
+    4. Si has cambiado algo, toca **Ajustes avanzados → Escribir**.
 
-<img alt="TrikdisConfig, ventana Sensores inalámbricos. La primera fila resaltada muestra ID 1 y Tipo de dispositivo PIR de esquina; la columna Núm. de serie contiene el identificador del sensor." src="./image80.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
+=== "TrikdisConfig"
 
-15. Verifique que los sensores estén correctamente asignados a las **„Zonas”** y **„Áreas”** del panel de control (ventana **„Zonas”**).
+    1.  Conecte el cable USB Mini-B al “FLEXi” SP3.
 
-<img alt="TrikdisConfig, ventana Zonas, pestaña Configuraciones de zonas. La fila resaltada de Zona 1 muestra Entrada Inalámbrico PIR, Área 1 y Tipo EOL_T." src="./image81.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+    2.  Ejecute TrikdisConfig. Presione el botón **Leer [F4].**
 
-16. Haga clic en **Escribir [F5]** después de realizar los cambios.
+    3.  TrikdisConfig mostrará una lista de sensores inalámbricos registrados en la ventana **„Sensores inalámbricos”**. El campo "**Núm. de serie**" contendrá el número de serie.
 
-17. Sensores inalámbricos registrados.
+        <img alt="TrikdisConfig, ventana Sensores inalámbricos. La primera fila resaltada muestra ID 1 y Tipo de dispositivo PIR de esquina; la columna Núm. de serie contiene el identificador del sensor." src="./image80.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
+
+    4. Verifique que los sensores estén correctamente asignados a las **„Zonas”** y **„Áreas”** del panel de control (ventana **„Zonas”**).
+
+        <img alt="TrikdisConfig, ventana Zonas, pestaña Configuraciones de zonas. La fila resaltada de Zona 1 muestra Entrada Inalámbrico PIR, Área 1 y Tipo EOL_T." src="./image81.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+
+    5. Haga clic en **Escribir [F5]** después de realizar los cambios.
+
+    6. Sensores inalámbricos registrados.
 
 ### Ventana "Zonas"
 
-**Pestaña "Configuraciones de zonas"**
+**Configuración de zonas**
 
-<img alt="TrikdisConfig, ventana «Zonas», pestaña «Configuraciones de zonas». La tabla muestra el nombre, la entrada, el área, la definición, el tipo, las opciones de informe, el retraso y el código de cada zona. La zona 1 usa SP3 1 I/O, área 1, definición Entrada y tipo EOL_T." src="./image82.webp" style="width:7.086614173228346in;height:1.9251968503937007in" />
+=== "Protegus app"
+
+    Abre **Zonas** y toca una zona. En la lista se ve la entrada, las áreas, la definición y el tipo de cada zona, o **Desactivado** si no tiene ninguna entrada asignada.
+
+    ![Aplicación Protegus, «Configuración de zonas»: Zone 1, SP3 1 I/O, Area 1, Instantáneo, EOL_T; Zone 2, SP3 2 I/O, Area 1, Interior, EOL; Zone 3 a 7, SP3 3 a 7 I/O, Area 1, Instantáneo, EOL; Zone 8 a 10, Desactivado; Zone 11, Inalámbrico Corner Pir ID1, Area 1, Instantáneo, NC; Zone 12, Magnet ID2, Area 1, Retardo, NC; Zone 13, Smoke ID3, Area 1, Fuego, NC.](./protegus-app/sp3-zones-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, ventana de Zone 1: Entrada SP3 1 I/O, Áreas asignadas Area 1, Definición Instantáneo, Tipo EOL_T, Habilitar timbre desactivado, Se puede omitir activado, Forzar ARM desactivado, Informar al CRA y Informar a la nube Protegus2 activados, Tiempo de reacción 400 ms, Código CID de evento de zona 130 y el botón Ok.](./protegus-app/sp3-zone-phone.webp){ .trik-mob-img }
+
+    En las entradas de los expansores iO, iO-WL, iO-MO, iO-LORA y PB-LORA, la aplicación solo permite elegir el tipo NO o NC.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Configuraciones de zonas"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «Zonas», pestaña «Configuraciones de zonas». La tabla muestra el nombre, la entrada, el área, la definición, el tipo, las opciones de informe, el retraso y el código de cada zona. La zona 1 usa SP3 1 I/O, área 1, definición Entrada y tipo EOL_T." src="./image82.webp" style="width:7.086614173228346in;height:1.9251968503937007in" />
 
 - **Zona** – el número de la zona en la lista.
 
-- **Nombre** - ingrese el nombre de la zona.
+- <span class="trik-term"><span class="trik-term-app"><strong>Nombre de la zona</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Nombre</strong><span class="trik-term-note">)</span></span></span> - ingrese el nombre de la zona.
 
 - **Entrada** – puedes seleccionar qué entrada IN del módulo expansor o „FLEXi“ SP3 se asignará a la zona.
 
-- **Área** – asigna la zona a un área.
+- <span class="trik-term"><span class="trik-term-app"><strong>Áreas asignadas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Área</strong><span class="trik-term-note">)</span></span></span> – asigna la zona a un área.
 
 - **Definición** – a cada zona se le puede asignar una de estas funciones de zona:
 
-  - **Entrada** – para conectar un contacto de entrada magnética en la puerta. Puedes establecer tiempos de entrada y salida para este tipo de zona. Después de que se active la alarma, se permite la violación de la zona de "Entrada con Retraso" dentro del tiempo de salida. Si la zona aún se viola cuando después de acabarse el tiempo, las salidas OUT "Sirena" y "Flash" se activan y se envían informes de alarma. Cuando la alarma este activada, una violación de la zona de "Entrada con Retraso" inicia el contador de tiempo de entrada, durante el cual la alarma debe desactivarse. Si la alarma aún no está desactivada y se acabó el tiempo, las salidas OUT "Sirena" y "Flash" se activan y se envían informes de alarma.
+  - <span class="trik-term"><span class="trik-term-app"><strong>Retardo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Entrada</strong><span class="trik-term-note">)</span></span></span> – para conectar un contacto de entrada magnética en la puerta. Puedes establecer tiempos de entrada y salida para este tipo de zona. Después de que se active la alarma, se permite la violación de la zona de "Entrada con Retraso" dentro del tiempo de salida. Si la zona aún se viola cuando después de acabarse el tiempo, las salidas OUT "Sirena" y "Flash" se activan y se envían informes de alarma. Cuando la alarma este activada, una violación de la zona de "Entrada con Retraso" inicia el contador de tiempo de entrada, durante el cual la alarma debe desactivarse. Si la alarma aún no está desactivada y se acabó el tiempo, las salidas OUT "Sirena" y "Flash" se activan y se envían informes de alarma.
 
   - **Interior** – para conectar un sensor de movimiento a la puerta de entrada.
 
@@ -1433,7 +1735,7 @@ Si el sistema de alarma está activado y se activa la zona "Interior", se activa
 
 Si el sistema de alarma está activado y la zona "Entrada con Retraso" se activa primero, la zona "Interior" también se puede activar durante el tiempo de entrada establecido. Si la alarma no se desactiva durante el tiempo de entrada establecido, las señales de salida OUT para "Sirena" y "Flash" se activan y se envía un informe sobre la activación del sistema de alarma.
 
-- **Interior Stay** – para conectar un sensor de movimiento a la puerta de entrada.
+- <span class="trik-term"><span class="trik-term-app"><strong>Interior Presente</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Interior Stay</strong><span class="trik-term-note">)</span></span></span> – para conectar un sensor de movimiento a la puerta de entrada.
 
 Si el sistema de alarma está activado y se activa la zona "Interior", se activan las señales de salida OUT para "Sirena" y "Flash" y se envía un informe sobre la activación del sistema de alarma.
 
@@ -1443,35 +1745,35 @@ Cuando el sistema de alarma está activado en modo STAY, las zonas de "Interior 
 
 - **Instantáneo** – para conectar sensores de movimiento. Si se viola la zona "Instantáneo" cuando la alarma esta activada, las salidas OUT "Sirena" y "Flash" se activan y se envía un mensaje sobre la activación de la alarma.
 
-- **Instant Stay** – para conectar sensores de movimiento. Si se viola una zona de "Instant Stay" cuando la alarma está activada, las salidas OUT "Sirena" y "Flash" se activan y se envía un mensaje sobre la activación de la alarma. Cuando el sistema de alarma está activado en modo STAY, las zonas de "Instant Stay" no están protegidas.
+- <span class="trik-term"><span class="trik-term-app"><strong>Instantáneo Presente</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Instant Stay</strong><span class="trik-term-note">)</span></span></span> – para conectar sensores de movimiento. Si se viola una zona de "Instant Stay" cuando la alarma está activada, las salidas OUT "Sirena" y "Flash" se activan y se envía un mensaje sobre la activación de la alarma. Cuando el sistema de alarma está activado en modo STAY, las zonas de "Instant Stay" no están protegidas.
 
 - **Fuego** – para conectar sensores de fuego. Si se viola esta zona, las salidas OUT "Sirena" y "Flash" se activan inmediatamente y se envía un informe de evento.
 
   - **Interruptor de llave** – para conectar un teclado u otro interruptor. Si el interruptor activa esta zona, la alarma de seguridad se activará o desactivará. La alarma se activará después de que pase el **tiempo de salida** establecido.
 
-  - **24_horas** – para conectar detectores de rotura de cristal y manipulación. Si se viola esta zona, las salidas OUT "Sirena" y "Flash" se activan inmediatamente y se envía un informe de evento.
+  - <span class="trik-term"><span class="trik-term-app"><strong>24 horas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>24_horas</strong><span class="trik-term-note">)</span></span></span> – para conectar detectores de rotura de cristal y manipulación. Si se viola esta zona, las salidas OUT "Sirena" y "Flash" se activan inmediatamente y se envía un informe de evento.
 
-  - **Silenciosa** – si la alarma está activada y se viola esta zona, se enviará un informe de evento de inmediato, pero no se generarán señales de salida OUT de "Sirena" y "Flash".
+  - <span class="trik-term"><span class="trik-term-app"><strong>Silencioso</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Silenciosa</strong><span class="trik-term-note">)</span></span></span> – si la alarma está activada y se viola esta zona, se enviará un informe de evento de inmediato, pero no se generarán señales de salida OUT de "Sirena" y "Flash".
 
-  - **Silenciosa_24h** – para conectar botones de pánico. Si se viola esta zona, se enviará inmediatamente un informe de evento independientemente del estado del sistema de seguridad, pero no se activarán las señales de salida "Sirena" y "Flash".
+  - <span class="trik-term"><span class="trik-term-app"><strong>Silencioso 24h</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Silenciosa_24h</strong><span class="trik-term-note">)</span></span></span> – para conectar botones de pánico. Si se viola esta zona, se enviará inmediatamente un informe de evento independientemente del estado del sistema de seguridad, pero no se activarán las señales de salida "Sirena" y "Flash".
 - **Tipo** – elige el tipo de circuito conectado a la entrada de zona IN de una lista: NC – normalmente cerrado; NO – normalmente abierto; EOL - con una resistencia *end of line*; EOL_T - con una resistencia *end of line* y monitoreo de manipulación; ATZ – circuito normalmente cerrado de dos zonas con resistencias *end of line*, sin función de monitoreo de manipulación (para usar este tipo, elige la segunda zona ATZ en la lista de entrada); ATZ_T – circuito normalmente cerrado de dos zonas con resistencias *end of line*, con función de monitoreo de manipulación (para usar este tipo, elige la segunda zona ATZ en la lista de entrada); 3EOL - con una resistencia *end of line* y monitoreo de manipulación (esta configuración es para cuando se utiliza un detector de movimiento PIR con función antienmascaramiento).
 
-- **Timbre** - marque la casilla y el teclado emitirá un pitido cuando se active la zona.
+- <span class="trik-term"><span class="trik-term-app"><strong>Habilitar timbre</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Timbre</strong><span class="trik-term-note">)</span></span></span> - marque la casilla y el teclado emitirá un pitido cuando se active la zona.
 
-- **Bypass** – marca esta casilla si deseas permitir que esta zona se anule e ignore cuando se active.
+- <span class="trik-term"><span class="trik-term-app"><strong>Se puede omitir</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Bypass</strong><span class="trik-term-note">)</span></span></span> – marca esta casilla si deseas permitir que esta zona se anule e ignore cuando se active.
 
-- **Forzar** – marca esta casilla si deseas permitir el activado del sistema de seguridad con la zona abierta. Cuando la alarma está activada, las zonas abiertas configuradas en modo "Forzar" se desconectarán temporalmente. Después de restaurar la zona, se encenderán y se controlarán nuevamente. Una violación de esta zona activará una alarma.
+- <span class="trik-term"><span class="trik-term-app"><strong>Forzar ARM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Forzar</strong><span class="trik-term-note">)</span></span></span> – marca esta casilla si deseas permitir el activado del sistema de seguridad con la zona abierta. Cuando la alarma está activada, las zonas abiertas configuradas en modo "Forzar" se desconectarán temporalmente. Después de restaurar la zona, se encenderán y se controlarán nuevamente. Una violación de esta zona activará una alarma.
 
-- **CRA** – si la casilla está marcada, los informes de eventos de zona se enviarán a la estación central de monitoreo (CRA).
+- <span class="trik-term"><span class="trik-term-app"><strong>Informar al CRA</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CRA</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, los informes de eventos de zona se enviarán a la estación central de monitoreo (CRA).
 
-- **Prot.** – si la casilla está marcada, los informes de eventos de zona se enviarán a la nube de Protegus.
+- <span class="trik-term"><span class="trik-term-app"><strong>Informar a la nube Protegus2</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Prot.</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, los informes de eventos de zona se enviarán a la nube de Protegus.
 
-- **Retraso** – tiempo de reacción de la zona entrada IN, en milisegundos.
-- **Código CID** – códigos ID de contacto de evento. Este código se completará automáticamente después de seleccionar una definición para la zona.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tiempo de reacción</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Retraso</strong><span class="trik-term-note">)</span></span></span> – tiempo de reacción de la zona entrada IN, en milisegundos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Código CID de evento de zona</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Código CID</strong><span class="trik-term-note">)</span></span></span> – códigos ID de contacto de evento. Este código se completará automáticamente después de seleccionar una definición para la zona.
 
-- **Sonido (Sound)** – especifica el número de la grabación de voz que se reproducirá al usuario cuando el panel de control del „FLEXi“ SP3 llame durante una alarma (esta función es válida para el panel de seguridad SP3_12xx con versión de firmware hasta 1.13 inclusivo).
+- **Sonido (Sound)** – especifica el número de la grabación de voz que se reproducirá al usuario cuando el panel de control del „FLEXi“ SP3 llame durante una alarma (esta función es válida para el panel de seguridad SP3_12xx con versión de firmware hasta 1.13 inclusivo). *Solo en TrikdisConfig.*
 
-**Pestaña "SMS y llamadas"**
+**Pestaña "SMS y llamadas"** *Solo en TrikdisConfig.*
 
 <img alt="TrikdisConfig, ventana Zonas, pestaña SMS y llamadas. La tabla de Usuario 1 muestra las filas Evento y Restauración de cada zona, con casillas SMS y Llam. sin marcar." src="./image83.webp" style="width:7.086614173228346in;height:2.094488188976378in" />
 
@@ -1485,64 +1787,92 @@ Esta pestaña se mostrará si al menos el número de teléfono de un Usuario se 
 
 ### Ventana "PGM"
 
-**Pestaña "Salidas"**
+**Salidas**
 
-<img alt="TrikdisConfig, ventana «PGM», pestaña «Salidas». PGM 1 usa BELL con definición de salida Sirena; PGM 2 usa LED con estado del sistema; PGM 3 usa SP3 10 I/O con restablecimiento del sensor de fuego. Todas las filas visibles tienen un tiempo de pulso de 20 s." src="./image84.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
+=== "Protegus app"
+
+    Abre **PGM → Salidas** y toca una salida.
+
+    ![Aplicación Protegus, «PGM → Salidas»: 1 PGM 1, CAMPANA, Sirena, Area 1; 2 PGM 2, LED, Estado del sistema, Area 1; 3 PGM 3, SP3 10 I/O, Reinicio del sensor de incendios; 4 Garden lights, SP3 9 I/O, Mando a distancia; 5 Heating, SP3 8 I/O, Termostato; PGM 6 a PGM 15, Desactivado.](./protegus-app/sp3-outputs-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, ventana de la salida Garden lights: Nombre Garden lights, Salida SP3 9 I/O, Definición Mando a distancia, Tiempo de pulso 20 s, Informar al CRA desactivado, Informar a la nube Protegus2 activado y el botón Ok.](./protegus-app/sp3-output-phone.webp){ .trik-mob-img }
+
+    **Tiempo de pulso** solo aparece cuando la definición es **Mando a distancia**. A partir del firmware 1.19 también se puede elegir **Restablecimiento de incendio (invertido)**, que funciona al revés que **Reinicio del sensor de incendios**.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Salidas"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «PGM», pestaña «Salidas». PGM 1 usa BELL con definición de salida Sirena; PGM 2 usa LED con estado del sistema; PGM 3 usa SP3 10 I/O con restablecimiento del sensor de fuego. Todas las filas visibles tienen un tiempo de pulso de 20 s." src="./image84.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
 
 - **PGM Núm.** – especifica el número de salida de PGM en la lista.
 
 - **Nombre** - ingrese el nombre de la salida PGM.
 
-- **PGM Salida** – asigna las salidas OUT del „FLEXi“ SP3 o un dispositivo externo a la PGM.
+- <span class="trik-term"><span class="trik-term-app"><strong>Salida</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM Salida</strong><span class="trik-term-note">)</span></span></span> – asigna las salidas OUT del „FLEXi“ SP3 o un dispositivo externo a la PGM.
 
-- **Áreas** – asigna la salida OUT a un área.
+- <span class="trik-term"><span class="trik-term-app"><strong>Área asignada</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Áreas</strong><span class="trik-term-note">)</span></span></span> – asigna la salida OUT a un área.
 
-- **Definición de salida** – elige el modo operativo de la salida OUT.
+- <span class="trik-term"><span class="trik-term-app"><strong>Definición</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Definición de salida</strong><span class="trik-term-note">)</span></span></span> – elige el modo operativo de la salida OUT.
 - **Sirena** – para conectar una sirena.
 
-- **Control remoto** – para controlar dispositivos eléctricos externos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Mando a distancia</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Control remoto</strong><span class="trik-term-note">)</span></span></span> – para controlar dispositivos eléctricos externos.
 
-- **Sensor de fuego de reiniciado** – para restablecer un sensor de incendio después de la activación.
+- <span class="trik-term"><span class="trik-term-app"><strong>Reinicio del sensor de incendios</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sensor de fuego de reiniciado</strong><span class="trik-term-note">)</span></span></span> – para restablecer un sensor de incendio después de la activación.
 
 - **Estado del sistema** – para conectar un indicador de estado del sistema de seguridad. Por ejemplo, un LED puede mostrar cuando la alarma está activada/desactivada.
 
-- **Destello** – si la alarma está activada, se genera una señal de línea, si se dispara se mostrará una señal de tipo de pulso. La señal se corta cuando se desactiva la alarma.
+- <span class="trik-term"><span class="trik-term-app"><strong>Flash</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Destello</strong><span class="trik-term-note">)</span></span></span> – si la alarma está activada, se genera una señal de línea, si se dispara se mostrará una señal de tipo de pulso. La señal se corta cuando se desactiva la alarma.
 
 - **Termostato** – esta configuración hará que la salida PGM funcione en modo termostato. Se debe conectar un sensor de temperatura al „FLEXi“ SP3. La salida PGM debe tener configurado el modo termostato y debe especificarse la temperatura que debe mantener.
 
-- **Timbre** – para repetir las señales de sonido desde un teclado.
-- **Tiempo de pulso, s** – puedes establecer la duración de activación de OUT desde 0 a 9999 segundos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Zumbador</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Timbre</strong><span class="trik-term-note">)</span></span></span> – para repetir las señales de sonido desde un teclado.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tiempo de pulso</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo de pulso, s</strong><span class="trik-term-note">)</span></span></span> – puedes establecer la duración de activación de OUT desde 0 a 9999 segundos.
 
-- **CRA** – si esta casilla está marcada, los informes de activación/desactivación de la salida PGM se enviarán a la estación central de monitoreo (CRA).
+- <span class="trik-term"><span class="trik-term-app"><strong>Informar al CRA</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CRA</strong><span class="trik-term-note">)</span></span></span> – si esta casilla está marcada, los informes de activación/desactivación de la salida PGM se enviarán a la estación central de monitoreo (CRA).
 
-- **Prot.** – si la casilla está marcada, los informes de activación/desactivación de la salida PGM se enviarán a la nube de Protegus.
+- <span class="trik-term"><span class="trik-term-app"><strong>Informar a la nube Protegus2</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Prot.</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, los informes de activación/desactivación de la salida PGM se enviarán a la nube de Protegus.
 
-**Pestaña "Establecer acción"**
+**Control automático de las salidas**
 
-<img alt="TrikdisConfig, ventana «PGM», pestaña «Establecer acción». La tabla contiene columnas para habilitar, número de PGM, acción, tiempo de pulso, factor, número de factor, inicio y valor. Las filas visibles están deshabilitadas y muestran N/A como número de PGM, PGM apagado como acción y Armar como factor." src="./image85.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
+=== "Protegus app"
+
+    Abre **PGM → Establecer acción**. Cada fila muestra la salida y su acción, debajo la condición y, a un lado, el interruptor que activa la fila. Toca una fila para definir la condición (**Si**) y la salida con su acción (**Entonces**).
+
+    ![Aplicación Protegus, «PGM → Establecer acción»: primera fila, Garden lights - SP3 9 I/O ON, Si Armar Area 1; segunda fila, Garden lights - SP3 9 I/O OFF, Si Desarmar Area 1; las dos activadas; las demás, N/A y desactivadas.](./protegus-app/sp3-actions-phone.webp){ .trik-mob-img }
+
+    En **Si** se indica también cuándo se cumple la condición (por ejemplo, alarma o restauración) y, si hace falta, un valor. Las acciones son **off**, **on**, **Pulso OFF**, **Pulso ON** y, a partir del firmware 1.20, **Toggle** (la salida pasa al estado contrario cada vez que se cumple la condición). Las condiciones **AC perdido**, **Batería baja** y **Manipulación de zona** también necesitan el firmware 1.20.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Establecer acción"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana «PGM», pestaña «Establecer acción». La tabla contiene columnas para habilitar, número de PGM, acción, tiempo de pulso, factor, número de factor, inicio y valor. Las filas visibles están deshabilitadas y muestran N/A como número de PGM, PGM apagado como acción y Armar como factor." src="./image85.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
 
 - **Núm.** – número de salida en la lista.
 - **Habilitar** – activa el algoritmo de operación PGM.
 
-- **PGM Núm.** – selecciona la salida OUT PGM deseada que se controlará después de que ocurra el evento descrito en las columnas **Factor, Núm. de Factor, Iniciar cuando, Valor**.
+- <span class="trik-term"><span class="trik-term-app"><strong>Entonces</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM Núm.</strong><span class="trik-term-note">)</span></span></span> – selecciona la salida OUT PGM deseada que se controlará cuando se cumpla la condición indicada.
 
 - **Acción**:
-- **PGM apagado** – estado de salida OUT - "apagado".
+- <span class="trik-term"><span class="trik-term-app"><strong>off</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM apagado</strong><span class="trik-term-note">)</span></span></span> – estado de salida OUT - "apagado".
 
-- **PGM encendido** –estado de salida OUT - "encendido".
+- <span class="trik-term"><span class="trik-term-app"><strong>on</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM encendido</strong><span class="trik-term-note">)</span></span></span> –estado de salida OUT - "encendido".
 
-- **Pulse apagado** – estado inicial de salida OUT - "encendido". Después del comando, el estado OUT se convertirá en "apagado" durante el tiempo del pulso, y más tarde volverá automáticamente al estado "encendido" inicial.
+- <span class="trik-term"><span class="trik-term-app"><strong>Pulso OFF</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Pulse apagado</strong><span class="trik-term-note">)</span></span></span> – estado inicial de salida OUT - "encendido". Después del comando, el estado OUT se convertirá en "apagado" durante el tiempo del pulso, y más tarde volverá automáticamente al estado "encendido" inicial.
 
-- **Pulse encendido** – estado inicial de salida OUT - "apagado". Después del comando, el estado OUT se activará durante el **Tiempo de Pulso**, y luego volverá automáticamente al estado inicial "apagado".
-- **Tiempo de Pulso, s** – puedes configurar el tiempo de pulso desde 0 a 9999 segundos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Pulso ON</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Pulse encendido</strong><span class="trik-term-note">)</span></span></span> – estado inicial de salida OUT - "apagado". Después del comando, el estado OUT se activará durante el **Tiempo de Pulso**, y luego volverá automáticamente al estado inicial "apagado".
+- <span class="trik-term"><span class="trik-term-app"><strong>Tiempo de pulso</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo de Pulso, s</strong><span class="trik-term-note">)</span></span></span> – puedes configurar el tiempo de pulso desde 0 a 9999 segundos.
 
-- **Factor/Núm. de factor** – elige qué evento *(*Entrada, Temperatura, Interferencia, Problema del sensor de temperatura, iButton, Armar, Desarmar, SMS recibido, Zonа (seguir), Stay, Sleep, AC perdido, Batería baja, Manipulación de zona*)* encenderá la salida OUT.
+- <span class="trik-term"><span class="trik-term-app"><strong>Si</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Factor/Núm. de factor</strong><span class="trik-term-note">)</span></span></span> – elige qué evento (<span class="trik-term"><span class="trik-term-app"><strong>Zona (alarmada) / Sensor / Interferencia / Sensor perdido / iButton / Armar / Desarmar / SMS recibido / Zona / Stay / Sleep / AC perdido / Batería baja / Manipulación de zona</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Entrada, Temperatura, Interferencia, Problema del sensor de temperatura, iButton, Armar, Desarmar, SMS recibido, Zona (seguir), Stay, Sleep, AC perdido, Batería baja, Manipulación de zona</strong><span class="trik-term-note">)</span></span></span>) encenderá la salida OUT.
 
-  - La programación se pueden asignar a una salida OUT. La programación muestra cuándo se debe activar la salida. Se pueden preparar hasta 10 programaciones diferentes en la **pestaña Programador**.
+  - La programación se pueden asignar a una salida OUT. La programación muestra cuándo se debe activar la salida. Se pueden preparar hasta 10 programaciones diferentes en la pestaña <span class="trik-term"><span class="trik-term-app"><strong>PGM → Agendarios</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Horario</strong><span class="trik-term-note">)</span></span></span>.
 
-- **Iniciar cuando** – puedes establecer una condición adicional para activar la salida OUT según el evento **Factor**.
+- **Iniciar cuando** – puedes establecer una condición adicional para activar la salida OUT según el evento.
 
-- **Valor** – dependiendo de la condición elegida en la columna **Factor** (SMS recibido, Temperatura) se puede especificar un valor (texto del mensaje SMS recibido, voltaje o temperatura). Si se identifica este valor, se realizará la acción (elegida en la columna **Acción**). El texto del mensaje SMS se puede separar usando símbolos de %. Los símbolos % se utilizan para separar la palabra clave que cambiará el estado de una salida PGM de todo el mensaje SMS recibido.
+- **Valor** – dependiendo de la condición elegida (SMS recibido, Temperatura) se puede especificar un valor (texto del mensaje SMS recibido, voltaje o temperatura). Si se identifica este valor, se realizará la acción elegida. El texto del mensaje SMS se puede separar usando símbolos de %. Los símbolos % se utilizan para separar la palabra clave que cambiará el estado de una salida PGM de todo el mensaje SMS recibido.
 
 **%.....%** - parte del texto del mensaje SMS recibido debe coincidir con el texto ingresado entre símbolos de % (por ejemplo **%hoUSe%**. El texto en un mensaje SMS debe incluir el texto "hoUSe". Ejemplo de un mensaje SMS: **VacationhoUSe25864**).
 
@@ -1552,58 +1882,98 @@ Esta pestaña se mostrará si al menos el número de teléfono de un Usuario se 
 
 El texto del mensaje SMS distingue entre mayúsculas y minúsculas.
 
-**Pestaña "Control"**
+**Control**
 
-<img alt="TrikdisConfig, ventana PGM, pestaña Control. Control de Entrada/Salida muestra los lectores iButton, Wiegand 1 (G/Y) y Wiegand 2 (I/O), con PGM Ninguno, PGM modo Pulso y acción Desarmar; Control de teclado Paradox muestra Llave de utilidad 1 en Estados de área." src="./image86.webp" style="width:7.086614173228346in;height:2.5236220472440944in" />
+=== "Protegus app"
+
+    Abre **PGM → Control**.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «PGM → Control», parte superior: tarjeta del panel; Entrada/Salida control: iButton activado, PGM Garden lights - SP3 9 I/O, PGM modo Pulso, Acción de área Armar/Desarmar; Wiegand 1 y Wiegand 2 con Activado y Código desactivados, PGM Ninguno, PGM modo Pulso y Acción de área Ninguno." src="./protegus-app/sp3-control-1-phone.webp" /><span class="trik-mob-pair__caption">Entrada/Salida control</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «PGM → Control», parte inferior: Control de teclado Paradox: Tecla de utilidad 1 (2), Estados de área; Tecla de utilidad 2 (5), PGM Garden lights - SP3 9 I/O, PGM modo Pulso; teclas 3 a 6, PGM Ninguno, PGM modo Pulso." src="./protegus-app/sp3-control-2-phone.webp" /><span class="trik-mob-pair__caption">Control de teclado Paradox</span></span>
+    </span>
+
+    Con un teclado Crow, la aplicación muestra el grupo **Control de salida de teclado Crow** en lugar de las teclas Paradox.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Control"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana PGM, pestaña Control. Control de Entrada/Salida muestra los lectores iButton, Wiegand 1 (G/Y) y Wiegand 2 (I/O), con PGM Ninguno, PGM modo Pulso y acción Desarmar; Control de teclado Paradox muestra Llave de utilidad 1 en Estados de área." src="./image86.webp" style="width:7.086614173228346in;height:2.5236220472440944in" />
 
 **Grupo de configuraciones "Control de Entrada/Salida"**
 
 - **Lector** – se indican los lectores que se pueden conectar al panel de seguridad.
 
-- **EN** – marque la casilla para permitir que el lector controle la salida PGM.
+- <span class="trik-term"><span class="trik-term-app"><strong>Activado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>EN</strong><span class="trik-term-note">)</span></span></span> – marque la casilla para permitir que el lector controle la salida PGM.
 
 - **Código** - marque la casilla para que el lector pueda controlar la salida PGM especificada usando el código.
 
-- **PGM** – especificar la salida PGM que controlará el lector. La salida PGM debe configurarse en modo de **Control remoto**.
+- **PGM** – especificar la salida PGM que controlará el lector. La salida PGM debe configurarse en modo de <span class="trik-term"><span class="trik-term-app"><strong>Mando a distancia</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Control remoto</strong><span class="trik-term-note">)</span></span></span>.
 
-- **PGM mode** – establecer el modo de activación de la salida PGM (**Pulso** o **Nivel**).
+- <span class="trik-term"><span class="trik-term-app"><strong>PGM modo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM mode</strong><span class="trik-term-note">)</span></span></span> – establecer el modo de activación de la salida PGM (<span class="trik-term"><span class="trik-term-app"><strong>Pulso / Level</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Pulso / Nivel</strong><span class="trik-term-note">)</span></span></span>).
 
 - **Acción de área** - indican el cambio del modo de seguridad del panel de seguridad cuando se conecta una llave iButton o una tarjeta RFID al lector.
 
 **Grupo de configuraciones "Control de teclado Paradox"**
 
-- **Llave de utilidad** - si mantiene presionadas las teclas de función durante 3 segundos, se activará la salida PGM. La salida PGM se activará por una duración de pulso (si el modo de operación es **Pulso**) o el nivel de la señal de salida PGM cambiará (si el modo de operación es **Nivel**).
+- <span class="trik-term"><span class="trik-term-app"><strong>Tecla de utilidad</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Llave de utilidad</strong><span class="trik-term-note">)</span></span></span> - si mantiene presionadas las teclas de función durante 3 segundos, se activará la salida PGM. La salida PGM se activará por una duración de pulso (si el modo de operación es **Pulso**) o el nivel de la señal de salida PGM cambiará (si el modo de operación es <span class="trik-term"><span class="trik-term-app"><strong>Level</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Nivel</strong><span class="trik-term-note">)</span></span></span>).
 
-**Pestaña "Horario"**
+**Horarios de las salidas**
 
-<img alt="TrikdisConfig, ventana PGM, pestaña Horario. La tabla muestra Núm., Habilitar, Tiempo desde y Tiempo hasta, con casillas para Lun a Dom en ambos horarios; las horas visibles son 00:00 y las casillas están sin marcar." src="./image87.webp" style="width:7.086614173228346in;height:2.1102362204724407in" />
+=== "Protegus app"
+
+    Abre **PGM → Agendarios**. Toca una hora para cambiarla, activa el horario con su interruptor y toca la flecha para elegir los días. Los días de inicio y de fin se eligen por separado.
+
+    ![Aplicación Protegus, «PGM → Agendarios»: el primer horario va de las 19:00 a las 23:00 («Hora de inicio» y «Para el tiempo»), todos los días de la semana, activado; los demás, de 00:00 a 00:00, sin días y desactivados.](./protegus-app/sp3-output-schedulers-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **Pestaña "Horario"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana PGM, pestaña Horario. La tabla muestra Núm., Habilitar, Tiempo desde y Tiempo hasta, con casillas para Lun a Dom en ambos horarios; las horas visibles son 00:00 y las casillas están sin marcar." src="./image87.webp" style="width:7.086614173228346in;height:2.1102362204724407in" />
 
 - **Núm.** – número de horario en la lista.
 
 - **Habilitar** – activa la programación.
 
-- **Tiempo desde** – establece la hora en que se activará OUT (hora de inicio programada).
+- <span class="trik-term"><span class="trik-term-app"><strong>Hora de inicio</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo desde</strong><span class="trik-term-note">)</span></span></span> – establece la hora en que se activará OUT (hora de inicio programada).
 
-- **Tiempo hasta** – configura la hora en que se apagará OUT (hora de finalización programada).
+- <span class="trik-term"><span class="trik-term-app"><strong>Para el tiempo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tiempo hasta</strong><span class="trik-term-note">)</span></span></span> – configura la hora en que se apagará OUT (hora de finalización programada).
 - **Lun – Dom** – puedes marcar los días de la semana en que OUT deberá activarse/desactivarse.
 
-**Pestaña "Termostato"**
+**Termostatos**
 
-<img alt="TrikdisConfig, ventana PGM, pestaña Termostato. La tabla muestra Núm., PGM Núm., Acción, Activar, Sensor Núm. y Temperatura; en las filas visibles figuran PGM N/A, Acción Calor, Sensor N/A y Temperatura 0." src="./image88.webp" style="width:7.086614173228346in;height:3.4173228346456694in" />
+=== "Protegus app"
+
+    Abre **PGM → Termostatos** y toca un termostato.
+
+    ![Aplicación Protegus, «PGM → Termostatos»: primer termostato, Heating - SP3 8 I/O, Living room - Calor - Temperatura 21.50; las otras tres filas, Ninguno.](./protegus-app/sp3-thermostats-phone.webp){ .trik-mob-img }
+
+    Los demás ajustes del termostato aparecen al activar **Activo**.
+
+=== "TrikdisConfig"
+
+    **Pestaña "Termostato"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana PGM, pestaña Termostato. La tabla muestra Núm., PGM Núm., Acción, Activar, Sensor Núm. y Temperatura; en las filas visibles figuran PGM N/A, Acción Calor, Sensor N/A y Temperatura 0." src="./image88.webp" style="width:7.086614173228346in;height:3.4173228346456694in" />
 
 - **Núm.** – el número del termostato en la lista.
 
-- **PGM Núm.** – especifica el número de salida PGM que controlará el termostato.
+- <span class="trik-term"><span class="trik-term-app"><strong>Salida asignada</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>PGM Núm.</strong><span class="trik-term-note">)</span></span></span> – especifica el número de salida PGM que controlará el termostato.
 
 - **Acción** – configura el modo de funcionamiento del termostato: calefacción o refrigeración.
 
-- **Activar** – si la casilla está marcada, el termostato funcionará con el sensor de temperatura seleccionado de acuerdo con la temperatura establecida.
+- <span class="trik-term"><span class="trik-term-app"><strong>Activo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Activar</strong><span class="trik-term-note">)</span></span></span> – si la casilla está marcada, el termostato funcionará con el sensor de temperatura seleccionado de acuerdo con la temperatura establecida.
 
-- **Sensor Núm. –** asigna un sensor de temperatura al termostato.
+- <span class="trik-term"><span class="trik-term-app"><strong>Sensor asignado</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sensor Núm.</strong><span class="trik-term-note">)</span></span></span> – asigna un sensor de temperatura al termostato.
 
 - **Temperatura –** establece la temperatura que mantendrá el termostato.
 
-**Pestaña "SMS y llamadas"**
+**Pestaña "SMS y llamadas"** *Solo en TrikdisConfig.*
 
 <img alt="TrikdisConfig, ventana PGM, pestaña SMS y llamadas. Para Usuario 1, la tabla muestra las filas Evento y Restauración de las salidas PGM, con casillas SMS y Llam. sin marcar." src="./image89.webp" style="width:7.086614173228346in;height:2.2913385826771653in" />
 
@@ -1615,7 +1985,19 @@ Esta pestaña se mostrará si al menos el número de teléfono de un Usuario se 
 
 ### Ventana "Sensores"
 
-<img alt="TrikdisConfig, ventana «Sensores». La tabla incluye tipo de módulo, número de serie, nombre del sensor, máximo, mínimo, alto, bajo y retraso. El menú abierto «Tipo de sensor» ofrece «Dallas 1-Wire» y «Humedad y Temperatura (AM23xx serie)»." src="./image90.webp" style="width:7.086614173228346in;height:2.8622047244094486in" />
+=== "Protegus app"
+
+    Abre **Sensores**. Arriba se elige **Tipo de sensor**; para configurar un sensor, tócalo en la lista.
+
+    ![Aplicación Protegus, «Sensores»: Tipo de sensor Dallas 1-Wire; 1 Living room, Sensor en entrada de 1W; 2 a 8, Desactivado.](./protegus-app/sp3-sensors-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, ventana de un sensor: Nombre Living room, Tipo de módulo Sensor en entrada de 1W, Número de serie 28FF6A1B3C160452, Max. temp. 30, Enviar evento cuando se alcance el máximo desactivado, Min. temp. 5, Enviar evento cuando se alcance el mínimo desactivado y Retardo 0 min.](./protegus-app/sp3-sensor-phone.webp){ .trik-mob-img }
+
+    **Retardo** funciona a partir del firmware 1.15.
+
+=== "TrikdisConfig"
+
+    <img alt="TrikdisConfig, ventana «Sensores». La tabla incluye tipo de módulo, número de serie, nombre del sensor, máximo, mínimo, alto, bajo y retraso. El menú abierto «Tipo de sensor» ofrece «Dallas 1-Wire» y «Humedad y Temperatura (AM23xx serie)»." src="./image90.webp" style="width:7.086614173228346in;height:2.8622047244094486in" />
 
 - **ID** – número del sensor de temperatura en la lista.
 
@@ -1623,21 +2005,32 @@ Esta pestaña se mostrará si al menos el número de teléfono de un Usuario se 
 
 - **Núm. de serie –** número de serie del sensor de temperatura leído por el panel de control**.**
 
-- **Nombre del sensor** – asigna un nombre al sensor de temperatura.
+- <span class="trik-term"><span class="trik-term-app"><strong>Nombre</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Nombre del sensor</strong><span class="trik-term-note">)</span></span></span> – asigna un nombre al sensor de temperatura.
 
-- **Máximo** – cuando la temperatura es superior a esta configuración, se generará un informe de evento. Para que se genere un mensaje de evento, la casilla **Alto** debe estar marcada.
+- <span class="trik-term"><span class="trik-term-app"><strong>Max. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Máximo</strong><span class="trik-term-note">)</span></span></span> – cuando la temperatura es superior a esta configuración, se generará un informe de evento. Para que se genere un mensaje de evento, la casilla <span class="trik-term"><span class="trik-term-app"><strong>Enviar evento cuando se alcance el máximo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Alto</strong><span class="trik-term-note">)</span></span></span> debe estar marcada.
 
-- **Mínimo** – cuando la temperatura es inferior a esta configuración, se generará un informe de evento. Para que se genere un mensaje de evento, la casilla **Bajo** debe estar marcada.
+- <span class="trik-term"><span class="trik-term-app"><strong>Min. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Mínimo</strong><span class="trik-term-note">)</span></span></span> – cuando la temperatura es inferior a esta configuración, se generará un informe de evento. Para que se genere un mensaje de evento, la casilla <span class="trik-term"><span class="trik-term-app"><strong>Enviar evento cuando se alcance el mínimo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Bajo</strong><span class="trik-term-note">)</span></span></span> debe estar marcada.
 
-- **Retraso** - se enviará un evento si el valor medido (Máx. o Mín.) por el sensor se excede dentro del tiempo establecido. El tiempo de retraso se ingresa en minutos.
+- <span class="trik-term"><span class="trik-term-app"><strong>Retardo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Retraso</strong><span class="trik-term-note">)</span></span></span> - se enviará un evento si el valor medido (Máx. o Mín.) por el sensor se excede dentro del tiempo establecido. El tiempo de retraso se ingresa en minutos.
 
-- **Tipo de sensor** – elige el tipo de sensor de temperatura conectado (**Dallas 1Wire** - se pueden conectar hasta 8 sensores de temperatura de este tipo. Si se eligen los sensores de Dallas, se vincularán automáticamente; **Humedad y temperatura (AM23xx serie)** - se puede conectar un sensor de temperatura y humedad AM2301. Si se utilizará el sensor de Humedad y Temperatura, debe asignarse manualmente en la columna **Tipo de módulo**).
+- **Tipo de sensor** – elige el tipo de sensor de temperatura conectado (**Dallas 1Wire** - se pueden conectar hasta 8 sensores de temperatura de este tipo. Si se eligen los sensores de Dallas, se vincularán automáticamente; **Humedad y temperatura (AM23xx serie)** - se puede conectar un sensor de temperatura y humedad AM2301. Si se utilizará el sensor de Humedad y Temperatura, debe elegirse manualmente en **Tipo de módulo**).
 
 ### Ventana "Eventos de sistema"
 
-**Pestaña "Eventos"**
+**Eventos**
 
-<img alt="TrikdisConfig, ventana Eventos de sistema, pestaña Eventos. La tabla muestra ID, Nombre del evento, Habilitar, CRA, Prot., Código CID, SMS texto del evento y SMS texto de restauración; entre los eventos visibles están Batería baja, Periodo de prueba, Armar/Desarmar y Falla RS485." src="./image91.webp" style="width:7.086614173228346in;height:2.2913385826771653in" />
+=== "Protegus app"
+
+    Abre **Eventos del sistema**. Cada evento se activa con el interruptor de su fila; toca la flecha para ver **Informe a CRA**, **Reporte a la nube** y **Código CID**.
+
+    ![Aplicación Protegus, «Eventos del sistema», eventos activados con su código CID: Batería baja 302, Prueba periódica 602, Armar/Desarmar 401, RS485 fallo 333, Alta temperatura 158, Baja temperatura 159, Sensor de temperatura perdido 380, Interferencia GSM 344, AC fallo 301 y Parcial ARM 456.](./protegus-app/sp3-events-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **Pestaña "Eventos"**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig, ventana Eventos de sistema, pestaña Eventos. La tabla muestra ID, Nombre del evento, Habilitar, CRA, Prot., Código CID, SMS texto del evento y SMS texto de restauración; entre los eventos visibles están Batería baja, Periodo de prueba, Armar/Desarmar y Falla RS485." src="./image91.webp" style="width:7.086614173228346in;height:2.2913385826771653in" />
 
 - **ID** – número de evento en la lista.
 
@@ -1645,15 +2038,15 @@ Esta pestaña se mostrará si al menos el número de teléfono de un Usuario se 
 
 - **Habilitar** – permite el reconocimiento de eventos y la generación de informes.
 
-- **CRA / Prot.** – los informes de eventos seleccionados se enviarán al CRA y/o a la nube de Protegus.
+- <span class="trik-term"><span class="trik-term-app"><strong>Informe a CRA / Reporte a la nube</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CRA / Prot.</strong><span class="trik-term-note">)</span></span></span> – los informes de eventos seleccionados se enviarán al CRA y/o a la nube de Protegus.
 
 - **Código CID** – Código ID de contacto del evento.
 
-- **SMS texto de evento** – texto SMS de evento.
+- **SMS texto de evento** – texto SMS de evento. *Solo en TrikdisConfig.*
 
-- **SMS texto de restauración** –texto SMS de evento de restauración.
+- **SMS texto de restauración** –texto SMS de evento de restauración. *Solo en TrikdisConfig.*
 
-**Pestaña "SMS y llamadas"**
+**Pestaña "SMS y llamadas"** *Solo en TrikdisConfig.*
 
 <img alt="TrikdisConfig, ventana Eventos de sistema, pestaña SMS y llamadas. La tabla muestra ID, Evento de texto SMS y, para Usuario 1, casillas SMS y Llam. sin marcar." src="./image92.webp" style="width:7.086614173228346in;height:2.283464566929134in" />
 
@@ -1667,11 +2060,19 @@ Esta pestaña se mostrará si al menos el número de teléfono de un Usuario se 
 
 ### Ventana "Registro de eventos"
 
-<img alt="TrikdisConfig, ventana Registro de eventos. Sobre la tabla están los botones Leer Registro y Borrar Registro; las columnas son Evento Núm., Tiempo, CID y Definición de evento." src="./image93.webp" style="width:7.086614173228346in;height:2.4606299212598426in" />
+=== "Protegus app"
 
-- Botón **Leer Registro** – comando para leer el registro de eventos desde la memoria del dispositivo.
+    Abre **Log de eventos** y toca **Leer log**. El evento más reciente aparece arriba, con su código y su hora. Si el código de administrador no es el de fábrica, la aplicación lo pide. El botón **Borrar log** solo lo ven los usuarios que pueden cambiar los ajustes.
 
-- **Borrar Registro** – comando para borrar las entradas del registro de eventos de la memoria del dispositivo.
+    ![Aplicación Protegus, «Log de eventos»: botones Leer log y Borrar log; eventos 8 a 1, del más reciente al más antiguo: Sistema 1 desarmado. Usuario Nº1, 2026-10-07 07:40:55; Prueba periódica; Entrada restaurada. IN3; Alarma en entrada IN3; Sistema 1 armado. Usuario Nº1; AC restauración; AC fallo; Sistema 1 desarmado. Usuario Nº2, 2026-10-06 07:45:12.](./protegus-app/sp3-eventlog-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    <img alt="TrikdisConfig, ventana Registro de eventos. Sobre la tabla están los botones Leer Registro y Borrar Registro; las columnas son Evento Núm., Tiempo, CID y Definición de evento." src="./image93.webp" style="width:7.086614173228346in;height:2.4606299212598426in" />
+
+- Botón <span class="trik-term"><span class="trik-term-app"><strong>Leer log</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Leer Registro</strong><span class="trik-term-note">)</span></span></span> – comando para leer el registro de eventos desde la memoria del dispositivo.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Borrar log</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Borrar Registro</strong><span class="trik-term-note">)</span></span></span> – comando para borrar las entradas del registro de eventos de la memoria del dispositivo.
 
 - En la tabla, puedes encontrar el **Evento** **Núm.**, **Tiempo**, código **CID** y **Definición de evento**. El registro de eventos puede mostrar hasta 1000 eventos almacenados en la memoria del „FLEXi“ SP3.
 
