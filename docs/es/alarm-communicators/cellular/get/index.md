@@ -570,7 +570,7 @@ El comunicador está conectado a los terminales TIP/RING del panel de control. /
 
 ### Diagramas para la conexión de entrada 
 
-El comunicador tiene dos terminales de E/S universales que se pueden configurar en el modo de operación IN (entrada). El siguiente circuito se puede conectar al terminal de entrada: NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL. La configuración de un tipo diferente de entrada se realiza con el programa TrikdisConfig en la ventana "**IN/OUT**" **-> “Tipo”**.
+El comunicador tiene dos terminales de E/S universales que se pueden configurar en el modo de operación IN (entrada). El siguiente circuito se puede conectar al terminal de entrada: NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL. La configuración de un tipo diferente de entrada se realiza con el programa TrikdisConfig en la ventana "**IN/OUT**" **-> “Tipo”**, o en la aplicación Protegus en **Ajustes avanzados → IN/OUT**, terminal **1** o **2**, **Tipo**.
 
 Diagramas de tipo de circuito de entrada NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL:
 

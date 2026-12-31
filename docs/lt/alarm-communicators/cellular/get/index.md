@@ -569,7 +569,7 @@ Komunikatorius yra prijungtas prie centralės telefono komunikatoriaus (TIP/RING
 
 ### Įėjimo prijungimo schemos
 
-Komunikatorius turi 2 universalius įėjimo/išėjimo gnybtus, kuriems galima nustatyti įėjimo IN veikimo režimą. Prie įėjimo gnybto galima prijungti NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL tipo grandines. Įėjimo tipą galima nustatyti TrikdisConfig lange „**IN/OUT**“ **-> Tipas**.
+Komunikatorius turi 2 universalius įėjimo/išėjimo gnybtus, kuriems galima nustatyti įėjimo IN veikimo režimą. Prie įėjimo gnybto galima prijungti NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL tipo grandines. Įėjimo tipą galima nustatyti TrikdisConfig lange „**IN/OUT**“ **-> Tipas** arba programėlėje Protegus: **Išplėstiniai nustatymai → IN/OUT**, gnybtas **1** arba **2**, **Tipas**.
 
 NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL tipo grandinių laidinių sujungimų schemos:
 
