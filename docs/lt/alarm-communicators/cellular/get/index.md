@@ -193,7 +193,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
     
     4.  Plokščią 2,5 mm atsuktuvą.
     
-    5.  Išorinę GSM anteną, jeigu vietoje silpnas ryšys.
+    5.  Pakankamo stiprinimo GSM anteną, jeigu vietoje silpnas ryšys.
     
     6.  Aktyvuotą SIM kortelę (PIN kodo reikalavimas gali būti išjungtas).
     
@@ -291,7 +291,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 
     !!! note "Pastaba"
         Kad veiktų tiesioginis centralės valdymas, reikės pakeisti centralės
-        nustatymus. Kaip tai padaryti aprašyta skyriuje 4 „Centralės
+        nustatymus. Kaip tai padaryti aprašyta skyriuje 4.1 „Centralės
         programavimas kai komunikatorius yra prijungtas prie centralės
         nuosekliosios magistralės arba prie klaviatūros magistralės". Šiame
         skyriuje aprašyta ir kaip pakeisti „**Centralės PC download/UDL
@@ -369,7 +369,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 
     <img alt="TrikdisConfig langas „Sistemos parinktys“. Skiltyje „Pagrindinės“ paryškintas laukas „Objekto numeris“ su reikšme 561234." src="./image13.webp" style="width:7.086614173228346in;height:1.4251968503937007in" />
 
-    1.  Įrašykite „**Objekto numerį“ (Nenaudokite FFFE, FFFF objekto numerių**.**)**.
+    1.  Įrašykite CSP suteiktą „**Objekto numerį**“ (simboliai 0-9, A-F. **Nenaudokite FFFE, FFFF objekto numerių**).
 
     **Lange „Centralės sąsaja“:**
 
@@ -460,6 +460,13 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
     Protegus2 programėlė arba ryšys su pultu IP kanalu. / Jei norite
     išvengti PIN kodo įvedimo TrikdisConfig, įdėkite SIM kortelę į
     telefoną ir išjunkite PIN kodo užklausos funkciją.
+
+**Montavimas apsaugos centralės korpuse**
+
+Komunikatorius GET turi būti montuojamas apsaugos centralės korpuse, kurio dangtelis apsaugotas nuo atidarymo (angl. *tamper*). Jis tvirtinamas prie vidinės galinės korpuso sienelės pridedama pramonine dvipuse akriline putų juosta. Paviršius turi būti švarus ir sausas, o juostą reikia tvirtai prispausti.
+
+Jei centralės korpuse taip patikimai pritvirtinti negalima, komunikatorių galima montuoti atskirame nuo atidarymo apsaugotame korpuse.
+
 ### Komunikatoriaus prie centralės nuosekliosios arba klaviatūros sąsajos prijungimo schemos
 
 Sujunkite komunikatorių su centrale pagal vieną iš žemiau pateiktų prijungimo schemų.
@@ -534,6 +541,8 @@ Centralė Paradox turi būti užprogramuota perduoti pranešimus stebėjimo pult
 #### INNERRANGE INCEPTION
 
 <img class="wiring-diagram" alt="Prijungimo schema: INNERRANGE INCEPTION centralė prie GET. VOUT + (+12V) jungiamas prie +DC, VOUT 0V – prie -DC; iš centralės USB jungties per USB kabelį juodas laidas jungiamas prie 0V/-DC linijos, žalias – prie CLK, baltas – prie DATA." src="./wiring-innerrange-inception.webp" width="617" height="489" />
+
+Prijungimui naudokite „Inner Range“ kabelį 993030USB.
 
 #### INNERRANGE INTEGRITI
 
@@ -658,7 +667,7 @@ Texecom centrales reikia programuoti tiek pranešimų nuskaitymui, tiek ir nuoto
 
 Reikia nustatyti Texecom centralės „**UDL** **passcode“**. Šis slaptažodis turi sutapti su slaptažodžiu, kurį nustatėte TrikdisConfig lange „**Centralės sąsaja**“ uždėjus varnelę „**Nuotolinis centralės valdymas“** atsiradusiame lauke.
 
-Centralę galite programuoti su Texecom programine įranga Wintex. Įveskite „**UDL passcode“** (4 skaičių kodas) lange „**Communication Option“**, skirtuke „**Options“**.
+Centralę galite programuoti su Texecom programine įranga Wintex. Įveskite „**UDL passcode“** (4 skaičių kodas) lange „**Communication Options“**, skirtuke „**Options“**.
 
 Taip pat galite programuoti ir su prie apsaugos centralės prijungta klaviatūra:
 
@@ -701,7 +710,7 @@ Suprogramavę visus nurodytus laukus, paspauskite [**Exit**] du kartus, kad iše
 
 Centralę turi būti prijungta prie interneto. Prisijunkite prie **Innerrange Inception** centralės surinkę: <https://skytunnel.com.au/inception/SERIALNUMBER>, kur SERIALNUMBER – įvedamas valdiklio serijinis numeris, kuris nurodytas ant centralės korpuso.
 
-Atidarykite langus **Configuration>General>Alarm Reporting**. Parinkčių grupėje **3rd Party Device Reporting** reikia nustatyti:
+Atidarykite langus **Configuration>General>Alarm Reporting**. Parinkčių grupėje **3rd Party Device Configuration** reikia nustatyti:
 
 <img alt="Inception programos langas Alarm Reporting, skiltis 3rd Party Device Configuration. Pažymėta: 1 – įjungtas Enable 3rd Party Device Reporting; 2 – 3rd Party Device Type nustatyta Trikdis; 3 – Serial Port nustatyta Serial Port 1 (Plugged In, In Use By 3rd Party Device)." src="./image33.webp" style="width:6.625984251968504in;height:3.2125984251968505in" />
 
@@ -852,7 +861,7 @@ Su Protegus2 vartotojai galės valdyti savo apsaugos sistemą nuotoliniu būdu. 
 
 ### Papildomi nustatymai sistemos įjungimui/išjungimui su jungiklio zoną
 
-!!! note "Pastaba"
+!!! warning "Svarbu"
     Centralės zonai, prie kurios prijungtas GET išėjimas OUT, turi
     būti nustatytas zonos tipas - jungiklis (angl. keyswitch).
 Sekite nurodymus žemiau, jei apsaugos centralė bus valdoma su GET PGM išėjimu įjungiant/išjungiant centralės jungiklio (angl. keyswitch) zoną.
@@ -1011,9 +1020,9 @@ Komunikatorius prie centralės yra prijungtas per nuosekliąją sąsają.
 
 **Skirtukas „CSP nustatymai“**
 
-Pranešimai gali būti siunčiami keliais ryšio kanalais. Pirmas ir antras ryšio kanalai gali veikti lygiagrečiai, taip komunikatorius gali siųsti įvykius tuo pačiu metu į du imtuvus. Tiek pirmam, tiek ir antram kanalui galima priskirti atsarginį ryšio kanalą, kuris bus naudojamas nutrūkus ryšiui pirminiu kanalu.
+Pranešimai gali būti siunčiami keliais ryšio kanalais. Pirmas ir antras ryšio kanalai gali veikti lygiagrečiai, taip komunikatorius gali siųsti įvykius tuo pačiu metu į du imtuvus. Tiek pirmam, tiek ir antram kanalui galima priskirti atsarginį ryšio kanalą, kuris bus naudojamas nutrūkus ryšiui pirmuoju arba lygiagrečiuoju kanalu.
 
-Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodžiu. Pranešimams priimti ir perduoti į stebėjimo programą reikalingas TRIKDIS imtuvas:
+Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodžiu. Naudojant TRK protokolus, pranešimams priimti ir perduoti į stebėjimo programą reikalingas TRIKDIS imtuvas (DC-09 skirtas universaliems, o TL150 – SUR-GARD imtuvams, žr. **Protokolas** žemiau):
 
 - IP pranešimams – priėmimo programa IPcom Windows/Linux, aparatinis IP/SMS imtuvas RL14 arba daugiakanalis imtuvas RM14.
 
@@ -1152,7 +1161,7 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 **Parinkčių grupė „Ethernet parinktys“**
 
-- **Naudoti DHCP** – registracijos prie LAN tinklo režimas (rankinis arba automatinis). Pažymėjus langelį (automatinis registracijos režimas), komunikatorius GET automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jam bus priskirtas IP adresas.
+- **Naudoti DHCP** – registracijos prie LAN tinklo režimas (rankinis arba automatinis). Pažymėjus langelį (automatinis registracijos režimas), komunikatorius GET automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jam bus priskirtas IP adresas. Jei automatiškai prisijungti nepavyksta, nustatymus reikia įvesti rankiniu būdu:
 
 - **Statinis IP** – statinis IP adresas įrašomas pasirinkus rankinį registracijos režimą.
 
@@ -1160,11 +1169,11 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 - **Numatytasis šliuzas** (**Numatyta tinklo sąsaja**) – tinklų sietuvo adresas įrašomas pasirinkus rankinį registracijos režimą.
 
-- **DNS1, DNS2** - DNS serverių adresai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+- **DNS1, DNS2** - DNS serverių adresai. Naudojami, kai ryšio kanalo lauke „**Domenas arba IP**“ įrašytas domenas (ne IP adresas). Pagal nutylėjimą nustatyti „Google“ DNS serveriai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
   **Skirtukas „SIM1“**
 
-!!! note "Pastaba"
+!!! warning "Svarbu"
     1.  Prieš naudodami SIM kortelę, įsitikinkite, ar ji aktyvuota.
 
     2.  Patikrinkite, ar įjungta mobiliųjų duomenų perdavimo paslauga.
@@ -1197,7 +1206,7 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 - **SIM ICCID** – įveskite SIM kortelės ICCID numerį, jei norite, kad komunikatorius veiktų tik su šia SIM kortele.
 
-- **DNS1, DNS2** - DNS serverių adresai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+- **DNS1, DNS2** - DNS serverių adresai. Naudojami, kai ryšio kanalo lauke „**Domenas arba IP**“ įrašytas domenas (ne IP adresas). Pagal nutylėjimą nustatyti „Google“ DNS serveriai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 - **Numatytasis operatorius** – įvedus mobilaus tinklo operatoriaus kodą, komunikatorius jungsis tik prie pasirinkto operatoriaus tinklo. Mobilaus tinklo operatoriaus kodas susideda iš MCC ir MNC kodų. *Tik programoje TrikdisConfig.*
 
@@ -1215,7 +1224,7 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 - **SIM ICCID** – įveskite SIM kortelės ICCID numerį, jei norite, kad komunikatorius veiktų tik su šia SIM kortele.
 
-- **DNS1, DNS2** - DNS serverių adresai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
+- **DNS1, DNS2** - DNS serverių adresai. Naudojami, kai ryšio kanalo lauke „**Domenas arba IP**“ įrašytas domenas (ne IP adresas). Pagal nutylėjimą nustatyti „Google“ DNS serveriai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
 - **Numatytasis operatorius** – įvedus mobilaus tinklo operatoriaus kodą, komunikatorius jungsis tik prie pasirinkto operatoriaus tinklo. Mobilaus tinklo operatoriaus kodas susideda iš MCC ir MNC kodų. *Tik programoje TrikdisConfig.*
 
@@ -1241,9 +1250,9 @@ Prie komunikatoriaus įėjimų galima prijungti papildomus jutiklius. Suveikus j
 
 - **Į/A** (**Klasifikatorius**) – nurodykite komunikatoriaus vidinio įvykio siuntimo sąlygą (Įvykis arba Atsistatymas).
 
-- **CID** (**CID kodas**) – įvykio kodas.
+- **CID** (**CID kodas**) – įrašykite įvykio kodą arba palikite gamyklinę reikšmę. Šis kodas siunčiamas į CSP ir Protegus2.
 
-- **SIA** (**Sia kodas**) - įvykio kodas.
+- **SIA** (**Sia kodas**) – įrašykite įvykio kodą arba palikite gamyklinę reikšmę. Šis kodas siunčiamas į CSP ir Protegus2.
 
 - **Srit.** (**Srities numeris**) – įrašykite srities numerį, kuris bus siunčiamas įvykus vidiniam įvykiui ir atsistačius sistemai.
 
@@ -1303,7 +1312,7 @@ Maitinimas prijungtas prie komunikatoriaus. Paspauskite ir palaikykite mygtuką 
 
 ## Nuotolinis veikimo parametrų nustatymas
 
-!!! note "Pastaba"
+!!! warning "Svarbu"
     Nuotolinis konfigūravimas veiks tik tuomet, kai GET:
     
     1.  Įstatyta aktyvuota SIM kortelė ir įvestas arba išjungtas PIN kodas.
@@ -1327,7 +1336,7 @@ Maitinimas prijungtas prie komunikatoriaus. Paspauskite ir palaikykite mygtuką 
 
 2.  Paspauskite „**Konfigūravimas“**.
 
-3.  Atsidariusiame lange paspauskite **Skaityti [F4]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą.
+3.  Atsidariusiame lange paspauskite **Skaityti [F4]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą. Jei norite išsaugoti slaptažodį, pažymėkite **Įsiminti slaptažodį**.
 
 4.  Nustatykite norimus nustatymus ir pabaigę nuspauskite **Įrašyti [F5]**.
 
@@ -1366,7 +1375,7 @@ Komunikatoriaus veikimo programą galima atnaujinti ar pakeisti ir rankiniu būd
 
 2.  Prijunkite komunikatorių per USB-C kabelį prie kompiuterio arba prisijunkite prie komunikatoriaus nuotoliniu būdu.
 
-    - Jei yra naujesnė gamyklinė programinė įranga, programa pasiūlys įdiegti naujesnės gamyklinės programinės įrangos versijos bylą.
+    - Jei yra naujesnė gamyklinė programinė įranga, programa pasiūlys atsisiųsti naujesnės gamyklinės programinės įrangos versijos bylą.
 
 3.  Parinkite programos TrikdisConfig meniu „**Programos atnaujinimas“**.
 
@@ -1402,9 +1411,9 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Asmeninis pavojus | E101 | "QA" |
 | Gaisro aliarmas zonoje: <z> | E110 | "FA" |
 | Nuspaustas gaisro pavojaus mygtukas zonoje <z> | E115 | "FA" |
-| Vandens nuotėkis zonoje <z> | E113 | "SA" |
+| Vandens srautas zonoje <z> | E113 | "SA" |
 | Užpuolimas zonoje: <z> | E120 | "PA" |
-| Užpultas vartotojas <v> | E121 | "HA" |
+| Užpuolimo signalą siunčia vartotojas <v> | E121 | "HA" |
 | Užpuolimas zonoje: <z> | E122 | "PA" |
 | Užpuolimas zonoje: <z> | E123 | "PA" |
 | Užpuolimas zonoje: <z> | E124 | "HA" |
@@ -1415,12 +1424,12 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Aliarmas zonoje: <z> | E133 | "BA" |
 | Aliarmas zonoje: <z> | E134 | "BA" |
 | Aliarmas zonoje: <z> | E135 | "BA" |
-| Pažeista elektroninė apsauga | E137 | "TA" |
+| Sabotažo aliarmas zonoje: <z> | E137 | "TA" |
 | Įsibrovimo į zoną <z> patvirtinimas | E139 | "BV" |
 | Aliarmas zonoje: <z> | E140 | "UA" |
 | Sistemos gedimas (143) | E143 | "ET" |
-| Išardytas signalizacijos įrenginys zonoje <z> | E144 | "TA" |
-| Išardytas signalizacijos įrenginys zonoje <z> | E145 | "TA" |
+| Sabotažo aliarmas zonoje: <z> | E144 | "TA" |
+| Sabotažo aliarmas zonoje: <z> | E145 | "TA" |
 | Aliarmas zonoje: <z> | E146 | "BA" |
 | Aliarmas zonoje: <z> | E150 | "UA" |
 | Zonoje <z> aptiktas dujų nuotėkis | E151 | "GA" |
@@ -1429,7 +1438,7 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Per aukšta sensoriaus <n> temperatūra | E158 | "KA" |
 | Per žema sensoriaus <n> temperatūra | E159 | "ZA" |
 | Zonoje <z> viršyta CO dujų norma | E162 | "GA" |
-| Gaisro gedimas zonoje: <z> | E200 | "FS" |
+| Priešgaisrinės zonos <z> gedimas | E200 | "FS" |
 | Aliarmo stebėjimas | E220 | "BA" |
 | Sistemos gedimas (300) | E300 | "YP" |
 | Sutriko maitinimas kintama įtampa | E301 | "AT" |
@@ -1441,9 +1450,9 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Akumuliatoriaus gedimas (309) | E309 | "YT" |
 | Įžeminimo gedimas | E310 | "US" |
 | Akumuliatorius nebeveikia | E311 | "YM" |
-| Suveikė maksimalios srovės apsauga | E312 | "YP" |
+| Per didelė maitinimo šaltinio srovė (312) | E312 | "YP" |
 | Vartotojas <v> perkrovė sistemą (313) | E313 | "RR" |
-| Sirenos gedimas | E320 | "RC" |
+| Sirenos arba relės gedimas | E320 | "RC" |
 | Sistemos gedimas (321) | E321 | "YA" |
 | Sistemos gedimas (330) | E330 | "ET" |
 | Sistemos gedimas (332) | E332 | "ET" |
@@ -1460,14 +1469,14 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Sistemos gedimas (353) | E353 | "YC" |
 | Sistemos ryšio klaida (354) | E354 | "YC" |
 | Sistemos gedimas (355) | E355 | "UT" |
-| Gaisro gedimas zonoje: <z> | E373 | "FT" |
+| Priešgaisrinės zonos <z> gedimas | E373 | "FT" |
 | Gedimas zonoje: <z> | E374 | "EE" |
 | Gedimas zonoje: <z> | E378 | "BG" |
 | Gedimas zonoje: <z> | E380 | "UT" |
 | Nėra ryšio su bevieliu zonos <z> jutikliu | E381 | "US" |
-| Belaidžio modulio gedimas (382) | E382 | "UY" |
-| Pažeista elektroninė apsauga | E383 | "TA" |
-| Išsikrovė baterija belaidėje zonoje: <z> | E384 | "XT" |
+| Bevielio modulio gedimas (382) | E382 | "UY" |
+| Sabotažo aliarmas zonoje: <z> | E383 | "TA" |
+| Išsikrovė baterija bevielėje zonoje: <z> | E384 | "XT" |
 | Gedimas zonoje: <z> (389) | E389 | "ET" |
 | Gedimas zonoje: <z> (391) | E391 | "NA" |
 | Gedimas zonoje: <z> (393) | E393 | "NC" |
@@ -1482,10 +1491,10 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Užklausa, kurią pateikė CSP | E411 | "RB" |
 | Įvykdytas duomenų atsisiuntimas | E412 | "RS" |
 | Vartotojui <v> įėjimas uždraustas | E421 | "JA" |
-| Vartotojui <v> leistas įėjimas | E422 | "DG" |
+| Vartotojas <v> įėjo | E422 | "DG" |
 | Priverstinė prieiga zonoje <z> | E423 | "DF" |
 | Vartotojui <v> išėjimas uždraustas | E424 | "DD" |
-| Vartotojui <v> leistas išėjimas | E425 | "DR" |
+| Vartotojas <v> išėjo | E425 | "DR" |
 | Ankstyvas išjungimas <v> kodu | E451 | "OK" |
 | Vėlyvas įjungimas <v> kodu | E452 | "OJ" |
 | Vartotojui <v> nepavyko išjungti sistemos | E453 | "CT" |
@@ -1494,17 +1503,17 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Dalinis įjungimas kodu: <v> | E456 | "CG" |
 | Išėjimo pažeidimas. Vartotojas <v> | E457 | "EE" |
 | Išjungimas po aliarmo, vartotojas: <v> | E458 | "OR" |
-| Recent arm <v> user | E459 | "CR" |
+| Vartotojas <v> neseniai įjungė sistemą | E459 | "CR" |
 | Klaviatūra surinktas negaliojantis signalizacijos valdymo kodas | E461 | "JA" |
 | Vartotojas <v> prailgino automatinio įjungimo laiką | E464 | "CE" |
 | Įrenginys išjungtas (501) | E501 | "RL" |
-| Įrenginys įjungtas (520) | E520 | "RO" |
-| Belaidis jutiklis zonoje: <z> išjungtas (552) | E552 | "YS" |
+| Įrenginys išjungtas (520) | E520 | "RO" |
+| Bevielis jutiklis zonoje: <z> išjungtas (552) | E552 | "YS" |
 | Zonos <z> stebėjimas laikinai išjungtas | E570 | "UB" |
 | Zonos <z> stebėjimas laikinai išjungtas | E571 | "FB" |
 | Zonos <z> stebėjimas laikinai išjungtas | E572 | "MB" |
 | Zonos <z> stebėjimas laikinai išjungtas | E573 | "BB" |
-| <v> laikinai išjungė zonos stebėjimą | E574 | "CG" |
+| Vartotojas <v> laikinai išjungė zonų grupės stebėjimą | E574 | "CG" |
 | Zonos <z> stebėjimas laikinai išjungtas | E576 | "UB" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | E577 | "UB" |
 | Vent zonos stebėjimas laikinai išjungtas | E579 | "UB" |
@@ -1526,7 +1535,7 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Medicininis pavojus atsistatė | R100 | "MH" |
 | Asmeninis pavojus atsistatė | R101 | "QH" |
 | Nebėra gaisro aliarmo zonoje: <z> | R110 | "FH" |
-| Vandens nuotėkio jutiklis po pavojaus atsistatė | R113 | "SH" |
+| Zonos <z> vandens srauto jutiklis po pavojaus atsistatė | R113 | "SH" |
 | Užpuolimas zonoje: <z> atsistatė | R120 | "PH" |
 | Užpuolimo signalą atšaukė vartotojas <v> | R121 | "HH" |
 | Užpuolimas zonoje: <z> atsistatė | R122 | "PH" |
@@ -1539,20 +1548,20 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Zonos <z> jutiklis po pavojaus atsistatė | R133 | "BH" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R134 | "BH" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R135 | "BH" |
-| Elektroninės apsaugos grandinė po pažeidimo atsistatė | R137 | "TA" |
+| Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R137 | "TA" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R140 | "UH" |
 | Nebėra sistemos gedimo (143) | R143 | "ER" |
 | Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R144 | "TR" |
 | Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R145 | "TR" |
-| Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R146 | "BH" |
+| Zonos <z> jutiklis po pavojaus atsistatė | R146 | "BH" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R150 | "UH" |
-| Dujų jutiklis po pavojaus atsistatė | R151 | "GH" |
-| Vandens nuotėkio jutiklis po pavojaus atsistatė | R154 | "WH" |
+| Zonos <z> dujų jutiklis po pavojaus atsistatė | R151 | "GH" |
+| Zonos <z> vandens nuotėkio jutiklis po pavojaus atsistatė | R154 | "WH" |
 | Atsistatymas: Folijos trūkis zonoje: <z> | R155 | "BH" |
 | Sensoriaus <n> temperatūra normalizavosi | R158 | "KH" |
 | Sensoriaus <n> temperatūra normalizavosi | R159 | "ZH" |
-| CO dujų jutiklis po pavojaus atsistatė | R162 | "GH" |
-| Nebėra gaisro gedimo zonoje: <z> | R200 | "FV" |
+| Zonos <z> CO dujų jutiklis po pavojaus atsistatė | R162 | "GH" |
+| Nebėra priešgaisrinės zonos <z> gedimo | R200 | "FV" |
 | Aliarmo atkūrimo stebėjimas | R220 | "BH" |
 | Nebėra sistemos gedimo (300) | R300 | "YQ" |
 | Maitinimas kintama įtampa atsikūrė | R301 | "AR" |
@@ -1562,8 +1571,8 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Akumuliatoriaus gedimas atsistatė (309) | R309 | "YR" |
 | Nebėra įžeminimo gedimo | R310 | "UR" |
 | Akumuliatorius po gedimo vėl veikia | R311 | "YR" |
-| Įjungta apsauga nuo viršsrovių | R312 | "YQ" |
-| Sirenos gedimas atsistatė (320) | R320 | "RO" |
+| Maitinimo šaltinio srovė vėl normali (312) | R312 | "YQ" |
+| Nebėra sirenos arba relės gedimo (320) | R320 | "RO" |
 | Nebėra sistemos gedimo (321) | R321 | "YH" |
 | Nebėra sistemos gedimo (330) | R330 | "ER" |
 | Nebėra sistemos gedimo (332) | R332 | "ER" |
@@ -1579,13 +1588,13 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Nebėra sistemos gedimo (353) | R353 | "YK" |
 | Nebėra sistemos ryšio klaidos (354) | R354 | "YK" |
 | Nebėra sistemos gedimo (355) | R355 | "UJ" |
-| Nebėra gaisro gedimo zonoje: <z> | R373 | "FJ" |
+| Nebėra priešgaisrinės zonos <z> gedimo | R373 | "FJ" |
 | Nebėra gedimo zonoje: <z> | R374 | "EA" |
 | Nebėra gedimo zonoje: <z> | R380 | "UJ" |
 | Atkurtas ryšys su bevieliu zonos <z> jutikliu | R381 | "UR" |
-| Nebėra belaidžio modulio gedimo (382) | R382 | "BR" |
-| Elektroninės apsaugos grandinė po pažeidimo atsistatė | R383 | "TR" |
-| Atsistatė baterija belaidėje zonoje: <z> | R384 | "XR" |
+| Nebėra bevielio modulio gedimo (382) | R382 | "BR" |
+| Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R383 | "TR" |
+| Atsistatė baterija bevielėje zonoje: <z> | R384 | "XR" |
 | Nebėra gedimo zonoje: <z> (391) | R391 | "NS" |
 | Nebėra gedimo zonoje: <z> (393) | R393 | "NS" |
 | Vartotojas <v> įjungė sistemą | R400 | "CL" |
@@ -1601,13 +1610,13 @@ Komunikatorius, gautus iš signalizacijos centralės, Contact ID kodus konvertu
 | Dalinis įjungimas kodu: <v> | R456 | "CG" |
 | Įrenginys įjungtas (501) | R501 | "RG" |
 | Įrenginys įjungtas (520) | R520 | "RC" |
-| Recent disarm <v> user | R459 | “CR” |
-| Belaidis jutiklis zonoje: <z> įjungtas (552) | R552 | "YK" |
+| Vartotojas <v> neseniai išjungė sistemą | R459 | “CR” |
+| Bevielis jutiklis zonoje: <z> įjungtas (552) | R552 | "YK" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R570 | "UU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R571 | "FU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R572 | "MU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R573 | "BU" |
-| <v> zonos stebėjimą po išjungimo vėl įjungė | R574 | "CF" |
+| Vartotojas <v> vėl įjungė zonų grupės stebėjimą | R574 | "CF" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R576 | "UU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R577 | "UU" |
 | Vent zonos stebėjimas po išjungimo vėl įjungtas | R579 | "UU" |
