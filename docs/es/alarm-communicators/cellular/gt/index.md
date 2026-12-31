@@ -6,7 +6,7 @@
 
 ## Descripción 
 
-El comunicador está diseñado para transmitir mensajes sobre eventos del panel de control la Centro de Monitoreo y a la aplicación Protegus2.
+El comunicador está diseñado para transmitir mensajes sobre eventos del panel de control al Centro de Monitoreo y a la aplicación Protegus2.
 
 El comunicador celular GT se puede conectar directamente a los paneles de control (DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange, Honeywell) o a un comunicador telefónico (que admite el protocolo de comunicación Contact ID transmitido por tonos DTMF) del panel de control.
 
@@ -57,7 +57,7 @@ Funciona con la aplicación Protegus2:
 
 - Salidas controladas por Protegus2 y SMS.
 
-- Agregue adicionales controladas entradas/salidas con expansor iO-8.
+- Agregue entradas y salidas controladas adicionales con el expansor iO-8.
 
 **Configuración rápida:**
 
@@ -110,7 +110,7 @@ Este manual es para comunicadores 4G.
 | Encriptación del mensaje | AES 128 |
 | Memoria de eventos no enviados | Hasta 60 eventos |
 | Modificación de los ajustes | Con el software de configuración TrikdisConfig de forma remota o local a través del puerto USB-С |
-| Entorno de Operación | Temperatura de -10 °C a +50 °C, humedad relativa - desde 80% a +20 °C |
+| Entorno de Operación | Temperatura de -10 °C a +50 °C, humedad relativa - hasta 80% a +20 °C |
 | Dimensiones del Comunicador | 92 x 62 x 25 mm |
 | Peso | 80 g |
 
@@ -140,10 +140,11 @@ Este manual es para comunicadores 4G.
 | -12 VDC | Terminal de conexión de alimentación (terminal negativo de 0 V CC) |
 | TIP | Terminal para conectar con panel de control TIP terminal |
 | RING | Terminal para conectar con panel de control RING terminal |
-| CLK | Terminal de bus serial para conexión directa al panel de control |
+| CLK | Terminal de bus serial o bus de teclado para conexión directa al panel de control |
 | 1 I/​O | 1r terminal de entrada/​salida (configuración predeterminada - IN, NO circuito) |
 | 2 I/​O | 2do terminal de entrada/​ salida (configuración predeterminada - IN, NO circuito) |
-| A 485 | Contacto RS485 para conectar expansores iO-8 |
+| A 485 | Contacto A del bus RS485 para conectar expansores iO-8 |
+| B 485 | Contacto B del bus RS485 para conectar expansores iO-8 |
 
 ### LED indicador de operación 
 
@@ -194,7 +195,7 @@ Este manual es para comunicadores 4G.
     
     4.  Destornillador de hoja plana de 2,5 mm.
     
-    5.  Antena GSM externa si la conexión es débil.
+    5.  Antena celular de ganancia suficiente si la conexión es débil.
     
     6.  Tarjeta SIM activada (la solicitud del código PIN se puede
         desactivar).
@@ -211,11 +212,11 @@ Este manual es para comunicadores 4G.
 
     <img alt="Dibujo lineal que muestra cómo abrir la cubierta del comunicador con un desatornillador de cabeza plana: introducirlo en la unión superior cerca de la antena y hacer palanca hacia afuera; después, introducirlo en la unión inferior y hacer palanca hacia abajo. Un detalle muestra la ubicación del puerto USB-C en el borde de la placa PCB." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
-3.  Usando el cable USB-С conecte el GT a la computadora.
+3.  Usando el cable USB-C conecte el GT a la computadora.
 
 4.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el comunicador conectado y abrirá una ventana para su configuración.
 
-5.  De clic en Read (F4) para leer la información sobre los parámetros del comunicador e ingrese el código del Administrador o del Instalador en la ventana saliente.
+5.  Haga clic en **Leer [F4]** para leer la información sobre los parámetros del comunicador. Si se solicita, ingrese el código de 6 dígitos del Administrador o del Instalador en la ventana emergente.
 
 A continuación, habrá una descripción de las opciones que necesitan ser configurados para el comunicador, para que este empiece a enviar notificaciones al CRA y para permitir que el control de seguridad sea controlado por la app de Protegus2.
 
@@ -257,7 +258,7 @@ Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, c
 
 7. Ingrese el código PIN para la tarjeta SIM.
 
-8.  Cambie el nombre **APN**, el **APN** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+8.  Cambie el nombre **APN**, el **APN** puede ser encontrado en el sitio del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
 
 9.  **DNS1** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
@@ -275,7 +276,7 @@ Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte
 
 <img alt="TrikdisConfig para GT_M150, ventana Ajustes del sistema. La llamada 1 señala el campo Número de objeto, con el valor de ejemplo 561234." src="./system-settings-object-id.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Ingrese el **Número de objeto** (**No utilice números de objeto FFFE, FFFF**.).
+1.  Ingrese el **Número de objeto** proporcionado por el Centro de Monitoreo (6 caracteres, 0-9, A-F. **No utilice números de objeto FFFE, FFFF**).
 
 <img alt="TrikdisConfig, ventana Configuración del panel. La llamada 2 resalta Protocolo de comunicación en la sección TLC, ajustado a 2. Dual Tone." src="./image11.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
@@ -309,7 +310,7 @@ En la ventana de opciones de “Ajustes CRA” para el “Canal de comunicación
 
 11. Ingrese el código PIN para la tarjeta SIM.
 
-12. Cambie el nombre APN, el APN puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+12. Cambie el nombre APN, el APN puede ser encontrado en el sitio del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
 
 13. **DNS1** - dirección predeterminada del servidor DNS de Google. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
@@ -329,7 +330,7 @@ Cuando la configuración esté lista, de clic en **Escribir [F5]** y desconecte
 
 2.  Retire la placa PCB.
 
-3.  Fije la parte inferior para el lugar adecuado para poner los tornillos.
+3.  Fije la parte inferior en un lugar adecuado con tornillos.
 
 4.  Coloque la placa PCB de nuevo en la caja, inserte terminal de contacto.
 
@@ -409,7 +410,7 @@ Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del pa
 
 <img alt="TrikdisConfig, Configuración del panel. Las llamadas numeradas señalan: 1, Protocolo de comunicación: 2. Dual Tone; 2, Tipo de panel: 7. PARADOX SP+/MG+; 3, Control directo marcado; 4, Contraseña de descarga de PC." src="./image22.webp" style="width:7.086614173228346in;height:1.968503937007874in" />
 
-El panel de control Paradox debe programarse para transmitir eventos al CMS y para control remoto desde la aplicación Protegus2, como se describe en la sección 4.1.2 "PARADOX".
+El panel de control Paradox debe programarse para transmitir eventos a la CRA y para control remoto desde la aplicación Protegus2, como se describe en la sección 4.1.2 "PARADOX".
 
 #### CADDX
 
@@ -436,6 +437,18 @@ El panel de control Paradox debe programarse para transmitir eventos al CMS y pa
 <img class="wiring-diagram" alt="Diagrama de conexión: terminales del comunicador de línea telefónica de un panel de control al GT. +AUX a +DC, -AUX a -DC, TIP a TIP y RING a RING." src="./wiring-control-panel-tip-ring.webp" width="620" height="477" />
 
 ### Diagramas de conexión para control el panel de control a través de la zona de keyswitch 
+
+Siga este esquema si el panel de control se armará/desarmará con una salida PGM del GT, que activa/desactiva la zona keyswitch del panel de control.
+
+!!! note "Nota"
+    El comunicador GT tiene 2 terminales de entrada/salida universales que
+    se pueden configurar en el modo de salida OUT (PGM). Las salidas (OUT)
+    pueden controlar dos áreas del sistema de seguridad. Si quiere
+    controlar el sistema de esta forma, desmarque la casilla
+    "**Control directo**" en la ventana "**Configuración del panel**" de
+    TrikdisConfig. En la aplicación Protegus2 realice los ajustes descritos
+    en la sección 5.2 "Configuraciones adicionales para armar/desarmar el
+    sistema con la zona keyswitch".
 
 El comunicador está conectado al bus del teclado o al bus serie del panel de control. / El Armado/Desarmado del panel de control se realiza a través de la zona del interruptor (keyswitch).
 
@@ -476,7 +489,7 @@ Prenda la fuente de alimentación del panel de control. El indicador de luz LED 
 
 - El LED de “POWER” se iluminará de color verde cuando se encuentre prendido;
 
-- El LED de “NETWORK” se iluminará de color verde y parpadeará de color amarilla cuando se registre a una red.
+- El LED de “NETWORK” se iluminará de color verde y parpadeará de color amarillo cuando se registre a una red.
 
 !!! note "Nota"
     Nivel de señal 4G suficiente: 3 (la luz indicadora de "NETWORK" deberá
@@ -485,7 +498,7 @@ Prenda la fuente de alimentación del panel de control. El indicador de luz LED 
     destellos amarillos del indicador "NETWORK", entonces el nivel de
     señal de la red GSM es insuficiente. Se recomienda buscar otra ubicación
     para instalar el comunicador o utilizar una antena
-    externa. / Diagnostique y remuévalo siguiendo la información de la
+    celular más sensible. / Diagnostique y remuévalo siguiendo la información de la
     sección 1.6 "Indicación LED de Operación". / Si el GT no se
     ilumina por ninguna circunstancia, revise la fuente de alimentación y
     las conexiones.
@@ -525,7 +538,7 @@ Para habilitar el control remoto del panel de control, debe marcar el campo "**C
 
 Los paneles de control de Paradox necesitan ser programados sólo para control directo con Protegus2. No necesita programar los paneles de Paradox para que puedan leer eventos.
 
-Para el control remoto de los paneles de Paradox, usted necesita establecer la contraseña de descarga de la computadora. Esta contraseña debe ser igual a la contraseña que fue establecida en la ventana de “Configuración del sistema” de TrikdisConfig, cuando la casilla a un lado de Armado/Desarmado Remoto fue seleccionada.
+Para el control remoto de los paneles de Paradox, usted necesita establecer la contraseña de descarga de la computadora. Esta contraseña debe ser igual a la contraseña que fue establecida en la ventana de “Configuración del panel” de TrikdisConfig, cuando la casilla a un lado de Armado/Desarmado Remoto fue seleccionada.
 
 Para establecer esta contraseña, con el teclado conectado al panel de control:
 
@@ -546,19 +559,19 @@ Para establecer esta contraseña, con el teclado conectado al panel de control:
 
 Los paneles de control de Texecom necesitan ser programados para leer eventos y tener control remoto.
 
-Usted necesita establecer el código UDL del panel de Texecom. Esta contraseña debe ser igual a ala contraseña que fue establecida en la ventana de “Configuración del panel”, cuando la casilla a un lado de Armado/Desarmado remoto fue seleccionada.
+Usted necesita establecer el código UDL del panel de Texecom. Esta contraseña debe ser igual a la contraseña que fue establecida en la ventana de “Configuración del panel”, cuando la casilla a un lado de Armado/Desarmado remoto fue seleccionada.
 
-El panel de control puede ser programado con el software de Texecom – Wintex. Ingrese el código UDL (4-digitos) en la ventana de Opción de Comunicación, en la pestaña de Opciones.
+El panel de control puede ser programado con el software de Texecom – Wintex. Ingrese el código “**UDL passcode**” (4 dígitos) en la ventana “**Communication Options**”, pestaña “**Options**”.
 
 También, puede programar con el teclado conectado al panel de control:
 
-1.  Ingrese el código de 4-digitos del instalador y presione el botón de [Menu} para entrar al menú de programación.
+1.  Ingrese el código de 4 dígitos del instalador y presione el botón de [Menu] para entrar al menú de programación.
 
 2.  Presione el [9] inmediatamente después de esto.
 
-3.  Presione [7][6], y luego [2]. Ingrese el código UDL de 4-digitos (el código UDL debe ser igual a la contraseña de inicio de sesión de la computadora para el comunicador GT).
+3.  Presione [7][6], y luego [2]. Ingrese el código UDL de 4 dígitos (el código UDL debe ser igual a la “**Contraseña de descarga de PC**” configurada en el comunicador GT).
 
-4.  Presione [Yes] y salgase del modo de programación presionando [Menu].
+4.  Presione [Yes] y salga del modo de programación presionando [Menu].
 
 #### UTC INTERLOGIX (CADDX)
 
@@ -568,7 +581,7 @@ Programar el panel de control desde el teclado del panel:
 
 2.  Ingrese el número del dispositivo asignado al comunicador conectado (por defecto – 0)
 
-3.  Establezca la configuración de abajo para cada fila. En secuencia, presione la posición, número del segmento e ingrese la configuración requerida. Si da clic [\*][asterisco] usted regresará al campo de entrada local.
+3.  Establezca la configuración de abajo para cada fila. En secuencia, presione la posición, número del segmento e ingrese la configuración requerida. Si presiona [\*] (asterisco), usted regresará al campo de entrada local.
 
 | Posición | Segmento | Configuración |
 |----------|----------|---------------|
@@ -591,7 +604,7 @@ La versión del panel de control de **Innerrange Inception** debe ser el **2.3.0
 
 El panel de control debe estar conectado al internet. Conéctese con **Innerrange Inception** al ingresar en: <https://skytunnel.com.au/inception/SERIALNUMBER>, donde el **SERIALNUMBER** es el número del controlador que podrá encontrar en la cubierta del panel.
 
-Abra la ventana de **Configuration>General>Alarm Reporting**. En el grupo "**3rd Party Device Reporting** ", debe instalar:
+Abra la ventana de **Configuration>General>Alarm Reporting**. En el grupo "**3rd Party Device Configuration**", debe configurar:
 
 <img alt="Inception, ventana Alarm Reporting, sección 3rd Party Device Configuration. Enable 3rd Party Device Reporting está marcada; 3rd Party Device Type tiene el valor Trikdis; Serial Port tiene el valor Serial Port 1 (Plugged In, In Use By 3rd Party Device)." src="./image29.webp" style="width:7.086614173228346in;height:3.437007874015748in" />
 
@@ -601,7 +614,7 @@ Abra la ventana de **Configuration>General>Alarm Reporting**. En el grupo "**3rd
 
 3.  **Serial port** – establezca “Serial Port 1 (Plugged In, In Use By 3rd Party Device)”.
 
-4.  Guarde la configuración y salgase de la aplicación.
+4.  Guarde la configuración y salga de la aplicación.
 
 #### HONEYWELL ADEMCO VISTA
 
@@ -621,7 +634,7 @@ Para que el panel de control envíe eventos a través del comunicador telefónic
 
 1.  Active el comunicador telefónico del panel PSTN.
 
-2.  Introduzca el número de teléfono receptor de la Centro de Monitoreo (se puede utilizar cualquier número de más de 4 dígitos. El *GT* recogerá y responderá cuando la central llama a cualquier número de teléfono).
+2.  Introduzca el número de teléfono receptor del Centro de Monitoreo (se puede utilizar cualquier número de más de 4 dígitos. El *GT* recogerá y responderá cuando la central llama a cualquier número de teléfono).
 
 3.  Elegir el modo DTMF.
 
@@ -650,7 +663,7 @@ Usando el teclado del panel de control ingrese a estas secciones y configúrelas
 
 - \*48 – utilice la configuración predeterminada, \*48 debe ajustarse a 7;
 
-- \*49 - Spit/ doble mensaje. \*49 debe ajustarse a 5;
+- \*49 - Split/ doble mensaje. \*49 debe ajustarse a 5;
 
 - \*50 – el retardo para el envío de eventos de alarma de robo (opcional). El valor por defecto es [2,0]. Con ella la transmisión de mensajes de evento se retrasa durante 30 segundos. Si desea que el mensaje se envíe de inmediato, ajuste [0,0].
 
@@ -662,7 +675,7 @@ Si desea utilizar el comunicador GT con el panel Honeywell Vista 48, configure l
 
 | **Sección** | **Datos** | **Sección** | **Datos** | **Sección** | **Datos** |
 |:--:|----|:--:|:--:|:--:|:--:|
-| \* 41 | 111 (# telefónico receptor) | \* 60 | 1 | \* 69 | 1 |
+| \* 41 | 1111 (# telefónico receptor) | \* 60 | 1 | \* 69 | 1 |
 | \* 42 | 1111 | \* 61 | 1 | \* 70 | 1 |
 | \* 43 | 1234 (número de cuenta panel) | \* 62 | 1 | \* 71 | 1 |
 | \* 44 | 1234 | \* 63 | 1 | \* 72 | 1 |
@@ -704,27 +717,27 @@ Programación del panel de control **Interlogix NX-4V2** (**NX-6V2, NX-8V2**) cu
 
 ### Agregar el sistema de seguridad a la aplicación Protegus2 
 
-Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema.
+Con Protegus2, los usuarios podrán controlar su sistema de alarmas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema.
 
 1\. Descargue y abra la aplicación Protegus2 o utilice la versión de navegador de internet: www.protegus.app:
 
 2.  Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
 
-!!! note "Nota"
+!!! warning "Importante"
     Al agregar GT a Protegus2, revise si:
     
     1.  La tarjeta SIM insertada ha sido activada y el código PIN ha sido
         ingresado o deshabilitado;
     
     2.  La servicio Protegus2 está activada. Podrá encontrar
-        información sobre como activar la nube en la sección 6.4 Ventana de
+        información sobre como activar la nube en la sección 6.5 Ventana de
         "Informes para Usuario".
     
     3.  La fuente de alimentación está conectada (el LED de "POWER" debe
         iluminarse de color verde);
     
     4.  El comunicador GT está conectado a la red móvil (el LED de
-        "NETWORK" de iluminarse de color verde y parpadear de color
+        "NETWORK" debe iluminarse de color verde y parpadear de color
         amarillo).
 3. De clic en "**Añadir nuevo sistema**" e ingrese el número de GT “**IMEI/Unique ID**”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "**Siguiente**".
 
@@ -736,10 +749,10 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 
 ### Configuraciones adicionales para armar/desarmar el sistema con la zona keyswitch 
 
-!!! note "Nota"
+!!! warning "Importante"
     La zona de panel de control, donde la salida del GT se encuentra
     conectada, tiene que ser establecida a modo de keyswitch.
-Siga las instrucciones de abajo si el panel de control no será controlado de forma directa, pero con la salida del GT PGM, prendiendo/apagando el panel de control de la zona de keyswitch.
+Siga las instrucciones de abajo si el panel de control se controlará con la salida PGM del GT, que activa/desactiva la zona keyswitch del panel de control.
 
 1.  Haga clic en el botón "**Continuar**".
 
@@ -773,6 +786,8 @@ Asegúrese de que la tarjeta SIM ha sido activada y funciona, antes de usarla.
 
 El comunicador se puede controlar mediante mensajes SMS.
 
+La estructura del mensaje es: Contraseña `[espacio]` Comando `[espacio]` Datos
+
 Utilice el código de administrador (puede ejecutar comandos: INFO, RESET, OUTPUTx) o el código de instalador (puede ejecutar comandos: INFO, OUTPUTx) como contraseña.
 
 #### Lista de comandos SMS
@@ -783,7 +798,7 @@ Utilice el código de administrador (puede ejecutar comandos: INFO, RESET, OUTPU
 | RESET |  | Reinicie el dispositivo. Por ejemplo: 123456 RESET |
 | OUTPUTx | ON | Prendiendo la salida, donde “x” identifica el número de salida (1 o 2). / Por ejemplo: 123456 OUTPUT1 ON |
 | OUTPUTx | OFF | Apagando la salida, donde “x” identifica el número de salida (1 o 2). / Por ejemplo: 123456 OUTPUT1 OFF |
-| OUTPUTx | PULSE tttt | Prendiendo la salida en modo de impulso, por el intervalo de tiempo especificado (seg). / “x” es el número de la salida, “tttt” es la duración del impulso en segundos, descrita en 4 dígitos. Por ejemplo: 123456 OUTPUT2 PULSE=0005 / (prenda salida OUT2 en modo impulso por 5 segundos.) |
+| OUTPUTx | PULSE=tttt | Prendiendo la salida en modo de impulso, por el intervalo de tiempo especificado (seg). / “x” es el número de la salida, “tttt” es la duración del impulso en segundos, descrita en 4 dígitos. Por ejemplo: 123456 OUTPUT2 PULSE=0005 / (prenda salida OUT2 en modo impulso por 5 segundos.) |
 
 Puede especificar los números de teléfono cuyos comandos recibirá y ejecutará el comunicador. La configuración del comunicador se describe en la sección 6.5 “Ventana de “Informes para usuario””, pestaña “Control por SMS”.
 
@@ -845,7 +860,7 @@ El comunicador se conecta a los terminales TIP/RING del panel de control.
 
 - **Protocolo de comunicación** – configurado en "**Dual tone**".
 
-- **Usar ID de cuenta del panel de control** – si el campo está marcado, el comunicador enviará mensajes con el número de objeto ingresado en el panel de сontrol.
+- **Usar ID de cuenta del panel de control** – si el campo está marcado, el comunicador enviará mensajes con el número de objeto ingresado en el panel de control.
 
 - **Esperar confirmación de CRA** – si este campo está marcado, luego de cada mensaje enviado, el comunicador esperará la confirmación del receptor IP de que el mensaje ha sido recibido. Si el comunicador no recibe un reconocimiento, no generará una señal de “kiss-off”. El comunicador telefónico de la central de alarma reenviará el mensaje si no recibe la señal de fin de comunicación.
 
@@ -863,7 +878,7 @@ El comunicador está conectado al bus del teclado o al bus serie del panel de co
 
 - **Control directo** – marque la casilla y el comunicador GT controlará directamente el panel de control. Este parámetro se muestra para paneles de intrusión con control directo. La sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclado o al puerto serie" describe cómo configurar paneles de control con control directo.
 
-- **Evento** - marque la casilla para que el comunicador envíe mensajes de eventos a la CRA ya Protegus2.
+- **Evento** - marque la casilla para que el comunicador envíe mensajes de eventos a la CRA y a Protegus2.
 
 - **Contraseña de descarga de PC** – para el control directo de los paneles de control de Paradox y Texecom, se debe ingresar un código de PC/UDL. El código debe coincidir con el código ingresado en el panel de control. La programación de paneles de control se describe en la sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclado o al puerto serie".
 
@@ -873,9 +888,9 @@ El comunicador está conectado al bus del teclado o al bus serie del panel de co
 
 <img alt="TrikdisConfig, ventana CRA informes, pestaña CRA ajustes. El modo del canal de comunicación principal, el modo del canal de reserva y el tipo de comunicación del segundo canal muestran Desactivar. Los campos TCP o UDP muestran TCP." src="./image45.webp" style="width:7.086614173228346in;height:3.338582677165354in" />
 
-Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. El canal de respaldo puede ser asignado para los primeros y segundos canales, los cuales serán usados cuando la conexión al canal primario es interrumpida.
+Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. Se puede asignar un canal de respaldo tanto al canal primario como al paralelo, que se usará cuando se interrumpa la conexión por el canal primario o por el paralelo.
 
-La comunicación está codificada y está protegida por una contraseña. El receptor TRIKDIS es requerido para recibir y enviar información de evento al software de monitoreo:
+La comunicación está codificada y está protegida por una contraseña. Se requiere un receptor TRIKDIS para recibir la información de los eventos y enviarla al software de monitoreo:
 
 - **Para conectarse a través de IP** – software receptor IPcom Windows/Linux, hardware IP/SMS receptor RL14.
 
@@ -895,7 +910,7 @@ La comunicación está codificada y está protegida por una contraseña. El rece
 
 **Grupo de opciones de “Segundo canal”**
 
-Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuando el segundo canal es habilitado, los eventos pueden ser enviados de forma simultanea por dos receptores (por ejemplo, CRA local y centralizado) Las opciones del canal paralelo son las mismas que las descritas anteriormente.
+Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuando el segundo canal es habilitado, los eventos pueden ser enviados de forma simultánea a dos receptores (por ejemplo, CRA local y centralizado). Las opciones del canal paralelo son las mismas que las descritas anteriormente.
 
 Grupo de opciones de “Modo del canal de reserva”
 
@@ -909,7 +924,7 @@ Habilite el modo de respaldo de canal para enviar eventos a través de canales d
 
 - **Periodo de prueba** – el período de envío de mensajes de prueba para verificar el canal de comunicación. Los mensajes de prueba se envían mediante códigos Contact ID y se transfieren al software de monitoreo.
 
-- **Periodo de ping IP** – período para enviar señales de ping PING internas. Estos mensajes se envían únicamente por el canal IP. El receptor no envía mensajes PING al software de monitoreo sin sobrecargarlo. El software de monitoreo recibe información solo cuando el receptor no recibe mensajes PING del comunicador dentro de un período de tiempo establecido.
+- **Periodo de ping IP** – período para enviar señales de ping PING internas. Estos mensajes se envían únicamente por el canal IP. El receptor no envía mensajes PING al software de monitoreo para no sobrecargarlo. El software de monitoreo recibe información solo cuando el receptor no recibe mensajes PING del comunicador dentro de un período de tiempo establecido.
 
 De manera predeterminada, el receptor enviará un mensaje de "Conexión perdida" al software de monitoreo después de que haya transcurrido tres veces el período de tiempo establecido para el mensaje PING del comunicador. Por ejemplo: si el período PING se establece en 3 minutos. El receptor transmitirá un mensaje de pérdida de comunicación después de 9 minutos.
 
@@ -918,6 +933,8 @@ Juntos, los mensajes PING mantienen una sesión de comunicación activa entre el
 - **Ir al canal de reserva después de... intentos** – indica el número de intentos fallidos al tratar de enviar el mensaje a través del canal primario. Si es dispositivo falla en la transmisión un número específico de veces, el dispositivo se conectará para transmitir el mensaje a través del canal de Respaldo.
 
 - **Volver a principal después** – ingrese el período de tiempo después del cual el comunicador GT intentará restablecer la comunicación y enviar mensajes a través del canal “Principal”.
+Los ajustes se muestran cuando el protocolo **DC-09_2007** o **DC-09_2012** está establecido en el campo **Protocolo** del canal de comunicación para enviar eventos a los receptores universales.
+
 - **Linea Núm.** – ingrese el número de línea en el receptor.
 
 - **Receptor Núm.** - ingrese el número del receptor.
@@ -932,7 +949,7 @@ El servicio Protegus permite a los usuarios monitorear y controlar remotamente e
 
 - **Activar conexión** – marque la casilla para habilitar el servicio Protegus2. El comunicador GT podrá intercambiar datos con la aplicación Protegus2. Con el programa TrikdisConfig podrás configurar tu comunicador de forma remota.
 
-- **Código de accesso a Protegus** – aquí puede cambiar la contraseña para conectarse al servidor de Protegus2 (por defecto esta es – 123456). Si la contraseña ha sido cambiada usted tendrá que reingresarla cuando agregue el sistema en la app de Protegus2. Esta es una medida de seguridad adicional. Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
+- **Código de acceso a Protegus** – aquí puede cambiar la contraseña de 6 dígitos para conectarse al servidor de Protegus2 (por defecto esta es – 123456). Si la contraseña ha sido cambiada usted tendrá que reingresarla cuando agregue el sistema en la app de Protegus2. Esta es una medida de seguridad adicional. Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
 
 - **Informes paralelos** – marque la casilla para que los mensajes se envíen simultáneamente a través del canal principal (al CRA) y a Protegus2.
 
@@ -942,7 +959,7 @@ El servicio Protegus permite a los usuarios monitorear y controlar remotamente e
 
 Las notificaciones sobre los eventos del sistema pueden ser transmitidas a los celulares de los usuarios a través de mensajes SMS o llamadas telefónicas.
 
-- **Nombre del objeto** – del nombre para el sistema en el cual se encuentra conectado el comunicador. Cada notificación SMS será transmitida con el nombre del objeto.
+- **Nombre del objeto** – dé un nombre al sistema al cual se encuentra conectado el comunicador. Cada notificación SMS será transmitida con el nombre del objeto.
 
 - **Lenguaje SMS** – seleccione el idioma requerido para las notificaciones SMS (los mensajes SMS pueden ser enviados en diferentes caracteres).
 
@@ -962,7 +979,7 @@ Puede enviar comando SMS al comunicador que controlará las funciones básicas d
 
 - “**Texto de Respuesta SMS**” – usted puede cambiar el texto del SMS que el dispositivo enviará cuando recibe un comando.
 
-- “**Números de teléfono para el control remoto**” – usted puede ingresar los números de teléfono para enviar comandos al dispositivo. El dispositivo recibirá y ejecutará estos comandos.
+- “**Números de teléfono para el control remoto**” – usted puede ingresar los números de teléfono desde los cuales el dispositivo aceptará y ejecutará comandos.
 
 !!! note "Nota"
     Si no se ingresó ni un número telefónico, el dispositivo aceptará
@@ -971,7 +988,7 @@ Puede enviar comando SMS al comunicador que controlará las funciones básicas d
     administrador o instalador en el comando SMS.
 ### Ventana de “Configuración de la red” 
 
-!!! note "Nota"
+!!! warning "Importante"
     1.  Asegúrese de que la tarjeta SIM ha sido activada y funciona, antes
         de usarla.
     
@@ -982,15 +999,15 @@ Puede enviar comando SMS al comunicador que controlará las funciones básicas d
 
 **Grupo de opciones de la “Tarjeta SIM”**
 
-- **Pin de la tarjeta SIM** – Ingrese el código PIN de la tarjeta SIM. Este código puede ser deshabilitado al insertar la tarjeta SIM en el celular.
+- **Pin de la tarjeta SIM** – Ingrese el código PIN de la tarjeta SIM. Este código puede ser deshabilitado al insertar la tarjeta SIM en un teléfono móvil y desactivar la solicitud del código PIN. Si la desactivó, deje el valor predeterminado en este campo.
 
-- **APN** – ingrese el APN (Nombre de Punto de Acceso). Es requerido para conectar el comunicador al internet. El APN puede ser encontrado en el sitio web del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+- **APN** – ingrese el APN (Nombre de Punto de Acceso). Es requerido para conectar el comunicador al internet. El APN puede ser encontrado en el sitio web del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
 
 - **Usuario, Contraseña** - contraseña: ingrese el nombre de usuario y la contraseña para APN si es necesario.
 
 - **SIM ICCID** – ingrese el número ICCID de la tarjeta SIM si desea que el comunicador funcione solo con esta tarjeta SIM.
 
-- **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor de dominio. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
+- **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor DNS. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.
 
 - **Preferred operator (Operador preferido)** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNS.
 
@@ -1010,13 +1027,13 @@ El comunicador tiene 2 terminales universales (entrada/salida). La tabla puede c
 
 Se pueden conectar sensores adicionales a las entradas del comunicador. Cuando se activa el sensor, el comunicador enviará un mensaje de evento. A la entrada se le asigna un código de Contact ID (SIA), que se enviará a CRA y Protegus2.
 
-- **Activar** – verifique los campos de eventos qué mensajes se enviarán a CRA y Protegus2.
+- **Activar** – marque los eventos cuyos mensajes se enviarán a la CRA y a Protegus2.
 
 - **E/R** – especifique la condición de envío del evento interno del comunicador (**Evento** o **Restaurar**).
 
-- **CID** – código de evento.
+- **CID** – ingrese el código de evento o deje el valor predeterminado. Este código se envía a la CRA y a Protegus2.
 
-- **SIA** - código de evento.
+- **SIA** – ingrese el código de evento o deje el valor predeterminado. Este código se envía a la CRA y a Protegus2.
 
 - **Part**. – especifique el número de área que se enviará cuando se active/restaurar un evento del comunicador interno.
 
@@ -1024,7 +1041,7 @@ Se pueden conectar sensores adicionales a las entradas del comunicador. Cuando s
 
 ### Ventana de “RS485 modules” 
 
-El comunicador se puede conectar a expansores iO-8 (agregando contraladas entradas/salidas adicionales). Los módulos conectados deben ser agregados en la tabla "Modules list" (Lista de módulos).
+El comunicador se puede conectar a expansores iO-8 (agregando entradas/salidas controladas adicionales). Los módulos conectados deben ser agregados en la tabla "Modules list" (Lista de módulos).
 
 Grupo de opciones de “Modules list”
 
@@ -1034,7 +1051,7 @@ Grupo de opciones de “Modules list”
 
 - **Tipo de Módulo** – seleccione el módulo que usted utiliza de la lista de módulos.
 
-- **Serial Núm.** – número compulsorio de 6 dígitos, el cual está indicado en la etiqueta en la cuja del módulo y en el paquete.
+- **Serial Núm.** – número de serie obligatorio de 6 dígitos, el cual está indicado en la etiqueta en la caja del módulo y en el paquete.
 
 Vaya a los **RS485 modules** → **Module 1**.
 
@@ -1060,11 +1077,11 @@ En la tabla se pueden asignar entradas de eventos de Contacto ID (SIA) y código
 
 - **E/R -** elija qué tipo de evento se enviará cuando se active la entrada, “**Evento**” o “**Restaurar**”.
 
-- **CID** – código de evento.
+- **CID** – asigne a la entrada el código de evento Contact ID.
 
-- **SIA** - código de evento.
+- **SIA** – asigne a la entrada el código de evento SIA.
 
-- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, la superficie es 91; si el número de módulo es 4, la superficie es 94.
+- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, el área es 91; si el número de módulo es 4, el área es 94.
 
 - **Zona -** establezca el número de zona para la entrada.
 
@@ -1074,13 +1091,15 @@ En la tabla se pueden asignar entradas de eventos de Contacto ID (SIA) y código
 
 - **E/R -** elija qué tipo de evento se enviará cuando se restaure la entrada, “**Restaurar**” o “**Evento**”.
 
-- **CID** – código de evento.
+- **CID** – asigne a la entrada el código de restauración Contact ID.
 
-- **SIA** - código de evento.
+- **SIA** – asigne a la entrada el código de restauración SIA.
 
-- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, la superficie es 91; si el número de módulo es 4, la superficie es 94.
+- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, el área es 91; si el número de módulo es 4, el área es 94.
 
 - **Zona -** establezca el número de zona para la entrada.
+
+- **Número de objeto** - al IN se le puede asignar un número de objeto, que será diferente del número de objeto del comunicador GT.
 
 - **Tipo de entrada -** seleccione el tipo de entrada (NO, NC o EOL).
 
@@ -1092,7 +1111,7 @@ Esta ventana le permitirá prender, apagar y modificar los mensajes internos env
 
 - **COMMUNICATION** – mensaje de falla de comunicación entre el panel de control y GT.
 
-- **POWER** – aviso de baja tensión de red.
+- **POWER** – aviso de baja tensión de alimentación.
 
 - **REMOTE_FINISHED** – mensaje sobre desconexión de configuración remota con TrikdisConfig.
 
@@ -1116,24 +1135,24 @@ Para restablecer el comunicador a la configuración de fábrica, presione el bot
 
 Otra forma de restaurar la configuración de fábrica.
 
-La fuente de alimentación está conectada al comunicador. Mantenga presionado el botón "REINICIO" en el tablero del comunicador durante 10 segundos hasta que los indicadores LED ("NETWORK", "POWER", "TROUBLE") se apaguen y el indicador LED "POWER" se encienda. Suelte el botón "REINICIO". Se han restablecido los ajustes de fábrica del comunicador.
+La fuente de alimentación está conectada al comunicador. Mantenga presionado el botón "RESET" en el tablero del comunicador durante 10 segundos hasta que los indicadores LED ("NETWORK", "POWER", "TROUBLE") se apaguen y el indicador LED "POWER" se encienda. Suelte el botón "RESET". Se han restablecido los ajustes de fábrica del comunicador.
 
 ## Configuración Remota 
 
-!!! note "Nota"
-    La configuración remota sólo funcionará sí:
+!!! warning "Importante"
+    La configuración remota sólo funcionará si:
     
     1.  La tarjeta SIM insertada ha sido activada y el código PIN ha sido
         ingresado o deshabilitado;
     
     2.  El servicio Protegus2 está activada. Podrá encontrar
-        información sobre como activar la nube en la sección 6.4 Ventana de
+        información sobre como activar la nube en la sección 6.5 Ventana de
         "Informes para Usuario";
     
     3.  La fuente de alimentación está conectada (el LED de "POWER" debe
         iluminarse de color verde);
     
-    4.  Estar registrado en la red (el LED de "NETWORK de iluminarse de
+    4.  Estar registrado en la red (el LED de "NETWORK" debe iluminarse de
         color verde y parpadear de color amarillo).
 1.  En su PC abra el software de configuración de TrikdisConfig.
 
@@ -1161,7 +1180,7 @@ Después de que la configuración y la instalación hayan sido completadas, llev
 
 2.  Asegúrese de que el evento llegue al CRA y/o sea recibido en la aplicación de Protegus2.
 
-3.  Active la entrada del comunicador y verifique que los usuarios reciban mensajes de eventos.
+3.  Active la entrada del comunicador y verifique que se reciba el evento correcto.
 
 4.  Active las salidas del comunicador de forma remota y asegúrese de que las salidas se activen y que los usuarios reciban mensajes de eventos.
 
@@ -1175,9 +1194,9 @@ Después de que la configuración y la instalación hayan sido completadas, llev
     Cuando el comunicador esté conectado a TrikdisConfig, el programa
     ofrecerá actualizar el firmware del dispositivo si es que hay alguna
     actualización disponible. Las actualizaciones requieren una conexión el
-    internet. / Si hay un antivirus instalado en su computadora, puede que
-    este bloquee la opción de actualización de firmware. En este caso usted
-    debe reconfigurar su software de antivirus.
+    internet. / El antivirus, el cortafuegos o una configuración
+    estricta del acceso a internet pueden bloquear la actualización
+    automática del firmware. En este caso usted debe reconfigurar su software de antivirus.
 El firmware del comunicador puede ser actualizado o cambiado de forma manual. Después de una actualización, el comunicador mantendrá cualquier opción establecida. Cuando escriba el firmware de forma manual, este puede ser cambiado a una versión más reciente o antigua. Para actualizar:
 
 1.  Abra ***TrikdisConfig**.*
@@ -1196,19 +1215,19 @@ El firmware del comunicador puede ser actualizado o cambiado de forma manual. De
 
 ## Requerimientos de Seguridad 
 
-El sistema de alarma de seguridad deberá ser instalado y mantenido por personal calificado.
+El comunicador deberá ser instalado y mantenido por personal calificado.
 
 Antes de la instalación, por favor lea con cuidado este manual, para poder evitar cualquier error que lleve al mal funcionamiento o incluso daño del equipo.
 
 Desconecte la fuente de alimentación antes de hacer cualquier conexión eléctrica.
 
-<img alt="Símbolo de un contenedor de basura con ruedas tachado (WEEE), que indica que el dispositivo debe desecharse por separado de los residuos domésticos." src="./image2.webp" style="width:0.34375in;height:0.38819444444444445in" />Los cambios, modificaciones o reparaciones no están autorizadas por el fabricante, y esto eliminará sus derechos a una garantía.
+<img alt="Símbolo de un contenedor de basura con ruedas tachado (WEEE), que indica que el dispositivo debe desecharse por separado de los residuos domésticos." src="./image2.webp" style="width:0.34375in;height:0.38819444444444445in" />Los cambios, modificaciones o reparaciones no autorizados por el fabricante anulan sus derechos de garantía.
 
 Por favor actúe de acuerdo a sus reglas locales y no se deshaga de su sistema de alarma sin uso o sus componentes con otro desecho normal de su casa.
 
 ## Anexo 
 
-El comunicador recibidos desde panel de control los códigos de Contacto ID convierte a códigos SIA.
+El comunicador convierte los códigos Contact ID que recibe del panel de control en códigos SIA.
 
 **Tabla de conversión de los códigos Contacto ID a código SIA**
 
@@ -1221,7 +1240,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Alarma de la estación manual en la zona: <z> | E115 | "FA" |
 | Pánico en la zona: <z> | E120 | "PA" |
 | Alarma de pánico por el usuario: <v> | E121 | "HA" |
-| Alarma de pánico en la zona: <z> | E122 | "HA" |
+| Alarma de pánico en la zona: <z> | E122 | "PA" |
 | Alarma de pánico en la zona: <z> | E123 | "PA" |
 | Alarma de pánico en la zona: <z> | E124 | "HA" |
 | Alarma de pánico en la zona: <z> | E125 | "HA" |
@@ -1234,14 +1253,14 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Tamper activo en la zona: <z> | E137 | "TA" |
 | Intrusión verificada en la zona: <z> | E139 | "BV" |
 | Alarma activa en la zona: <z> | E140 | "UA" |
-| Fallo del sistema (143) | E143 | "UA" |
+| Fallo del sistema (143) | E143 | "ET" |
 | Tamper activo en la zona: <z> | E144 | "TA" |
 | Tamper activo en la zona: <z> | E145 | "TA" |
 | Alarma activa en la zona: <z> | E146 | "BA" |
 | Alarma activa en la zona: <z> | E150 | "UA" |
 | Gas detectado en la zona: <z> | E151 | "GA" |
 | Pérdida de agua detectada en la zona: <z> | E154 | "WA" |
-| Foil Rotura detectado en la zona: <z> | E155 | "BA" |
+| Rotura de lámina detectada en la zona: <z> | E155 | "BA" |
 | Alta temperatura en el sensor: <n> | E158 | "KA" |
 | Baja temperatura en el sensor: <n> | E159 | "ZA" |
 | CO detectado en la zona: <z> | E162 | "GA" |
@@ -1293,7 +1312,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Desarmado diferido <v> usuario | E405 | "OR" |
 | Alarma cancelada por el usuario: <v> | E406 | "BC" |
 | Usuario <v> desarmó de forma remota | E407 | "OP" |
-| Usuario <v> armó rápido | E408 | "OP" |
+| Desarmado rápido | E408 | "OP" |
 | Desarmado remoto | E409 | "OS" |
 | Solicitud de devolución de llamada realizada por CRA | E411 | "RB" |
 | Descarga de datos realizada con éxito | E412 | "RS" |
@@ -1309,8 +1328,8 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Auto armado fallido | E455 | "CI" |
 | Armado parcial por el usuario: <v> | E456 | "CG" |
 | Violación de salida por usuario: <v> | E457 | "EE" |
-| Armado parcial por el usuario: <v> | E458 | "OR" |
-| Recent arm <v> user | E459 | "CR" |
+| El usuario <v> desarmó el sistema después de una alarma | E458 | "OR" |
+| Armado reciente, usuario: <v> | E459 | "CR" |
 | Introducido código incorrecto | E461 | "JA" |
 | Tiempo de auto-armado ampliado por usuario: <v> | E464 | "CE" |
 | Dispositivo deshabilitado (501) | E501 | "RL" |
@@ -1364,7 +1383,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | No más alarma en la zona: <z> | R150 | "UH" |
 | No más alarma de gas en la zona: <z> | R151 | "GH" |
 | No más alarma de pérdida de agua en la zona: <z> | R154 | "WH" |
-| Foil Rotura restaurado en la zona: <z> | R155 | "BH" |
+| Rotura de lámina restaurada en la zona: <z> | R155 | "BH" |
 | La temperatura se ha normalizado en el sensor: <n> | R158 | "KH" |
 | La temperatura se ha normalizado en el sensor: <n> | R159 | "ZH" |
 | No más alarma de CO en la zona: <z> | R162 | "GH" |
@@ -1378,7 +1397,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | No más fallo en batería (309) | R309 | "YR" |
 | Falla de tierra restablecido | R310 | "UR" |
 | No más fallo en batería (311) | R311 | "YR" |
-| Restaurar la sobrecarga de corriente de la fuente de alimentación (312) | R312 | "YQ" |
+| No más sobrecarga en fuente de alimentación (312) | R312 | "YQ" |
 | No más fallo en Sirena/Relé | R320 | "RO" |
 | No más fallo del sistema (321) | R321 | "YH" |
 | No más fallo del sistema (330) | R330 | "ER" |
@@ -1408,14 +1427,14 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Usuario <v> armó el sistema | R401 | "CL" |
 | Armado automático | R403 | "CA" |
 | Usuario <v> armó de forma remota | R407 | "CL" |
-| Desarmado rápido | R408 | "CL" |
+| Armado rápido | R408 | "CL" |
 | Armado remoto | R409 | “CS” |
 | Usuario <v> armó el modo Stay | R441 | "CG" |
 | Usuario <v> armó demasiado pronto | R451 | “CK” |
 | Usuario <v> desarmó el sistema demasiado tarde | R452 | “CJ” |
-| Usuario <v> Falló al cerrar | R454 | “CI” |
+| Usuario <v> Falló al abrir | R454 | “CI” |
 | Armado parcial por el usuario: <v> | R456 | "CG" |
-| Recent disarm <v> user | R459 | “CR” |
+| Desarmado reciente, usuario: <v> | R459 | “CR” |
 | Dispositivo habilitado (501) | R501 | "RG" |
 | Dispositivo habilitado (520) | R520 | "RC" |
 | Sensor inalámbrico habilitado en la zona: <z> (552) | R552 | "YK" |

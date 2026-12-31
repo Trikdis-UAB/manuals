@@ -12,7 +12,15 @@ El comunicador puede transmitir información de eventos completos al CRA.
 
 El comunicador funciona con la aplicación Protegus. Los usuarios pueden controlar su sistema de alarma de forma remota y recibir notificaciones acerca de eventos. Protegus aplicación, funciona con todos los paneles de control de distintos fabricantes, a la que está conectado el comunicador. El comunicador puede transmitir notificaciones de eventos a la Central Receptora de Alarmas y trabajar con Protegus simultáneamente.
 
+Los comunicadores celulares G16T están certificados según la norma EN50131, Grado 4, el nivel de seguridad más alto.
+
 **Características**
+
+Se conecta al comunicador telefónico del panel de control:
+
+- El comunicador se conecta al comunicador telefónico del panel de control con 2 o 4 hilos.
+
+- Con 4 hilos se supervisa la línea telefónica entre el panel de control y el comunicador.
 
 Envía eventos al receptor en una CRA:
 
@@ -59,7 +67,7 @@ Envía eventos al receptor en una CRA:
 
 - 2 entradas, tipo seleccionable: NC; NO; NC / EOL; NO / EOL; NC / DEOL; NO / DEOL.
 
-- Añada controlable entradas y salidas adicionales con expansores iO cableados e inalámbricos.
+- Añada entradas y salidas controlables adicionales con expansores iO cableados e inalámbricos.
 
 **Configuración rápida:**
 
@@ -92,7 +100,7 @@ Este manual se aplica a estos modelos G16T:
 | Frecuencias módem 3G | 800 /​ 850 /​ 900 /​ 1900 /​ 2100 MHz |
 | Frecuencias de módem 4G | Depende de la región |
 | Fuente de alimentación | 10-18 V DC |
-| Consumo actual | 60-100 mA (en modo espera) /​ Hasta 250 mA (durante el envío de datos) |
+| Consumo de corriente | 60-100 mA (en modo espera) /​ Hasta 250 mA (durante el envío de datos) |
 | Protocolos de transmisión | TRK, DC-09_2007, DC-09_2012, TL150 |
 | Cifrado de mensajes | AES 128 |
 | Modificación de los ajustes | Con el software de configuración TrikdisConfig de forma remota o local a través del puerto USB Mini-B /​ Remotamente con mensajes SMS |
@@ -120,7 +128,7 @@ Este manual se aplica a estos modelos G16T:
 
 | Terminal | Descripción |
 |----------|-------------|
-| + DC | /​ + 18 V fuente de alimentación |
+| + DC | +10 V/+18 V fuente de alimentación |
 | -DC | 0 V fuente de alimentación |
 | TIP | Terminal para conectar con panel de control TIP terminal |
 | RING | Terminal para conectar con panel de control RING terminal |
@@ -191,7 +199,7 @@ Este manual se aplica a estos modelos G16T:
     4.  Antena celular con buena recepción si la cobertura de la red en la
         zona es pobre.
     
-    5.  Tarjeta Nano-SIM activada (Se apaga la solicitud de código PIN).
+    5.  Tarjeta Nano-SIM activada (la solicitud de código PIN puede desactivarse).
     
     6.  Manual de instalación del panel de control de seguridad, a la que se
         conecta el comunicador.
@@ -205,7 +213,7 @@ Este manual se aplica a estos modelos G16T:
 
 <img alt="Tres dibujos lineales muestran cómo abrir la cubierta del G16 con un desatornillador de cabeza plana: hacer palanca en la pestaña frontal de la cubierta, luego en el cierre lateral, y un detalle del conector USB Mini-B interno." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
-3.  Utilizando el cable USB Mini-B G16T conecte al ordenador.
+3.  Utilizando el cable USB Mini-B, conecte el G16T al ordenador.
 
 4.  Ejecutar TrikdisConfig. El software reconocerá automáticamente que el comunicador está conectado y se abrirá una ventana para la configuración.
 
@@ -237,9 +245,9 @@ Después de terminar la configuración, haga clic en el botón **Escribir [F5]**
     Para obtener más información acerca de otros ajustes en G16T
     TrikdisConfig véase el capítulo **6 Descripción de la ventana
     TrikdisConfig.**
-!!! note "Nota"
+!!! warning "Importante"
     No se olvide de activar comunicador telefónico del panel de control y
-    configurarlo correctamente, por lo que el panel enviaría a los eventos.
+    configurarlo correctamente, para que el panel envíe los eventos.
     Configuración del panel de control se describe en el capítulo **4
     Programación del panel de control**.
 ### Ajustes para la conexión con la Central Receptora de Alarmas 
@@ -292,9 +300,9 @@ Después de terminar la configuración, haga clic en **Escribir [F5**] y descone
     Para obtener más información acerca de otros ajustes en ***G16T
     TrikdisConfig*** véase el capítulo **6 Descripción de la ventana
     TrikdisConfig.**
-!!! note "Nota"
+!!! warning "Importante"
     No se olvide de activar comunicador telefónico del panel de control y
-    configurarlo correctamente, por lo que el panel enviaría a los eventos.
+    configurarlo correctamente, para que el panel envíe los eventos.
     Configuración del panel de control se describe en el capítulo **4
     "Programación del panel de control"**.
 ## Proceso de Instalación 
@@ -303,7 +311,7 @@ Después de terminar la configuración, haga clic en **Escribir [F5**] y descone
 
 2.  Retire la placa PCB.
 
-3.  Fije la parte inferior para el lugar adecuado para poner los tornillos.
+3.  Fije la parte inferior en un lugar adecuado con tornillos.
 
 4.  Coloque la placa PCB de nuevo en la caja, inserte terminal de contacto.
 
@@ -355,9 +363,9 @@ Siga estos esquemas si el panel de control se armará/desarmará con la salida P
     configurarse en **Control remoto** (configuración predeterminada).
 ### Diagramas esquemáticos para las entradas de cableado 
 
-El comunicador tiene dos terminales de entrada (IN1, IN2) para la conexión de circuitos de NO, NC, NO / EOL, C / EOL, NO / DEOL, NC / DEOL. La configuración por defecto de entrada - NO. Otro tipo de entrada se puede ajustar en la ventana de **Ajustes del sistema TrikdisConfig -> Tipo de entrada IN.**
+El comunicador tiene dos terminales de entrada (IN1, IN2) para la conexión de circuitos de NO, NC, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL. La configuración por defecto de entrada - NO. Otro tipo de entrada se puede ajustar en la ventana de **Ajustes del sistema TrikdisConfig -> Tipo de entrada IN.**
 
-Conecte la entrada de acuerdo con el tipo de entrada seleccionada (NO, NC, NO / EOL, C / EOL, NO / DEOL, NC / DEOL), como se muestra en los esquemas a continuación:
+Conecte la entrada de acuerdo con el tipo de entrada seleccionada (NO, NC, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL), como se muestra en los esquemas a continuación:
 
 #### Normalmente abierto (NA)
 
@@ -468,7 +476,7 @@ Usando el teclado del panel de control ingrese a estas secciones y configúrelas
 
 - \*48 – utilice la configuración predeterminada, \*48 debe ajustarse a 7;
 
-- \*49 - Spit/ doble mensaje. \*49 debe ajustarse a 5;
+- \*49 - Split/ doble mensaje. \*49 debe ajustarse a 5;
 
 - \*50 – el retardo para el envío de eventos de alarma de robo (opcional). El valor por defecto es [2,0]. Con ella la transmisión de mensajes de evento se retrasa durante 30 segundos. Si desea que el mensaje se envíe de inmediato, ajuste [0,0].
 
@@ -478,7 +486,7 @@ Si desea utilizar el comunicador G16T con el panel Honeywell Vista 48, configure
 
 | Sección | Datos                         | Sección | Datos | Sección | Datos |
 |:-------:|-------------------------------|:-------:|:-----:|:-------:|:-----:|
-|  \* 41  | 111 (# telefónico receptor)   |  \* 60  |   1   |  \* 69  |   1   |
+|  \* 41  | 1111 (# telefónico receptor)   |  \* 60  |   1   |  \* 69  |   1   |
 |  \* 42  | 1111                          |  \* 61  |   1   |  \* 70  |   1   |
 |  \* 43  | 1234 (número de cuenta panel) |  \* 62  |   1   |  \* 71  |   1   |
 |  \* 44  | 1234                          |  \* 63  |   1   |  \* 72  |   1   |
@@ -494,7 +502,7 @@ Cuando todos los ajustes necesarios están configurados, es necesario salir del 
 
 ### Añadiendo el sistema de seguridad a la aplicación Protegus2 
 
-Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema. Protegus2 funciona con sistemas de seguridad de otras marcas, que soportan el comunicador G16T.
+Con Protegus2, los usuarios podrán controlar su sistema de alarmas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema. Protegus2 funciona con sistemas de seguridad de otras marcas, que soportan el comunicador G16T.
 
 1.  Descargue y abra la aplicación Protegus2 o utilice la versión de navegador de internet: [www.protegus.app](https://www.protegus.app):
 
@@ -519,10 +527,10 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
     1.  La tarjeta SIM insertada ha sido activada y el código PIN ha sido
         ingresado o deshabilitado;
     
-    2.  La fuente de alimentación está conectada (el LED de "PODER" debe
+    2.  La fuente de alimentación está conectada (el LED de "POWER" debe
         iluminarse de color verde);
     
-    3.  Estar registrado en la red (el LED de "NETWORK de iluminarse de
+    3.  Estar registrado en la red (el LED de "NETWORK" debe iluminarse de
         color verde y parpadear de color amarillo);
     
     4.  La servicio Protegus2 está activada. Podrá encontrar
@@ -531,7 +539,7 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
         **xxxxxx  CONNECT  PROTEGUS=ON,  APN=INTERNET**.
     
     Si el LED de "NETWORK" o "DATA" se ilumina de color amarillo, el
-    producto a fallado en su intento de conexión con la red celular y/o
+    producto ha fallado en su intento de conexión con la red celular y/o
     Protegus2.
 3.  De clic en "Añadir nuevo sistema" e ingrese el número de *G16T* “IMEI/Unique ID”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "Siguiente".
 
@@ -546,7 +554,7 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 !!! warning "Importante"
     La zona de panel de control, donde la salida del G16T se encuentra
     conectada, tiene que ser establecida a modo de keyswitch.
-Siga las instrucciones de abajo si el panel de control no será controlado de forma directa, pero con la salida del G16T PGM, prendiendo/apagando el panel de control de la zona de keyswitch.
+Siga las instrucciones de abajo si el panel de control se controlará con la salida PGM del G16T, que activa/desactiva la zona keyswitch del panel de control.
 
 1.  Haga clic en el botón "**Continuar**".
 
@@ -580,7 +588,7 @@ Puede configurar remotamente y controlar el comunicador con mensajes SMS.
 
 La estructura del mensaje es: *Password* `[space]` *Command* `[space]` *Data*.
 
-Use el **Código de Administrador** para obtener información *INFO, RESET, OUTPUT1, CONNECT*, y el **Código de Instalador** para obtener información *INFO, RESET, OUTPUT1.*
+Use el **Código de Administrador** como contraseña para los comandos *INFO, RESET, OUTPUT1, CONNECT*, y el **Código de Instalador** para los comandos *INFO, RESET, OUTPUT1.*
 
 #### Lista de comandos SMS
 
@@ -598,7 +606,7 @@ Use el **Código de Administrador** para obtener información *INFO, RESET, OUTP
 | CONNECT | APN=Internet | Establecer nombre APN. Ej.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Establecer usuario APN. Ej.:: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Establecer una contraseña de APN. Ej.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Desactiva la interfaz de línea fija (1 - Activo; 2 - Inactivo). / Ej.: 123456 CONNECT CP=2 |
+| CONNECT | CP= | Activar o desactivar la interfaz de línea fija DTMF (1 - Desactivada; 2 - Activada). / Ej.: 123456 CONNECT CP=2 |
 
 Puede restringir los números de teléfono desde los cuales el comunicador aceptará los comandos. Consulte el capítulo **6.4 ventana “Informes para usuarios”**, pestaña "**Control por SMS**".
 
@@ -616,13 +624,13 @@ Después de conectar G16T y haciendo clic en **Leer [F4]**, TrikdisConfig propor
 | Estado | Condición de uso |
 | Dispositivo | tipo de dispositivo (G16T debe ser mostrada) |
 | SN | Número de serie del dispositivo |
-| BL | versión del navegador |
+| BL | versión del cargador de arranque |
 | FW | versión del firmware del dispositivo |
 | HW | versión de hardware del dispositivo |
 | Estado | La conexión con el tipo de programa (a través de USB o remoto) |
 | Administrador | Nivel de acceso (que se muestra después de código de acceso es aprobado) |
 
-Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, que se establecen en G16T. Establecerá los ajustes necesarios de acuerdo con las descripciones de las ventanas del TrikdisConfig las cuales se dan a continuación.
+Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, que se establecen en G16T. Establezca los ajustes necesarios de acuerdo con las descripciones de las ventanas del TrikdisConfig las cuales se dan a continuación.
 
 ### Ventana de “Ajustes del sistema” 
 
@@ -632,7 +640,7 @@ Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, 
 
 - **Número de objeto** - si van a enviar los eventos al CRA (Central Receptora de Alarmas), introduzca el número de cuenta proporcionado por el CRA (4 caracteres número hexadecimales, 0-9, A-F. **No utilice números de objeto FFFE, FFFF**.).
 
-- **Usar ID de cuenta del panel de control** - Si se selecciona la casilla, el comunicador enviará con eventos no con el valor establecido en el campo ID de objeto, pero la ID de cuenta ingresada en el panel.
+- **Usar ID de cuenta del panel de control** - Si se selecciona la casilla, el comunicador enviará los eventos con la ID de cuenta ingresada en el panel, y no con el valor establecido en el campo ID de objeto.
 
 - **Esperar confirmación de CRA** - Si se selecciona la casilla, después de enviar cada evento, el comunicador esperará el recibo del receptor de IP, que ha recibido correctamente el mensaje de evento. Si el comunicador no recibe la señal de recibo, no formará la señal de finalización de la comunicación (kiss-off). Después de no recibir el mensaje de Kiss-off, el comunicador telefónico del panel de control transmitirá repetidamente el mensaje del evento.
 
@@ -640,9 +648,9 @@ Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, 
 
 - **Frecuencia de tono de marcado** - Frecuencia en la que el G16T comunica con el comunicador telefónico de panel de control.
 
-- **Supervisión de línea**- si se selecciona esta casilla, se supervisará la conexión de línea fija entre el panel de control y comunicador. Para la supervisión de trabajo, el comunicador telefónico del panel de control tiene que estar conectado con el G16T con 4 hilos (véase el capítulo **3.1 “Cableado del comunicador al panel de control de seguridad”**).
+- **Supervisión de línea**- si se selecciona esta casilla, se supervisará la conexión de línea fija entre el panel de control y comunicador. Para que la supervisión funcione, el comunicador telefónico del panel de control tiene que estar conectado con el G16T con 4 hilos (véase el capítulo **3.1 “Cableado del comunicador al panel de control de seguridad”**).
 
-- **Tipo de entrada IN1-IN2** - seleccionar el tipo de entrada de la lista (NO, NC, NO / EOL, C / EOL, NO / DEOL, NC / DEOL).
+- **Tipo de entrada IN1-IN2** - seleccionar el tipo de entrada de la lista (NO, NC, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL).
 
 - **Salida OUT1** - seleccione el modo de operación de salida de la lista.
 
@@ -758,13 +766,13 @@ El servicio Protegus permite a los usuarios monitorear y controlar de forma remo
 
 Puede configurar para que los clientes estén informados de los eventos con mensajes SMS o una llamada.
 
-- **Nombre del objeto**- de nombre a sistema, al que está conectado el comunicador. Cada mensaje SMS será enviado con el nombre del objeto.
+- **Nombre del objeto** - dé un nombre al sistema, al que está conectado el comunicador. Cada mensaje SMS será enviado con el nombre del objeto.
 
-- **Lenguaje SMS** – elija el idioma de los mensajes SMS (Los mensajes SMS se pueden enviar con varios personajes).
+- **Lenguaje SMS** – elija el idioma de los mensajes SMS (Los mensajes SMS se pueden enviar con caracteres especiales de cada idioma).
 
 - **Números de teléfono para informes por SMS / llamadas** - Puede introducir hasta 4 números de teléfono de los usuarios, que recibirán mensajes de eventos SMS o llamadas. Los números de teléfono deben comenzar con el código de país, por ejemplo + 370xxxxxxxx, 00370xxxxxxxx o 370xxxxxxxx.
 
-- **Nombre del área, Nombre de usuario, Nombre de zona** - cada usuario, una zona o área pueden tener un nombre que se utiliza en los mensajes SMS de eventos. Introduzca el usuario, la zona o el número de región de la tabla correspondiente e introduzca el nombre junto al número.
+- **Nombre del área, Nombre de usuario, Nombre de zona** - cada usuario, una zona o área pueden tener un nombre que se utiliza en los mensajes SMS de eventos. Introduzca el número de área, usuario o zona en la tabla correspondiente e introduzca el nombre junto al número.
 
 - **Tabla de eventos CID** - puede cambiar a qué números de teléfono se enviarán mensajes SMS o se realizarán llamadas sobre cada uno de los eventos enumerados.
 
@@ -787,7 +795,7 @@ Puede enviar un comando SMS al comunicador que controlará la salida o cambiará
     del administrador o instalador en el comando SMS.
 ### Ventana “Tarjeta SIM” 
 
-!!! note "Nota"
+!!! warning "Importante"
     1\. Asegúrese de que la tarjeta SIM esté activada y funcionando, antes
     de usarla. / 2. Si va a utilizar la conexión a Internet móvil para
     enviar eventos a través del canal IP al receptor de la CRA o para
@@ -801,9 +809,9 @@ Puede enviar un comando SMS al comunicador que controlará la salida o cambiará
 
 - **APN** - introducir APN (Access Point Name). Es necesario para conectar el comunicador a internet. APN se puede encontrar en la página web del operador de la tarjeta SIM (“Internet” es universal y funciona en las redes de muchos operadores).
 
-- **Usuario** - contraseña: ingrese el nombre de usuario y la contraseña para APN si es necesario.
+- **Usuario** - ingrese el nombre de usuario para APN si es necesario.
 
-- **Contraseña** - si es necesario, introduzca el nombre de usuario (login) y una contraseña para la conexión a internet.
+- **Contraseña** - ingrese la contraseña para APN si es necesario.
 
 - **Prohibir la conexión cuando se detecta roaming** - se puede utilizar esta función cuando el sistema de seguridad está instalado cerca de la frontera del país. Esta función evita que el comunicador pueda operar en la red móvil del otro país.
 
@@ -817,7 +825,7 @@ Puede enviar un comando SMS al comunicador que controlará la salida o cambiará
 
 - **Tipo de módulo** - seleccione de la lista el módulo que está conectado al comunicador a través de RS485.
 
-- **Serial Núm. -**introduzca el número de serie del módulo (6 dígitos), que se indica en las etiquetas adhesivas en caso y el embalaje del módulo.
+- **Serial Núm. -**introduzca el número de serie del módulo (6 dígitos), que se indica en las etiquetas adhesivas de la caja y del embalaje del módulo.
 
 Después de seleccionar el módulo conectado, introduzca su número de serie, pulse el botón **Escribir [F5**]. Cuando el cambio se escribe, desconecte el cable USB Mini-B desde el comunicador. Espere un minuto (el comunicador tiene que registrar el módulo conectado). Conecte el cable USB Mini-B para el comunicador. Haga clic en el botón **Leer [F4].** Vaya a los **RS485 modules→ Módulo.**
 
@@ -829,13 +837,13 @@ Después de agregar el expansor al comunicador como se describe anteriormente, e
 
 <img alt="TrikdisConfig, ventana «RS485 modules», pestaña «Module 1», ajustes de «Expansor iO-8». Aparecen el campo «Serial Núm.», «Recuento de entrada» 3 y «Mostrar ID de objeto» sin marcar. En la tabla de incidentes, BUS_FAULT tiene CID 333; INPUT1, INPUT2 e INPUT3 tienen CID 130 y tipo NO. Todos usan la partición 91; las entradas corresponden a las zonas 001–003 y cada incidente tiene el mismo código CID de restauración." src="./image40.webp" style="width:7.082677165354331in;height:2.5511811023622046in" />
 
-Expansor iO-8 tiene 8 contactos (salida/entrada) terminales universales.
+Expansor iO-8 tiene 8 contactos (salida/entrada) terminales universales. Se pueden conectar hasta cuatro expansores iO-8.
 
 - **Recuento de entrada** - seleccionar qué número de contactos de conexión se debe establecer en el modo de entrada (IN). El resto de los contactos de conexión se convertirá en salidas (OUT).
 
 Las salidas se configuran directamente en la aplicación Protegus.
 
-En la tabla de entradas se pueden asignar eventos Contact ID y recuperar los códigos. Una vez que se activa una entrada, el comunicador enviará un evento con el código de evento a una CRA y a la aplicación Protegus.
+En la tabla de entradas se pueden asignar eventos Contact ID y códigos de restauración. Una vez que se activa una entrada, el comunicador enviará un evento con el código de evento a una CRA y a la aplicación Protegus.
 
 **Código del incidente del ID de contacto:**
 
@@ -865,7 +873,7 @@ En la tabla de entradas se pueden asignar eventos Contact ID y recuperar los có
 
 - **Tipo de entrada** - seleccionar el tipo de la entrada (NO o NC).
 
-Para que los clientes reciban mensajes SMS o llamadas acerca de detonantes de entrada, ingrese el código Contact ID que se asigna para entrada en la tabla en la pestaña **Informes para usario → Imformes por SMS y llamadas.**
+Para que los clientes reciban mensajes SMS o llamadas acerca de detonantes de entrada, ingrese el código Contact ID que se asigna para entrada en la tabla en la pestaña **Informes para usuario → Informes por SMS y llamadas.**
 
 #### Ventana de configuración del Expansor iO
 
@@ -881,7 +889,7 @@ Salida de relé puede ser controlada de acuerdo con condiciones lógicas (SI / E
 
 - **Min ◦C (T2)**- cuando la temperatura es inferior a este valor, se generará un mensaje de evento. Para que se genere un mensaje de evento, se debe activar en la tabla.
 
-En la tabla de entradas se pueden asignar eventos Contacto ID y recuperar los códigos. Una vez que se activa una entrada, el comunicador enviará un evento con el código de evento a una CRA y a la aplicación Protegus. Configure como se describe en la página anterior acerca de la ventana **configuración del expansor iO-8.**
+En la tabla de entradas se pueden asignar eventos Contacto ID y códigos de restauración. Una vez que se activa una entrada, el comunicador enviará un evento con el código de evento a una CRA y a la aplicación Protegus. Configure como se describe en la página anterior acerca de la ventana **configuración del expansor iO-8.**
 
 #### Ventana de configuración del módulo WiFi *W485*
 
@@ -931,7 +939,7 @@ En la tabla, puede asignar el evento de Contacto ID y códigos de restauración 
 
 <img alt="TrikdisConfig, ventana «Resumen del incidente»: lista de eventos internos con casillas de activación y códigos CID. COMMUNICATION, CID 350, desactivado; IN1_ALARM, 130; IN1_TAMPER, 144; IN2_ALARM, 130; IN2_TAMPER, 144; PING, 760; POWER, 302; REMOTE_FINISHED, 412; REMOTE_STARTED, 411; START, 700; TEST, 602. La partición es 99 y la zona 999, salvo los eventos IN1 e IN2, cuyas zonas son 001 y 002." src="./image44.webp" style="width:7.082677165354331in;height:2.5708661417322833in" />
 
-En esta ventana, puede activar, desactivar o cambiar los mensajes de eventos internos enviados por el dispositivo. Después de activar el evento interno en esta ventana, no se enviará independientemente de otras configuraciones.
+En esta ventana, puede activar, desactivar o cambiar los mensajes de eventos internos enviados por el dispositivo. Después de desactivar el evento interno en esta ventana, no se enviará independientemente de otras configuraciones.
 
 - **COMMUNICATION** - mensaje sobre error de conexión entre el panel de control y G16T, cuando la supervisión de línea está activada.
 
@@ -956,7 +964,7 @@ En esta ventana, puede activar, desactivar o cambiar los mensajes de eventos int
     ir a **Informes CRA -> Ajustes -> Periodo de prueba.**
 - **Activar** - cuando se selecciona, el envío de mensajes está habilitado.
 
-Puede cambiar cada contacto de evento con un código de identificación, y también el número de zona y partición.
+Puede cambiar el código Contact ID de cada evento, y también el número de zona y partición.
 
 ### Restauración de la configuración de fábrica 
 
@@ -1007,11 +1015,11 @@ Cuando la configuración y la instalación está completa, realice una comprobac
 
 1.  Asegúrese de que el evento llega al CRA y o se recibe en la aplicación Protegus.
 
-2.  Para probar la entrada del comunicador, desencadene y asegúrese de recibir el evento correcto.
+2.  Para probar las entradas del comunicador, actívelas y asegúrese de recibir el evento correcto.
 
 3.  Para probar las salidas del comunicador, active de forma remota y compruebe su funcionamiento.
 
-4.  Si el panel de control será controlado de forma remota, arme/desarmarme el sistema de seguridad de forma remota mediante el uso de la aplicación Protegus.
+4.  Si el panel de control será controlado de forma remota, arme/desarme el sistema de seguridad de forma remota mediante el uso de la aplicación Protegus.
 
 ## Actualización manual del Firmware 
 
@@ -1022,7 +1030,7 @@ Cuando la configuración y la instalación está completa, realice una comprobac
     software antivirus, el firewall o el acceso estricto a la configuración
     de Internet pueden bloquear las actualizaciones automáticas del
     firmware.
-El firmware G16T se puede actualizar o cambiar también de forma manual. Después de una actualización, todos los ajustes establecidos previamente permanecerán. Al escribir el firmware de forma manual, se puede cambiar a una versión más reciente o más. Para actualizar:
+El firmware G16T se puede actualizar o cambiar también de forma manual. Después de una actualización, todos los ajustes establecidos previamente permanecerán. Al escribir el firmware de forma manual, se puede cambiar a una versión más reciente o anterior. Para actualizar:
 
 1.  Ejecutar TrikdisConfig.
 
@@ -1056,7 +1064,7 @@ Por favor, cumpla con la normativa local y no deseche su sistema de alarma inope
 
 ## Anexo
 
-El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibidos desde panel de alarma los códigos de Contacto ID convierte a códigos SIA.
+El comunicador puede funcionar con un receptor SUR-GARD. El comunicador convierte los códigos Contact ID que recibe del panel de alarma en códigos SIA.
 
 **Tabla de conversión de los códigos Contacto ID a código SIA**
 
@@ -1069,7 +1077,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Alarma de la estación manual en la zona: <z> | E115 | "FA" |
 | Pánico en la zona: <z> | E120 | "PA" |
 | Alarma de pánico por el usuario: <v> | E121 | "HA" |
-| Alarma de pánico en la zona: <z> | E122 | "HA" |
+| Alarma de pánico en la zona: <z> | E122 | "PA" |
 | Alarma de pánico en la zona: <z> | E123 | "PA" |
 | Alarma de pánico en la zona: <z> | E124 | "HA" |
 | Alarma de pánico en la zona: <z> | E125 | "HA" |
@@ -1082,14 +1090,14 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Tamper activo en la zona: <z> | E137 | "TA" |
 | Intrusión verificada en la zona: <z> | E139 | "BV" |
 | Alarma activa en la zona: <z> | E140 | "UA" |
-| Fallo del sistema (143) | E143 | "UA" |
+| Fallo del sistema (143) | E143 | "ET" |
 | Tamper activo en la zona: <z> | E144 | "TA" |
 | Tamper activo en la zona: <z> | E145 | "TA" |
 | Alarma activa en la zona: <z> | E146 | "BA" |
 | Alarma activa en la zona: <z> | E150 | "UA" |
 | Gas detectado en la zona: <z> | E151 | "GA" |
 | Pérdida de agua detectada en la zona: <z> | E154 | "WA" |
-| Foil Rotura detectado en la zona: <z> | E155 | "BA" |
+| Rotura de lámina detectada en la zona: <z> | E155 | "BA" |
 | Alta temperatura en el sensor: <n> | E158 | "KA" |
 | Baja temperatura en el sensor: <n> | E159 | "ZA" |
 | CO detectado en la zona: <z> | E162 | "GA" |
@@ -1141,7 +1149,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Desarmado diferido <v> usuario | E405 | "OR" |
 | Alarma cancelada por el usuario: <v> | E406 | "BC" |
 | Usuario <v> desarmó de forma remota | E407 | "OP" |
-| Usuario <v> armó rápido | E408 | "OP" |
+| Desarmado rápido | E408 | "OP" |
 | Desarmado remoto | E409 | "OS" |
 | Solicitud de devolución de llamada realizada por CRA | E411 | "RB" |
 | Descarga de datos realizada con éxito | E412 | "RS" |
@@ -1157,8 +1165,8 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Auto armado fallido | E455 | "CI" |
 | Armado parcial por el usuario: <v> | E456 | "CG" |
 | Violación de salida por usuario: <v> | E457 | "EE" |
-| Armado parcial por el usuario: <v> | E458 | "OR" |
-| Recent arm <v> user | E459 | "CR" |
+| El usuario <v> desarmó el sistema después de una alarma | E458 | "OR" |
+| Armado reciente, usuario: <v> | E459 | "CR" |
 | Introducido código incorrecto | E461 | "JA" |
 | Tiempo de auto-armado ampliado por usuario: <v> | E464 | "CE" |
 | Dispositivo deshabilitado (501) | E501 | "RL" |
@@ -1212,7 +1220,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | No más alarma en la zona: <z> | R150 | "UH" |
 | No más alarma de gas en la zona: <z> | R151 | "GH" |
 | No más alarma de pérdida de agua en la zona: <z> | R154 | "WH" |
-| Foil Rotura restaurado en la zona: <z> | R155 | "BH" |
+| Rotura de lámina restaurada en la zona: <z> | R155 | "BH" |
 | La temperatura se ha normalizado en el sensor: <n> | R158 | "KH" |
 | La temperatura se ha normalizado en el sensor: <n> | R159 | "ZH" |
 | No más alarma de CO en la zona: <z> | R162 | "GH" |
@@ -1226,7 +1234,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | No más fallo en batería (309) | R309 | "YR" |
 | Falla de tierra restablecido | R310 | "UR" |
 | No más fallo en batería (311) | R311 | "YR" |
-| Restaurar la sobrecarga de corriente de la fuente de alimentación (312) | R312 | "YQ" |
+| No más sobrecarga en fuente de alimentación (312) | R312 | "YQ" |
 | No más fallo en Sirena/Relé | R320 | "RO" |
 | No más fallo del sistema (321) | R321 | "YH" |
 | No más fallo del sistema (330) | R330 | "ER" |
@@ -1256,14 +1264,14 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Usuario <v> armó el sistema | R401 | "CL" |
 | Armado automático | R403 | "CA" |
 | Usuario <v> armó de forma remota | R407 | "CL" |
-| Desarmado rápido | R408 | "CL" |
+| Armado rápido | R408 | "CL" |
 | Armado remoto | R409 | “CS” |
 | Usuario <v> armó el modo Stay | R441 | "CG" |
 | Usuario <v> armó demasiado pronto | R451 | “CK” |
 | Usuario <v> desarmó el sistema demasiado tarde | R452 | “CJ” |
-| Usuario <v> Falló al cerrar | R454 | “CI” |
+| Usuario <v> Falló al abrir | R454 | “CI” |
 | Armado parcial por el usuario: <v> | R456 | "CG" |
-| Recent disarm <v> user | R459 | “CR” |
+| Desarmado reciente, usuario: <v> | R459 | “CR” |
 | Dispositivo habilitado (501) | R501 | "RG" |
 | Dispositivo habilitado (520) | R520 | "RC" |
 | Sensor inalámbrico habilitado en la zona: <z> (552) | R552 | "YK" |
