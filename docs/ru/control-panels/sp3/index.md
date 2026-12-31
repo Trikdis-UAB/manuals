@@ -32,7 +32,7 @@
 
 Отправление сообщений на приемник пульта централизованного наблюдения (ПЦН):
 
-- Через локальную WiFi сеть, 2G/4G сеть мобильного интернета или проводную сеть LAN, в зависимости от аппаратной ревизии.
+- Через локальную WiFi сеть, 2G/4G сеть мобильного интернета и (или) проводную сеть LAN, в зависимости от аппаратной ревизии.
 
 - Подключив дополнительные модули связи, сообщения можно отправлять через локальную сеть Ethernet, VHF/UHF каналы радиосвязи, Sigfox каналы связи.
 
@@ -47,7 +47,7 @@
 
 **Передача сообщений пользователям:**
 
-- Приложением Protegus2: push-уведомлениями и специальными звуковыми сигналами.
+- Через приложение Protegus2, которое оповещает о событиях push-уведомлениями и специальными звуковыми сигналами.
 
 - SMS сообщениями (до восьми номеров).
 
@@ -117,8 +117,8 @@
 | Частота 4G модема „FLEXi” SP3_14E /​ „FLEXi” SP3_24E /​ EMEA /​ Таиланд | B1/​B3/​B7/​B8/​B20/​B28 |
 | Частота 4G модема „FLEXi” SP3_24S /​ Латинская Америка /​ Австралия /​ Новая Зеландия | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
 | Частота 4G модема „FLEXi” SP3_24A /​ Северная Америка | B2/​B4/​B12 |
-| Варианты сообщений | На основные и резервные приемники ПЦН двух разных охранных компаний;​ В облако Protegus и в iOS/​Android мобильные приложения Protegus2;​ SMS сообщения (до восьми номеров);​ Звонки с голосовыми сообщениями (до восьми номеров. Для охранной панели SP3_12xx с версией прошивки до 1.13 включительно). |
-| Каналы передачи сообщений о событиях | GPRS или 4G, WiFi, LAN (встроен в аппаратных ревизиях, которые начинаются с 3E, 3L, 4 или 6, или через модуль E485), SMS, звонок с голосовым сообщением (до восьми номеров. Для охранной панели SP3_12xx с версией прошивки до 1.13 включительно), VHF/​UHF радиосвязь (радиопередатчик T16), Sigfox (модуль SF485) |
+| Варианты сообщений | На основные и резервные приемники ПЦН двух разных охранных компаний;​ В облако Protegus и в мобильные приложения Protegus2 для iOS и Android;​ SMS сообщения (до восьми номеров);​ Звонки с голосовыми сообщениями (до восьми номеров. Для охранной панели SP3_12xx с версией прошивки до 1.13 включительно). |
+| Каналы передачи сообщений о событиях | GPRS или 4G, WiFi, LAN (через встроенный разъем в аппаратных ревизиях, которые начинаются с 3E, 3L, 4 или 6, либо через модуль E485), SMS, звонок с голосовым сообщением (до восьми номеров. Для охранной панели SP3_12xx с версией прошивки до 1.13 включительно), VHF/​UHF радиосвязь (радиопередатчик T16), Sigfox (модуль SF485) |
 | Связь с ПЦН | TCP /​ IP или UDP /​ IP, или SMS |
 | Кодирование сообщений | Contact ID коды |
 | Шифрование сообщений | TRK AES 128, SIA IP AES 128 |
@@ -325,7 +325,7 @@
 
 #### Последовательность подключения
 
-<img alt="Схема подключения охранной панели SP3: 1 — антенны подключены к разъёмам GSM ANT и WIFI_ANT; 2 — nano-SIM вставляется в держатель SIM; 3 — клеммы для подключения внешних устройств; 4 — к клеммам питания панели подключён трансформатор ~230 В/16 В, 40 ВА, 50 Гц или источник постоянного тока 16–24 В, 2,5 А. Предохранитель FU 500 мА, 250 В показан в цепи ~230 В перед трансформатором; 5 — аккумулятор 12 В, 7 А·ч подключён к разъёму BAT+ и BAT−." src="./image7.webp" style="width:7.086805555555555in;height:3.3541666666666665in" />
+<img alt="Схема подключения охранной панели SP3: 1 — антенна GSM подключена к разъёму GSM ANT, антенна WiFi – к разъёму WIFI_ANT; 2 — nano-SIM вставляется в держатель SIM; 3 — клеммы для подключения внешних устройств; 4 — к клеммам питания панели подключён трансформатор ~230 В/16 В, 40 ВА, 50 Гц или источник постоянного тока 16–24 В, 2,5 А. Предохранитель FU 500 мА, 250 В показан в цепи ~230 В перед трансформатором; 5 — аккумулятор 12 В, 7 А·ч подключён к разъёму BAT+ и BAT−." src="./image7.webp" style="width:7.086805555555555in;height:3.3541666666666665in" />
 
 1.  Подсоедините GSM и WiFi антенны к разъемам.
 
@@ -457,7 +457,7 @@
 
 Схемы подключения двухпроводных пожарных извещателей.
 
-Подключение двухпроводных пожарных извещателей к PGM (LED) выходу. При использовании этой схемы подключения пожарных извещателей, необходимо отметить галочкой поле „**Для подключения пожарного шлейфа применяется LED выход**“ (см. 5.2 „Окно „Системные параметры““).
+Подключение двухпроводных пожарных извещателей к PGM (LED) выходу. При использовании этой схемы подключения пожарных извещателей необходимо отметить галочкой поле „**Для подключения пожарного шлейфа применяется LED выход**“ (см. 5.2 „Окно „Системные параметры““).
 
 <img alt="Схема подключения: SP3 к двухпроводным пожарным извещателям. AUX+ к верхнему IN первого извещателя, LED к нижнему IN; соответствующие OUT соединены с IN следующего. Между верхним и нижним OUT последнего извещателя подключён резистор 2.2kΩ в конце линии (EOL)." src="./image17.webp" style="width:4.690009842519685in;height:1.3866699475065616in" />
 
@@ -542,7 +542,7 @@
 
 <img alt="Схема подключения: охранная панель SP3 к модулю E485. Клеммы SP3: AUX+ (+12 В) к +DC, AUX- к -DC, 485 A к A 485, 485 B к B 485. К E485 подключён LAN кабель; длина соединения RS485 до 100 м." src="./image33.webp" style="width:3.4166732283464567in;height:1.6366699475065616in" />
 
-В разделе п.5.3 „Окно „Сообщения на ПЦН““ устанавливается приоритет канала связи (SIM, WiFi, LAN (E485)) охранной панели с ПЦН и Protegus2. Конфигурация „FLEXi“ SP3 с „Ethernet“ модулем E485 описана в п. 5.5 „Окно „Модули““. Подключив модуль E485 к охранной панели и если не используется мобильный интернет, то SIM карта не нужна.
+В разделе п.5.3 „Окно „Сообщения на ПЦН““ устанавливается приоритет канала связи (SIM, WiFi, LAN (E485)) охранной панели с ПЦН и Protegus2. Конфигурация „FLEXi“ SP3 с „Ethernet“ модулем E485 описана в п. 5.5 „Окно „Модули““. Если к охранной панели подключен модуль E485 и мобильный интернет не используется, SIM карта не нужна.
 
 ### Схема подключения RF-SH приемника беспроводных датчиков
 
@@ -598,7 +598,7 @@
 
 </div>
 
-<img alt="Схема подключения: SP3 к расширителям серии iO. Аккумулятор 12В подключён к BAT+ и BAT-; AUX+, AUX-, 485 A и 485 B — к +DC, -DC, A RS485 и B RS485 модулей iO-MOD и проводного iO. iO-MOD связывается с iO-WL беспроводно на расстоянии до 300 м; до 4 iO-MOD подсистем. Другой iO-WL соединён с iO по +DC, -DC, A RS485 и B RS485; питание 12-28В, длина соединения RS485 до 300 м, до 8 расширителей системы. Датчик температуры DS18B20 или DS18S20 подключён к +5V, 1-Wire и COM модуля iO. Нижний iO-WL питается от 12-28В и соединён со считывателем CZ-Dallas reader: белый провод к 1-Wire, серый к COM, жёлтый к LED- и COM, коричневый (RED LED+) через 1к к NO, зелёный (Green LED+) через 1к к NC; C соединён с +DC. Длина соединения 1-Wire до 30 м. Выходу xOUT назначается тип Статус системы: при включённой охране считыватель светится красным, при выключенной — зелёным." src="./image42.webp" style="width:7.086805555555555in;height:4.426388888888889in" />
+<img alt="Схема подключения: SP3 к расширителям серии iO. Аккумулятор 12В подключён к BAT+ и BAT-; AUX+, AUX-, 485 A и 485 B — к +DC, -DC, A RS485 и B RS485 модулей iO-MOD и проводного iO. iO-MOD связывается с iO-WL беспроводно на расстоянии до 300 м; до 4 iO-MOD подсистем. Другой iO-WL соединён с iO по +DC, -DC, A RS485 и B RS485; питание 12-28В, длина соединения RS485 до 300 м, до 8 расширителей системы. Датчик температуры DS18B20 или DS18S20 подключён к +5V, 1-Wire и COM модуля iO. Нижний iO-WL питается от 12-28В и соединён со считывателем CZ-Dallas reader: белый провод к 1-Wire, серый к COM, жёлтый к LED- и COM, коричневый (RED LED+) через резистор 1 кОм к NO, зелёный (Green LED+) через резистор 1 кОм к NC; C соединён с +DC. Длина соединения 1-Wire до 30 м. Выходу xOUT назначается тип Статус системы: при включённой охране считыватель светится красным, при выключенной — зелёным." src="./image42.webp" style="width:7.086805555555555in;height:4.426388888888889in" />
 
 ### Схема подключения радиопередатчика Т16
 
@@ -697,8 +697,8 @@
     3.  Включено напряжение питания (индикатор „**PWR**" мигает зеленым);
 
     4.  Панель зарегистрирована в сети (индикатор „**NET**" постоянно светится зеленым
-        при регистрации в мобильной сети; и/или индикатор „**MOD**" светится
-        зеленым при подключении к сети WiFi).
+        после регистрации в мобильной сети, и/или индикатор „**MOD**" постоянно
+        светится зеленым после подключения к сети WiFi).
 
 3.  Нажмите „Add new system“ и введите „Unique ID/IMEI“ номер *„Flexi” SP3*, который найдете на изделии или на упаковке. Нажмите кнопку „Next“.
 
@@ -832,7 +832,7 @@
 | Состояние | Подключение программы к изделию (USB или Remote (удаленно)) |
 | Роль | Уровень доступа (показывается после подтверждения кода доступа) |
 
-После нажатия кнопки **Считать \[F4\]** программа TrikdisConfig считает и покажет настройки охранной панели „FLEXi” SP3. С TrikdisConfig сделайте необходимые настройки, по приведенному ниже описанию.
+После нажатия кнопки **Считать \[F4\]** программа TrikdisConfig считает и покажет настройки охранной панели „FLEXi” SP3. В TrikdisConfig измените нужные настройки по приведенному ниже описанию.
 
 ### Окно „Системные параметры“
 
@@ -862,7 +862,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>System name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Название объекта</strong><span class="trik-term-note">)</span></span></span> – будет вписано в SMS сообщение события (до 20 символов в TrikdisConfig, до 19 в приложении; можно использовать буквы и цифры).
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Test period</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Период теста</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и тестовые сообщения будут отправляться периодически, через установленный промежуток времени, если не отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span> и не указано время.
+- <span class="trik-term"><span class="trik-term-app"><strong>Test period</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Период теста</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и тестовые сообщения будут отправляться периодически, через установленный промежуток времени, если не задано время в поле <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span>.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и укажите время, когда должно быть отправлено тестовое сообщение.
 
@@ -876,7 +876,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Restore event reporting</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Продолжить передачу сообщений после</strong><span class="trik-term-note">)</span></span></span> – укажите период времени (0-999 минут), после которого передача приостановленных сообщений будет продолжена.
 
-- **Звонок** – при возникновении события „FLEXi“ SP3 позвонит пользователю указанное количество раз. Если пользователь отклонит или ответит на звонок, „FLEXi“ SP3 прекратит звонки. Длительность звонка 20 сек.. *Только в TrikdisConfig.*
+- **Звонок** – при возникновении события „FLEXi“ SP3 позвонит пользователю указанное количество раз. Если пользователь отклонит звонок или ответит на него, „FLEXi“ SP3 прекратит звонки. Длительность звонка – 20 секунд. *Только в TrikdisConfig.*
 
 - <span class="trik-term"><span class="trik-term-app"><strong>EOL type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип EOL</strong><span class="trik-term-note">)</span></span></span> – укажите номиналы сопротивлений, которые будут подключены к датчикам (англ. EOL – End Of Line resistor. RT+R1+R2. Резистор RT – тампер; резистор R1 – датчик №1; резистор R2 – датчик №2). Можно выбрать 2k2+2k2+4k7, 1k+1k+2k2, 5k6+5k6+3k3, 5k6+3k3+5k6, 3k3+6k8+3k3 и 2k2+4k7+8k2, а с прошивки 1.19 – также 4k7+4k7+2k2.
 
@@ -1101,7 +1101,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Port</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Порт</strong><span class="trik-term-note">)</span></span></span> - введите номер порта приемника в сети.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Protocol</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Протокол</strong><span class="trik-term-note">)</span></span></span> – **TRK** передача данных на приемники Trikdis; **SIA DC-09** передача данных на IP приемники, которые принимают сообщения по протоколам SIA DC-09.
+- <span class="trik-term"><span class="trik-term-app"><strong>Protocol</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Протокол</strong><span class="trik-term-note">)</span></span></span> – **TRK** – для передачи данных на приемники Trikdis; **SIA DC-09** – для передачи данных на IP приемники, которые принимают сообщения по протоколам SIA DC-09.
 
 - **Номер телефона** – (только для SMS сообщений) телефонный номер ПЦН Trikdis SMS приемника, который может принять SMS сообщения. Номер телефона должен быть с международным кодом страны (например: 370хххххххх). *Только в TrikdisConfig.*
 
@@ -1176,13 +1176,13 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Backup type 2</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Запасной 2</strong><span class="trik-term-note">)</span></span></span> – укажите типы второго запасного канала связи (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span>) с приемниками ПЦН и Protegus2. <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span> – канал связи через подключенный к RS485 шине модуль связи E485.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span> – отметьте поле только тогда, если радиопередатчик T16 подключен проводами к шине RS485. T16 будет в установленном порядке отправлять сообщения на ПЦН VHF или UHF радиоволнами. Передатчик T16 применяется только для передачи сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено <span class="trik-term"><span class="trik-term-app"><strong>Disabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Выключено</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве основного и единственного отправителя сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено **SIM, WiFi** или <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве запасного канала связи отправления сообщений на ПЦН.
+- <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span> – отметьте поле только тогда, если радиопередатчик T16 подключен проводами к шине RS485. T16 будет передавать сообщения на ПЦН по радиоканалу VHF или UHF. Передатчик T16 применяется только для передачи сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено <span class="trik-term"><span class="trik-term-app"><strong>Disabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Выключено</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве основного и единственного отправителя сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено **SIM, WiFi** или <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве запасного канала связи отправления сообщений на ПЦН.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Return to main (both channels)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Вернуться к основному (оба канала)</strong><span class="trik-term-note">)</span></span></span> – с заданной периодичностью (в минутах) охранная панель будет пытаться восстановить связь с приемником ПЦН и с Protegus2 по указанному **Основному** каналу связи.
 
 <strong>Группа „</strong><span class="trik-term"><span class="trik-term-app"><strong>WiFi network parameters</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Параметры сети коммуникатора</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
 
-- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите режим регистрации в сети WiFi (DHCP – автоматический; или ручной – Статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
+- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите, как задается IP адрес в сети WiFi: автоматически (DHCP) или вручную (статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Static IP</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Статический IP</strong><span class="trik-term-note">)</span></span></span> – введите статический IP адрес (при ручном режиме регистрации).
 
