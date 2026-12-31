@@ -55,13 +55,15 @@ Funciona con la aplicación Protegus2:
 
 - Salidas controladas por Protegus2.
 
-- Añada controlable entradas y salidas adicionales con expansores iO cableados e inalámbricos.
+- Añada entradas y salidas controlables adicionales con expansores iO cableados e inalámbricos.
 
 **Configuración rápida:**
 
 - Las configuraciones pueden guardarse en un archivo y escribirse rápidamente en otros comunicadores.
 
 - Dos niveles de acceso para configurar el dispositivo para el administrador de CRA y para el instalador.
+
+- Configuración remota y actualización de firmware.
 
 ### Lista de paneles de Control compatibles 
 
@@ -88,15 +90,15 @@ Funciona con la aplicación Protegus2:
 
 | Parámetro | Descripción |
 |----|----|
-| Entradas /​Salidas universales | 3, se puede establecer ya sea como entrada IN con el tipo: NC, NO, NC con EOL, NO con EOL, NC con DEOL, NO con DEOL (EOL = 2,2 kΩ), o la salida OUT (colector abierto (OC) 150 mA). /​ Expandible con expansores de la serie iO. |
+| Entradas /​Salidas universales | 3, se puede establecer ya sea como entrada IN con el tipo: NC, NO, NC con EOL, NO con EOL, NC con DEOL, NO con DEOL (EOL = 2,2 kΩ), o la salida OUT (colector abierto (OC) hasta 0,15 A, 30 V CC máx.). /​ Expandible con expansores de la serie iO. |
 | Voltaje de la fuente de alimentación | 10-18 V DC |
-| Consumo de Energía | 100 mA (en modo de espera) /​ Up to 250 mA (mientras envía datos) |
-| Conexión Ethernet | Toma de corriente IEEE 802.3, 10 Base-T, RJ45 |
+| Consumo de corriente | 100 mA (en modo de espera) /​ Hasta 250 mA (mientras envía datos) |
+| Conexión Ethernet | Conector IEEE 802.3, 10 Base-T, RJ45 |
 | Protocolos de Transmisión | TRK, DC-09_2007, DC-09_2012, TL150 |
 | Cifrado de mensajes | AES 128 |
 | Memoria | Hasta 60 mensajes |
 | Modificación de los ajustes | Con el software de configuración TrikdisConfig de forma remota o local a través del puerto USB Mini-B |
-| Entorno de Operación | Temperatura de -10 °C a 50 °C, humedad relativa - desde 80% a +20 °C |
+| Entorno de Operación | Temperatura de -10 °C a 50 °C, humedad relativa - hasta 80% a +20 °C |
 | Dimensiones del Comunicador | 88 x 62 x 25 mm |
 | Peso | 80 g |
 
@@ -119,13 +121,14 @@ Funciona con la aplicación Protegus2:
 | Terminal | Descripción |
 |----------|-------------|
 | +DC | Terminal de fuente de alimentación (terminal positivo de 10-18 V CC) |
-| -DC | Terminal de alimentación (terminal negativo de 10-18 V CC) |
+| -DC | Terminal de alimentación (terminal negativo de 0 V CC) |
 | CLK | Terminal de bus serial para conexión directa al panel de control |
 | I/​O 1 | 1r terminal de entrada/​salida |
 | I/​O 2 | 2do terminal de entrada/​ salida |
 | I/​O 3 | 3ro terminal de entrada/​salida |
 | COM | Común (negativo) |
-| A RS485 | Contacto RS485 para conectar la entrada iO o expansor de salida u otros aditamentos |
+| A RS485 | Contacto A del bus RS485 para conectar la entrada iO o expansor de salida u otros aditamentos |
+| B RS485 | Contacto B del bus RS485 para conectar la entrada iO o expansor de salida u otros aditamentos |
 
 ### LED indicador de operación
 
@@ -165,7 +168,7 @@ Funciona con la aplicación Protegus2:
     3.  Un cable CRP2.4 para conectarse con el puerto serial del panel de
         Paradox.
     
-    4.  Desatornillador de cabeza plana.
+    4.  Desatornillador de cabeza plana de 2,5 mm.
     
     5.  Manual de instalación del panel de control de seguridad.
     
@@ -183,7 +186,7 @@ Funciona con la aplicación Protegus2:
 
 4.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el comunicador conectado y abrirá una ventana para su configuración.
 
-5.  De clic en **Leer [F4]** para leer la información sobre los parámetros del comunicador e ingrese el código del Administrador o del Instalador en la ventana saliente.
+5.  Haga clic en **Leer [F4]** para leer la información sobre los parámetros del comunicador. Si se solicita, ingrese el código de 6 dígitos del Administrador o del Instalador en la ventana emergente.
 
 A continuación, habrá una descripción de las opciones que necesitan ser configurados para el comunicador, para que este empiece a enviar notificaciones al CRA y para permitir que el control de seguridad sea controlado por la app de Protegus2.
 
@@ -197,7 +200,7 @@ A continuación, habrá una descripción de las opciones que necesitan ser confi
 
 2.  Active Armado/Desarmado Remoto si usted desea que los usuarios puedan tener control del panel en la app de Protegus2 con su código. Esta opción sólo es mostrada en paneles controlados de forma directa.
 
-3.  Para el control directo de los paneles de Paradox, Texecom, DSC, Caddx ingrese la contraseña de la descarga del panel de su Computadora. Debe ser idéntica a la contraseña que fue ingresada en el panel de control.
+3.  Para el control directo de los paneles de Paradox y Texecom ingrese la contraseña de la descarga del panel de su Computadora. Debe ser idéntica a la contraseña que fue ingresada en el panel de control.
 
 !!! note "Nota"
     Para que funcione el control directo del panel, usted necesitará cambiar
@@ -225,7 +228,7 @@ Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte
 
 <img alt="TrikdisConfig, «Ajustes del sistema» del E16. Los números rojos señalan: 1, «Número de objeto», con el valor 1122; 2, «Tipo de panel», cuyo desplegable muestra «4. PARADOX SP4000, S»." src="./image9.webp" style="width:7.082677165354331in;height:1.7834645669291338in" />
 
-1.  Ingrese el número de ID del objeto (**No utilice números de objeto FFFE, FFFF.**).
+1.  Ingrese el número de ID del objeto proporcionado por el Centro de Monitoreo (4 caracteres, 0-9, A-F. **No utilice números de objeto FFFE, FFFF**).
 
 2.  Seleccione el tipo de panel que será conectado al comunicador.
 
@@ -398,19 +401,19 @@ Para establecer esta contraseña, con el teclado conectado al panel de control:
 
 Los paneles de control de Texecom necesitan ser programados para leer eventos y tener control remoto.
 
-Usted necesita establecer el código UDL del panel de Texecom. Esta contraseña debe ser igual a ala contraseña que fue establecida en la ventana de “Ajustes del sistema”, cuando la casilla a un lado de Armado/Desarmado remoto fue seleccionada.
+Usted necesita establecer el código UDL del panel de Texecom. Esta contraseña debe ser igual a la contraseña que fue establecida en la ventana de “Ajustes del sistema”, cuando la casilla a un lado de Armado/Desarmado remoto fue seleccionada.
 
-El panel de control puede ser programado con el software de Texecom – Wintex. Ingrese el código UDL (4-digitos) en la ventana de Opción de Comunicación, en la pestaña de Opciones.
+El panel de control puede ser programado con el software de Texecom – Wintex. Ingrese el código “**UDL passcode**” (4 dígitos) en la ventana “**Communication Options**”, pestaña “**Options**”.
 
 También, puede programar con el teclado conectado al panel de control:
 
-1.  Ingrese el código de 4-digitos del instalador y presione el botón de [Menu} para entrar al menú de programación.
+1.  Ingrese el código de 4 dígitos del instalador y presione el botón de [Menu] para entrar al menú de programación.
 
 2.  Presione el [9] inmediatamente después de esto.
 
-3.  Presione [7][6], y luego [2]. Ingrese el código UDL de 4-digitos (el código UDL debe ser igual a la contraseña de inicio de sesión de la computadora para el comunicador E16).
+3.  Presione [7][6], y luego [2]. Ingrese el código UDL de 4 dígitos (el código UDL debe ser igual a la “**Contraseña de descarga de PC**” configurada en el comunicador E16).
 
-4.  Presione [Yes] y salgase del modo de programación presionando [Menu].
+4.  Presione [Yes] y salga del modo de programación presionando [Menu].
 
 ### UTC INTERLOGIX (CADDX)
 
@@ -420,7 +423,7 @@ La versión del panel de control debe ser el V2 o mayor. Con el teclado conectad
 
 2.  Ingrese el número del dispositivo asignado al comunicador conectado (por defecto – 0).
 
-3.  Establezca la configuración de abajo para cada fila. En secuencia, presione la posición, número del segmento e ingrese la configuración requerida. Si da clic [\*][asterisco] usted regresará al campo de entrada local.
+3.  Establezca la configuración de abajo para cada fila. En secuencia, presione la posición, número del segmento e ingrese la configuración requerida. Si presiona [\*] (asterisco), usted regresará al campo de entrada local.
 
 | Posición | Segmento | Configuración |
 |----------|----------|---------------|
@@ -453,9 +456,9 @@ Abra la ventana de Configuración > General > Reporte de Alarmas. En la configur
 
 3.  Puerto serial – establezca “Puerto Serial 1 (conectado, en uso por un dispositivo de una Tercera parte)”.
 
-4.  Guarde la configuración y salgase de la aplicación.
+4.  Guarde la configuración y salga de la aplicación.
 
-El panel de alarma **Innerrange Integriti** debe tener firmware **19.1.0.36608** o mayor, firmware profesional **19.1.0.15396** o mayor.
+El panel de alarma **Innerrange Integriti** debe tener firmware **19.1.0.36608** o mayor y software profesional **19.1.0.15396** o mayor.
 
 Especifique el protocolo de comunicación Trikdis en el programa de configuración del panel de alarma. Formato de datos - Contact ID. El puerto (TTL Port-0) del panel de alarma, al que está conectado el comunicador E16, tiene la configuración 19200, 8, N, 1. Guarde la configuración y salga del programa.
 
@@ -463,7 +466,7 @@ Especifique el protocolo de comunicación Trikdis en el programa de configuraci�
 
 Siga estos pasos para los paneles **Honeywell Ademco Vista-20 y Honeywell Ademco Vista-48**. La versión del firmware del panel debe ser V5.3 o superior.  Con un teclado que está conectado al panel:
 
-1.  Entrar en el modo de programación. Ingrese el código del instalador [4] [1] [1] [2] y luego [8] [0] [0]. Alternativamente, encienda la fuente de alimentación del panel. En 50 segundos después de encender la fuente de alimentación, presione los botones [\*] y [#] al mismo tiempo (este método puede usarse cuando se salió del modo de programación presionando el teclado [\*] [9] [8]).
+1.  Entrar en el modo de programación. Ingrese el código del instalador [4] [1] [1] [2] y luego [8] [0] [0]. Alternativamente, encienda el panel de control y, dentro de los 50 segundos posteriores a encenderlo, presione los botones [\*] y [#] al mismo tiempo (este método puede usarse cuando se salió del modo de programación presionando el teclado [\*] [9] [8]).
 
 2.  Active el envío de información de Contacto ID del evento a través de LRR. Presione [\*] [2] [9] [1] [#] en el teclado.
 
@@ -477,7 +480,7 @@ No es necesario programar los paneles Crow Runner 4/8 y Runner 8/16.
 
 ##  Conectado el comunicador a la app Protegus2
 
-Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema. Protegus2 funciona con sistemas de seguridad de otras marcas, que soportan el comunicador E16.
+Con Protegus2, los usuarios podrán controlar su sistema de alarmas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema. Protegus2 funciona con sistemas de seguridad de otras marcas, que soportan el comunicador E16.
 
 1.  Descargue y abra la aplicación Protegus2 o utilice la versión de navegador de internet: [www.protegus.app](https://www.protegus.app):
 
@@ -502,7 +505,7 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 
 ![Pantalla Añadir nuevo sistema de Protegus2: Nombre E16, círculo de color Fondo y Zona horaria Europe/Madrid. Botones Cancelar y Siguiente.](./protegus-app/e16-add-system-details-phone.webp){ .trik-mob-img }
 
-!!! note "Nota"
+!!! warning "Importante"
     Al agregar E16 a Protegus2, revise si:
     
     1.  La servicio Protegus está activada. Podrá encontrar
@@ -512,14 +515,14 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
     2.  La fuente de alimentación está conectada (el LED de "POWER" debe
         iluminarse de color verde);
     
-    3.  Estar registrado en la red (el LED de "NETWORK de iluminarse de
+    3.  Estar registrado en la red (el LED de "NETWORK" debe iluminarse de
         color verde).
 ### Configuraciones adicionales para armar/desarmar el sistema con la zona keyswitch
 
-!!! note "Nota"
+!!! warning "Importante"
     La zona de panel de control, donde la salida del E16 se encuentra
     conectada, tiene que ser establecida a modo de keyswitch.
-Siga las instrucciones de abajo si el panel de control no será controlado de forma directa, pero con la salida del E16 PGM, prendiendo/apagando el panel de control de la zona de keyswitch.
+Siga las instrucciones de abajo si el panel de control se controlará con la salida PGM del E16, que activa/desactiva la zona keyswitch del panel de control.
 
 1.  Haga clic en el botón "**Continuar**".
 
@@ -569,7 +572,7 @@ Después de conectar E16 y haciendo clic en **Leer [F4]**, TrikdisConfig proporc
 | Estado | Estado de conexión |
 | Administrador | Nivel de acceso (aparece después de que sea confirmado el código de acceso) |
 
-Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, que se establecen en E16. Establecerá los ajustes necesarios de acuerdo con las descripciones de las ventanas del TrikdisConfig las cuales se dan a continuación.
+Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, que se establecen en E16. Establezca los ajustes necesarios de acuerdo con las descripciones de las ventanas del TrikdisConfig las cuales se dan a continuación.
 
 ### Ventana de “Ajustes del sistema” 
 
@@ -591,11 +594,11 @@ Después de pulsar **Leér [F4]**, el programa leerá y mostrará los ajustes, 
 
 Al configurar el comunicador E16 hay dos niveles de acceso para el administrador e instalador:
 
-- **Código de administrador** – permite el acceso a los campos de configuración.
+- **Código de administrador** – permite el acceso a todos los campos de configuración (código predeterminado - 123456).
 
-- **Código de instalador** – acceso limitado para configurar el comunicador.
+- **Código de instalador** – acceso limitado para configurar el comunicador (código predeterminado - 654321).
 
-- **Sólo un administrador puede restaurar -** si esta casilla ha sido seleccionada, las configuraciones de fábrica pueden ser restauradas con tan sólo ingresar el código del administrador.
+- **Sólo un administrador puede restaurar -** si esta casilla ha sido seleccionada, las configuraciones de fábrica pueden ser restauradas solo después de ingresar el código del administrador.
 
 - **Permitir que el instalador cambie** – puede especificar que opciones pueden ser cambiadas por el instalador.
 
@@ -608,9 +611,9 @@ Al configurar el comunicador E16 hay dos niveles de acceso para el administrador
 
 **Pestaña de parámetros “CRA ajustes”**
 
-Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. El canal de respaldo puede ser asignado para los primeros y segundos canales, los cuales serán usados cuando la conexión al canal primario es interrumpida.
+Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. Se puede asignar un canal de respaldo tanto al canal primario como al paralelo, que se usará cuando se interrumpa la conexión por el canal primario o por el paralelo.
 
-La comunicación está codificada y está protegida por una contraseña. El receptor TRIKDIS es requerido para recibir y enviar información de evento a los software de monitoreo:
+La comunicación está codificada y está protegida por una contraseña. Se requiere un receptor TRIKDIS para recibir la información de los eventos y enviarla al software de monitoreo:
 
 - **Para conectarse a través de IP** – software receptor IPcom Windows/Linux, hardware IP/SMS receptor RL14 o receptor multicanal RM14.
 
@@ -620,7 +623,7 @@ La comunicación está codificada y está protegida por una contraseña. El rece
 
 - **Protocolo** – seleccione en que tipo de código serán enviados los eventos: TRK (a receptor TRIKDIS), DC-09_2007 o DC-09_2012 (a receptores universales); TL150 (a receptor SUR-GARD).
 
-- **Clave de cifrado TRK** – Ingrese la llave de encriptación que está establecida en el receptor.
+- **Clave de cifrado TRK** – Ingrese la llave de encriptación de 6 dígitos que está establecida en el receptor.
 
 - **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
 
@@ -630,7 +633,7 @@ La comunicación está codificada y está protegida por una contraseña. El rece
 
 **Grupo de opciones de “Segundo canal”**
 
-Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuando el segundo canal es habilitado, los eventos pueden ser enviados de forma simultanea por dos receptores (por ejemplo., estaciones de monitoreo local y centralizado) Las opciones del canal paralelo son las mismas que las descritas anteriormente.
+Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuando el segundo canal es habilitado, los eventos pueden ser enviados de forma simultánea a dos receptores (por ejemplo, estaciones de monitoreo local y centralizado). Las opciones del canal paralelo son las mismas que las descritas anteriormente.
 
 Grupo de opciones de “Modo del canal de reserva”
 
@@ -644,11 +647,11 @@ Habilite el modo de respaldo de canal para enviar eventos a través de canales d
 
 - **Periodo de prueba** – el periodo de evento de PRUEBA para la prueba de la conexión. Los eventos de prueba son enviados como mensajes de Contacto ID y son reenviados al software de monitoreo.
 
-- **Periodo de ping IP** – periodo para enviar corazonadas PING internas. El receptor no reenviara los mensajes PING al software de monitoreo para evitar sobre cargarlo. Las notificaciones sólo serán enviadas al software de monitoreo si el receptor falla en recibir los mensajes PING del dispositivo dentro de un lapso de tiempo establecido.
+- **Periodo de ping IP** – periodo para enviar señales PING internas. Estos mensajes sólo son enviados a través del canal IP. El receptor no reenviará los mensajes PING al software de monitoreo para evitar sobrecargarlo. Las notificaciones sólo serán enviadas al software de monitoreo si el receptor falla en recibir los mensajes PING del dispositivo dentro de un lapso de tiempo establecido.
 
-Por defecto, la notificación de “Conexión perdida” será transmitida al software de monitoreo si el mensaje PING no es recibido en el receptor en tiempos mayores al establecido en el dispositivo. Por ejemplo, si el PING es establecido para 3 minutos, el receptor transferirá la notificación de “Conexión perdida” si no recibe un PING en los próximos 9 minutos.
+Por defecto, la notificación de “Conexión perdida” será transmitida al software de monitoreo si el mensaje PING no es recibido en el receptor durante un tiempo tres veces mayor que el establecido en el dispositivo. Por ejemplo, si el PING es establecido para 3 minutos, el receptor transferirá la notificación de “Conexión perdida” si no recibe un PING en los próximos 9 minutos.
 
-Las corazonadas de PING mantienen la sesión activa de comunicación entre el dispositivo y el receptor. Una sesión activa es requerida para conexiones remotas, control y configuración del dispositivo. Recomendamos establecer un periodo de PING no mayor a 5 minutos.
+Las señales PING mantienen la sesión activa de comunicación entre el dispositivo y el receptor. Una sesión activa es requerida para conexiones remotas, control y configuración del dispositivo. Recomendamos establecer un periodo de PING no mayor a 5 minutos.
 
 - **Ir al canal de reserva después de intentos** – indica el número de intentos fallidos al tratar de enviar el mensaje a través del canal primario. Si es dispositivo falla en la transmisión un número especifico de veces, el dispositivo se conectará para transmitir el mensaje a través del canal de Respaldo.
 
@@ -670,9 +673,9 @@ Las opciones son mostradas cuando el protocolo DC-09_2007 o DC-09_2012 es establ
 
 <img alt="TrikdisConfig, Informes para usuario, pestaña Servicio PROTEGUS. Activar conexión está seleccionado y Código de acceso a Protegus muestra 123456." src="./image38.webp" style="width:7.082677165354331in;height:1.7755905511811023in" />
 
-- **Activar conexión** – permita que el comunicador se conecte a la nube de Protegus2.
+- **Activar conexión** – marque la casilla para habilitar el servicio Protegus2. El comunicador E16 podrá intercambiar datos con la aplicación Protegus2 y configurarse de forma remota con TrikdisConfig.
 
-- **Código de acceso a Protegus** – aquí puede cambiar la contraseña para conectarse al servidor de Protegus (por defecto esta es – 123456). Si la contraseña ha sido cambiada usted tendrá que reingresarla cuando agregue el sistema en la app de Protegus2. Esta es una medida de seguridad adicional.
+- **Código de acceso a Protegus** – aquí puede cambiar la contraseña de 6 dígitos para conectarse al servidor de Protegus (por defecto esta es – 123456). Si la contraseña ha sido cambiada usted tendrá que reingresarla cuando agregue el sistema en la app de Protegus2. Esta es una medida de seguridad adicional.
 
 ### Ventana de “Adjustes de Ethernet“ 
 
@@ -696,15 +699,15 @@ El comunicador tiene 3 terminales universales (entrada/salida). La tabla puede c
 
 Se pueden conectar sensores adicionales a las entradas del comunicador. Cuando se activa el sensor, el comunicador enviará un mensaje de evento. A la entrada se le asigna un código de Contact ID, que se enviará a CRA y Protegus2.
 
-- **Activar** – verifique los campos del evento donde se enviarán los mensajes a CRA y Protegus2.
+- **Activar** – marque los eventos cuyos mensajes se enviarán a la CRA y a Protegus2.
 
 - **E/R** – especifique la condición de envío del evento interno del comunicador (Evento o Restablecimiento).
 
-- **CID** – código de evento.
+- **CID** – ingrese el código de evento o deje el valor predeterminado. Este código se envía a la CRA y a Protegus2.
 
-- **Part**. – ingrese el número de área que se enviará cuando ocurra el evento interno y se reinicie el sistema.
+- **Part**. – ingrese el número de área que se enviará cuando ocurra el evento interno y cuando se restablezca.
 
-- **Zona** - ingrese el número de zona que se enviará cuando ocurra el evento interno y el sistema se reinicie.
+- **Zona** - ingrese el número de zona que se enviará cuando ocurra el evento interno y cuando se restablezca.
 
 ### Ventana de “RS485 modules”
 
@@ -718,7 +721,7 @@ Grupo de opciones de “Modules list”
 
 - **Tipo de Módulo** – seleccione el módulo que usted utiliza de la lista de módulos.
 
-- **Serial Núm.** – número compulsorio de 6 dígitos, el cual está indicado en la etiqueta en la cuja del módulo y en el paquete.
+- **Serial Núm.** – número de serie obligatorio de 6 dígitos, el cual está indicado en la etiqueta en la caja del módulo y en el paquete.
 
 Vaya a los **RS485 modules** → **Module 1**.
 
@@ -746,7 +749,7 @@ En la tabla se pueden asignar entradas de eventos de Contacto ID y códigos de r
 
 - **CID -** asigne un código de evento de ID de contacto a la entrada.
 
-- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, la superficie es 91; si el número de módulo es 4, la superficie es 94.
+- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, el área es 91; si el número de módulo es 4, el área es 94.
 
 - **Zona -** establezca el número de zona para la entrada.
 
@@ -758,7 +761,7 @@ En la tabla se pueden asignar entradas de eventos de Contacto ID y códigos de r
 
 - **CID -** asigne un código de restauración del ID de contacto a la entrada.
 
-- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, la superficie es 91; si el número de módulo es 4, la superficie es 94.
+- **Part. -** asigne la partición (área) a la entrada. Esta se ajusta automáticamente: si el número de módulo es 1, el área es 91; si el número de módulo es 4, el área es 94.
 
 - **Zona -** establezca el número de zona para la entrada.
 
@@ -790,7 +793,7 @@ Esta ventana le permitirá prender, apagar y modificar los mensajes internos env
 
 - **COMMUNICATION** – mensaje de falla de comunicación entre el panel de control y E16.
 
-- **POWER** – aviso de baja tensión de red.
+- **POWER** – aviso de baja tensión de alimentación.
 
 - **REMOTE_STARTED** – mensaje de inicio de sesión remoto para configurar E16 con TrikdisConfig.
 
@@ -816,8 +819,8 @@ Para restablecer el comunicador a la configuración de fábrica, presione el bot
 
 ## Configuración Remota
 
-!!! note "Nota"
-    La configuración remota sólo funcionará sí:
+!!! warning "Importante"
+    La configuración remota sólo funcionará si:
     
     1.  La servicio Protegus está activada. Podrá encontrar
         información sobre como activar la nube en la sección 6.4 Ventana de
@@ -826,7 +829,7 @@ Para restablecer el comunicador a la configuración de fábrica, presione el bot
     2.  La fuente de alimentación está conectada (el LED de "POWER" debe
         iluminarse de color verde);
     
-    3.  Estar registrado en la red (el LED de "NETWORK de iluminarse de
+    3.  Estar registrado en la red (el LED de "NETWORK" debe iluminarse de
         color verde).
 1.  En su PC abra el software de configuración de TrikdisConfig.
 
@@ -856,17 +859,17 @@ Genere un evento:
 
 3.  Generar un evento:
 
-- Armando y desarmando sistemas de seguridad;
+- Armando y desarmando el sistema con el teclado del panel de control;
 
 - Activando una alarma de zona cuando el sistema de seguridad esté armado.
 
-1.  Verifique que los eventos hayan sido recibidos por la Central Monitoring Station y / o el dispositivo Protegus2.
+1.  Verifique que los eventos hayan sido recibidos por la CRA y/o en la aplicación Protegus2.
 
-2.  Para probar la entrada del comunicador, ajuste el comunicador y verifique que los destinatarios reciban los mensajes correctos.
+2.  Para probar la entrada del comunicador, actívela y verifique que se reciba el evento correcto.
 
 3.  Para probar las salidas del comunicador, enciéndalas de forma remota y verifique su funcionamiento.
 
-4.  Si usa un panel de control remoto, active y desactive el modo de control del panel de forma remota con el applet Protegus2.
+4.  Si el panel de control será controlado de forma remota, arme/desarme el sistema de seguridad de forma remota con la aplicación Protegus2.
 
 ## Actualización del firmware
 
@@ -874,9 +877,9 @@ Genere un evento:
     Cuando el comunicador esté conectado a TrikdisConfig, el programa
     ofrecerá actualizar el firmware del dispositivo si es que hay alguna
     actualización disponible. Las actualizaciones requieren una conexión al
-    internet. / Si hay un antivirus instalado en su computadora, puede que
-    este bloquee la opción de actualización de firmware. En este caso usted
-    debe reconfigurar su software de antivirus.
+    internet. / El antivirus, el cortafuegos o una configuración
+    estricta del acceso a internet pueden bloquear la actualización
+    automática del firmware. En este caso usted debe reconfigurar su software de antivirus.
 El firmware del comunicador puede ser actualizado o cambiado de forma manual. Después de una actualización, el comunicador mantendrá cualquier opción establecida. Cuando escriba el firmware de forma manual, este puede ser cambiado a una versión más reciente o antigua. Para actualizar:
 
 1.  Abra ***TrikdisConfig**.*
@@ -897,19 +900,19 @@ El firmware del comunicador puede ser actualizado o cambiado de forma manual. De
 
 ## Requerimientos de Seguridad
 
-El sistema de alarma de seguridad deberá ser instalado y mantenido por personal calificado.
+El comunicador deberá ser instalado y mantenido por personal calificado.
 
 Antes de la instalación, por favor lea con cuidado este manual, para poder evitar cualquier error que lleve al mal funcionamiento o incluso daño del equipo.
 
 Desconecte la fuente de alimentación antes de hacer cualquier conexión eléctrica.
 
-<img alt="Símbolo de un contenedor de basura con ruedas tachado (WEEE), que indica que el dispositivo debe desecharse por separado de los residuos domésticos." src="./image2.webp" style="width:0.34375in;height:0.38819444444444445in" />Los cambios, modificaciones o reparaciones no están autorizadas por el fabricante, y esto eliminará sus derechos a una garantía.
+<img alt="Símbolo de un contenedor de basura con ruedas tachado (WEEE), que indica que el dispositivo debe desecharse por separado de los residuos domésticos." src="./image2.webp" style="width:0.34375in;height:0.38819444444444445in" />Los cambios, modificaciones o reparaciones no autorizados por el fabricante anulan sus derechos de garantía.
 
 Por favor actúe de acuerdo a sus reglas locales y no se deshaga de su sistema de alarma sin uso o sus componentes con otro desecho normal de su casa.
 
 ## Anexo
 
-El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibidos desde panel de alarma los códigos de Contacto ID convierte a códigos SIA.
+El comunicador puede funcionar con un receptor SUR-GARD. El comunicador convierte los códigos Contact ID que recibe del panel de alarma en códigos SIA.
 
 **Tabla de conversión de los códigos Contacto ID a código SIA**
 
@@ -922,7 +925,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Alarma de la estación manual en la zona: <z> | E115 | "FA" |
 | Pánico en la zona: <z> | E120 | "PA" |
 | Alarma de pánico por el usuario: <v> | E121 | "HA" |
-| Alarma de pánico en la zona: <z> | E122 | "HA" |
+| Alarma de pánico en la zona: <z> | E122 | "PA" |
 | Alarma de pánico en la zona: <z> | E123 | "PA" |
 | Alarma de pánico en la zona: <z> | E124 | "HA" |
 | Alarma de pánico en la zona: <z> | E125 | "HA" |
@@ -935,14 +938,14 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Tamper activo en la zona: <z> | E137 | "TA" |
 | Intrusión verificada en la zona: <z> | E139 | "BV" |
 | Alarma activa en la zona: <z> | E140 | "UA" |
-| Fallo del sistema (143) | E143 | "UA" |
+| Fallo del sistema (143) | E143 | "ET" |
 | Tamper activo en la zona: <z> | E144 | "TA" |
 | Tamper activo en la zona: <z> | E145 | "TA" |
 | Alarma activa en la zona: <z> | E146 | "BA" |
 | Alarma activa en la zona: <z> | E150 | "UA" |
 | Gas detectado en la zona: <z> | E151 | "GA" |
 | Pérdida de agua detectada en la zona: <z> | E154 | "WA" |
-| Foil Rotura detectado en la zona: <z> | E155 | "BA" |
+| Rotura de lámina detectada en la zona: <z> | E155 | "BA" |
 | Alta temperatura en el sensor: <n> | E158 | "KA" |
 | Baja temperatura en el sensor: <n> | E159 | "ZA" |
 | CO detectado en la zona: <z> | E162 | "GA" |
@@ -994,7 +997,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Desarmado diferido <v> usuario | E405 | "OR" |
 | Alarma cancelada por el usuario: <v> | E406 | "BC" |
 | Usuario <v> desarmó de forma remota | E407 | "OP" |
-| Usuario <v> armó rápido | E408 | "OP" |
+| Desarmado rápido | E408 | "OP" |
 | Desarmado remoto | E409 | "OS" |
 | Solicitud de devolución de llamada realizada por CRA | E411 | "RB" |
 | Descarga de datos realizada con éxito | E412 | "RS" |
@@ -1010,8 +1013,8 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Auto armado fallido | E455 | "CI" |
 | Armado parcial por el usuario: <v> | E456 | "CG" |
 | Violación de salida por usuario: <v> | E457 | "EE" |
-| Armado parcial por el usuario: <v> | E458 | "OR" |
-| Recent arm <v> user | E459 | "CR" |
+| El usuario <v> desarmó el sistema después de una alarma | E458 | "OR" |
+| Armado reciente, usuario: <v> | E459 | "CR" |
 | Introducido código incorrecto | E461 | "JA" |
 | Tiempo de auto-armado ampliado por usuario: <v> | E464 | "CE" |
 | Dispositivo deshabilitado (501) | E501 | "RL" |
@@ -1065,7 +1068,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | No más alarma en la zona: <z> | R150 | "UH" |
 | No más alarma de gas en la zona: <z> | R151 | "GH" |
 | No más alarma de pérdida de agua en la zona: <z> | R154 | "WH" |
-| Foil Rotura restaurado en la zona: <z> | R155 | "BH" |
+| Rotura de lámina restaurada en la zona: <z> | R155 | "BH" |
 | La temperatura se ha normalizado en el sensor: <n> | R158 | "KH" |
 | La temperatura se ha normalizado en el sensor: <n> | R159 | "ZH" |
 | No más alarma de CO en la zona: <z> | R162 | "GH" |
@@ -1079,7 +1082,7 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | No más fallo en batería (309) | R309 | "YR" |
 | Falla de tierra restablecido | R310 | "UR" |
 | No más fallo en batería (311) | R311 | "YR" |
-| Restaurar la sobrecarga de corriente de la fuente de alimentación (312) | R312 | "YQ" |
+| No más sobrecarga en fuente de alimentación (312) | R312 | "YQ" |
 | No más fallo en Sirena/Relé | R320 | "RO" |
 | No más fallo del sistema (321) | R321 | "YH" |
 | No más fallo del sistema (330) | R330 | "ER" |
@@ -1109,14 +1112,14 @@ El comunicador puede funcionar con un receptor SUR-GARD. El comunicador recibido
 | Usuario <v> armó el sistema | R401 | "CL" |
 | Armado automático | R403 | "CA" |
 | Usuario <v> armó de forma remota | R407 | "CL" |
-| Desarmado rápido | R408 | "CL" |
+| Armado rápido | R408 | "CL" |
 | Armado remoto | R409 | “CS” |
 | Usuario <v> armó el modo Stay | R441 | "CG" |
 | Usuario <v> armó demasiado pronto | R451 | “CK” |
 | Usuario <v> desarmó el sistema demasiado tarde | R452 | “CJ” |
-| Usuario <v> Falló al cerrar | R454 | “CI” |
+| Usuario <v> Falló al abrir | R454 | “CI” |
 | Armado parcial por el usuario: <v> | R456 | "CG" |
-| Recent disarm <v> user | R459 | “CR” |
+| Desarmado reciente, usuario: <v> | R459 | “CR” |
 | Dispositivo habilitado (501) | R501 | "RG" |
 | Dispositivo habilitado (520) | R520 | "RC" |
 | Sensor inalámbrico habilitado en la zona: <z> (552) | R552 | "YK" |
