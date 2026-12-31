@@ -7,6 +7,7 @@ export function configuratorMocks(configurator, { on, readJson, FIX, model, stat
   if (configurator === 'g16') addSystemWizard(on, { model, state, offline: Boolean(scenario.deviceOffline) });
   if (configurator === 'vh') vh(on, { readJson, FIX, fixture, scenario });
   if (configurator === 'sp3') sp3(on);
+  if (configurator === 'gv17') gv17(on, { readJson, FIX, fixture });
 }
 
 // VideoHub: area status, camera snapshots (served by the guard from fixtures/media/), detections.
@@ -51,6 +52,26 @@ function sp3(on) {
   // Modules → RS485 modules → Update, and Wireless → Update: signal and battery of each module and device.
   on('GET', '/config/update-rs485-sensors', () => ({ success: true, data: { rssi: [92, 78, 0, 0, 0, 0, 0, 0], voltage: [12.1, 12.0, 12.0, 0, 0, 0, 0, 0] } }));
   on('POST', '/config/update-sensors', () => ({ success: true, data: 'V:3.05,L:86|V:3.10,L:72|V:3.00,L:64|V:2.95,L:78' }));
+}
+
+// GATOR: users 11-1010 are read after the configuration, and the event log on its own page.
+function gv17(on, { readJson, FIX, fixture }) {
+  on('GET', '/config/users/read', () => ({ success: true, data: readJson(FIX, 'config', fixture)._simpleUsers }));
+  // Event log -> Read log. Oldest first; the app lists the newest on top. eventCode is the last part of the app's
+  // label key (config_gv17.sections.eventsLog.events.*); useNumber adds the terminal number after the text.
+  // The first two are the kind of entries the manual's TrikdisConfig screenshot shows, the rest are typical use.
+  const entry = (eventCode, time, o = {}) => ({ eventCode, useNumber: false, user: 0, name: 'System', phone: '', time, ...o });
+  const at = (day, hours, minutes, seconds) => ({ year: 2025, month: 10, day, hours, minutes, seconds });
+  on('GET', '/config/eventlog/read', () => ({ success: true, total: 1, data: [
+    entry('19', at(6, 15, 53, 27)),
+    entry('18', at(6, 15, 58, 2)),
+    entry('64', at(7, 8, 2, 11), { useNumber: true, user: 5, name: 'John Smith', phone: '+447700900123' }),
+    entry('65', at(7, 8, 2, 16), { useNumber: true, user: 5, name: 'Pulse timeout' }),
+    entry('17', at(7, 9, 30, 40)),
+    entry('64', at(7, 17, 14, 5), { useNumber: true, user: 5, name: 'Emma Brown', phone: '+447700900124' }),
+    entry('65', at(7, 17, 14, 10), { useNumber: true, user: 5, name: 'Pulse timeout' }),
+  ] }));
+  on('POST', '/config/eventlog/clear', () => ({ success: true }));
 }
 
 // The add-new-system wizard for a g16-family communicator: online, not directly controlled, so the
