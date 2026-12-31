@@ -157,7 +157,7 @@ Det finns flera kanaler för att ta emot meddelanden och flera portar för att �
 
 ## Konfigurera mottagaren
 
-Mottagaren RL14:s driftparametrar ställs in och redigeras med programvaran *IPcomControl v4* på en dator med MS Windows i samma LAN. Programvaran finns på den medföljande CD:n eller på [www.trikdis.lt](http://www.trikdis.lt). Installera programvaran *IPcomControl v4* på datorn.
+Mottagaren RL14:s driftparametrar ställs in och redigeras med programvaran *IPcomControl v4* på en dator med MS Windows i samma LAN. Programvaran finns på den medföljande CD:n eller på [www.trikdis.com](http://www.trikdis.com). Installera programvaran *IPcomControl v4* på datorn.
 
 ### Ansluta till en ny mottagare och ställa in LAN-adresser
 

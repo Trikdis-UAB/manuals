@@ -128,7 +128,7 @@ Si rien n’a été reçu, vérifiez le voyant « Line » : il doit être jau
 
 ### Définition des paramètres de fonctionnement du RTH2 avec GProg2
 
-Les paramètres du récepteur se définissent avec un programmateur *SPROG-1* ou *UP2*, à l’aide du logiciel GProg2. Il peut aussi être nécessaire d’installer un pilote USB. GProg2 et les pilotes USB sont disponibles sur notre site [www.trikdis.lt](https://www.trikdis.lt).
+Les paramètres du récepteur se définissent avec un programmateur *SPROG-1* ou *UP2*, à l’aide du logiciel GProg2. Il peut aussi être nécessaire d’installer un pilote USB. GProg2 et les pilotes USB sont disponibles sur notre site [www.trikdis.com](http://www.trikdis.com).
 
 !!! note
     Le logiciel GProg2 doit être installé sur un PC sous MS *Windows* 2000/XP/Vista/Win 7.
@@ -143,7 +143,7 @@ Les paramètres du récepteur se définissent avec un programmateur *SPROG-1* ou
 
 Les pilotes USB doivent être installés sur l’ordinateur. Lorsque le module est connecté pour la première fois à un ordinateur, MS Windows doit ouvrir la fenêtre *Found New Hardware Wizard* pour installer les pilotes USB.
 
-4. Téléchargez le fichier de pilote USB *\*.inf* pour MS Windows depuis le site www.trikdis.lt.
+4. Téléchargez le fichier de pilote USB *\*.inf* pour MS Windows depuis le site www.trikdis.com.
 5. Dans la fenêtre de l’assistant, sélectionnez la fonction [*Yes, this time only*] et cliquez sur le bouton [*Next*].
 6. Lorsque la fenêtre *Please choose your search and installation options* s’ouvre, cliquez sur le bouton [*Browse*] et sélectionnez le dossier où le fichier *\*.inf* a été enregistré.
 7. Suivez les instructions restantes de l’assistant pour terminer l’installation du pilote USB.

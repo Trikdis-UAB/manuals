@@ -1748,7 +1748,7 @@ Atlikite šiuos žingsnius:
 
 <img alt="TrikdisConfig langas „Programos atnaujinimas“: laukas „Atverti failą“ tuščias, šalia yra mygtukas „Atverti failą“ ir neaktyvus mygtukas „Naujinti (F12)“. Eigos juosta rodo 0%." src="./image96.webp" style="width:7.086614173228346in;height:2.909448818897638in" />
 
-4.  Paspauskite gamyklinės programinės įrangos atidarymo langelį **Atverti failą** ir parinkite reikiamą gamyklinės programinės įrangos bylą. Jei neturite bylos, naujausią gamyklinės programinės įrangos bylą galite parsisiųsti <u>kaip registruotas vartotojas</u> iš [www.trikdis.com](http://www.trikdis.com), pagal „FLEXi” SP3 parsisiuntimo sekciją.
+4.  Paspauskite gamyklinės programinės įrangos atidarymo langelį **Atverti failą** ir parinkite reikiamą gamyklinės programinės įrangos bylą. Jei neturite bylos, naujausią gamyklinės programinės įrangos bylą galite parsisiųsti <u>kaip registruotas vartotojas</u> iš [www.trikdis.lt](http://www.trikdis.lt), pagal „FLEXi” SP3 parsisiuntimo sekciją.
 
 5.  Paspauskite atnaujinimo mygtuką **Naujinti \[F12\]**.
 

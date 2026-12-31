@@ -173,7 +173,7 @@ Funciona con la aplicación Protegus2:
     local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig?
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del E16 con el desatornillador de cabeza plana como se muestra a continuación:
 
@@ -889,7 +889,7 @@ El firmware del comunicador puede ser actualizado o cambiado de forma manual. De
 
 <img alt="TrikdisConfig, ventana «Firmware» para E16_1000. «Firmware» está seleccionado en el menú; la ruta del archivo está vacía, «Abrir firmware» está disponible, «Actualizar (F12)» está desactivado y el progreso es 0%." src="./image47.webp" style="width:7.086614173228346in;height:3.1929133858267718in" />
 
-4. Presione Abrir firmware y seleccione el archivo de firmware requerido. Si no tiene el archivo, el archivo de la versión más nueva del firmware puede ser descargado por usuario registrado desde [www.trikdis.com](http://www.trikdis.com), bajo la sección de descargar del comunicador E16.
+4. Presione Abrir firmware y seleccione el archivo de firmware requerido. Si no tiene el archivo, el archivo de la versión más nueva del firmware puede ser descargado por usuario registrado desde [www.trikdis.com/es](http://www.trikdis.com/es), bajo la sección de descargar del comunicador E16.
 
 2.  Presione **Actualizar [F12]**.
 

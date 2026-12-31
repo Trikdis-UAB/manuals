@@ -36,5 +36,5 @@ class: language-home
 
 ### Naudingi resursai
 
-- [Trikdis pagalba](https://www.trikdis.com/lt/pagalbos-uzklausa/){: target="_blank" rel="noopener" } — užregistruokite užklausą arba kreipkitės į pagalbą.
-- [Rasti prekybininką](https://www.trikdis.com/lt/prekybininkai/){: target="_blank" rel="noopener" } — susisiekite su regioniniu partneriu dėl mokymų ir sertifikavimo.
+- [Trikdis pagalba](https://trikdis.com/lt/kontaktai/){: target="_blank" rel="noopener" } — kreipkitės į techninę pagalbą.
+- [Rasti prekybininką](https://trikdis.com/lt/partneriai/){: target="_blank" rel="noopener" } — susisiekite su regioniniu partneriu dėl mokymų ir sertifikavimo.

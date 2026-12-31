@@ -210,7 +210,7 @@ CG17 - многофункциональная панель охранной си
 
 ## Быстрая настройка с программой *TrikdisConfig* 
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
 
 2.  Плоской отверткой снимите крышку, как показано на рисунке:
 
@@ -594,7 +594,7 @@ CG17 имеет 4 зоны (IN) для подключения различных
 
 ## Конфигурация с программой *TrikdisConfig*
 
-1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
+1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), и установите ее на компьютер.
 
 2.  Плоской отверткой снимите крышку, как показано на рисунке:
 

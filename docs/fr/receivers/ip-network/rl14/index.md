@@ -157,7 +157,7 @@ Plusieurs canaux de réception et plusieurs ports de transmission vers le logici
 
 ## Configuration du récepteur
 
-Les paramètres de fonctionnement du récepteur RL14 se définissent et se modifient avec le logiciel *IPcomControl v4*, sur un ordinateur sous MS Windows situé dans le même réseau local. Le logiciel se trouve sur le CD fourni ou sur [www.trikdis.lt](http://www.trikdis.lt). Installez le logiciel *IPcomControl v4* sur l’ordinateur.
+Les paramètres de fonctionnement du récepteur RL14 se définissent et se modifient avec le logiciel *IPcomControl v4*, sur un ordinateur sous MS Windows situé dans le même réseau local. Le logiciel se trouve sur le CD fourni ou sur [www.trikdis.com](http://www.trikdis.com). Installez le logiciel *IPcomControl v4* sur l’ordinateur.
 
 ### Connexion à un nouveau récepteur et définition des adresses LAN
 

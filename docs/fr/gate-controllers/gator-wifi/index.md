@@ -342,7 +342,7 @@ Un cercle indiquant que la sortie PGM est activée apparaît à l’écran.
 
 Avec TrikdisConfig, vous pouvez modifier les paramètres du contrôleur GATOR WiFi d’après les descriptions des fenêtres du logiciel ci-dessous.
 
-1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/lt](http://www.trikdis.com/lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
+1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
 2.  À l’aide d’un tournevis plat, retirez le couvercle du GATOR WiFi comme indiqué ci-dessous :
 

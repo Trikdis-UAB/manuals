@@ -420,7 +420,7 @@ Suivez les instructions ci-dessous si la centrale d’alarme est commandée par 
     3.  l’E16T est connecté à Internet (câble LAN raccordé). Le voyant
         « NETWORK » est vert lorsque la connexion est établie.
 
-1.  Téléchargez TrikdisConfig sur [www.trikdis.lt](http://www.trikdis.lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
+1.  Téléchargez TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Vérifiez que le transmetteur E16T est connecté à Internet et que le service Protegus est activé.
 

@@ -199,7 +199,7 @@ Este manual se aplica a estos modelos G16T:
     Ordene los componentes necesarios por separado en su distribuidor local.
 ## Configuración rápida con el software TrikdisConfig 
 
-1.  Descargue el software de configuración de TrikdisConfig en [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
+1.  Descargue el software de configuración de TrikdisConfig en [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la carcasa del G16T con el destornillador de cabeza plana como se muestra a continuación:
 
@@ -1032,7 +1032,7 @@ El firmware G16T se puede actualizar o cambiar también de forma manual. Despué
 
 1.  Seleccione el firmware del menú.
 
-2.  Presione **Abrir el firmware** y seleccione el archivo de firmware requerido. Si no tiene el archivo, el archivo de firmware más reciente puede ser descargado por el usuario registrado de [www.trikdis.com](http://www.trikdis.com) , en virtud de la sección de descargas del comunicador ***G16T*.**
+2.  Presione **Abrir el firmware** y seleccione el archivo de firmware requerido. Si no tiene el archivo, el archivo de firmware más reciente puede ser descargado por el usuario registrado de [www.trikdis.com/es](http://www.trikdis.com/es) , en virtud de la sección de descargas del comunicador ***G16T*.**
 
 3.  Pulse **Actualizar [F12].**
 

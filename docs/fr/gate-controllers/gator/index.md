@@ -125,7 +125,7 @@ Les utilisateurs commandent le contrôleur avec l’application Protegus2, par a
 | TROUBLE | 1 clignotement | Aucune carte SIM insérée |
 | TROUBLE | 2 clignotements | Le code PIN de la carte SIM est incorrect |
 | TROUBLE | 3 clignotements | Connexion au réseau mobile impossible |
-| TROUBLE | 4 clignotements | Connexion impossible au GATOR ou au récepteur IP principal |
+| TROUBLE | 4 clignotements | Connexion impossible à Protegus2 ou au récepteur IP principal |
 | TROUBLE | 5 clignotements | Connexion impossible au récepteur IP de secours |
 | TROUBLE | 6 clignotements | L’horloge interne n’est pas réglée |
 | TROUBLE | 7 clignotements | La tension d’alimentation est insuffisante |
@@ -316,7 +316,7 @@ Le contrôleur décroche et permet de commander les sorties par un appel télép
 
 | Code DTMF | Fonction | Description |
 |-----------|----------|-------------|
-| OUTPUT*STATE# | Commande de sortie | Commande de sortie (mise en marche/arrêt ; mise en marche/arrêt pendant la durée d’impulsion). OUTPUT : numéro de la sortie commandée. STATE : commande — 0 : désactiver la sortie ; 1 : activer la sortie ; 2 : désactiver la sortie pendant la durée d’impulsion ; 3 : activer la sortie pendant la durée d’impulsion ; (la durée d’impulsion de la sortie se définit avec TrikdisConfig, dans le tableau Input/Output settings) # : symbole de fin de commande. Ex. (activer la sortie 5) : 5*1# Ex. (activer l’entrée 4 pendant la durée d’impulsion) : 4*3# |
+| OUTPUT*STATE# | Commande de sortie | Commande de sortie (mise en marche/arrêt ; mise en marche/arrêt pendant la durée d’impulsion). OUTPUT : numéro de la sortie commandée. STATE : commande — 0 : désactiver la sortie ; 1 : activer la sortie ; 2 : désactiver la sortie pendant la durée d’impulsion ; 3 : activer la sortie pendant la durée d’impulsion ; (la durée d’impulsion de la sortie se définit avec TrikdisConfig, dans le tableau Input/Output settings) # : symbole de fin de commande. Ex. (activer la sortie 5) : 5*1# Ex. (activer la sortie 4 pendant la durée d’impulsion) : 4*3# |
 | # | Symbole de fin de commande | En cas d’erreur de saisie, composez # et entrez de nouveau la commande. |
 
 ### Commande par le cloud *Protegus2* 
@@ -530,7 +530,7 @@ Liste des commandes SMS de configuration
 
 Avec TrikdisConfig, vous pouvez modifier les paramètres du contrôleur (si les paramètres par défaut ne suffisent pas) d’après les descriptions des fenêtres du logiciel ci-dessous.
 
-1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com/lt](http://www.trikdis.com/lt) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
+1.  Téléchargez le logiciel de configuration TrikdisConfig sur [www.trikdis.com](http://www.trikdis.com) ([lien direct](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) et installez-le.
 
 2.  À l’aide d’un tournevis plat, retirez le couvercle du contrôleur comme indiqué ci-dessous :
 

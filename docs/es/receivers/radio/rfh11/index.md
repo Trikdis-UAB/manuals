@@ -100,7 +100,7 @@ El receptor se alimenta mediante corriente alterna (CA). Para garantizar un func
 
 <img alt="Pantalla de inicio de R11config" src="./image4.webp" style="width: 100%; max-width: 500px;">
 
-> **Nota:** **Los controladores USB deben estar instalados en el ordenador.** Si el receptor se conecta al ordenador por primera vez, el SO MS Windows debería abrir la ventana *Asistente para hardware nuevo encontrado* para instalar los controladores USB. Descargue el archivo de controlador USB *\*.inf* para su versión de MS Windows desde el sitio web [http://www.trikdis.com/en/](http://www.trikdis.com/en/). En la ventana del asistente seleccione *Sí, solo esta vez* y pulse *Siguiente*. Cuando aparezca la ventana *Seleccione las opciones de búsqueda e instalación*, pulse *Examinar* y seleccione la ubicación donde guardó el archivo *\*.inf*. Siga las instrucciones restantes para completar la instalación.
+> **Nota:** **Los controladores USB deben estar instalados en el ordenador.** Si el receptor se conecta al ordenador por primera vez, el SO MS Windows debería abrir la ventana *Asistente para hardware nuevo encontrado* para instalar los controladores USB. Descargue el archivo de controlador USB *\*.inf* para su versión de MS Windows desde el sitio web [www.trikdis.com/es](http://www.trikdis.com/es). En la ventana del asistente seleccione *Sí, solo esta vez* y pulse *Siguiente*. Cuando aparezca la ventana *Seleccione las opciones de búsqueda e instalación*, pulse *Examinar* y seleccione la ubicación donde guardó el archivo *\*.inf*. Siga las instrucciones restantes para completar la instalación.
 
 2. Seleccione el directorio del programa [Settings], luego [COM port] en la lista desplegable [COM Port], y seleccione el puerto al que está conectado el módulo.
 

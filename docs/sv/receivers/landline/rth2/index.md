@@ -128,7 +128,7 @@ Om inget har tagits emot: kontrollera lysdioden "Line", som ska lysa gult. Om de
 
 ### Ställa in driftparametrar för RTH2 med GProg2
 
-Mottagarens parametrar kan ställas in med programmeraren *SPROG-1* eller *UP2* och programmet GProg2. Du kan också behöva installera en USB-drivrutin. GProg2 och USB-drivrutinerna finns på vår webbplats [www.trikdis.lt](https://www.trikdis.lt).
+Mottagarens parametrar kan ställas in med programmeraren *SPROG-1* eller *UP2* och programmet GProg2. Du kan också behöva installera en USB-drivrutin. GProg2 och USB-drivrutinerna finns på vår webbplats [www.trikdis.com](http://www.trikdis.com).
 
 !!! note
     Programmet GProg2 ska installeras på en dator med operativsystemet MS *Windows* 2000/XP/Vista/Win 7.
@@ -143,7 +143,7 @@ Mottagarens parametrar kan ställas in med programmeraren *SPROG-1* eller *UP2* 
 
 USB-drivrutinerna måste installeras på datorn. När modulen ansluts till en dator för första gången ska MS Windows öppna fönstret *Found New Hardware Wizard* för installation av USB-drivrutiner.
 
-4. Ladda ned USB-drivrutinsfilen *\*.inf* för MS Windows från webbplatsen www.trikdis.lt.
+4. Ladda ned USB-drivrutinsfilen *\*.inf* för MS Windows från webbplatsen www.trikdis.com.
 5. Välj funktionen [*Yes, this time only*] i guiden och klicka på knappen [*Next*].
 6. När fönstret *Please choose your search and installation options* öppnas klickar du på knappen [*Browse*] och väljer den plats där filen *\*.inf* sparades.
 7. Följ guidens övriga anvisningar för att slutföra installationen av USB-drivrutinen.

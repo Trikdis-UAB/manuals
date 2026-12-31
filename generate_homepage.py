@@ -44,7 +44,7 @@ class: language-home
 
 ### Helpful resources
 
-- [Trikdis Support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } — open a ticket or contact the help desk.
+- [Trikdis Support](https://trikdis.com/en/contacts/){: target="_blank" rel="noopener" } — contact the help desk.
 - [Find a distributor](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } — connect with a regional partner for training and certification.
 """
     content_lt = """---
@@ -85,8 +85,8 @@ class: language-home
 
 ### Naudingi resursai
 
-- [Trikdis pagalba](https://www.trikdis.com/lt/pagalbos-uzklausa/){: target="_blank" rel="noopener" } — užregistruokite užklausą arba kreipkitės į pagalbą.
-- [Rasti prekybininką](https://www.trikdis.com/lt/prekybininkai/){: target="_blank" rel="noopener" } — susisiekite su regioniniu partneriu dėl mokymų ir sertifikavimo.
+- [Trikdis pagalba](https://trikdis.com/lt/kontaktai/){: target="_blank" rel="noopener" } — kreipkitės į techninę pagalbą.
+- [Rasti prekybininką](https://trikdis.com/lt/partneriai/){: target="_blank" rel="noopener" } — susisiekite su regioniniu partneriu dėl mokymų ir sertifikavimo.
 """
     content_es = """---
 hide:
@@ -126,8 +126,8 @@ class: language-home
 
 ### Recursos útiles
 
-- [Soporte Trikdis](https://www.trikdis.com/es/solicitud-de-soporte/){: target="_blank" rel="noopener" } — abre un ticket o contacta con soporte.
-- [Encontrar un distribuidor](https://www.trikdis.com/es/distribuidores/){: target="_blank" rel="noopener" } — contacta con un socio regional para formación y certificación.
+- [Soporte Trikdis](https://trikdis.com/es/contactos/){: target="_blank" rel="noopener" } — contacta con soporte.
+- [Encontrar un distribuidor](https://trikdis.com/es/socios/){: target="_blank" rel="noopener" } — contacta con un socio regional para formación y certificación.
 """
     content_ru = """---
 hide:
@@ -167,8 +167,8 @@ class: language-home
 
 ### Полезные ресурсы
 
-- [Поддержка Trikdis](https://www.trikdis.com/ru/podderzhka/){: target="_blank" rel="noopener" } — создайте запрос или свяжитесь со службой поддержки.
-- [Найти дистрибьютора](https://www.trikdis.com/ru/distribyutory/){: target="_blank" rel="noopener" } — свяжитесь с региональным партнёром по обучению и сертификации.
+- [Поддержка Trikdis](https://trikdis.com/en/contacts/){: target="_blank" rel="noopener" } — свяжитесь со службой поддержки.
+- [Найти дистрибьютора](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } — свяжитесь с региональным партнёром по обучению и сертификации.
 """
 
     content_sv = """---
@@ -206,7 +206,7 @@ class: language-home
 
 ### Användbara länkar
 
-- [Trikdis support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } – skicka ett ärende eller kontakta supporten.
+- [Trikdis support](https://trikdis.com/en/contacts/){: target="_blank" rel="noopener" } – kontakta supporten.
 - [Hitta en återförsäljare](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } – kontakta en regional partner för utbildning och certifiering.
 """
 
@@ -245,7 +245,7 @@ class: language-home
 
 ### Liens utiles
 
-- [Trikdis support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } – ouvrez un ticket ou contactez le support.
+- [Trikdis support](https://trikdis.com/en/contacts/){: target="_blank" rel="noopener" } – contactez le support.
 - [Trouver un distributeur](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } – contactez un partenaire régional pour la formation et la certification.
 """
 

@@ -321,7 +321,7 @@ Controlador responde y permite controlar las salidas con una llamada telefónica
 
 | DTMF código | Función | Descripción |
 |-------------|---------|-------------|
-| OUTPUT*STATE# | Output control | Output comando de control (activar/desactivar; activar/desactivar para el tiempo de pulso). OUTPUT – número de salida controlada STATE – comando de control: 0 – desactivar output; 1 – activar output; 2 – desactivar output para el tiempo de pulso; 3 – activar output para el tiempo de pulso; (el tiempo de pulso de salida se puede establecer usando el programa TrikdisConfig, en la tabla de configuraciones de Entrada/Salida) # - control comando de símbolo final. E.g. (activar output 5): 5*1# E.g. (active la entrada 4 para el tiempo de pulso): 4*3# |
+| OUTPUT*STATE# | Output control | Output comando de control (activar/desactivar; activar/desactivar para el tiempo de pulso). OUTPUT – número de salida controlada STATE – comando de control: 0 – desactivar output; 1 – activar output; 2 – desactivar output para el tiempo de pulso; 3 – activar output para el tiempo de pulso; (el tiempo de pulso de salida se puede establecer usando el programa TrikdisConfig, en la tabla de configuraciones de Entrada/Salida) # - control comando de símbolo final. E.g. (activar output 5): 5*1# E.g. (active la salida 4 para el tiempo de pulso): 4*3# |
 | # | Símbolo de final de comando | Si cometió un error al escribir un comando, marque # e ingrese nuevamente el comando de control. |
 
 ### Control vía aplicación Protegus2 
@@ -1086,7 +1086,7 @@ En la ventana "Lista de Usuarios", marque la casilla IN1 si desea que el usuario
     
     3.  Conectado a la red ("NETWORK" LED es de color verde parpadeo sólido
         y amarillo).
-1.  Descargar el programa TrikdisConfig desde [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
+1.  Descargar el programa TrikdisConfig desde [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Asegúrese de que el controlador está conectado a Internet y conexión a GATOR está activado.
 

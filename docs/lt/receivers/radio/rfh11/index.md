@@ -100,7 +100,7 @@ Imtuvas maitinamas iš kintamosios srovės (AC) šaltinio. Siekiant užtikrinti 
 
 <img alt="R11config prisijungimo ekranas" src="./image4.webp" style="width: 100%; max-width: 500px;">
 
-> **Pastaba:** **Kompiuteryje turi būti įdiegtos USB tvarkyklės.** Jei imtuvas pirmą kartą jungiamas prie kompiuterio, MS Windows OS turėtų atidaryti langą *Found New Hardware Wizard*, skirtą USB tvarkyklėms įdiegti. Atsisiųskite USB tvarkyklės failą *\*.inf*, skirtą jūsų MS Windows OS, iš svetainės [http://www.trikdis.com/en/](http://www.trikdis.com/en/). Vedlio lange pasirinkite funkciją *Yes, this time only* ir paspauskite mygtuką *Next*. Kai atsidarys langas *Please choose your search and installation options*, paspauskite mygtuką *Browse* ir pasirinkite vietą, kur buvo išsaugotas failas *\*.inf*. Vykdykite likusias vedlio instrukcijas, kad užbaigtumėte USB tvarkyklės diegimą.
+> **Pastaba:** **Kompiuteryje turi būti įdiegtos USB tvarkyklės.** Jei imtuvas pirmą kartą jungiamas prie kompiuterio, MS Windows OS turėtų atidaryti langą *Found New Hardware Wizard*, skirtą USB tvarkyklėms įdiegti. Atsisiųskite USB tvarkyklės failą *\*.inf*, skirtą jūsų MS Windows OS, iš svetainės [www.trikdis.lt](http://www.trikdis.lt). Vedlio lange pasirinkite funkciją *Yes, this time only* ir paspauskite mygtuką *Next*. Kai atsidarys langas *Please choose your search and installation options*, paspauskite mygtuką *Browse* ir pasirinkite vietą, kur buvo išsaugotas failas *\*.inf*. Vykdykite likusias vedlio instrukcijas, kad užbaigtumėte USB tvarkyklės diegimą.
 
 2. Pasirinkite programos katalogą [Settings], tada [COM port] išskleidžiamame sąraše [COM Port] ir pasirinkite prievadą, prie kurio prijungtas modulis.
 
