@@ -18,6 +18,7 @@ from typing import Dict, Iterable, List, Optional, Set, Tuple
 from urllib.parse import quote, urlparse
 
 from mkdocs import plugins as mkdocs_plugins
+from mkdocs.exceptions import PluginError
 from mkdocs_add_number_plugin.plugin import AddNumberPlugin
 
 CALLOUT_RE = re.compile(r"^(?P<indent>\s*)>\s*\[!(?P<kind>[A-Z]+)\]\s*(?P<rest>.*)$")
@@ -49,6 +50,8 @@ PDF_DOWNLOAD_ORIGINAL_LABELS = {
 }
 INVALID_FILENAME_CHARS_RE = re.compile(r'[\\/:*?"<>|]+')
 NON_ALNUM_RE = re.compile(r"[^a-z0-9]+")
+# With or without quotes: the minify plugin has already run when on_post_page gets the page.
+HTML_LANG_RE = re.compile(r"(<html\b[^>]*?\slang=[\"']?)[\w-]+", re.IGNORECASE)
 H1_RE = re.compile(r"<h1\b[^>]*>(?P<content>.*?)</h1>", re.IGNORECASE | re.DOTALL)
 TAG_RE = re.compile(r"<[^>]+>")
 PDF_ACTION_RE = re.compile(
@@ -805,6 +808,27 @@ def _write_pdf_manifest(config):
     manifest_entries = sorted(_PDF_MANIFEST_ENTRIES, key=lambda entry: (entry["url"], entry["src_path"]))
     manifest_path.write_text(f"{json.dumps(manifest_entries, indent=2, ensure_ascii=False)}\n", encoding="utf-8")
     LOGGER.info("Wrote PDF manifest with %s entries to '%s'.", len(manifest_entries), manifest_path)
+
+
+def _set_html_lang(output: str, page, config) -> str:
+    """Declare the page's own language in <html lang>.
+
+    The theme language is English, so the theme writes lang="en" on every page. Screen
+    readers and browser translation go by this attribute, and Pagefind builds one search
+    index per value of it. Pages outside the language folders keep "en".
+    """
+    scopes = _SCOPE_RESOLVER.get_scopes(page, config)
+    if not scopes:
+        return output
+
+    output, replaced = HTML_LANG_RE.subn(rf"\g<1>{scopes['language']}", output, count=1)
+    if not replaced:
+        raise PluginError(f"No <html lang> to set on {page.file.src_path}: has the theme's base template changed?")
+    return output
+
+
+def on_post_page(output: str, page, config) -> str:
+    return _set_html_lang(output, page, config)
 
 
 def on_page_content(html_content: str, page, config, files):

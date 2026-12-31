@@ -38,6 +38,14 @@
     return "en";
   }
 
+  // The build writes the page's language in <html lang>, but instant navigation swaps only the
+  // content and leaves <html> as the first page had it. Every page in a language folder
+  // carries the marker; the 404 page has none and is in English.
+  function updateHtmlLang() {
+    var marker = document.querySelector(".pagefind-scope-marker[data-language-scope]");
+    document.documentElement.lang = marker ? marker.dataset.languageScope : "en";
+  }
+
   function updateLanguageButton(lang) {
     var label = LANGUAGE_BUTTON_LABELS[lang] || LANGUAGE_BUTTON_LABELS.en;
     var select = document.querySelector("header .md-select");
@@ -239,6 +247,8 @@
   }
 
   function applyLanguageUI() {
+    // At once, not in the next frame: tool-switcher.js reads it right after this script.
+    updateHtmlLang();
     var lang = detectLanguage();
     requestAnimationFrame(function () {
       updateLanguageButton(lang);

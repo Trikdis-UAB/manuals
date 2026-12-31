@@ -971,6 +971,8 @@
       boundForm: null,
       searchToken: 0,
       pagefindApi: null,
+      pagefindBasePath: "",
+      pagefindLang: "",
       pagefindPromise: null,
       root: null,
       form: null,
@@ -1317,16 +1319,49 @@
     window.location.assign(parsedUrl.toString());
   }
 
-  function loadPagefind() {
-    if (state.pagefindApi) {
-      return Promise.resolve(state.pagefindApi);
+  // Pagefind has one index per language and picks it from <html lang> as it starts. A missing
+  // page under /lt/ is in English while its search is in Lithuanian, so <html lang> says the
+  // search's language for that moment.
+  async function startPagefind(api, basePath, lang) {
+    if (typeof api.options === "function") {
+      // The language's word endings make more pages match, so pages with the word as typed need
+      // more weight than Pagefind's default (1). 5 did best on headings and everyday queries.
+      await api.options({ basePath: basePath, ranking: { termSimilarity: 5 } });
     }
-    if (state.pagefindPromise) {
+    if (typeof api.init !== "function") {
+      return;
+    }
+    var html = document.documentElement;
+    var pageLang = html.lang;
+    var started;
+    html.lang = lang;
+    try {
+      started = api.init();
+    } finally {
+      html.lang = pageLang;
+    }
+    await started;
+  }
+
+  function loadPagefind() {
+    var lang = state.scopes ? state.scopes.lang : detectLanguage();
+    if (state.pagefindPromise && state.pagefindLang === lang) {
       return state.pagefindPromise;
     }
 
-    state.pagefindPromise = Promise.resolve()
+    var previous = state.pagefindPromise || Promise.resolve();
+    var current = previous
+      .catch(function () {
+        // A failed load for another language was reported when it happened.
+      })
       .then(async function () {
+        if (state.pagefindApi) {
+          // Instant navigation to another language: the loaded copy keeps the first page's index.
+          await state.pagefindApi.destroy();
+          await startPagefind(state.pagefindApi, state.pagefindBasePath, lang);
+          return state.pagefindApi;
+        }
+
         var candidates = buildPagefindScriptCandidates();
         var failures = [];
 
@@ -1338,12 +1373,10 @@
             if (!api || typeof api.search !== "function") {
               throw new Error("Pagefind module loaded but API is missing.");
             }
-            if (typeof api.options === "function") {
-              var basePath = ensureTrailingSlash(new URL("./", scriptUrl).toString());
-              await Promise.resolve(api.options({ basePath: basePath }));
-            }
-            await Promise.resolve(api.init ? api.init() : undefined);
+            var basePath = ensureTrailingSlash(new URL("./", scriptUrl).toString());
+            await startPagefind(api, basePath, lang);
             state.pagefindApi = api;
+            state.pagefindBasePath = basePath;
             state.lastLoadError = null;
             return api;
           } catch (error) {
@@ -1357,7 +1390,9 @@
         throw new Error("Pagefind init failed for all script candidates: " + JSON.stringify(failures));
       })
       .catch(function (error) {
-        state.pagefindPromise = null;
+        if (state.pagefindPromise === current) {
+          state.pagefindPromise = null;
+        }
         state.lastLoadError = error;
         if (typeof console !== "undefined" && typeof console.error === "function") {
           console.error("[pagefind-modal-search] Failed to initialize Pagefind.", error);
@@ -1365,7 +1400,9 @@
         throw error;
       });
 
-    return state.pagefindPromise;
+    state.pagefindLang = lang;
+    state.pagefindPromise = current;
+    return current;
   }
 
   function createResultItem(entry) {
@@ -1672,16 +1709,58 @@
     return phraseVariants;
   }
 
+  function foldForMatch(value) {
+    return normalizeForExpansion(String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, ""));
+  }
+
+  // When no word begins with the typed one, Pagefind takes the longest word that the typed one
+  // begins with: "onvif" finds every "on", "ajax" every "a". In a one-language index there is
+  // nearly always such a word, so a word the manuals don't have would bring unrelated pages
+  // instead of "no matching documents". Pagefind decides this once per word for the whole
+  // index, so the first result tells.
+  async function matchesOnlyWordBeginning(results, query) {
+    if (!results.length) {
+      return false;
+    }
+    var data;
+    try {
+      data = await results[0].data();
+    } catch (error) {
+      return false;  // hydrateResults skips a result that can't be read
+    }
+    var words = String(data.content || "").split(/\s+/);
+    var hits = (data.locations || []).map(function (location) {
+      return foldForMatch(words[location]);
+    });
+    return foldForMatch(query).split(" ").some(function (term) {
+      var isBeginning = function (hit) {
+        return !!hit && term.startsWith(hit) && hit.length * 2 < term.length;
+      };
+      // "settings" also finds a real "set", but then there are fuller hits next to it. A hit can
+      // be a compound: "lora" is found in "RF-LORA".
+      var isFuller = function (hit) {
+        return hit.split(" ").some(function (part) {
+          return part.length * 2 >= term.length && part.startsWith(term.slice(0, Math.ceil(term.length / 2)));
+        });
+      };
+      return hits.some(isBeginning) && !hits.some(isFuller);
+    });
+  }
+
   async function searchVariant(pagefind, query, filters, variant) {
     var variantQuery = String(variant.query || "").trim();
     if (!variantQuery) {
       return [];
     }
     var response = await pagefind.search(variantQuery, { filters: filters });
+    var results = response && response.results ? response.results : [];
+    if (await matchesOnlyWordBeginning(results, variantQuery)) {
+      return [];
+    }
     var highlightQuery = variant.reason === "exact" ? query : query + " " + variant.query;
     var isLanguageScope = !filters || !filters.manual;
     var hydrated = await hydrateResults(
-      response && response.results ? response.results : [],
+      results,
       highlightQuery,
       {
         maxSubResultsPerPage: isLanguageScope ? LANGUAGE_SCOPE_MAX_SUBRESULTS_PER_PAGE : MAX_RESULTS,
@@ -1871,7 +1950,10 @@
 
     try {
       var pagefind = await loadPagefind();
-      var manualSearch = await runScopedSearch(pagefind, query, {
+      // A language's home page is not a manual. A match in its few hints ("Use the search...",
+      // which French and Lithuanian word endings tie to "users") must not hide the manuals.
+      var onHomePage = state.scopes.manual === "/" + state.scopes.lang + "/";
+      var manualSearch = onHomePage ? { entries: [], expansionTerms: [] } : await runScopedSearch(pagefind, query, {
         lang: state.scopes.lang,
         manual: state.scopes.manual
       });

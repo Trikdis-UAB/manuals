@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate Pagefind scope markers in built MkDocs HTML pages."""
+"""Validate the language and the Pagefind scope markers of built MkDocs HTML pages."""
 
 from __future__ import annotations
 
@@ -9,13 +9,15 @@ import sys
 from pathlib import Path
 from typing import Dict, List
 
+HTML_TAG_RE = re.compile(r"<html\b[^>]*>", re.IGNORECASE)
 MARKER_RE = re.compile(r"<div[^>]*pagefind-scope-marker[^>]*>", re.IGNORECASE)
 ATTR_RE = re.compile(
     r"([a-zA-Z0-9:_-]+)(?:=(?:\"([^\"]*)\"|'([^']*)'|([^\s>]+)))?",
     re.IGNORECASE,
 )
 
-SUPPORTED_LANGS = {"en", "lt", "es", "ru"}
+SUPPORTED_LANGS = {"en", "lt", "es", "ru", "sv", "fr"}
+DEFAULT_LANG = "en"  # pages outside the language folders: the 404 page, the redirect at the root
 REQUIRED_ATTRS = {
     "data-pagefind-filter",
     "data-language-scope",
@@ -83,6 +85,14 @@ def validate_marker(page: Path, attrs: Dict[str, str], errors: List[str]) -> Non
         )
 
 
+def validate_html_lang(page: Path, content: str, expected: str, errors: List[str]) -> None:
+    """Pagefind files each page under this language, and screen readers read it in it."""
+    tag = HTML_TAG_RE.search(content)
+    lang = parse_attrs(tag.group(0)).get("lang", "") if tag else ""
+    if lang != expected:
+        errors.append(f"{page}: <html lang> is '{lang}', expected '{expected}'")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--site-dir", default="site", help="Built site directory path (default: site)")
@@ -104,11 +114,15 @@ def main() -> int:
             continue
 
         lang = parts[0]
+        content = html_file.read_text(encoding="utf-8")
         if lang not in SUPPORTED_LANGS:
+            if HTML_TAG_RE.search(content):  # not, say, a site verification file
+                validate_html_lang(rel, content, DEFAULT_LANG, errors)
             continue
 
+        validate_html_lang(rel, content, lang, errors)
+
         checked += 1
-        content = html_file.read_text(encoding="utf-8")
         match = MARKER_RE.search(content)
         if not match:
             errors.append(f"{rel}: missing pagefind-scope-marker element")
@@ -127,7 +141,7 @@ def main() -> int:
             print(f"- {error}")
         return 1
 
-    print(f"Search scope validation passed for {checked} HTML pages.")
+    print(f"Page language and search scope validation passed for {checked} HTML pages.")
     return 0
 
 

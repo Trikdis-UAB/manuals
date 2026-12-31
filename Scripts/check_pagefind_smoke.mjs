@@ -6,6 +6,8 @@ import fsSync from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
+const LANGS = ["en", "lt", "es", "ru", "sv", "fr"];
+
 function parseArgs(argv) {
   const parsed = {
     site: "site",
@@ -125,11 +127,23 @@ async function run() {
 
   try {
     const pagefind = await import(pathToFileURL(pagefindPath).href);
-    if (typeof pagefind.options === "function") {
+
+    // Pagefind has one index per language and picks it from <html lang> as it starts.
+    // Node has no page, so this stands in for it.
+    let openLang = "";
+    globalThis.document = { querySelector: () => ({ getAttribute: () => openLang }) };
+    const openIndex = async (lang) => {
+      if (lang === openLang) {
+        return;
+      }
+      await pagefind.destroy();
+      openLang = lang;
       await pagefind.options({ basePath: `${baseUrl}/pagefind/` });
-    }
+      await pagefind.init();
+    };
 
     const searchPaths = async (term, filters) => {
+      await openIndex(filters.lang);
       const response = await pagefind.search(term, { filters });
       const paths = [];
       for (const result of response.results) {
@@ -140,6 +154,7 @@ async function run() {
     };
 
     const searchMatchCount = async (term, filters) => {
+      await openIndex(filters.lang);
       const response = await pagefind.search(term, { filters });
       let count = 0;
       for (const result of response.results) {
@@ -150,18 +165,20 @@ async function run() {
       return count;
     };
 
-    const allFilters = await pagefind.filters();
-    assertCondition(
-      !!allFilters.lang && !!allFilters.manual && !!allFilters.subcategory,
-      "Expected lang/manual/subcategory filter maps to exist",
-      { keys: Object.keys(allFilters || {}) },
-      failures,
-    );
-
-    for (const lang of ["en", "lt", "es", "ru"]) {
+    summary.pages = {};
+    for (const lang of LANGS) {
+      await openIndex(lang);
+      const allFilters = await pagefind.filters();
       assertCondition(
-        Number(allFilters?.lang?.[lang] || 0) > 0,
-        `Expected indexed pages for language '${lang}'`,
+        !!allFilters.lang && !!allFilters.manual && !!allFilters.subcategory,
+        `Expected lang/manual/subcategory filter maps to exist for '${lang}'`,
+        { keys: Object.keys(allFilters || {}) },
+        failures,
+      );
+      summary.pages[lang] = Number(allFilters?.lang?.[lang] || 0);
+      assertCondition(
+        summary.pages[lang] > 0 && Object.keys(allFilters.lang).length === 1,
+        `Expected the '${lang}' index to hold the '${lang}' pages and no others`,
         { langCounts: allFilters?.lang || {} },
         failures,
       );
@@ -323,7 +340,7 @@ async function run() {
     );
 
     summary.languageIsolation = {};
-    for (const lang of ["lt", "es", "ru"]) {
+    for (const lang of LANGS.filter((code) => code !== "en")) {
       const paths = await searchPaths("FLEXi", { lang });
       summary.languageIsolation[lang] = paths.length;
       assertCondition(
@@ -388,9 +405,7 @@ async function run() {
       failures,
     );
 
-    if (typeof pagefind.destroy === "function") {
-      await pagefind.destroy();
-    }
+    await pagefind.destroy();
   } finally {
     await new Promise((resolve) => server.close(resolve));
   }

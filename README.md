@@ -174,6 +174,7 @@ If no category keyword is found in the folder name, it defaults to "Alarm Commun
 ## Search Behavior
 - Search modal UI stays Material-based, but search execution is handled by Pagefind in `docs/javascripts/pagefind-modal-search.js`.
 - Pagefind indexing is triggered automatically in `mkdocs_hooks.py` (`on_post_build`) for both `mkdocs build` and `mkdocs serve`.
+- Every page declares its own language in `<html lang>` (`mkdocs_hooks.py`; pages outside the language folders keep `en`). Pagefind builds one index per language from it, with that language's word endings, and opens the index of the page's language. Instant navigation changes neither, so `language-ui.js` updates `<html lang>` and `pagefind-modal-search.js` restarts Pagefind when the language changes.
 - Synonym/query expansion dictionary is maintained in `docs/javascripts/search-synonyms.json`.
 - Runtime scopes are injected into each language page by `mkdocs_hooks.py`:
   - `lang`
