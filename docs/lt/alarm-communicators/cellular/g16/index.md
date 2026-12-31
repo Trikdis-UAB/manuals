@@ -59,7 +59,7 @@ Veikia su Protegus2 programėle:
 
 **Valdomi išėjimai ir įėjimai:**
 
-- 3 universalus I/O gnybtai, kurios galima nustatyti kaip įėjimo (IN) arba išėjimo (OUT) gnybtą.
+- 3 universalūs I/O gnybtai, kuriuos galima nustatyti kaip įėjimo (IN) arba išėjimo (OUT) gnybtus.
 
 - Išėjimai valdomi su Protegus2 programėle ir SMS.
 
@@ -108,7 +108,7 @@ Veikia su Protegus2 programėle:
 | UMTS | B1/​B2/​B4/​B5/​B6/​B8/​B19 |
 | GSM | 850/​900/​1800/​1900 MHz |
 | Maitinimo įtampa | 10-18 V nuolatinės srovės |
-| Naudojama srovė | Iki 100 mA (budėjimo režime) /​ Iki 500 mA (duomenų siuntimo metu) |
+| Naudojama srovė | 60-100 mA (budėjimo režime) /​ Iki 500 mA (duomenų siuntimo metu) |
 | Perdavimo protokolai | TRK, DC-09_2007, DC-09_2012, TL150 |
 | Pranešimo šifravimas | AES 128 |
 | Atmintis | Iki 60 pranešimų |
@@ -144,13 +144,14 @@ Veikia su Protegus2 programėle:
 | Gnybtas | Aprašymas |
 |---------|-----------|
 | +DC | maitinimo gnybtas (10-18 V nuolatinės srovės teigiamas gnybtas) |
-| -DC | maitinimo gnybtas (10-18 V nuolatinės srovės neigiamas gnybtas) |
+| -DC | maitinimo gnybtas (0 V nuolatinės srovės neigiamas gnybtas) |
 | CLK | Serijinio prievado gnybtai tiesioginiam prijungimui prie centralės |
 | I/​O 1 | 1as įėjimo/​išėjimo gnybtas (gamyklinis nustatymas - išjungtas) |
 | I/​O 2 | 2as įėjimo/​išėjimo gnybtas (gamyklinis nustatymas – IN, NO grandinė) |
 | I/​O 3 | 3as įėjimo/​išėjimo gnybtas (gamyklinis nustatymas - OUT) |
 | COM | Bendras (neigiamas) |
-| A 485 | RS485 gnybtai skirti prijungti iO-8 įėjimų ir išėjimų plėtikliams, arba WiFi moduliui W485, arba „Ethernet“ moduliui E485. (tik 3G ir 4G modeliams) |
+| A 485 | RS485 magistralės A gnybtas iO-8 įėjimų ir išėjimų plėtikliams, arba WiFi moduliui W485, arba „Ethernet“ moduliui E485 prijungti (tik 3G ir 4G modeliams) |
+| B 485 | RS485 magistralės B gnybtas iO-8 įėjimų ir išėjimų plėtikliams, arba WiFi moduliui W485, arba „Ethernet“ moduliui E485 prijungti (tik 3G ir 4G modeliams) |
 
 ### Šviesinė veikimo indikacija
 
@@ -191,7 +192,7 @@ Veikia su Protegus2 programėle:
 !!! note "Pastaba"
     Prieš pradėdami įrengimą, įsitikinkite, kad turite:
     
-    1.  USB Mini-B tipo kabelį, reikalingas konfigūravimui.
+    1.  USB Mini-B tipo kabelį, reikalingą konfigūravimui.
     
     2.  Mažiausiai 4 gyslų kabelį komunikatoriaus prijungimui prie apsaugos
         centralės.
@@ -200,12 +201,12 @@ Veikia su Protegus2 programėle:
     
     4.  Plokščią 2,5 mm atsuktuvą.
     
-    5.  Išorinę GSM anteną, jeigu vietoje silpnas ryšys.
+    5.  Pakankamo stiprinimo GSM anteną, jeigu vietoje silpnas ryšys.
     
     6.  Aktyvuotą SIM kortelę (PIN kodo reikalavimas gali būti išjungtas).
     
-    7.  Apsaugos centralės instrukcija, prie kurios bus jungiamas
-        komunikatorius.
+    7.  Apsaugos centralės, prie kurios bus jungiamas
+        komunikatorius, instrukciją.
     
     Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 ## Greitas konfigūravimas su programa *TrikdisConfig* 
@@ -270,7 +271,7 @@ Baigę konfigūravimą paspauskite mygtuką **Įrašyti [F5]** ir atjunkite USB 
 
 <img alt="TrikdisConfig langas Sistemos parinktys. Pažymėta: 1 – Objekto numeris, pavyzdyje 1111; 2 – Centralės modelis, pasirinkimas 5. PARADOX SP4000, S." src="./image12.webp" style="width:7.086614173228346in;height:1.7834645669291338in" />
 
-1.  Įrašykite **Objekto numerį (Nenaudokite FFFE, FFFF objekto numerių**.**)**.
+1.  Įrašykite CSP suteiktą **Objekto numerį** (4 simboliai, 0-9, A-F. **Nenaudokite FFFE, FFFF objekto numerių**).
 
 2.  Pasirinkite **Centralės modelį**, kurį jungsite prie komunikatoriaus.
 
@@ -295,8 +296,8 @@ Lange „Pranešimai į CSP“, parinkčių grupėje „Pirminis ryšio kanalas�
     tik **šifravimo raktą** ir **telefono numerį**. SMS pranešimus gali
     priimti TRIKDIS stebėjimo pulto IP/SMS imtuvas RL14, daugiakanalis
     imtuvas RM14 ir SMS imtuvas GM14. / Jei pasirinkote **DC-09** pranešimų
-    perdavimo koduotę, papildomai / [  
-    ](#_Ref526842239) / [Langas "Pranešimai į CSP"](#_Ref526842239),
+    perdavimo koduotę, papildomai lange
+    [„Pranešimai į CSP“](#_Ref526842239),
     skirtuke **Parametrai**, įveskite objekto, linijos ir imtuvo numerius.
 9.  (Rekomenduojama) Sukonfigūruokite **Atsarginio kanalo režimo** nustatymus.
 
@@ -404,7 +405,7 @@ Vadovaukitės šia schema, jei apsaugos centralė bus valdoma su G16 PGM išėji
 
 ### Įėjimo prijungimo schemos 
 
-Komunikatorius turi 3 universalius įėjimo/išėjimo gnybtus, kuriems galima nustatyti įėjimo IN veikimo režimą. Prie įėjimo gnybto galima prijungti NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL tipo grandines. Gamyklinis **I/O 2** įėjimo nustatymas – stebėti NO tipo grandinę. Kitą įėjimo tipą galima nustatyti TrikdisConfig lange „**Sistemos parinktys**“ **-> Tipas**.
+Komunikatorius turi 3 universalius įėjimo/išėjimo gnybtus, kuriems galima nustatyti įėjimo IN veikimo režimą. Prie įėjimo gnybto galima prijungti NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL tipo grandines. Gamyklinis **I/O 2** įėjimo nustatymas – stebėti NO tipo grandinę. Kitą įėjimo tipą galima nustatyti TrikdisConfig lange „**IN/OUT**“ **-> Tipas**.
 
 NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL tipo grandinių laidinių sujungimų schemos:
 
@@ -444,19 +445,19 @@ Nuotoliniu būdu su relės kontaktais galima valdyti (įjungti/išjungti) įvair
 
 ### iO-8 plėtimo modulių prijungimo schema (tik 3G ir 4G modeliams) 
 
-Jei reikia, kad komunikatorius turėtų daugiau įėjimų IN arba išėjimų OUT, prijunkite laidinį TRIKDIS *iO-8* įėjimų ir išėjimų plėtiklį. *G16* konfigūravimas su plėtimo moduliais aprašytas p. 6.6. „Langas „RS485 moduliai“.
+Jei reikia, kad komunikatorius turėtų daugiau įėjimų IN arba išėjimų OUT, prijunkite laidinį TRIKDIS *iO-8* įėjimų ir išėjimų plėtiklį. *G16* konfigūravimas su plėtimo moduliais aprašytas p. 6.7. „Langas „RS485 moduliai“.
 
 <img alt="Prijungimo schema: centralė prie G16 ir iO-8. Maitinimas: centralės +AUX (+12 V) į abiejų įrenginių +DC, -AUX į abiejų -DC; atšakos sujungtos taškais. RS485: G16 A RS485 į iO-8 A (RS485), G16 B RS485 į iO-8 B (RS485); linijų susikirtimai be taškų nesujungti." src="./image26.webp" style="width:3.33250656167979in;height:2.0575043744531936in" />
 
 ### WiFi modulio W485 prijungimo schema (tik 3G ir 4G modeliams) 
 
-Modulis *W485* skirtas įvykių siuntimui ir valdymui naudojant WiFi interneto ryšį. Naudojant *W485* kartu su *G16* pranešimai į CSP ir į *Protegus2* siunčiami Wi-Fi interneto tinklu ir mobilus internetas nenaudojamas. Jei sutrinka Wi-Fi ryšys duomenys perduodami per mobilųjį internetą. Atsistačius WiFi ryšiui, *G16* pradeda toliau siusti pranešimus per *W485*. / *G16* konfigūravimas su WiFi moduliu *W485* aprašytas p. 6.7. „Langas „RS485 moduliai“. / Komunikatoriuje *G16* turi būti įstatyta SIM kortelė, kad veiktu *W485*.
+Modulis *W485* skirtas įvykių siuntimui ir valdymui naudojant WiFi interneto ryšį. Naudojant *W485* kartu su *G16* pranešimai į CSP ir į *Protegus2* siunčiami Wi-Fi interneto tinklu ir mobilus internetas nenaudojamas. Jei sutrinka Wi-Fi ryšys duomenys perduodami per mobilųjį internetą. Atsistačius WiFi ryšiui, *G16* pradeda toliau siųsti pranešimus per *W485*. / *G16* konfigūravimas su WiFi moduliu *W485* aprašytas p. 6.7. „Langas „RS485 moduliai“. / Komunikatoriuje *G16* turi būti įstatyta SIM kortelė, kad veiktų *W485*.
 
 <img alt="Prijungimo schema: G16 prie W485. Nuolatinės srovės maitinimo šaltinis 12 V, 0,5 A: (+12 V) į abiejų įrenginių +DC, kita maitinimo linija į abiejų -DC; atšakos sujungtos taškais. RS485 jungties ilgis iki 100 m: G16 A 485 į W485 A 485, G16 B 485 į W485 B 485." src="./image27.webp" style="width:3.1866732283464567in;height:2.1200043744531936in" />
 
 ### „Ethernet“ modulio E485 prijungimo schema (tik 3G ir 4G modeliams) 
 
-Modulis *E485* skirtas įvykių siuntimui ir valdymui naudojant laidinį interneto ryšį. Naudojant *E485* kartu su *G16* pranešimai į CSP ir į *Protegus2* siunčiami laidiniais interneto tinklais ir mobilusis internetas nenaudojamas. Jei sutrinka laidinis interneto tinklas duomenys į CSP perduodami per mobilųjį internetą. Atsistačius laidinio interneto tinklui, *G16* pradeda toliau siusti pranešimus per *E485*. / *G16* konfigūravimas su „Ethernet“ moduliu *E485* aprašytas p. 6.7. „Langas „RS485 moduliai“. / Komunikatoriuje *G16* turi būti įstatyta SIM kortelė, kad veiktu *E485.*
+Modulis *E485* skirtas įvykių siuntimui ir valdymui naudojant laidinį interneto ryšį. Naudojant *E485* kartu su *G16* pranešimai į CSP ir į *Protegus2* siunčiami laidiniais interneto tinklais ir mobilusis internetas nenaudojamas. Jei sutrinka laidinis interneto tinklas duomenys į CSP perduodami per mobilųjį internetą. Atsistačius laidinio interneto tinklui, *G16* pradeda toliau siųsti pranešimus per *E485*. / *G16* konfigūravimas su „Ethernet“ moduliu *E485* aprašytas p. 6.7. „Langas „RS485 moduliai“. / Komunikatoriuje *G16* turi būti įstatyta SIM kortelė, kad veiktų *E485.*
 
 <img alt="Prijungimo schema: G16 prie E485. Nuolatinės srovės maitinimo šaltinis 12 V, 0,5 A: (+12 V) į abiejų įrenginių +DC, kita maitinimo linija į abiejų -DC; atšakos sujungtos taškais. RS485 jungties ilgis iki 100 m: G16 A 485 į E485 A 485, G16 B 485 į E485 B 485." src="./image28.webp" style="width:3.2033398950131233in;height:2.1200043744531936in" />
 
@@ -495,7 +496,7 @@ Paradox centrales reikia programuoti tik tiesioginiam valdymui su Protegus. Pran
 
 Nuotoliniam Paradox centralių valdymui reikia nustatyti PC prisijungimo slaptažodį (angl. „*PC download password*“). Šis slaptažodis turi sutapti su slaptažodžiu, kurį nustatėte TrikdisConfig lange [**Langas „Sistemos parinktys“**](#langas-sistemos-parinktys) uždėjus varnelę **Nuotolinis centralės valdymas** atsiradusiame lauke.
 
-Norėdami nustatyti šį slaptažodį, su prie apsaugos centralės prijungta klaviatūrą:
+Norėdami nustatyti šį slaptažodį, su prie apsaugos centralės prijungta klaviatūra:
 
 - MAGELLAN, SPECTRA serijose: eikite į ląstelę 911 ir įveskite 4 skaičių PC prisijungimo slaptažodį.
 
@@ -507,7 +508,7 @@ Texecom centrales reikia programuoti tiek pranešimų nuskaitymui, tiek ir nuoto
 
 Reikia nustatyti Texecom centralės **UDL** **passcode**. Šis slaptažodis turi sutapti su slaptažodžiu, kurį nustatėte TrikdisConfig lange [**Langas „Sistemos parinktys“**](#langas-sistemos-parinktys) uždėjus varnelę **Nuotolinis centralės valdymas** atsiradusiame lauke.
 
-Centralę galite programuoti su Texecom programine įranga Wintex. Įveskite **UDL passcode** (4 skaičių kodas) lange **Communication Option**, skirtuke **Options**.
+Centralę galite programuoti su Texecom programine įranga Wintex. Įveskite **UDL passcode** (4 skaitmenų kodas) lange **Communication Options**, skirtuke **Options**.
 
 Taip pat galite programuoti ir su prie apsaugos centralės prijungta klaviatūra:
 
@@ -517,7 +518,7 @@ Taip pat galite programuoti ir su prie apsaugos centralės prijungta klaviatūra
 
 3.  Paspauskite [7][6], ir tada [2]. Įveskite 4 skaitmenų **UDL** **passcode** (**UDL passcode** turi sutapti su G16 komunikatoriaus **PC prisijungimo slaptažodžiu**).
 
-4.  Paspauskite [Yes] ir išeikite iš programavimo rėžimo paspaudę [Menu].
+4.  Paspauskite [Yes] ir išeikite iš programavimo režimo paspaudę [Menu].
 
 ### UTC INTERLOGIX(CADDX)
 
@@ -548,9 +549,9 @@ Suprogramavę visus nurodytus laukus, paspauskite [Exit] du kartus, kad išeitum
 
 **Innerrange Inception** centralės programinės įrangos versija turi būti **2.3.0.3507-r0** arba aukštesnė.
 
-Centralę turi būti prijungta prie interneto. Prisijunkite prie **Innerrange Inception** centralės surinkę: <https://skytunnel.com.au/inception/SERIALNUMBER>, kur SERIALNUMBER – įvedamas valdiklio serijinis numeris, kuris nurodytas ant centralės korpuso.
+Centralė turi būti prijungta prie interneto. Prisijunkite prie **Innerrange Inception** centralės surinkę: <https://skytunnel.com.au/inception/SERIALNUMBER>, kur SERIALNUMBER – įvedamas valdiklio serijinis numeris, kuris nurodytas ant centralės korpuso.
 
-Atidarykite langus **Configuration>General>Alarm Reporting**. Parinkčių grupėje **3rd Party Device Reporting** reikia nustatyti:
+Atidarykite langus **Configuration>General>Alarm Reporting**. Parinkčių grupėje **3rd Party Device Configuration** reikia nustatyti:
 
 <img alt="Inception programos langas Alarm Reporting, skiltis 3rd Party Device Configuration. Pažymėta: 1 – įjungtas Enable 3rd Party Device Reporting; 2 – 3rd Party Device Type nustatyta Trikdis; 3 – Serial Port nustatyta Serial Port 1 (Plugged In, In Use By 3rd Party Device)." src="./image29.webp" style="width:6.625984251968504in;height:3.2125984251968505in" />
 
@@ -659,7 +660,7 @@ Komunikatorių nuotoliniu būdu galima valdyti ir konfigūruoti SMS pranešimais
 
 SMS pranešimo struktūra: Slaptažodis `[tarpas]` Komanda `[tarpas]` Duomenys
 
-Kaip slaptažodį naudokite **Administratoriaus kodą** (gali įvykdyti *INFO, RESET, OUTPUT1, CONNECT* komandas) arba **Instaliatoriaus kodą** (gali įvykdyti *INFO, RESET, OUTPUT1* komandas).
+Kaip slaptažodį naudokite **Administratoriaus kodą** (gali įvykdyti *INFO, RESET, OUTPUTx, CONNECT* komandas) arba **Instaliatoriaus kodą** (gali įvykdyti *INFO, RESET, OUTPUTx* komandas).
 
 #### SMS komandų sąrašas
 
@@ -667,12 +668,11 @@ Kaip slaptažodį naudokite **Administratoriaus kodą** (gali įvykdyti *INFO, R
 |---------|----------|-----------|
 | INFO |  | Informacijos apie įrenginį užklausa. Į atsakymą bus įtraukti: įrenginio tipas, IMEI numeris, serijos numeris ir programinės įrangos versija. Pvz.: 123456 INFO |
 | RESET |  | Prietaiso paleidimas veikti iš naujo. Pvz.: 123456 RESET |
-| OUTPUTx | ON | x - G16 išėjimo numeris (1, 2 arba 3) |
-| OUTPUTx | OFF | Įjungti išėjimą OUTPUT1. Pvz.: 123456 OUTPUT1 ON |
-| OUTPUTx | PULSE=tttt | Išjungti išėjimą OUTPUT1. Pvz.: 123456 OUTPUT1 OFF |
-| OUTPUTx |  | Įjungti išėjimą OUTPUT2 tam tikram laikui. “tttt” yra impulso trukmė sekundėmis, nurodoma keturiais skaitmenimis. Pvz.: 123456 OUTPUT2 PULSE=0002 |
+| OUTPUTx | ON | Įjungti išėjimą, x – G16 išėjimo numeris (1, 2 arba 3). Pvz.: 123456 OUTPUT1 ON |
+| OUTPUTx | OFF | Išjungti išėjimą, x – G16 išėjimo numeris (1, 2 arba 3). Pvz.: 123456 OUTPUT1 OFF |
+| OUTPUTx | PULSE=tttt | Įjungti išėjimą tam tikram laikui. “tttt” yra impulso trukmė sekundėmis, nurodoma keturiais skaitmenimis. Pvz.: 123456 OUTPUT2 PULSE=0002 |
 | CONNECT | Protegus=ON | Įjungti prieigą prie Protegus paslaugos. Pvz.: 123456 CONNECT PROTEGUS=ON |
-| CONNECT | Protegus=OFF | Išjunti prieigą prie Protegus paslaugos. Pvz.: 123456 CONNECT PROTEGUS=OFF |
+| CONNECT | Protegus=OFF | Išjungti prieigą prie Protegus paslaugos. Pvz.: 123456 CONNECT PROTEGUS=OFF |
 | CONNECT | IP=0.0.0.0:8000 | Nustatyti pirminio ryšio kanalo IP adresą ir Prievado numerį. / Pvz. 123456 CONNECT IP=192.120.120.255:8000 |
 | CONNECT | ENC=123456 | Nustatyti TRK šifravimo raktą. Pvz.: 123456 CONNECT ENC=123456 |
 | CONNECT | APN=Internet | Nustatyti APN vardą. Pvz.: 123456 CONNECT APN=INTERNET |
@@ -681,13 +681,13 @@ Kaip slaptažodį naudokite **Administratoriaus kodą** (gali įvykdyti *INFO, R
 | CONNECT | CP= | Iš sąrašo pasirinkite centralės modelį. Pvz. (pasirinkite centralę Paradox SP6000, kuri G16 sąraše yra 4). Pvz. 123456 CONNECT CP=4 |
 | CONNECT | DIR= | Tiesioginio valdymo 4 skaitmenų slaptažodis arba OFF, kad jį išjungtumėte. / Pvz. (įveskite tiesioginio valdymo 4 skaitmenų slaptažodį 1122): / 123456 CONNECT DIR=1122 |
 
-Galite apriboti, iš kurių telefono numerių siunčiamas komandas įrenginys priims ir vykdys. Kaip tai atlikti aprašyta skyriuje **[6.4](#64-langas-pranesimai-vartotojui) [Langas „Pranešimai vartotojui”](#64-langas-pranesimai-vartotojui)**, skirtuke **“Valdymas SMS žinutėmis”.**
+Galite apriboti, iš kurių telefono numerių siunčiamas komandas įrenginys priims ir vykdys. Kaip tai atlikti, aprašyta skyriuje **[6.4](#64-langas-pranesimai-vartotojui) [Langas „Pranešimai vartotojui”](#64-langas-pranesimai-vartotojui)**, skirtuke **“Valdymas SMS žinutėmis”.**
 
 ## TrikdisConfig langų aprašymas 
 
 ### *TrikdisConfig* būsenos juostos aprašymas 
 
-Prijungus G16 TrikdisConfig būsenų juostoje pateiks informaciją apie prijungtą gaminį.
+Prijungus G16 ir paspaudus **Skaityti [F4]**, TrikdisConfig būsenų juostoje pateiks informaciją apie prijungtą gaminį.
 
 <img alt="TrikdisConfig būsenos juosta po nuskaitymo: laukas „IMEI/Unikalus ID“, „Būsena: skaitymas baigtas“, „Įrenginys G16_U110“, serijos numerio laukas, BL: 1.00, FW: 1.03, HW: 0.00, „Būsena HID“, prieigos lygis „Administrator“." src="./image41.webp" style="width:7.086614173228346in;height:0.6417322834645669in" />
 
@@ -741,7 +741,7 @@ Parinkčių grupė „Prisijungimas“
 
 Komunikatorius siunčia pranešimus į stebėjimo pultą per internetą (IP) arba SMS pranešimais.
 
-Pranešimai gali būti siunčiami keliais ryšio kanalais. Pirmas ir antras ryšio kanalai gali veikti lygiagrečiai, taip komunikatorius gali siųsti įvykius tuo pačiu metu į du imtuvus. Tiek pirmam, tiek ir antram kanalui galima priskirti atsarginį ryšio kanalą, kuris bus naudojamas nutrūkus ryšiui pirminiu kanalu.
+Pranešimai gali būti siunčiami keliais ryšio kanalais. Pirmas ir antras ryšio kanalai gali veikti lygiagrečiai, taip komunikatorius gali siųsti įvykius tuo pačiu metu į du imtuvus. Tiek pirmam, tiek ir antram kanalui galima priskirti atsarginį ryšio kanalą, kuris bus naudojamas nutrūkus ryšiui pirmuoju arba lygiagrečiuoju kanalu.
 
 Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodžiu. Pranešimams priimti ir perduoti į stebėjimo programą reikalingas TRIKDIS imtuvas:
 
@@ -755,7 +755,7 @@ Parinkčių grupė „Pirminis ryšio kanalas”
 
 - **Ryšio būdas** – pasirinkite ryšio su stebėjimo pulto imtuvu būdą (IP, SMS).
 
-- **Protokolas** – **TRK** protokolu perduodamus įvykių pranešimus priims Trikdžio IP imtuvai; o **SIA DC-09** protokolais – IP imtuvai, gebantys priimti SIA DC-09 protokolais perduodamus įvykių pranešimus; **TL150** protokolu perduodamus įvykių pranešimus priims SUR-GARD IP imtuvai.
+- **Protokolas** – **TRK** protokolu perduodamus įvykių pranešimus priims Trikdžio IP imtuvai; o **DC-09_2007** ir **DC-09_2012** protokolais – IP imtuvai, gebantys priimti SIA DC-09 protokolais perduodamus įvykių pranešimus; **TL150** protokolu perduodamus įvykių pranešimus priims SUR-GARD IP imtuvai.
 
 - **TRK šifravimo raktas** – 6 skaitmenų pranešimų šifravimo raktas. Į komunikatorių įrašytas šifravimo raktas turi būti toks, koks įrašytas į imtuvą, t.y. turi sutapti, būti vienodas.
 
@@ -769,7 +769,7 @@ Parinkčių grupė „Pirminis ryšio kanalas”
 
 Parinkčių grupė „Lygiagretusis ryšio kanalas”
 
-Šio kanalu pranešimai perduodami lygiagrečiai su pirmu kanalu. Įgalinus antrą kanalą pranešimai gali būti siunčiami vienu metu į du imtuvus (pvz., į lokalų ir į centralizuotą stebėjimo pultus). Lygiagretaus ryšio kanalo nustatymo laukai tokie patys kaip aprašyta aukščiau.
+Šiuo kanalu pranešimai perduodami lygiagrečiai su pirmu kanalu. Įgalinus antrą kanalą pranešimai gali būti siunčiami vienu metu į du imtuvus (pvz., į lokalų ir į centralizuotą stebėjimo pultus). Lygiagretaus ryšio kanalo nustatymo laukai tokie patys kaip aprašyta aukščiau.
 
 Parinkčių grupės „Atsarginio kanalo režimas”
 
@@ -886,13 +886,13 @@ Parinkčių grupė „SIM kortelė“
 
 Komunikatorius turi 3 universalius (įėjimo/išėjimo) gnybtus. Lentelėje galima nustatyti gnybtui veikimo režimą (Išjungta, IN, OUT). Įėjimui reikia nurodyti prijungiamos grandinės tipą NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL.
 
-Prie komunikatoriaus įėjimų galima prijungti papildomus jutiklius. Suveikus jutikliui komunikatorius išsius pranešimą apie įvykį. Įėjimui priskiriamas Contact ID kodas, kuris bus išsiustas į CSP ir Protegus2.
+Prie komunikatoriaus įėjimų galima prijungti papildomus jutiklius. Suveikus jutikliui komunikatorius išsius pranešimą apie įvykį. Įėjimui priskiriamas Contact ID kodas, kuris bus išsiųstas į CSP ir Protegus2.
 
-- **Įgalinti** – pažymėkite įvykių laukus, kuriu pranešimai bus siunčiami į CSP ir Protegus2.
+- **Įgalinti** – pažymėkite įvykių laukus, kurių pranešimai bus siunčiami į CSP ir Protegus2.
 
-- **Į/A** – nurodykite komunikatoriaus vidinio įvykio siuntimo sąlyga (Įvykis arba Atsistatymas).
+- **Į/A** – nurodykite komunikatoriaus vidinio įvykio siuntimo sąlygą (Įvykis arba Atsistatymas).
 
-- **CID** – įvykio kodas.
+- **CID** – įvykio kodas. Įveskite arba palikite numatytąją reikšmę. Įvykio kodas bus išsiųstas į CSP ir Protegus2.
 
 - **Srit.** – įrašykite srities numerį, kuris bus siunčiamas įvykus vidiniam įvykiui ir atsistačius sistemai.
 
@@ -924,7 +924,7 @@ Prie komunikatoriaus pridėjus plėtiklį kaip aprašyta aukščiau, **RS485 mod
 
 Plėtiklis iO-8 turi 8 universalius (įėjimo/išėjimo) gnybtus. Galima prijungti keturis iO-8 plėtiklius.
 
-- **Įėjimų** **skaičius** - pasirinkite, kiek gnybtų priskirti įėjimo (IN) režimą. Likę kontaktai taps valdomais išėjimais (OUT).
+- **Įėjimų** **skaičius** - pasirinkite, kiek gnybtų priskirti įėjimo (IN) režimui. Likę kontaktai taps valdomais išėjimais (OUT).
 
 Valdomų išėjimų nustatymai (priskirti išėjimą apsaugos sistemos įjungimui/išjungimui arba naudoti nuotoliniam įrenginių valdymui) atliekami tiesiogiai Protegus2 programėlėje.
 
@@ -964,13 +964,13 @@ Kad vartotojams apie įėjimų suveikimus būtų siunčiami SMS pranešimai arba
 
 <img alt="TrikdisConfig langas „RS485 moduliai“, skirtukas „Modulis 1“: W17u/W485, serijos numerio laukas, „DHCP režimas“ – DHCP, „Statinis IP“ – 192.168.1.27, „Potinklio kaukė“ – 255.255.255.0, „Numatytasis šliuzas“ – 192.168.1.254, „Wifi SSID pavadinimas“ – TRIKDIS ir užpildytas „Wifi SSID slaptažodis“ laukas. Contact ID lentelėje BUS_FAULT įvykis ir atsistatymas: CID 333, sritis 91, zona 001; abu įgalinti." src="./image52.webp" style="width:7.086614173228346in;height:3.1535433070866143in" />
 
-- **DHCP režimas** – WiFi modulio registracijos tinkle rėžimas (rankinis (Statinis) arba automatinis (DHCP)).
+- **DHCP režimas** – WiFi modulio registracijos tinkle režimas (rankinis (Statinis) arba automatinis (DHCP)).
 
-- **Statinis IP** – statinis IP adresas esant rankiniam registracijos rėžimui.
+- **Statinis IP** – statinis IP adresas esant rankiniam registracijos režimui.
 
-- **Potinklio kaukė** – potinklio kaukė esant rankiniam registracijos rėžimui.
+- **Potinklio kaukė** – potinklio kaukė esant rankiniam registracijos režimui.
 
-- **Numatytasis šliuzas** – tinklų sietuvo adresas esant rankiniam registracijos rėžimui.
+- **Numatytasis šliuzas** – tinklų sietuvo adresas esant rankiniam registracijos režimui.
 
 - **Wifi SSID pavadinimas** - WiFi tinklo (prie kurio jungsis modulis W485)pavadinimas.
 
@@ -979,31 +979,31 @@ Kad vartotojams apie įėjimų suveikimus būtų siunčiami SMS pranešimai arba
 Lentelėje RS485 duomenų magistralės ryšio sutrikimo įvykiui galima priskirti Contact ID įvykio ir atsistatymo kodus. Sutrikus arba atsistačius ryšiui tarp W485 ir G16, komunikatorius G16 pranešimą su nurodytu CID kodu išsiųs į stebėjimo pulto imtuvą ir Protegus2 programėlę.
 
 !!! note "Pastaba"
-    Kad pranešimai būtu siunčiami į CSP ir į Protegus2 reikia
+    Kad pranešimai būtų siunčiami į CSP ir į Protegus2 reikia
     sukonfigūruoti G16, žr. p. 2.2 „Nustatymai ryšiui su stebėjimo
     pultu" ir p. 2.1 „Nustatymai ryšiui su Protegus2
     programėle". / **Komunikatoriuje *G16* turi būti įstatyta SIM kortelė,
-    kad veiktu *W485.***
+    kad veiktų *W485.***
 #### „Ethernet“ modulio E485 nustatymų langas (tik 3G ir 4G modeliams)
 
 <img alt="TrikdisConfig langas „RS485 moduliai“, kortelė „Modulis 1“: E485, laukas „Serijos numeris“, „DHCP režimas“ – DHCP, „Statinis IP“ – 192.168.1.27, „Potinklio kaukė“ – 255.255.255.0, „Numatytasis šliuzas“ – 192.168.1.254. Contact ID lentelėje rodomas BUS_FAULT įvykis ir atsistatymas; abiem įjungtas siuntimas, CID 333, „Srit.“ 91, „Zona“ 001." src="./image53.webp" style="width:7.086614173228346in;height:3.161417322834646in" />
 
-- **DHCP režimas** – „Ethernet“ modulio registracijos tinkle rėžimas (rankinis (Statinis) arba automatinis (DHCP)).
+- **DHCP režimas** – „Ethernet“ modulio registracijos tinkle režimas (rankinis (Statinis) arba automatinis (DHCP)).
 
-- **Statinis IP** – statinis IP adresas esant rankiniam registracijos rėžimui.
+- **Statinis IP** – statinis IP adresas esant rankiniam registracijos režimui.
 
-- **Potinklio kaukė** – potinklio kaukė esant rankiniam registracijos rėžimui.
+- **Potinklio kaukė** – potinklio kaukė esant rankiniam registracijos režimui.
 
-- **Numatytasis šliuzas** – tinklų sietuvo adresas esant rankiniam registracijos rėžimui.
+- **Numatytasis šliuzas** – tinklų sietuvo adresas esant rankiniam registracijos režimui.
 
 Lentelėje RS485 duomenų magistralės ryšio sutrikimo įvykiui galima priskirti Contact ID įvykio ir atsistatymo kodus. Sutrikus arba atsistačius ryšiui tarp E485 ir G16, komunikatorius G16 pranešimą su nurodytu CID kodu išsiųs į stebėjimo pulto imtuvą ir Protegus2 programėlę.
 
 !!! note "Pastaba"
-    Kad pranešimai būtu siunčiami į CSP ir į Protegus2 reikia
+    Kad pranešimai būtų siunčiami į CSP ir į Protegus2 reikia
     sukonfigūruoti G16, žr. p. 2.2 „Nustatymai ryšiui su stebėjimo
     pultu" ir p. 2.1 „Nustatymai ryšiui su Protegus2
     programėle". / **Komunikatoriuje *G16* turi būti įstatyta SIM kortelė,
-    kad veiktu *E485.***
+    kad veiktų *E485.***
 ### Langas „Įvykių aprašas” 
 
 Šiame lange galima įjungti, išjungti ir pakeisti įrenginio siunčiamus vidinius pranešimus. Išjungus vidinį pranešimą šiame lange, jis nebus siunčiamas nepriklausomai nuo kitų nustatymų.
@@ -1024,9 +1024,8 @@ Lentelėje RS485 duomenų magistralės ryšio sutrikimo įvykiui galima priskirt
 
 !!! note "Pastaba"
     Norėdami įjungti periodinius TEST pranešimus ir nustatyti laikotarpį,
-    eikite į langą / „**Pranešimai į CSP**" / [  
-    ](#_Ref526842239) / [Langas "Pranešimai į
-    CSP"](#_Ref526842239)**→ Parametrai → Testo periodas**.
+    eikite į langą
+    [„Pranešimai į CSP“](#_Ref526842239) **→ Parametrai → Testo periodas**.
 - **Įgalinti** – pažymėjus varnele, įgalinamas pranešimo siuntimas.
 
 Galite pakeisti kiekvieno įvykio Contact ID kodą, taip pat su pranešimu nurodomą zonos ir srities numerį.
@@ -1062,7 +1061,7 @@ Norint atkurti komunikatoriaus gamyklinius nustatymus, reikia nuspausti programo
 
 4.  Paspauskite **Konfigūravimas**.
 
-5.  Atsidariusiame lange paspauskite **Skaityti [F4]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą.
+5.  Atsidariusiame lange paspauskite **Skaityti [F4]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą. Jei norite išsaugoti slaptažodį, pažymėkite **Įsiminti slaptažodį**.
 
 6.  Nustatykite norimus nustatymus ir pabaigę nuspauskite **Įrašyti [F5]**.
 
@@ -1099,7 +1098,7 @@ Komunikatoriaus veikimo programą galima atnaujinti ar pakeisti ir rankiniu būd
 
 2.  Prijunkite komunikatorių per USB Mini-B kabelį prie kompiuterio arba prisijunkite prie komunikatoriaus nuotoliniu būdu.
 
-    - Jei yra naujesnė gamyklinė programinė įranga, programa pasiūlys įdiegti naujesnės gamyklinės programinės įrangos versijos bylą.
+    - Jei yra naujesnė gamyklinė programinė įranga, programa pasiūlys atsisiųsti naujesnės gamyklinės programinės įrangos versijos bylą.
 
 3.  Parinkite programos TrikdisConfig meniu **Programos naujinimas**.
 
@@ -1135,9 +1134,9 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Asmeninis pavojus | E101 | "QA" |
 | Gaisro aliarmas zonoje: <z> | E110 | "FA" |
 | Nuspaustas gaisro pavojaus mygtukas zonoje <z> | E115 | "FA" |
-| Vandens nuotėkis zonoje <z> | E113 | "SA" |
+| Vandens srautas zonoje <z> | E113 | "SA" |
 | Užpuolimas zonoje: <z> | E120 | "PA" |
-| Užpultas vartotojas <v> | E121 | "HA" |
+| Užpuolimo signalą siunčia vartotojas <v> | E121 | "HA" |
 | Užpuolimas zonoje: <z> | E122 | "PA" |
 | Užpuolimas zonoje: <z> | E123 | "PA" |
 | Užpuolimas zonoje: <z> | E124 | "HA" |
@@ -1148,12 +1147,12 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Aliarmas zonoje: <z> | E133 | "BA" |
 | Aliarmas zonoje: <z> | E134 | "BA" |
 | Aliarmas zonoje: <z> | E135 | "BA" |
-| Pažeista elektroninė apsauga | E137 | "TA" |
+| Sabotažo aliarmas zonoje: <z> | E137 | "TA" |
 | Įsibrovimo į zoną <z> patvirtinimas | E139 | "BV" |
 | Aliarmas zonoje: <z> | E140 | "UA" |
 | Sistemos gedimas (143) | E143 | "ET" |
-| Išardytas signalizacijos įrenginys zonoje <z> | E144 | "TA" |
-| Išardytas signalizacijos įrenginys zonoje <z> | E145 | "TA" |
+| Sabotažo aliarmas zonoje: <z> | E144 | "TA" |
+| Sabotažo aliarmas zonoje: <z> | E145 | "TA" |
 | Aliarmas zonoje: <z> | E146 | "BA" |
 | Aliarmas zonoje: <z> | E150 | "UA" |
 | Zonoje <z> aptiktas dujų nuotėkis | E151 | "GA" |
@@ -1162,7 +1161,7 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Per aukšta sensoriaus <n> temperatūra | E158 | "KA" |
 | Per žema sensoriaus <n> temperatūra | E159 | "ZA" |
 | Zonoje <z> viršyta CO dujų norma | E162 | "GA" |
-| Gaisro gedimas zonoje: <z> | E200 | "FS" |
+| Priešgaisrinės zonos <z> gedimas | E200 | "FS" |
 | Aliarmo stebėjimas | E220 | "BA" |
 | Sistemos gedimas (300) | E300 | "YP" |
 | Sutriko maitinimas kintama įtampa | E301 | "AT" |
@@ -1174,9 +1173,9 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Akumuliatoriaus gedimas (309) | E309 | "YT" |
 | Įžeminimo gedimas | E310 | "US" |
 | Akumuliatorius nebeveikia | E311 | "YM" |
-| Suveikė maksimalios srovės apsauga | E312 | "YP" |
+| Per didelė maitinimo šaltinio srovė (312) | E312 | "YP" |
 | Vartotojas <v> perkrovė sistemą (313) | E313 | "RR" |
-| Sirenos gedimas | E320 | "RC" |
+| Sirenos arba relės gedimas | E320 | "RC" |
 | Sistemos gedimas (321) | E321 | "YA" |
 | Sistemos gedimas (330) | E330 | "ET" |
 | Sistemos gedimas (332) | E332 | "ET" |
@@ -1193,14 +1192,14 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Sistemos gedimas (353) | E353 | "YC" |
 | Sistemos ryšio klaida (354) | E354 | "YC" |
 | Sistemos gedimas (355) | E355 | "UT" |
-| Gaisro gedimas zonoje: <z> | E373 | "FT" |
+| Priešgaisrinės zonos <z> gedimas | E373 | "FT" |
 | Gedimas zonoje: <z> | E374 | "EE" |
 | Gedimas zonoje: <z> | E378 | "BG" |
 | Gedimas zonoje: <z> | E380 | "UT" |
 | Nėra ryšio su bevieliu zonos <z> jutikliu | E381 | "US" |
-| Belaidžio modulio gedimas (382) | E382 | "UY" |
-| Pažeista elektroninė apsauga | E383 | "TA" |
-| Išsikrovė baterija belaidėje zonoje: <z> | E384 | "XT" |
+| Bevielio modulio gedimas (382) | E382 | "UY" |
+| Sabotažo aliarmas zonoje: <z> | E383 | "TA" |
+| Išsikrovė baterija bevielėje zonoje: <z> | E384 | "XT" |
 | Gedimas zonoje: <z> (389) | E389 | "ET" |
 | Gedimas zonoje: <z> (391) | E391 | "NA" |
 | Gedimas zonoje: <z> (393) | E393 | "NC" |
@@ -1215,10 +1214,10 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Užklausa, kurią pateikė CSP | E411 | "RB" |
 | Įvykdytas duomenų atsisiuntimas | E412 | "RS" |
 | Vartotojui <v> įėjimas uždraustas | E421 | "JA" |
-| Vartotojui <v> leistas įėjimas | E422 | "DG" |
+| Vartotojas <v> įėjo | E422 | "DG" |
 | Priverstinė prieiga zonoje <z> | E423 | "DF" |
 | Vartotojui <v> išėjimas uždraustas | E424 | "DD" |
-| Vartotojui <v> leistas išėjimas | E425 | "DR" |
+| Vartotojas <v> išėjo | E425 | "DR" |
 | Ankstyvas išjungimas <v> kodu | E451 | "OK" |
 | Vėlyvas įjungimas <v> kodu | E452 | "OJ" |
 | Vartotojui <v> nepavyko išjungti sistemos | E453 | "CT" |
@@ -1227,17 +1226,17 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Dalinis įjungimas kodu: <v> | E456 | "CG" |
 | Išėjimo pažeidimas. Vartotojas <v> | E457 | "EE" |
 | Išjungimas po aliarmo, vartotojas: <v> | E458 | "OR" |
-| Recent arm <v> user | E459 | "CR" |
+| Vartotojas <v> neseniai įjungė sistemą | E459 | "CR" |
 | Klaviatūra surinktas negaliojantis signalizacijos valdymo kodas | E461 | "JA" |
 | Vartotojas <v> prailgino automatinio įjungimo laiką | E464 | "CE" |
 | Įrenginys išjungtas (501) | E501 | "RL" |
-| Įrenginys įjungtas (520) | E520 | "RO" |
-| Belaidis jutiklis zonoje: <z> išjungtas (552) | E552 | "YS" |
+| Įrenginys išjungtas (520) | E520 | "RO" |
+| Bevielis jutiklis zonoje: <z> išjungtas (552) | E552 | "YS" |
 | Zonos <z> stebėjimas laikinai išjungtas | E570 | "UB" |
 | Zonos <z> stebėjimas laikinai išjungtas | E571 | "FB" |
 | Zonos <z> stebėjimas laikinai išjungtas | E572 | "MB" |
 | Zonos <z> stebėjimas laikinai išjungtas | E573 | "BB" |
-| <v> laikinai išjungė zonos stebėjimą | E574 | "CG" |
+| Vartotojas <v> laikinai išjungė zonų grupės stebėjimą | E574 | "CG" |
 | Zonos <z> stebėjimas laikinai išjungtas | E576 | "UB" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | E577 | "UB" |
 | Vent zonos stebėjimas laikinai išjungtas | E579 | "UB" |
@@ -1259,7 +1258,7 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Medicininis pavojus atsistatė | R100 | "MH" |
 | Asmeninis pavojus atsistatė | R101 | "QH" |
 | Nebėra gaisro aliarmo zonoje: <z> | R110 | "FH" |
-| Vandens nuotėkio jutiklis po pavojaus atsistatė | R113 | "SH" |
+| Zonos <z> vandens srauto jutiklis po pavojaus atsistatė | R113 | "SH" |
 | Užpuolimas zonoje: <z> atsistatė | R120 | "PH" |
 | Užpuolimo signalą atšaukė vartotojas <v> | R121 | "HH" |
 | Užpuolimas zonoje: <z> atsistatė | R122 | "PH" |
@@ -1272,20 +1271,20 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Zonos <z> jutiklis po pavojaus atsistatė | R133 | "BH" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R134 | "BH" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R135 | "BH" |
-| Elektroninės apsaugos grandinė po pažeidimo atsistatė | R137 | "TA" |
+| Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R137 | "TA" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R140 | "UH" |
 | Nebėra sistemos gedimo (143) | R143 | "UR" |
 | Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R144 | "TR" |
 | Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R145 | "TR" |
-| Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R146 | "BH" |
+| Zonos <z> jutiklis po pavojaus atsistatė | R146 | "BH" |
 | Zonos <z> jutiklis po pavojaus atsistatė | R150 | "UH" |
-| Dujų jutiklis po pavojaus atsistatė | R151 | "GH" |
-| Vandens nuotėkio jutiklis po pavojaus atsistatė | R154 | "WH" |
+| Zonos <z> dujų jutiklis po pavojaus atsistatė | R151 | "GH" |
+| Zonos <z> vandens nuotėkio jutiklis po pavojaus atsistatė | R154 | "WH" |
 | Atsistatymas: Folijos trūkis zonoje: <z> | R155 | "BH" |
 | Sensoriaus <n> temperatūra normalizavosi | R158 | "KH" |
 | Sensoriaus <n> temperatūra normalizavosi | R159 | "ZH" |
-| CO dujų jutiklis po pavojaus atsistatė | R162 | "GH" |
-| Nebėra gaisro gedimo zonoje: <z> | R200 | "FV" |
+| Zonos <z> CO dujų jutiklis po pavojaus atsistatė | R162 | "GH" |
+| Nebėra priešgaisrinės zonos <z> gedimo | R200 | "FV" |
 | Aliarmo atkūrimo stebėjimas | R220 | "BH" |
 | Nebėra sistemos gedimo (300) | R300 | "YA" |
 | Maitinimas kintama įtampa atsikūrė | R301 | "AR" |
@@ -1295,8 +1294,8 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Akumuliatoriaus gedimas atsistatė (309) | R309 | "YR" |
 | Nebėra įžeminimo gedimo | R310 | "UR" |
 | Akumuliatorius po gedimo vėl veikia | R311 | "YR" |
-| Įjungta apsauga nuo viršsrovių | R312 | "YQ" |
-| Sirenos gedimas atsistatė (320) | R320 | "RO" |
+| Maitinimo šaltinio srovė vėl normali (312) | R312 | "YQ" |
+| Nebėra sirenos arba relės gedimo (320) | R320 | "RO" |
 | Nebėra sistemos gedimo (321) | R321 | "YH" |
 | Nebėra sistemos gedimo (330) | R330 | "ER" |
 | Nebėra sistemos gedimo (332) | R332 | "ER" |
@@ -1312,13 +1311,13 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Nebėra sistemos gedimo (353) | R353 | "YK" |
 | Nebėra sistemos ryšio klaidos (354) | R354 | "YK" |
 | Nebėra sistemos gedimo (355) | R355 | "UJ" |
-| Nebėra gaisro gedimo zonoje: <z> | R373 | "FJ" |
+| Nebėra priešgaisrinės zonos <z> gedimo | R373 | "FJ" |
 | Nebėra gedimo zonoje: <z> | R374 | "EA" |
 | Nebėra gedimo zonoje: <z> | R380 | "UJ" |
 | Atkurtas ryšys su bevieliu zonos <z> jutikliu | R381 | "UR" |
-| Nebėra belaidžio modulio gedimo (382) | R382 | "BR" |
-| Elektroninės apsaugos grandinė po pažeidimo atsistatė | R383 | "TR" |
-| Atsistatė baterija belaidėje zonoje: <z> | R384 | "XR" |
+| Nebėra bevielio modulio gedimo (382) | R382 | "BR" |
+| Zonos <z> jutiklis po sabotažo pavojaus atsistatė | R383 | "TR" |
+| Atsistatė baterija bevielėje zonoje: <z> | R384 | "XR" |
 | Nebėra gedimo zonoje: <z> (391) | R391 | "NS" |
 | Nebėra gedimo zonoje: <z> (393) | R393 | "NS" |
 | Vartotojas <v> įjungė sistemą | R400 | "CL" |
@@ -1334,13 +1333,13 @@ Komunikatorius gali dirbti su SUR-GARD imtuvu. Komunikatorius, gautus iš signal
 | Dalinis įjungimas kodu: <v> | R456 | "CG" |
 | Įrenginys įjungtas (501) | R501 | "RG" |
 | Įrenginys įjungtas (520) | R520 | "RC" |
-| Recent disarm <v> user | R459 | “CR” |
-| Belaidis jutiklis zonoje: <z> įjungtas (552) | R552 | "YK" |
+| Vartotojas <v> neseniai išjungė sistemą | R459 | “CR” |
+| Bevielis jutiklis zonoje: <z> įjungtas (552) | R552 | "YK" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R570 | "UU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R571 | "FU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R572 | "MU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R573 | "BU" |
-| <v> zonos stebėjimą po išjungimo vėl įjungė | R574 | "CF" |
+| Vartotojas <v> vėl įjungė zonų grupės stebėjimą | R574 | "CF" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R576 | "UU" |
 | Zonos <z> stebėjimas po išjungimo vėl įjungtas | R577 | "UU" |
 | Vent zonos stebėjimas po išjungimo vėl įjungtas | R579 | "UU" |
