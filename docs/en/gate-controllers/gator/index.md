@@ -534,7 +534,7 @@ If the default settings are not enough, change them in the Protegus app or in Tr
 
     1. Open the system in the Protegus app and go to **Settings → Advanced settings**. The first time, the app warns that wrong settings can stop the system working; confirm to go on.
     2. Tap **Read** to load the controller’s settings. If the controller does not use the default administrator code, the app asks for the access code.
-    3. Change the settings, then go back to **Advanced settings** and tap **Write** to save them to the controller.
+    3. Change the settings, then go back to **Advanced settings** and tap **Write** to save them to the controller. **Write** is shown only to users who may change advanced settings, and the administrator code and the **Cloud access code** must have 6 characters each.
 
     The card at the top shows the controller’s Unique ID (IMEI), type (GV17_xxxx), serial number, bootloader version and firmware version. The app shows only the settings that the controller’s firmware supports.
 
@@ -687,7 +687,7 @@ In the GATOR, you can set the current time of your country. To do this, you must
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, settings of terminal 5: Function Output, Terminal name PGM5_5, SMS Event text Relay ON, SMS Restore text Relay OFF, Type Pulse, Pulse time 5, Assigned input, Confirm and Control by input N/A, Event CID code 780 greyed out, CMS on, Do not send restore events off." src="./protegus-app/gator-inout-output-phone.webp" /><span class="trik-mob-pair__caption">5 OUT, an output</span></span>
     </span>
 
-    The fields depend on **Function**: an input has **Delay** and **Inactive for**; an output has **Pulse time**, **Assigned input**, **Confirm** and **Control by input** (from firmware 2.14). Terminals 1 and 2 can only be inputs, and terminal 5 only an output. The **Exit button** function is offered for inputs of iO-LORA expanders. The event CID code of an output cannot be changed. To control an output by a schedule, choose it in the schedule’s **Assigned outputs** (see **Scheduler** below).
+    The fields depend on **Function**: an input has **Delay** and **Inactive for**; an output has **Pulse time**, **Assigned input**, **Confirm** and **Control by input** (from firmware 2.14). Terminals 1 and 2 can be an input or disabled, and terminal 5 an output or disabled. The **Exit button** function is offered for inputs of iO-LORA expanders. The event CID code of an output cannot be changed. **Type** has no **EOL** for the inputs of iO-LORA expanders, and it has one more option, **Guard**, for the outputs of the AP-IO4R; with **Guard** the app hides the output’s other control fields. An input that is already assigned to an output is not offered again. To control an output by a schedule, choose it in the schedule’s **Assigned outputs** (see **Scheduler** below).
 
     When a reader mode is chosen in **Tag reader settings**, the terminals the readers use are not in the list: 1 and 2 in **Single mode**, 1 to 4 in **Dual mode**.
 
@@ -741,7 +741,7 @@ In the GATOR, you can set the current time of your country. To do this, you must
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IN/OUT, Work status feature: Enabled off, Entry/Exit event with output off, End work status automatically At specific time, End work status at/after 16:22." src="./protegus-app/gator-inout-workstatus-phone.webp" /><span class="trik-mob-pair__caption">Work status feature</span></span>
     </span>
 
-    **Low voltage reader** and **Disable reader filter** appear when a reader mode is chosen, **IO3 as exit button** only in **Single mode**; turning it on makes terminal 3 an input. **End work status automatically** needs firmware 2.14 or later.
+    **Low voltage reader** and **Disable reader filter** appear when a reader mode is chosen, **IO3 as exit button** only in **Single mode**; turning it on makes terminal 3 an input. **Tag reader settings** is in the menu only on controllers with bootloader 2.00 or later (**Boot** on the card at the top). **End work status automatically** and **End work status at/after** need firmware 2.14 or later.
 
 === "TrikdisConfig"
 
@@ -817,7 +817,7 @@ Enter the calendar holidays during which it will be possible to set the addition
 
 === "Protegus app"
 
-    Open **Advanced settings → IN/OUT → Holidays**. The two times at the top are shared by all holidays. Below them, each row is one holiday, with its start and stop date as year-month-day: tap a date to change it, and turn on the switch next to it.
+    Open **Advanced settings → IN/OUT → Holidays**. The two times at the top are shared by all holidays and all schedules. Below them, each row is one holiday, with its start and stop date as year-month-day: tap a date to change it, and turn on the switch next to it.
 
     ![Protegus app, IN/OUT, Holidays: Start time on holidays 09:30, Stop time on holidays 09:33; first holiday 25-06-12 to 25-06-13 switched on, Annual off; second holiday 23-04-01 to 23-04-01 off, Annual off. The list goes on.](./protegus-app/gator-inout-holidays-phone.webp){ .trik-mob-img }
 
@@ -833,9 +833,9 @@ Enter the calendar holidays during which it will be possible to set the addition
 To make a schedule follow the holidays:
 
 1. In **Holidays**, enter the start and stop dates and turn the holiday on.
-2. In **Scheduler**, open the schedule that controls the output and choose its **Holiday mode**.
+2. In **Scheduler**, open the schedule that controls the output, check that the schedule is turned on and assigned to the output, and choose its **Holiday mode**: for example, **Ignore on holidays** if it must not run on holidays.
 3. If the schedule must work at other times on holidays, turn on <span class="trik-term"><span class="trik-term-app"><strong>When holidays arrives</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Hol</strong><span class="trik-term-note">)</span></span></span> in the schedule and set **Start time on holidays** and **Stop time on holidays** in **Holidays**.
-4. Save the settings to the controller: <span class="trik-term"><span class="trik-term-app"><strong>Write</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Write [F5]</strong><span class="trik-term-note">)</span></span></span>.
+4. Save the settings to the controller: <span class="trik-term"><span class="trik-term-app"><strong>Write</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Write [F5]</strong><span class="trik-term-note">)</span></span></span>. In the app, the button is on the **Advanced settings** page.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>The switch next to the dates</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>En.</strong><span class="trik-term-note">)</span></span></span> – turn it on to use this holiday interval.
 
@@ -937,7 +937,7 @@ The controller can send messages to the security company’s CMS receiver.
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IP Reporting, Cloud: Enabled on, Parallel reporting off, Cloud access code masked." src="./protegus-app/gator-reporting-cloud-phone.webp" /><span class="trik-mob-pair__caption">Cloud</span></span>
     </span>
 
-    Turn on **Enabled** to see a channel’s settings. **Backup channel** can be turned on only when the primary channel is on, and the phone number of the second backup channel appears only when the first is on. Leave **Enabled** on the **Cloud** page turned on: the app reaches the controller through the cloud service.
+    Turn on **Enabled** to see a channel’s settings, then choose **Communication type**: **TCP/IP**, **UDP/IP** or **SMS**. **Backup channel** can be turned on only when the primary channel is on, and the phone number of the second backup channel appears only when the first is on. Leave **Enabled** on the **Cloud** page turned on: the app reaches the controller through the cloud service.
 
 === "TrikdisConfig"
 
@@ -992,7 +992,7 @@ The settings are identical to those of the main communication channel.
 
 === "Protegus app"
 
-    Open **Advanced settings → Users → Users**. The app reads the user list from the controller when you open it. Tap a user or an empty row to open its settings; **Delete** clears the row.
+    Open **Advanced settings → Users → Users**. The app reads the user list from the controller the first time you open it. Tap a user or an empty row to open its settings; after a search, clear the search first, because the rows it finds do not open. **Delete** clears the user’s details and turns the user off. Before you give that row to someone else, check **Assigned to schedules** and **Automatic call control**: the app does not clear them.
 
     ![Protegus app, Users list: Unauthorised access, Import users, sort and search buttons; administrator 1A John Smith and empty rows 2A to 7A on a grey background; users 11 Emma Brown and 12 Peter Green, then empty rows from 13.](./protegus-app/gator-users-phone.webp){ .trik-mob-img }
 
@@ -1001,7 +1001,7 @@ The settings are identical to those of the main communication channel.
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, user Emma Brown: Delete button, Enabled on, Name, Email, Phone/RFID, Code, Send greeting SMS off, Assigned to schedules None; Controlled outputs PGM5_5 on; Valid from 2025-10-13 00:00 and Valid until 2025-10-14 00:00, both off; Enable counter off, Set counter 0, Current counter 0; Automatic call control PGM5_5 off." src="./protegus-app/gator-user-phone.webp" /><span class="trik-mob-pair__caption">User (11 to 1010)</span></span>
     </span>
 
-    **Unauthorised access** at the top of the list holds the settings for people who are not in the user list. **Import users** adds several users at once: paste a list with one user per row (name, phone number, email), then choose the settings they all get. The app shows **Automatic call control** from firmware 2.10; from firmware 2.14 a user can have several schedules.
+    **Unauthorised access** at the top of the list holds the settings for people who are not in the user list. **Import users** adds several users at once: paste a list with one user per row (name, phone number, email; at least a phone number or an email), choose the settings they all get, tap **Import users**, then save with **Write**. **Valid from** and **Valid until** apply only when the switch next to the date is on. The app shows **Automatic call control** from firmware 2.10, for the controller’s own outputs only, and **Assigned to schedules** from firmware 2.14, when a user can have several schedules; with older firmware, choose the users on the schedule’s own page (see **Scheduler of users** below). **Code** is shown only on controllers with bootloader 2.00 or later (**Boot** on the card at the top).
 
 === "TrikdisConfig"
 
@@ -1047,7 +1047,7 @@ The settings are identical to those of the main communication channel.
 
 - **Forward unknown SMS** – SMS message forwarding from unknown numbers.
 
-- **SMS notification for** – specify the inputs and outputs (IN1, IN2, OUT3, OUT4, OUT5) that the administrator will receive SMS notifications about.
+- **SMS notification for** – specify the inputs and outputs (IN1, IN2, OUT3, OUT4, OUT5) that the administrator will receive SMS notifications about. The app lists every terminal that is not disabled, by its name.
 
 **User settings (numbers from 11 to 1010)**
 
@@ -1075,7 +1075,7 @@ Connect the RFID reader to the controller (see p.2.6 " Schematic for connecting 
 
     <img alt="Protegus2 Edit user screen. Email, Name, Phone number or RFID code, and Code fields are highlighted. The Output5 control switch is on, and Save is highlighted." src="./image66.webp" style="width:2.7559055118110236in;height:5.6141732283464565in" />
 
-    **In Advanced settings.** Open **Advanced settings → Users → Users** and tap an empty row. Enter **Name** and the card’s ID number in **Phone/RFID**, turn on **Enabled** and the output under **Controlled outputs**. Go back to **Advanced settings** and tap **Write**.
+    **In Advanced settings.** Open **Advanced settings → Users → Users** and tap an empty row. Enter **Name** and the card’s ID number in **Phone/RFID** (and **Code**, when using an RFID keypad reader), turn on **Enabled** and the output under **Controlled outputs**. Go back to **Advanced settings** and tap **Write**.
 
 === "TrikdisConfig"
 
@@ -1109,7 +1109,7 @@ The user can control the outputs according to the set schedule. The schedule mus
 
 === "Protegus app"
 
-    Open **Advanced settings → Users → Scheduler**. Tap the pencil to rename a schedule and a time to change it. Tap the arrow to open the days of the week and **Assigned users**, where you choose the users of this schedule.
+    Open **Advanced settings → Users → Scheduler**. Tap the pencil to rename a schedule and a time to change it. Tap the arrow to open the days of the week and **Assigned users**, where you choose the users of this schedule. Only users with **Enabled** on are listed there.
 
     ![Protegus app, Users, Scheduler: note Settings have been changed press Write to save them; Schedule 1 open, switch off, Start time and Stop time 00:00, each with the days of the week below it, Assigned users None; Schedules 2 and 3 closed, 00:00 to 00:00, off. The list goes on.](./protegus-app/gator-users-scheduler-phone.webp){ .trik-mob-img }
 
@@ -1153,7 +1153,7 @@ Setting up sending controller events to the CMS (central monitoring station) and
 
 === "Protegus app"
 
-    Open **Advanced settings → System events** (shown from firmware 2.16). The switch in the row turns the event on or off; tap the arrow for the rest of its settings.
+    Open **Advanced settings → System events** (shown from firmware 2.16). The switch in the row turns the event on or off; tap the arrow for the rest of its settings, which can be changed only while the event is on. The **CID code** of some events may be fixed.
 
     ![Protegus app, System events: IPcom registration open, switched on, Report to CMS on, Report to cloud on, CID code 700; below it Test 602, Output ON/OFF 780, Configuration changed 306, RS485 bus fault 333 and Exit button 779, all on. The list goes on.](./protegus-app/gator-events-phone.webp){ .trik-mob-img }
 
@@ -1180,7 +1180,7 @@ Setting up sending controller events to the CMS (central monitoring station) and
 
 === "Protegus app"
 
-    Open **Advanced settings → Event log** and tap **Read log**. The newest event is at the top. **Clear log** erases the log.
+    Open **Advanced settings → Event log** and tap **Read log**. If the app asks for the **Configuration access code**, enter it. **Clear log** erases the log; it is shown only to users who may change advanced settings.
 
     ![Protegus app, Event log: Read log and Clear log buttons; seven events, newest first, each with its number, event, user or source and time, for example Output ON. OUT 5, Emma Brown, 2025-10-07 17:14:05.](./protegus-app/gator-eventlog-phone.webp){ .trik-mob-img }
 
@@ -1207,8 +1207,8 @@ Protegus2 app and Widget can show the current state of the gates (closed or open
 
 === "Protegus app"
 
-    1. Open **Advanced settings → IN/OUT → IN/OUT → Input/Output settings** and tap terminal 1. Check that **Function** is **Input**. If you want to receive SMS messages about the gates opening/closing, enter **SMS Event text** and **SMS Restore text**.
-    2. Go back, tap the output that controls the gates and choose the input in **Assigned input**.
+    1. Open **Advanced settings → IN/OUT → IN/OUT → Input/Output settings** and tap terminal 1 (it is not in the list when a reader mode is chosen in **Tag reader settings**). Check that **Function** is **Input**. If you want to receive SMS messages about the gates opening/closing, enter **SMS Event text** and **SMS Restore text**.
+    2. Go back, tap the output that controls the gates and choose the input in **Assigned input**. An input that is already assigned to an output is not in the list.
 
     <span class="trik-mob-pair">
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, settings of terminal 1 for the gate state: Function Input, Terminal name Input1_1, SMS Event text Open, SMS Restore text Close, Type NO, Delay 400, Inactive for 0, Event CID code 130, CMS on, Do not send restore events off." src="./protegus-app/gator-gate-input-phone.webp" /><span class="trik-mob-pair__caption">1 IN: SMS texts</span></span>
