@@ -970,7 +970,7 @@ Vous pouvez envoyer au transmetteur GT une commande SMS qui active la sortie ou 
 
 - **DNS1, DNS2** : (Domain Name System) désigne le serveur qui fournit l’adresse IP d’un domaine. Utilisé lorsqu’un domaine (et non une adresse IP) est saisi dans le champ **Domain or IP** du canal de communication. Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-- **Preferred operator** : après la saisie du code de l’opérateur de réseau mobile, le transmetteur ne se connecte qu’au réseau de l’opérateur sélectionné. Le code de l’opérateur mobile se compose des codes MCC et MNS.
+- **Preferred operator** : après la saisie du code de l’opérateur de réseau mobile, le transmetteur ne se connecte qu’au réseau de l’opérateur sélectionné. Le code de l’opérateur mobile se compose des codes MCC et MNC.
 
 - **Hard ICCID lock** : en cochant la case et en redémarrant le transmetteur, celui-ci est strictement lié au code ICCID indiqué de la carte SIM.
 

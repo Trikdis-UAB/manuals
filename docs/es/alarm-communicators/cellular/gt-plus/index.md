@@ -1014,7 +1014,7 @@ Puede enviar comando SMS al comunicador que controlará las funciones básicas d
 
 - **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor de dominio. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
 
-- **Preferred operator (Operador preferido)** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNS.
+- **Preferred operator (Operador preferido)** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNC.
 
 - **Hard ICCID lock**! **(Bloqueo del ICCID)** - al marcar el campo y reiniciar el comunicador, estará estrictamente vinculado al código ICCID especificado de la tarjeta SIM.
 

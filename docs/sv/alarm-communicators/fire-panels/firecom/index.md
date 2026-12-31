@@ -956,7 +956,7 @@ När du klickar på knappen **Read [F4]** läser programmet in och visar de inst
 
 - **Locked ICCID** - ange SIM-kortets ICCID-nummer om du vill att larmsändaren bara ska fungera med just det SIM-kortet.
 
-- **Preferred operator** - när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNS-koder.
+- **Preferred operator** - när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNC-koder.
 
 **Inställningsgruppen ”Time settings”**
 

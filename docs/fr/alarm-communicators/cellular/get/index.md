@@ -717,7 +717,7 @@ Ouvrez **Configuration > General > Alarm Reporting**. Dans le groupe de paramèt
 
 Suivez ces étapes pour les centrales **Honeywell Ademco Vista-20** et **Honeywell Ademco Vista-48**. **Le firmware de la centrale doit être en version V5.3 ou supérieure.** Avec un clavier raccordé à la centrale :
 
-1.  Entrez en programmation. Saisissez le code installateur 4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. 50 secondes après la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
+1.  Entrez en programmation. Saisissez le code installateur [4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. 50 secondes après la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
 
 2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][#] sur le clavier.
 
@@ -1069,9 +1069,9 @@ Les événements sont transmis par ce canal en parallèle du canal principal. Lo
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Application Protegus, Reporting to CMS, Settings sur un GET de version matérielle x1x0 : Enable test activé, Test period 24 h 0 min, Enable ping activé, IP ping period 3 min 0 s, Backup reporting after 3 attempts, Return from Backup after 1 min 0 s, Receiver No. 01, Line No. 1." src="./protegus-app/get-reporting-settings-x1x0-phone.webp" /><span class="trik-mob-pair__caption">Version matérielle x1x0</span></span>
     </span>
 
-    ![Application Protegus, CMS settings, Reporting mode : Main type LAN, Backup type SIM, Backup type 2 Disabled, Test enabled activé, Communication path test 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
+    ![Application Protegus, CMS settings, Reporting mode : Main type LAN, Backup type SIM, Backup type 2 Disabled, Communication path test 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
 
-    L’application place un commutateur à côté de chaque période : **Activer le test** (Enable test) pour **Période de test** (Test period), **Activer le ping** (Enable ping) pour **Période de ping IP** (IP ping period), et **Test activé** (Test enabled) pour **Test du chemin de communication** (Communication path test). Dans **Mode de rapport**, les types de connexion s’appellent **LAN**, **SIM** (SIM1) et **SIM2**.
+    L’application a un commutateur pour chaque période : **Activer le test** (Enable test) pour **Période de test** (Test period) et **Activer le ping** (Enable ping) pour **Période de ping IP** (IP ping period). Pour activer **Test du chemin de communication** (Communication path test), touchez ce réglage, puis activez **Activé** (Enabled). Dans **Mode de rapport**, les types de connexion s’appellent **LAN**, **SIM** (SIM1) et **SIM2**.
 
 === "TrikdisConfig"
 
@@ -1198,7 +1198,7 @@ Le service Protegus2 permet aux utilisateurs de surveiller et de commander le tr
 - **SIM ICCID** : saisissez le numéro ICCID de la carte SIM si vous voulez que le transmetteur ne fonctionne qu’avec cette carte SIM.
 
 - **DNS1, DNS2** : (Domain Name System) désigne le serveur qui fournit l’adresse IP d’un domaine. Utilisé lorsqu’un domaine (et non une adresse IP) est saisi dans le champ Domain or IP du canal de communication. Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
-- **Preferred operator** : après la saisie du code de l’opérateur de réseau mobile, le transmetteur ne se connecte qu’au réseau de l’opérateur sélectionné. Le code de l’opérateur mobile se compose des codes MCC et MNS. *Uniquement dans TrikdisConfig.*
+- **Preferred operator** : après la saisie du code de l’opérateur de réseau mobile, le transmetteur ne se connecte qu’au réseau de l’opérateur sélectionné. Le code de l’opérateur mobile se compose des codes MCC et MNC. *Uniquement dans TrikdisConfig.*
 
 ### IN/OUT
 

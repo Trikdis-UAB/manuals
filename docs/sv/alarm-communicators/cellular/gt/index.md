@@ -971,7 +971,7 @@ Du kan skicka ett SMS-kommando till GT-larmsändaren, som aktiverar utgången el
 
 - **DNS1, DNS2** - (Domain Name System) server som anger IP-adressen för en domän. Används när en domän är angiven i kommunikationskanalens fält **Domain or IP** (inte en IP-adress). Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-- **Preferred operator** – när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNS-koder.
+- **Preferred operator** – när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNC-koder.
 
 - **Hard ICCID lock** - om du markerar fältet och startar om larmsändaren binds den strikt till den angivna ICCID-koden för SIM-kortet.
 
