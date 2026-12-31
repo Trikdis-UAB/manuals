@@ -101,12 +101,22 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     return { ...common, success: true, state: Number(body?.new_state), error: '', hasFailedzones: false, failedZones: [] };
   });
 
-  // Device configuration (what a live read would return).
+  // Device configuration (what a live read would return). SP3's trouble names and SMS answer names are part of
+  // that answer, not looked up by the app. The label pack holds both in every language and the app sends its
+  // language with each request, so the sample answers in the page's language. The fixture has them in English,
+  // as a saved read without a language does (2026-12-31); a read in another language has not been seen yet.
+  const localizeNames = (data) => {
+    if (!fixture.startsWith('sp3')) return;
+    const pack = JSON.parse(readJson(FIX, frontend.labelsDir, `sp3.${lang}.json`).translations);
+    for (const tr of data.systemOptions?.systemTroubles ?? []) tr.name = pack[`config_sp3.troubles.${tr.queueNo}`] ?? tr.name;
+    for (const [k, v] of Object.entries(data.usersRep?.sms ?? {})) if (v?.answer) v.answer = pack[`config_sp3.smsAnswerTexts.${k}`] ?? v.answer;
+  };
   on('*', '/config/info', () => sampleConfigInfo(model));
   on('*', '/config/read', () => {
     const data = deepMerge(readJson(FIX, 'config', fixture), configPatch ?? {});
     for (const k of Object.keys(data)) if (k.startsWith('_')) delete data[k]; // notes and side data, not config
     data.isInstaller = false;
+    if (lang !== 'en') localizeNames(data);
     return { success: true, data };
   });
 

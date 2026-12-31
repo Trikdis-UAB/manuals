@@ -225,7 +225,8 @@ keys of the menu items to click (`menu`), the route it lands on (`route`; `""` f
 submenu levels, which have no route of their own), `onlyModels` if the menu item is model-specific,
 `revisions` if fields depend on the hardware revision, and `config` to patch the sample data for that
 screen only. Fill in the matching branch of `fixtures/config/g16-family.json` if the page reads data
-that is not there yet. The field shapes follow the app's USB parser
+that is not there yet. A `click` item is a text from the sample data, or `{"key": …}` for a label the app
+translates; a plain English label there would only be found in the English capture. The field shapes follow the app's USB parser
 (`configurators/wired/g16-communication.service.ts` in the front-end source), which builds the same
 object from the device's own memory.
 Debug a new path with `node dev/step.mjs desktop '[{"text":"Sample system"}, …]'` (a screenshot after
