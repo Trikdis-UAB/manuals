@@ -91,7 +91,7 @@ The phone remembers every account that has logged in on it. **Choose account** l
 
 ### Face ID or fingerprint
 
-After you log in with a password, the phone app offers **Log in faster next time?** You can also turn it on or off in **Profile** (**Face ID login**, or the fingerprint equivalent). **Require biometric auth. on every app activation** also asks for it each time the app opens.
+After you log in with a password, the phone app offers **Log in faster next time?** You can also turn it on or off in **Profile** (**Face ID login**, or the fingerprint equivalent). **Require biometric auth. on every app activation** also asks for it each time you open the app, come back to it, or unlock the phone with the app on the screen.
 
 Logging out, changing or resetting the password, and turning off two-factor authentication all turn biometric log-in off. If the app says "Biometric login is no longer valid. Please log in with your password.", log in with the password once and turn it on again.
 
@@ -327,7 +327,7 @@ Under the area name, a disarmed area shows **Ready to arm**, or **Not ready** wi
 
 ### The keypad code
 
-The code is one of the control panel's user codes, 4 to 6 digits long. It is not your Protegus password.
+The code is one of the control panel's user codes, 4 or 6 digits long. It is not your Protegus password.
 
 When you tick **Remember**, the code is saved for your account and this area after the first successful command, and the app stops asking for it. Other users of the system save their own codes. To clear a saved code, open the area and tap **Forget PIN**.
 
@@ -454,7 +454,7 @@ Tap **Save**. Only users allowed to edit outputs can change them. On GATOR gate 
 
 ### Who can control which outputs
 
-The system's owner can control every output. For each other user, the owner chooses in that user's settings: under **Allow to control outputs** (on FLEXi panels, **Can control outputs**) there is a switch for every output. See [What a user may do](#user-permissions).
+The system's owner can control every output. For each other user, the owner chooses in that user's settings: under **Allow to control outputs** there is a switch for every output. On FLEXi panels, turn on **Can control outputs** first. See [What a user may do](#user-permissions).
 
 On a GATOR with advanced gate monitoring, switching the gate while a safety input is bypassed asks for **Safety Confirmation Required**: confirm that you have checked the gate area is clear.
 
@@ -727,7 +727,7 @@ If you aren't the owner and **Delete system** is in the system's **Settings**, i
 | This position is already assigned to another user. | The user number is taken. | Choose a free number. |
 | Invalid user code | The code isn't 4 or 6 digits. | Enter a 4- or 6-digit code. |
 | Code has not been assigned. User will not be able to arm/disarm system unless you assign him a code. Continue anyway? | The user has no keypad code. | Tap **Yes** to add them anyway, or enter a code. |
-| Users list is full, or Maximum of 8 supervisors reached. | The device has no free place. | Delete a user first. |
+| Users list is full, or Maximum of 8 supervisors reached. | The device has no free place for another user, or for another supervisor. | Delete a user, or remove a supervisor, first. |
 | System must be disarmed before changes can be made | The app writes the change to the panel. | Disarm the system, then save. |
 | Access denied. You do not have permission to perform this operation. | You tried to give a right, area or output you don't have, or to change your own. | Ask the system's owner. |
 | System is Offline, please try again or check connection | The device isn't connected, so the user can't be written to it. | Check the device's power and connection. |
