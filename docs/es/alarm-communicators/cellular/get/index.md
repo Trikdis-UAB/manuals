@@ -227,7 +227,7 @@ Puede hacer estos ajustes en la aplicación Protegus o en TrikdisConfig; cada se
 
 === "TrikdisConfig"
 
-    1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
+    1.  Descargue el software de TrikdisConfig de [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
     2.  Abra la cubierta del GET con el desatornillador de cabeza plana como se muestra a continuación:
 
