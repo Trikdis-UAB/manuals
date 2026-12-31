@@ -291,8 +291,7 @@ If you want to allow only particular people to control the controller, send an S
 
 !!! note
     If you wish to alter the default settings or turn on other functions of
-    the controller, refer to chapter 5 “Setting of parameters using
-    TrikdisConfig software".
+    the controller, refer to chapter 5 “Setting parameters”.
 ## Remote control 
 
 ### Control with phone call 
@@ -525,32 +524,49 @@ SMS configuration command list
 | CONNECT | PSW=password | APN password. E.g.: CONNECT 123456 PSW=password |
 | CONNECT | Code=password | Change Protegus Cloud login password. / E.g.: CONNECT 123456 Code=123456 |
 
-## Setting parameters using *TrikdisConfig* software 
+## Setting parameters <span id="5-setting-parameters-using-trikdisconfig-software"></span>
 
-With TrikdisConfig you can change the controller’s settings (if default settings are not enough) according to the program window descriptions below.
+If the default settings are not enough, change them in the Protegus app or in TrikdisConfig. What each setting does is described once; where a section has a Protegus app | TrikdisConfig switch, it gives the steps for both tools, with the app’s names where they differ. Settings and actions available in only one tool are marked.
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
+=== "Protegus app"
 
-2.  Using a flat-head screwdriver, remove the controller’s lid as shown below:
+    **Before you configure in the app.** The controller must be online and added to Protegus2 (see [Control using Protegus2 Cloud](#43-control-using-protegus2-cloud)), and its firmware must be 2.08 or later: with older firmware the app says the version is not supported and shows no **Read** button.
 
-<img alt="Three drawings, left to right: hold the controller and insert a flat-head screwdriver into the lid slot; move the screwdriver downward to release the lid; locate the USB Mini-B connector." src="./image47.webp" style="width:5.905511811023622in;height:1.562992125984252in" />
+    1. Open the system in the Protegus app and go to **Settings → Advanced settings**. The first time, the app warns that wrong settings can stop the system working; confirm to go on.
+    2. Tap **Read** to load the controller’s settings. If the controller does not use the default administrator code, the app asks for the access code.
+    3. Change the settings, then go back to **Advanced settings** and tap **Write** to save them to the controller.
 
-3.  Connect the controller to a computer using a USB Mini-B cable.
+    The card at the top shows the controller’s Unique ID (IMEI), type (GV17_xxxx), serial number, bootloader version and firmware version. The app shows only the settings that the controller’s firmware supports.
 
-4.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the controller configuration window.
+    ![Protegus app, Advanced settings for the GATOR: device card with Unique ID, GV17_2200, serial 000123, boot 2.02 and firmware 2.16; Read and Write buttons; menu items System options, IN/OUT, Modules, IP Reporting, Users, System events and Event log.](./protegus-app/gator-menu-phone.webp){ .trik-mob-img }
 
-5.  Click **Read [F4]** to see current controller parameters. If prompted, enter administrator’s or installer’s code in the pop-up window.
+=== "TrikdisConfig"
 
-!!! note
-    The button **Read [F4]** will make the program read and show the
-    settings currently saved on the device. / The button **Write [F5]**
-    will save the settings made in the program to the device. / The button
-    **Save [F9]** will save the settings into a configuration file. You
-    can upload the saved settings to other devices later. This allows to
-    quickly configure multiple devices with the same settings. / The button
-    **Open [F8]** will allow to choose a configuration file and open saved
-    settings. / If you want to revert to default settings, click on the
-    "**Restore**" button at the bottom left of the window.
+    With TrikdisConfig you can change the controller’s settings according to the program window descriptions below.
+
+    1.  Download the configuration software TrikdisConfig from [www.trikdis.com/lt](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
+
+    2.  Using a flat-head screwdriver, remove the controller’s lid as shown below:
+
+        <img alt="Three drawings, left to right: hold the controller and insert a flat-head screwdriver into the lid slot; move the screwdriver downward to release the lid; locate the USB Mini-B connector." src="./image47.webp" style="width:5.905511811023622in;height:1.562992125984252in" />
+
+    3.  Connect the controller to a computer using a USB Mini-B cable.
+
+    4.  Launch the configuration software TrikdisConfig. The program will automatically recognize the connected device and will automatically open the controller configuration window.
+
+    5.  Click **Read [F4]** to see current controller parameters. If prompted, enter administrator’s or installer’s code in the pop-up window.
+
+    !!! note
+        The button **Read [F4]** will make the program read and show the
+        settings currently saved on the device. / The button **Write [F5]**
+        will save the settings made in the program to the device. / The button
+        **Save [F9]** will save the settings into a configuration file. You
+        can upload the saved settings to other devices later. This allows to
+        quickly configure multiple devices with the same settings. / The button
+        **Open [F8]** will allow to choose a configuration file and open saved
+        settings. / If you want to revert to default settings, click on the
+        "**Restore**" button at the bottom left of the window.
+
 ### TrikdisConfig status bar 
 
 After connecting the controller to the TrikdisConfig software, the software will show information about the connected device in the status bar:
@@ -571,174 +587,271 @@ After connecting the controller to the TrikdisConfig software, the software will
 
 When the button **Read [F4]** is clicked, the program will read and show the settings currently saved on the controller. With TrikdisConfig, adjust the required settings according to the program window descriptions below.
 
-### “System Options” window 
+### System options <span id="52-system-options-window"></span>
 
-<img alt="TrikdisConfig Gator System Options window. General settings show Object ID 0000, Object name GV17, Time set to GSM modem, Administrator Code 123456, Text language Baltic, and Modem reboot disabled. SIM settings show APN internet with Auto checked. Time zone is +2 hours with daylight saving time checked; Periodical Test is disabled." src="./image49.webp" style="width:7.086614173228346in;height:4.188976377952756in" />
+=== "Protegus app"
+
+    Open **Advanced settings → System options**. The settings are on five pages: **System general**, **Periodical test**, **SIM**, **Time zone** and **SMS Acknowledgements**.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, System options, System general: Account No. 0000, System name GV17, Time synchronization GSM modem, Enable SMS time synchronization off, Own SIM number greyed out, Administrator code masked, Text language Baltic, Hang-up after 0 s, Modem reboot Disabled." src="./protegus-app/gator-system-general-phone.webp" /><span class="trik-mob-pair__caption">System general</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, System options, Periodical test: Enable Test off, Test period 1 day(s) 0 h, Enable Start test at on, Start test at 13:35, Test SMS text Periodical test, To mobile application on." src="./protegus-app/gator-system-periodicaltest-phone.webp" /><span class="trik-mob-pair__caption">Periodical test</span></span>
+    </span>
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, System options, SIM: Preferred carrier empty, Sim card PIN masked, APN internet, Use automatic APN on, Login and Password empty." src="./protegus-app/gator-system-sim-phone.webp" /><span class="trik-mob-pair__caption">SIM</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, System options, Time zone: Enable time zone on, Time zone +2 h 0 min, Daylight saving time on." src="./protegus-app/gator-system-timezone-phone.webp" /><span class="trik-mob-pair__caption">Time zone</span></span>
+    </span>
+
+    ![Protegus app, System options, SMS Acknowledgements: Greeting SMS group with Enable on and Greeting text You have been added to gate controller; SMS Acknowledgments group with the texts Command done, Wrong password, Wrong data and Wrong command.](./protegus-app/gator-system-smsacks-phone.webp){ .trik-mob-img }
+
+    **System name** takes up to 19 characters. For **Modem reboot**, choose **Daily** or **Periodically**, then set **Modem reboot time** and, for **Periodically**, also **Modem reboot period**. The app shows **Modem reboot** from firmware 2.11, and **Use automatic APN** and **Preferred carrier** from firmware 2.15.
+
+=== "TrikdisConfig"
+
+    **“System Options” window**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig Gator System Options window. General settings show Object ID 0000, Object name GV17, Time set to GSM modem, Administrator Code 123456, Text language Baltic, and Modem reboot disabled. SIM settings show APN internet with Auto checked. Time zone is +2 hours with daylight saving time checked; Periodical Test is disabled." src="./image49.webp" style="width:7.086614173228346in;height:4.188976377952756in" />
 
 **Settings group “General”**
 
-- **Object ID** – enter account number (4 symbol hexadecimal number, 0-9, A-F), provided by the central monitoring station (**Do not use FFFE, FFFF Object ID**).
+- <span class="trik-term"><span class="trik-term-app"><strong>Account No.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Object ID</strong><span class="trik-term-note">)</span></span></span> – enter account number (4 symbol hexadecimal number, 0-9, A-F), provided by the central monitoring station (**do not use FFFE or FFFF**).
 
-- **Object name** – every event will be sent with the object name.
+- <span class="trik-term"><span class="trik-term-app"><strong>System name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Object name</strong><span class="trik-term-note">)</span></span></span> – every event will be sent with this name.
 
-- **Time set** – choose a source for setting the time.
+- <span class="trik-term"><span class="trik-term-app"><strong>Time synchronization</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Time set</strong><span class="trik-term-note">)</span></span></span> – choose a source for setting the time.
 
-- **SMS time synchronization** - check the box and enter the SIM card phone number of the controller. The phone number must be with an international code.
+- <span class="trik-term"><span class="trik-term-app"><strong>Enable SMS time synchronization</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>SMS time synchronization</strong><span class="trik-term-note">)</span></span></span> – turn it on and enter the phone number of the controller’s SIM card (in the app, **Own SIM number**). The phone number must be with an international code.
 
-- **Administrator Code** – with this code it is possible to change all of the parameters of the controller.
+- **Administrator code** – with this code it is possible to change all of the parameters of the controller.
 
-- **Text language** – SMS messages are sent with the symbols of the chosen language.
+- **Text language** – SMS messages are sent with the symbols of the chosen language.
 
 - **Hang-up after** – the controller declines the call after the specified time.
 
-- **Modem reboot** - you can set the modem to restart at a specified time.
+- **Modem reboot** – you can set the modem to restart at a specified time.
 
 **Settings group “Periodical test”**
 
-- **Test Enable** – if the box is ticked, periodic test messages are enabled.
+- <span class="trik-term"><span class="trik-term-app"><strong>Enable Test</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Test Enable</strong><span class="trik-term-note">)</span></span></span> – turn it on to send periodic test messages.
 
 - **Test period** – setting of test sending time period.
 
-- **Start test at** – setting of test start time.
+- **Start test at** – setting of test start time. In the app, turn on **Enable Start test at** to use it.
 
 - **Test SMS text** – enter the test SMS message text.
 
-- **To mobile application** – if the box is ticked, the test message will be sent to Protegus2 apps.
+- **To mobile application** – if it is on, the test message will be sent to Protegus2 apps.
 
 **Settings group “SIM”**
 
 - **SIM card PIN** – enter the PIN code of the SIM card.
 
-- **APN** – enter APN name. **Auto** - if the box is checked, the SIM card will automatically search for an APN based on the internal list. The internal list contains APNs of several global mobile operators and APNs of several countries for domestic mobile operators. If the mobile network operator is not found, the APN value entered in the box will be used.
+- **APN** – enter APN name. <span class="trik-term"><span class="trik-term-app"><strong>Use automatic APN</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Auto</strong><span class="trik-term-note">)</span></span></span> – if it is on, the SIM card will automatically search for an APN based on the internal list. The internal list contains APNs of several global mobile operators and APNs of several countries for domestic mobile operators. If the mobile network operator is not found, the APN value entered in the box will be used.
 
 - **Login** – if required, enter user name.
 
 - **Password** – if required, enter password.
 
-- **Preferred operator** - if a code is entered in the field, the controller will connect only to the selected mobile network operator. The mobile network operator code consists of MCC + MNC codes. This setting is relevant for global SIM cards.
+- <span class="trik-term"><span class="trik-term-app"><strong>Preferred carrier</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Preferred operator</strong><span class="trik-term-note">)</span></span></span> – if a code is entered in the field, the controller will connect only to the selected mobile network operator. The mobile network operator code consists of MCC + MNC codes. This setting is relevant for global SIM cards.
 
 **Settings group “Time zone”**
 
-In the GATOR, you can set the current time of your country. To do this, you must specify the “**Time zone**” of your country and indicate if your country has a “**Daylight saving time**” conversion.
+In the GATOR, you can set the current time of your country. To do this, you must specify the **Time zone** of your country and indicate if your country has a **Daylight saving time** conversion.
 
-- **Time zone (hours)** – check the box and enter the time zone of your country.
+- <span class="trik-term"><span class="trik-term-app"><strong>Time zone</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Time zone (hours)</strong><span class="trik-term-note">)</span></span></span> – turn it on (in the app, **Enable time zone**) and enter the time zone of your country.
 
-- **Daylighting saving time** - check the box if your country is going to daylight saving time.
+- **Daylight saving time** – turn it on if your country uses daylight saving time.
 
-**Settings group “SMS ack texts”**
+**Settings group** <span class="trik-term"><span class="trik-term-app"><strong>“SMS Acknowledgements”</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>“SMS ack texts”</strong><span class="trik-term-note">)</span></span></span>
 
-The text of SMS messages that the user will receive after sending SMS commands.
+- **Command done**, **Wrong password**, **Wrong data**, **Wrong command** – the text of SMS messages that the user will receive after sending SMS commands.
 
-- **Force greeting message** - check the box to send an SMS message to the new user, who was added by SMS or Protegus2 app, to the gate controller. (By SMS (HELLO 123456 OFF) this function can be turned off).
+- **Greeting text** – the text of the greeting SMS message.
 
-###  “IN/OUT” window 
+- <span class="trik-term"><span class="trik-term-app"><strong>Greeting SMS → Enable</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Force greeting message</strong><span class="trik-term-note">)</span></span></span> – turn it on to send an SMS message to a new user who was added to the gate controller by SMS or in the Protegus2 app. (This function can be turned off by SMS: HELLO 123456 OFF).
 
-**“IN/OUT” tab**
+### IN/OUT <span id="53-inout-window"></span>
 
-<img alt="TrikdisConfig Gator IN/OUT window, IN/OUT tab. The Input/Output settings table shows terminal 1 IN as Input, terminal 2 IN and terminals 3 and 4 I/O as Disabled, and terminal 5 OUT as Output named PGM5_5 with Type Pulse and a 5-second pulse. Tag reader settings and Work status settings appear below." src="./image50.webp" style="width:7.086614173228346in;height:3.015748031496063in" />
+**Input/Output settings**
 
-**Settings group “Input/Output settings”**
+=== "Protegus app"
+
+    Open **Advanced settings → IN/OUT → IN/OUT → Input/Output settings**. The list shows the controller’s terminals and those of the configured expanders. Tap a terminal to open its settings.
+
+    ![Protegus app, IN/OUT, Input/Output settings: 1 Input1_1 Input, NO; 2 Input2 Disabled; 3 Output3 Disabled; 4 Output4 Disabled; 5 PGM5_5 Output, Pulse.](./protegus-app/gator-inout-terminals-phone.webp){ .trik-mob-img }
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, settings of terminal 1: Function Input, Terminal name Input1_1, SMS Event text IN1 event, SMS Restore text IN1 restore, Type NO, Delay 400, Inactive for 0, Event CID code 130, CMS on, Do not send restore events off." src="./protegus-app/gator-inout-input-phone.webp" /><span class="trik-mob-pair__caption">1 IN, an input</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, settings of terminal 5: Function Output, Terminal name PGM5_5, SMS Event text Relay ON, SMS Restore text Relay OFF, Type Pulse, Pulse time 5, Assigned input, Confirm and Control by input N/A, Event CID code 780 greyed out, CMS on, Do not send restore events off." src="./protegus-app/gator-inout-output-phone.webp" /><span class="trik-mob-pair__caption">5 OUT, an output</span></span>
+    </span>
+
+    The fields depend on **Function**: an input has **Delay** and **Inactive for**; an output has **Pulse time**, **Assigned input**, **Confirm** and **Control by input** (from firmware 2.14). Terminals 1 and 2 can only be inputs, and terminal 5 only an output. The **Exit button** function is offered for inputs of iO-LORA expanders. The event CID code of an output cannot be changed. To control an output by a schedule, choose it in the schedule’s **Assigned outputs** (see **Scheduler** below).
+
+    When a reader mode is chosen in **Tag reader settings**, the terminals the readers use are not in the list: 1 and 2 in **Single mode**, 1 to 4 in **Dual mode**.
+
+=== "TrikdisConfig"
+
+    **“IN/OUT” tab**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig Gator IN/OUT window, IN/OUT tab. The Input/Output settings table shows terminal 1 IN as Input, terminal 2 IN and terminals 3 and 4 I/O as Disabled, and terminal 5 OUT as Output named PGM5_5 with Type Pulse and a 5-second pulse. Tag reader settings and Work status settings appear below." src="./image50.webp" style="width:7.086614173228346in;height:3.015748031496063in" />
 
 - **Terminal** – controller’s input and output terminal numbers.
 
 - **Function** – terminal type (input, output, turned off).
 
-- **Name** - enter the name of the IN input or OUT output.
+- <span class="trik-term"><span class="trik-term-app"><strong>Terminal name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Name</strong><span class="trik-term-note">)</span></span></span> – enter the name of the IN input or OUT output.
 
 - **SMS event text** – enter SMS message event text.
 
 - **SMS restore text** – enter SMS message text for when terminal is restored.
 
-- **Type** – specify input type (NC, NO, EOL=10kΩ).
+- **Type** – specify input type (NC, NO, EOL=10kΩ) or output type (**Pulse**, **Level**).
 
-- **Inactive** –input will be inactive for specified time after first activation. Enter 0 if you want to turn this function off.
+- <span class="trik-term"><span class="trik-term-app"><strong>Inactive for</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Inactive</strong><span class="trik-term-note">)</span></span></span> – input will be inactive for specified time after first activation. Enter 0 if you want to turn this function off.
 
 - **Delay** – input (zone) reaction time, ms.
 
-- **CMS** – if box is ticked, the message will be sent to CMS (Central Monitoring Station) and to Protegus2 app.
+- **CMS** – if it is on, the message will be sent to CMS (Central Monitoring Station) and to Protegus2 app.
 
-- **No rest**. – do not send restore event.
-- **Pulse** – time for which the output is turned on, when output is set as “**Pulse**” type.
+- <span class="trik-term"><span class="trik-term-app"><strong>Do not send restore events</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>No rest.</strong><span class="trik-term-note">)</span></span></span> – if it is on, the restore event is not sent.
 
-- **Sched** – assign a schedule number for controlling the output.
+- <span class="trik-term"><span class="trik-term-app"><strong>Pulse time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Pulse</strong><span class="trik-term-note">)</span></span></span> – time for which the output is turned on, when output is set as “**Pulse**” type.
 
-- **Assign IN** – assign input (IN) to output to see the actual state of the device depending on the input’s state.
+- <span class="trik-term"><span class="trik-term-app"><strong>Assigned outputs</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sched</strong><span class="trik-term-note">)</span></span></span> – the schedule that controls the output. In TrikdisConfig, enter the schedule number in this table; in the app, choose the output on the schedule’s own page.
 
-- **CID** – Сontact ID code.
+- <span class="trik-term"><span class="trik-term-app"><strong>Assigned input</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Assign IN</strong><span class="trik-term-note">)</span></span></span> – assign input (IN) to output to see the actual state of the device depending on the input’s state.
 
-- **Confirm** - specify the number of the input, when the input is triggered, control of the output (OUT) will be enabled.
+- <span class="trik-term"><span class="trik-term-app"><strong>Event CID code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CID</strong><span class="trik-term-note">)</span></span></span> – Contact ID code.
 
-- **CTRL by IN** - the selected input activates the output.
+- **Confirm** – specify the number of the input, when the input is triggered, control of the output (OUT) will be enabled.
 
-  **Settings group “Tag reader settings”**
+- <span class="trik-term"><span class="trik-term-app"><strong>Control by input</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CTRL by IN</strong><span class="trik-term-note">)</span></span></span> – the selected input activates the output.
 
-- **Wiegand reader mode** - specify the number of “Wiegand” RFID readers connected to the controller.
+**Tag reader settings and work status**
 
-- **IO3 as exit button (5 OUT)** – mark the box if the "Exit" button is connected to the IO3 input of the controller, and activation of the IO3 input will trigger the output (5OUT) for the duration of the set pulse.
+=== "Protegus app"
 
-- **Low voltage reader** – check the box and the low voltage reader mode will be enabled.
+    Open **Advanced settings → IN/OUT → IN/OUT**, then **Tag reader settings** or **Work status feature**.
 
-- **Disable reader filter** - check the box and the internal device filter for the reader that sends short pulses will be disabled.
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IN/OUT, Tag reader settings: Wiegand reader mode Single mode; IO3 as exit button, Low voltage reader and Disable reader filter off." src="./protegus-app/gator-inout-tagreader-phone.webp" /><span class="trik-mob-pair__caption">Tag reader settings, Single mode</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IN/OUT, Work status feature: Enabled off, Entry/Exit event with output off, End work status automatically At specific time, End work status at/after 16:22." src="./protegus-app/gator-inout-workstatus-phone.webp" /><span class="trik-mob-pair__caption">Work status feature</span></span>
+    </span>
 
-  **Settings group “Work status”**
+    **Low voltage reader** and **Disable reader filter** appear when a reader mode is chosen, **IO3 as exit button** only in **Single mode**; turning it on makes terminal 3 an input. **End work status automatically** needs firmware 2.14 or later.
 
-- **Enable “work status” feature** - by checking the box, enable the indication of the “**Work status**” in the Protegus2 app.
+=== "TrikdisConfig"
 
-- **Entry/Exit event with output** - ticking the field will send Entry/Exit event messages, when output is controlled remotely.
+    These are the settings groups “**Tag reader settings**” and “**Work status**” at the bottom of the “**IN/OUT**” tab, shown above.
 
-- **Auto end of work** - you can specify when the time tracking will be completed.
+**Settings group “Tag reader settings”**
 
-- **End work at/after** – specify the end of the working time tracking. Depending on the previous setting, either a specific time of day or a time interval is entered.
+- **Wiegand reader mode** – specify the number of “Wiegand” RFID readers connected to the controller.
 
-  **“Scheduler”** **tab**
+- <span class="trik-term"><span class="trik-term-app"><strong>IO3 as exit button</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>IO3 as exit button (5 OUT)</strong><span class="trik-term-note">)</span></span></span> – turn it on if the "Exit" button is connected to the IO3 input of the controller, and activation of the IO3 input will trigger the output (5OUT) for the duration of the set pulse.
 
-  Outputs can be controlled automatically according to a set schedule.
+- **Low voltage reader** – turn it on for the low voltage reader mode.
 
-  <img alt="TrikdisConfig Gator IN/OUT window, Scheduler tab. The schedule table has columns for enabling, locking, output mode, holidays, and start and end times by weekday. The first row shows Output Level, Start time 09:25, and End time 09:28." src="./image51.webp" style="width:7.086614173228346in;height:2.1811023622047245in" />
+- **Disable reader filter** – turn it on to disable the internal device filter for the reader that sends short pulses.
 
-- **Name** - enter the name of the schedule.
+**Settings group** <span class="trik-term"><span class="trik-term-app"><strong>“Work status feature”</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>“Work status”</strong><span class="trik-term-note">)</span></span></span>
 
-- **Enable** – enable the time schedule for when the controller will control the output.
+- <span class="trik-term"><span class="trik-term-app"><strong>Enabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enable “work status” feature</strong><span class="trik-term-note">)</span></span></span> – turn it on to enable the indication of the “**Work status**” in the Protegus2 app.
 
-- **Lock** - check the box to prevent the output from being controlled by other means when it is triggered according to the specified schedule.
+- **Entry/Exit event with output** – if it is on, Entry/Exit event messages will be sent when output is controlled remotely.
 
-- **MANUAL** - check the box to prevent the scheduler from enabling the output at startup. The schedule will only start running when the output is activated by the user.
+- <span class="trik-term"><span class="trik-term-app"><strong>End work status automatically</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Auto end of work</strong><span class="trik-term-note">)</span></span></span> – you can specify when the time tracking will be completed.
 
-- **Output mode** – specify the mode of operation of the PGM output: “**Level**” - the output will be activated for the specified time period; “**Pulse**” **-** the output will be activated at the start and end of the schedule for the set pulse duration.
+- <span class="trik-term"><span class="trik-term-app"><strong>End work status at/after</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>End work at/after</strong><span class="trik-term-note">)</span></span></span> – specify the end of the working time tracking. Depending on the previous setting, either a specific time of day or a time interval is entered.
 
-- **Holiday mode** - specify the mode of how the time schedule should work when the holidays begin.
+**Scheduler**
 
-- **Hol -** сheck the box to use holiday time when holidays occur.
+Outputs can be controlled automatically according to a set schedule.
+
+=== "Protegus app"
+
+    Open **Advanced settings → IN/OUT → Scheduler**. Tap the pencil to rename a schedule and a time to change it. Tap the arrow to open the days of the week, **Mode**, the holiday settings and **Assigned outputs**, where you choose the outputs this schedule controls.
+
+    ![Protegus app, IN/OUT, Scheduler with Schedule 1 open: switch off, Start time 09:25 and Stop time 09:28, each with the days of the week below it, Mode Level, Holiday mode Only holidays, When holidays arrives, Lock and Manual start Disabled, Assigned outputs None. Schedule 2 below it is closed, 00:00 to 00:00.](./protegus-app/gator-inout-scheduler-phone.webp){ .trik-mob-img }
+
+    The app shows **Lock** from firmware 2.13 and **Manual start** from firmware 2.14.
+
+=== "TrikdisConfig"
+
+    **“Scheduler” tab**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig Gator IN/OUT window, Scheduler tab. The schedule table has columns for enabling, locking, output mode, holidays, and start and end times by weekday. The first row shows Output Level, Start time 09:25, and End time 09:28." src="./image51.webp" style="width:7.086614173228346in;height:2.1811023622047245in" />
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Schedule name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Name</strong><span class="trik-term-note">)</span></span></span> – enter the name of the schedule.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>The switch next to the name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enable</strong><span class="trik-term-note">)</span></span></span> – enable the time schedule for when the controller will control the output.
+
+- **Lock** – turn it on to prevent the output from being controlled by other means when it is triggered according to the specified schedule.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Manual start</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>MANUAL</strong><span class="trik-term-note">)</span></span></span> – turn it on to prevent the scheduler from enabling the output at startup. The schedule will only start running when the output is activated by the user.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Output mode</strong><span class="trik-term-note">)</span></span></span> – specify the mode of operation of the PGM output: “**Level**” – the output will be activated for the specified time period; “**Pulse**” – the output will be activated at the start and end of the schedule for the set pulse duration.
+
+- **Holiday mode** – specify how the schedule works on the dates entered in **Holidays** (see below):
+
+    - **Disabled** – holidays do not change this schedule.
+    - **Ignore on holidays** – the schedule is not carried out during holidays.
+    - **Additional when holidays** – an additional action is performed during holidays.
+    - **Only holidays** – the schedule is carried out only during holidays.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>When holidays arrives</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Hol</strong><span class="trik-term-note">)</span></span></span> – turn it on to use holiday time (**Start time on holidays** and **Stop time on holidays**) when holidays occur.
 
 - **Start time** – specify the time and days of the week from when the output will be turned on.
 
-- **End time** – specify the time and days of the week until when the output will be turned on.
+- <span class="trik-term"><span class="trik-term-app"><strong>Stop time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>End time</strong><span class="trik-term-note">)</span></span></span> – specify the time and days of the week until when the output will be turned on.
 
-  If the PGM output mode is set to “**Level**” and only “**End time**” is specified in the “**Scheduler**” table, then the PGM output will be disabled at the specified time, if it was enabled. An output control schedule must be assigned to an PGM output.
+If the PGM output mode is set to “**Level**” and only <span class="trik-term"><span class="trik-term-app"><strong>Stop time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>End time</strong><span class="trik-term-note">)</span></span></span> is specified in the schedule, then the PGM output will be disabled at the specified time, if it was enabled. An output control schedule must be assigned to a PGM output.
 
-  **“Holidays”** **tab**
+**Holidays**
 
-Enter the calendar holidays during which it will be possible to set the additional activation of the PGM output provided in the Scheduler table.
+Enter the calendar holidays during which it will be possible to set the additional activation of the PGM output provided in the Scheduler table. The dates alone change nothing: a holiday changes a schedule only through that schedule’s **Holiday mode**.
 
-<img alt="TrikdisConfig Gator IN/OUT window, Holidays tab. The first holiday interval is enabled, with Start date 12.06.2025 and Stop date 13.06.2025. Start time on holidays is 09:30 and Stop time on holidays is 09:33." src="./image52.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
+=== "Protegus app"
 
-- **En.** – check the box to specify a specific holiday interval.
+    Open **Advanced settings → IN/OUT → Holidays**. The two times at the top are shared by all holidays. Below them, each row is one holiday, with its start and stop date as year-month-day: tap a date to change it, and turn on the switch next to it.
 
-- **Start date –** specify the start date of the holidays.
+    ![Protegus app, IN/OUT, Holidays: Start time on holidays 09:30, Stop time on holidays 09:33; first holiday 25-06-12 to 25-06-13 switched on, Annual off; second holiday 23-04-01 to 23-04-01 off, Annual off. The list goes on.](./protegus-app/gator-inout-holidays-phone.webp){ .trik-mob-img }
+
+    The app shows **Annual** from firmware 2.16.
+
+=== "TrikdisConfig"
+
+    **“Holidays” tab**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig Gator IN/OUT window, Holidays tab. The first holiday interval is enabled, with Start date 12.06.2025 and Stop date 13.06.2025. Start time on holidays is 09:30 and Stop time on holidays is 09:33." src="./image52.webp" style="width:7.086614173228346in;height:2.0984251968503935in" />
+
+To make a schedule follow the holidays:
+
+1. In **Holidays**, enter the start and stop dates and turn the holiday on.
+2. In **Scheduler**, open the schedule that controls the output and choose its **Holiday mode**.
+3. If the schedule must work at other times on holidays, turn on <span class="trik-term"><span class="trik-term-app"><strong>When holidays arrives</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Hol</strong><span class="trik-term-note">)</span></span></span> in the schedule and set **Start time on holidays** and **Stop time on holidays** in **Holidays**.
+4. Save the settings to the controller: <span class="trik-term"><span class="trik-term-app"><strong>Write</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Write [F5]</strong><span class="trik-term-note">)</span></span></span>.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>The switch next to the dates</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>En.</strong><span class="trik-term-note">)</span></span></span> – turn it on to use this holiday interval.
+
+- **Start date** – specify the start date of the holidays.
 
 - **Stop date** – specify the end date of the holidays.
 
-- **Annual -** check this box to enable holiday dates that repeat every year. The controller will only check holiday dates (month and day).
+- **Annual** – turn it on for holiday dates that repeat every year. The controller will only check holiday dates (month and day).
 
 - **Start time on holidays** – specify the start time of the holidays.
 
-- **Stop time on holidays** - specify the end time of the holidays.
+- **Stop time on holidays** – specify the end time of the holidays.
 
-### “Modules” window
+### Modules <span id="54-modules-window"></span>
 
-**“Modules” tab**
-
-The following modules can be connected to the GATOR controller: iO-LORA, W485, ***E485**, **iO8, iO8-LORA***.
+The following modules can be connected to the GATOR controller: iO-LORA, W485, E485, iO8, iO8-LORA.
 
 By connecting the RF-LORA transceiver, you can connect the iO8-LORA wireless expander (1 pc.) and iO-LORA wireless expanders (up to 8 pcs.) to the GATOR controller. RFID readers connected to the iO-LORA wireless expansion modules can control up to 8 more PGM outputs (GATOR controller firmware version from 2.13). One iO-LORA expander with an RFID reader controls only one PGM output.
 
@@ -746,69 +859,92 @@ Only one iO8 or iO8-LORA expander can be connected to the GATOR controller.
 
 If there is wireless internet (WiFi) or wired internet at the controller installation site, the W485 WiFi module or the E485 “Ethernet” module can be connected to the controller. The module will be able to transfer data to Protegus2 cloud and CMS (central monitoring station) via the Internet. Using a module (W485 or E485) with controller: 1) does not use mobile internet, it is also possible to disable controller GPRS data transmission; 2) You can use the controller without a SIM card (controlled by the Protegus2 apps).
 
-<img alt="TrikdisConfig Gator Modules window. The Module dropdown is open with options including W485 (W17u) module, E485 communicator, iO-LORA controller, IO-8, IO8-Lora, and AP-IO4R. The table also has Serial No., Name, and Firmware version columns." src="./image53.webp" style="width:7.086614173228346in;height:2.2755905511811023in" />
+=== "Protegus app"
 
-- **Modules** – select the module that is connected to the gate controller via RS485 from the list.
+    Open **Advanced settings → Modules** and tap a row. Choose the type in **Module**, then enter **Serial number** and, if you want, **Name**.
 
-- **Serial No.** – enter the module serial number (6 digits), which is indicated on stickers on the module’s case and packaging.
+    ![Protegus app, Modules: row 1 Expander ID1, serial number 000123; rows 2 to 8 Disabled.](./protegus-app/gator-modules-phone.webp){ .trik-mob-img }
 
-After selecting the connected module and entering its serial number, go to **Modules** → **Parameters.**
+    **iO-Lora** is offered from firmware 2.13; **iO-8 expander**, **iO-8 Lora** and **AP-IO4R** from firmware 2.16. The list can hold one W485 or E485, and one iO-8, iO-8 Lora or AP-IO4R.
 
-**“Parameters” tab**
+=== "TrikdisConfig"
 
-**WiFi module W485 settings window**
+    **“Modules” tab**
+    {: .trik-tab-title }
 
-<img alt="TrikdisConfig Gator Modules window, Parameters tab. Communicator network settings show DHCP mode checked, Static IP, Subnet mask, and Default gateway all 0.0.0.0, and WiFi SSID name TRIKDIS. In SIM parameters, Use dial and SMS when working over internet module is checked; the other two options are unchecked." src="./image54.webp" style="width:7.086614173228346in;height:2.7007874015748032in" />
+    <img alt="TrikdisConfig Gator Modules window. The Module dropdown is open with options including W485 (W17u) module, E485 communicator, iO-LORA controller, IO-8, IO8-Lora, and AP-IO4R. The table also has Serial No., Name, and Firmware version columns." src="./image53.webp" style="width:7.086614173228346in;height:2.2755905511811023in" />
 
-**Settings group “Communicator network settings”**
+    After selecting the connected module and entering its serial number, go to **Modules** → **Parameters.**
 
-- **DHCP mode** – WiFi module’s mode for registering to network (manual or automatic). Check the box (automatic registration mode) and the WiFi module will automatically scan the network settings (subnet mask, gateway) and will be assigned an IP address.
+- **Module** – select the module that is connected to the gate controller via RS485 from the list.
 
-  - **Static IP** – static IP address for when manual registering mode is set.
+- <span class="trik-term"><span class="trik-term-app"><strong>Serial number</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Serial No.</strong><span class="trik-term-note">)</span></span></span> – enter the module serial number (6 digits), which is indicated on stickers on the module’s case and packaging.
 
-  - **Subnet mask** – subnet mask for when manual registering mode is set.
+**Network and SIM settings of the W485 and E485**
 
-  - **Default gateway** – gateway address for when manual registering mode is set.
+=== "Protegus app"
 
-  - **Wifi SSID name** – name of the WiFi network that the W485 will connect to.
+    The app has these settings on the module’s own page: open **Advanced settings → Modules** and tap the W485 or E485. An E485 has the same settings under **Ethernet parameters**, without **Wifi SSID** and **Wifi password**.
 
-- **Wifi SSID password** - WiFi network password.
+    ![Protegus app, page of a W485 module: Module W485 (W17u) module, Firmware version 1.00, Serial number 000123, Name Expander ID1; WiFi network parameters with Wifi SSID TRIKDIS, Wifi password, DHCP mode on, Static IP, Subnet mask and Default gateway 0.0.0.0 greyed out; SIM parameters with Disable indication of the absence of a SIM card off, Use dial and SMS when working over internet module on, Disable mobile data off.](./protegus-app/gator-module-w485-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **“Parameters” tab, WiFi module W485**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig Gator Modules window, Parameters tab. Communicator network settings show DHCP mode checked, Static IP, Subnet mask, and Default gateway all 0.0.0.0, and WiFi SSID name TRIKDIS. In SIM parameters, Use dial and SMS when working over internet module is checked; the other two options are unchecked." src="./image54.webp" style="width:7.086614173228346in;height:2.7007874015748032in" />
+
+    “Ethernet” module E485:
+
+    <img alt="TrikdisConfig Gator Modules window, Parameters tab. Communicator network settings show DHCP mode checked and Static IP, Subnet mask, and Default gateway all 0.0.0.0. In SIM parameters, Use dial and SMS when working over internet module is checked; the other two options are unchecked." src="./image55.webp" style="width:7.086614173228346in;height:2.094488188976378in" />
+
+**Settings group** <span class="trik-term"><span class="trik-term-app"><strong>“WiFi network parameters” or “Ethernet parameters”</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>“Communicator network settings”</strong><span class="trik-term-note">)</span></span></span>
+
+- **DHCP mode** – the module’s mode for registering to network (manual or automatic). Turn it on (automatic registration mode) and the module will automatically scan the network settings (subnet mask, gateway) and will be assigned an IP address.
+
+    - **Static IP** – static IP address for when manual registering mode is set.
+    - **Subnet mask** – subnet mask for when manual registering mode is set.
+    - **Default gateway** – gateway address for when manual registering mode is set.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Wifi SSID</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Wifi SSID name</strong><span class="trik-term-note">)</span></span></span> – name of the WiFi network that the W485 will connect to.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Wifi password</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Wifi SSID password</strong><span class="trik-term-note">)</span></span></span> – WiFi network password.
 
 **Settings group “SIM parameters”**
 
-- **Disable indication of the absence of a SIM card** – checking the box will disable the indication of the absence of the SIM card in the controller.
+- **Disable indication of the absence of a SIM card** – turn it on to disable the indication of the absence of the SIM card in the controller.
 
-- **Use dial and SMS when working over internet module** – checking the box will enable control of the gate controller via call and SMS. If the field is not checked and there is a WiFi network, then the call and SMS messages are not used. If the field is unchecked and there is no WiFi network, then controller can manage call and SMS messages. Controller will send SMS messages to the user.
+- **Use dial and SMS when working over internet module** – turn it on to control the gate controller via call and SMS. If it is off and the module has an internet connection (WiFi or Ethernet), then calls and SMS messages are not used. If it is off and there is no internet connection, then controller can manage call and SMS messages. Controller will send SMS messages to the user.
 
-- **Disable the use of SIM card mobile data** – checking the box will disable the use of mobile data from the SIM card. Data will only be sent via module W485. If the WiFi network is disconnected, controller will store data in memory. After restoring the WiFi network, the controller will send the saved data via the WiFi W485 module.
+- <span class="trik-term"><span class="trik-term-app"><strong>Disable mobile data</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Disable the use of SIM card mobile data</strong><span class="trik-term-note">)</span></span></span> – turn it on to disable the use of mobile data from the SIM card. Data will only be sent via module W485 or E485. If the module loses its internet connection, controller will store data in memory. After the connection is restored, the controller will send the saved data via the module.
 
-**“Ethernet” module E485 settings windows**
+### IP Reporting <span id="55-ip-reporting-window"></span>
 
-<img alt="TrikdisConfig Gator Modules window, Parameters tab. Communicator network settings show DHCP mode checked and Static IP, Subnet mask, and Default gateway all 0.0.0.0. In SIM parameters, Use dial and SMS when working over internet module is checked; the other two options are unchecked." src="./image55.webp" style="width:7.086614173228346in;height:2.094488188976378in" />
+The controller can send messages to the security company’s CMS receiver.
 
-**Settings group “ Communicator network settings”**
+=== "Protegus app"
 
-- **DHCP mode** – “Ethernet” module’s mode for registering to network (manual or automatic).
+    Open **Advanced settings → IP Reporting**. The settings are on four pages: **Primary channel**, **Backup channel**, **Settings** and **Cloud**.
 
-- **Static IP** – static IP address for when manual registering mode is set.
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IP Reporting, Primary channel: Enabled on, Communication type TCP/IP, Domain or IP receiver.example.com, Port 55555, Phone number empty, Encryption key masked." src="./protegus-app/gator-reporting-primary-phone.webp" /><span class="trik-mob-pair__caption">Primary channel</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IP Reporting, Backup channel: Backup channel 1 with Enabled on, Communication type TCP/IP, Domain or IP backup.example.com, Port 55555, Phone number empty, Encryption key masked; Backup channel 2 with a phone number." src="./protegus-app/gator-reporting-backup-phone.webp" /><span class="trik-mob-pair__caption">Backup channel</span></span>
+    </span>
 
-- **Subnet mask** – subnet mask for when manual registering mode is set.
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IP Reporting, Settings: Return to Primary after 5 min, Enable IP ping on, IP ping period 60 s, Enable SMS ping on, SMS ping period 10 min, Backup reporting after 3 attempt(s), DNS 1 8.8.8.8, DNS 2 1.1.1.1." src="./protegus-app/gator-reporting-settings-phone.webp" /><span class="trik-mob-pair__caption">Settings</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, IP Reporting, Cloud: Enabled on, Parallel reporting off, Cloud access code masked." src="./protegus-app/gator-reporting-cloud-phone.webp" /><span class="trik-mob-pair__caption">Cloud</span></span>
+    </span>
 
-- **Default gateway** – gateway address for when manual registering mode is set.
+    Turn on **Enabled** to see a channel’s settings. **Backup channel** can be turned on only when the primary channel is on, and the phone number of the second backup channel appears only when the first is on. Leave **Enabled** on the **Cloud** page turned on: the app reaches the controller through the cloud service.
 
-**Settings group “ SIM parameters”**
+=== "TrikdisConfig"
 
-- **Disable indication of the absence of a SIM card** – checking the box will disable the indication of the absence of the SIM card in the controller.
+    **“IP Reporting” window**
+    {: .trik-tab-title }
 
-- **Use dial and SMS when working over internet module** – checking the box will enable control of the gate controller via call and SMS. If the field is unchecked and there is internet, then SMS and calls are not used. If the field is unchecked and there is no Internet, then controller can manage call and SMS messages. Controller will send SMS messages to the user.
-
-- **Disable the use of SIM card mobile data** – checking the box will disable the use of mobile data from the SIM card. Data will only be sent via module E485. If the internet disappears, controller will store data in memory. When the Internet is restored, the controller will send the saved data via the “Ethernet” E485 module.
-
-### “IP Reporting” window 
-
-<img alt="TrikdisConfig Gator IP Reporting window. Primary channel and Backup channel Communication type are Disabled. Settings show Return to Primary after 5 min, IP Ping period 60 s, SMS Ping period 10 min, Backup reporting after 3 attempts, DNS1 8.8.8.8, and DNS2 1.1.1.1. Enable cloud service is unchecked; Cloud Access Code is 123456." src="./image56.webp" style="width:7.086614173228346in;height:3.4960629921259843in" />
-
-The controller can send messages to the security company's CMS receiver.
+    <img alt="TrikdisConfig Gator IP Reporting window. Primary channel and Backup channel Communication type are Disabled. Settings show Return to Primary after 5 min, IP Ping period 60 s, SMS Ping period 10 min, Backup reporting after 3 attempts, DNS1 8.8.8.8, and DNS2 1.1.1.1. Enable cloud service is unchecked; Cloud Access Code is 123456." src="./image56.webp" style="width:7.086614173228346in;height:3.4960629921259843in" />
 
 **Settings group “Primary channel”**
 
@@ -820,9 +956,9 @@ The controller can send messages to the security company's CMS receiver.
 
 - **Phone number** – phone number of CMS receiver capable of receiving SMS messages (e.g.: 370xxxxxxxx), when selected **Communication type** is SMS.
 
-- **Encryption Key** – 6-digit message encryption key that must match the encryption key of the CMS receiver.
+- **Encryption key** – 6-digit message encryption key that must match the encryption key of the CMS receiver.
 
-**Settings group “Backup channel”**
+**Settings group** <span class="trik-term"><span class="trik-term-app"><strong>“Backup channel 1”</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>“Backup channel”</strong><span class="trik-term-note">)</span></span></span>
 
 The settings are identical to those of the main communication channel.
 
@@ -830,200 +966,238 @@ The settings are identical to those of the main communication channel.
 
 - **Return to primary after** – time period after which the controller will attempt to regain connection with the primary channel.
 
-- **IP Ping period** – enable sending of PING signal and set the length of its period.
+- **IP ping period** – enable sending of PING signal (in the app, **Enable IP ping**) and set the length of its period.
 
-- **SMS Ping period** – enable sending of PING signal and set the length of its period.
+- **SMS ping period** – enable sending of PING signal (in the app, **Enable SMS ping**) and set the length of its period.
 
 - **Backup reporting after** – specify amount of attempts to connect with the main channel, after which the controller will automatically connect to the backup connection channel.
 
-- **DNS1 and DNS2** – IP addresses of DNS servers.
+- **DNS 1** and **DNS 2** – IP addresses of DNS servers.
 
 **Settings group “Backup channel 2”**
 
-- **Phone number** - phone number of CMS receiver capable of receiving SMS messages (e.g.: 370xxxxxxxx). The backup SMS channel is used when messages fail to send with both primary and backup channels. It is extremely useful because it functions even when IP connectivity is disrupted in the mobile operator’s network. This channel works only when GPRS mode is set both for the main channel and backup channel. SMS messages will be sent to the response center’s SMS receiver: 1) as soon as the controller is enabled for the first time; 2) after loss of TCP/IP or UDP/IP connection in the main and backup channels.
+- **Phone number** – phone number of CMS receiver capable of receiving SMS messages (e.g.: 370xxxxxxxx). The backup SMS channel is used when messages fail to send with both primary and backup channels. It is extremely useful because it functions even when IP connectivity is disrupted in the mobile operator’s network. This channel works only when GPRS mode is set both for the main channel and backup channel. SMS messages will be sent to the response center’s SMS receiver: 1) as soon as the controller is enabled for the first time; 2) after loss of TCP/IP or UDP/IP connection in the main and backup channels.
 
-**Settings group “Cloud application”**
+**Settings group** <span class="trik-term"><span class="trik-term-app"><strong>“Cloud”</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>“Cloud application”</strong><span class="trik-term-note">)</span></span></span>
 
-- **Enable cloud service** –by ticking the box, enable the cloud service. The controller will be able to communicate with the Protegus2 app and it will be possible to remotely configure the controller with the TrikdisConfig program.
+- <span class="trik-term"><span class="trik-term-app"><strong>Enabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enable cloud service</strong><span class="trik-term-note">)</span></span></span> – turn it on to enable the cloud service. The controller will be able to communicate with the Protegus2 app and it will be possible to remotely configure the controller with the TrikdisConfig program.
 
 - **Parallel reporting** – the messages are sent simultaneously to the CMS, Protegus2 app and to users. When not enabled, messages to Protegus2 app and users will be sent only after being sent to CMS.
 
-- **Cloud Access Code** – 6-digit code for connecting with Protegus2 (default code - 123456).
+- **Cloud access code** – 6-digit code for connecting with Protegus2 (default code - 123456).
 
-### “User list” window 
+### Users <span id="56-user-list-window"></span>
 
-**“Users” tab**
+**Users**
 
-<img alt="TrikdisConfig Gator User list window, Users tab. Above the user table are Register RFID and Clear users buttons. The table includes ID, E-mail address, Phone/RFID, Name, En, GRE, Schedule, Dial, and More Settings columns; one row is marked Not authorized." src="./image57.webp" style="width:7.086614173228346in;height:1.9015748031496063in" />
+=== "Protegus app"
 
-- **ID** - user serial number. Numbers with the letter "A" (1A to 7A) are administrator numbers that can make settings on the controller, control outputs, and receive messages from the gate controller. Other user numbers (11 to 1010) can control outputs.
+    Open **Advanced settings → Users → Users**. The app reads the user list from the controller when you open it. Tap a user or an empty row to open its settings; **Delete** clears the row.
 
-- **E-mail address –** specify user’s e-mail address.
+    ![Protegus app, Users list: Unauthorised access, Import users, sort and search buttons; administrator 1A John Smith and empty rows 2A to 7A on a grey background; users 11 Emma Brown and 12 Peter Green, then empty rows from 13.](./protegus-app/gator-users-phone.webp){ .trik-mob-img }
 
-- **Phone/RFID** – specify administrator’s phone number (e.g.: +370xxxxxxxx).
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, administrator John Smith: Delete button, Name, Email, Phone/RFID, Code, Send greeting SMS off; Controlled outputs PGM5_5 off; ACK for SMS message, Receive Test SMS and Forward unknown SMS off; SMS notification for Input1_1 and PGM5_5 on; Automatic call control PGM5_5 off." src="./protegus-app/gator-user-admin-phone.webp" /><span class="trik-mob-pair__caption">Administrator (1A to 7A)</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, user Emma Brown: Delete button, Enabled on, Name, Email, Phone/RFID, Code, Send greeting SMS off, Assigned to schedules None; Controlled outputs PGM5_5 on; Valid from 2025-10-13 00:00 and Valid until 2025-10-14 00:00, both off; Enable counter off, Set counter 0, Current counter 0; Automatic call control PGM5_5 off." src="./protegus-app/gator-user-phone.webp" /><span class="trik-mob-pair__caption">User (11 to 1010)</span></span>
+    </span>
 
-- **Name –** specify user’s name.
+    **Unauthorised access** at the top of the list holds the settings for people who are not in the user list. **Import users** adds several users at once: paste a list with one user per row (name, phone number, email), then choose the settings they all get. The app shows **Automatic call control** from firmware 2.10; from firmware 2.14 a user can have several schedules.
 
-- **En** - check the box for the user to be activated.
+=== "TrikdisConfig"
 
-- **GRE -** check the box to send an SMS message to the GATOR user.
+    **“Users” tab**
+    {: .trik-tab-title }
 
-- **Scheduler** – select the schedule number by which the user will be allowed to control the controller.
+    <img alt="TrikdisConfig Gator User list window, Users tab. Above the user table are Register RFID and Clear users buttons. The table includes ID, E-mail address, Phone/RFID, Name, En, GRE, Schedule, Dial, and More Settings columns; one row is marked Not authorized." src="./image57.webp" style="width:7.086614173228346in;height:1.9015748031496063in" />
 
-- **Output** - mark the number of the output that will be controlled by the user.
+    Click “**More settings**” in the user’s row to open the additional user settings window. For an administrator (1A to 7A):
 
-- **Code -** if an RFID reader with keypad (Wiegand 26/34) is connected to the controller, then the user can enter the control code.
+    <img alt="TrikdisConfig User settings window. Enabled is checked. SMS notification for IN1 and OUT5 is checked; ACK for SMS message, Receive test SMS, Forward unknown SMS, and Can control outputs OUT5 are unchecked." src="./image58.webp" style="width:4.330708661417323in;height:3.4803149606299213in" />
 
-- **Dial** - mark the outputs that will be automatically activated when making a call (if the user has several OUT outputs assigned), after which the call will be rejected.
+    For a user (11 to 1010):
 
-- **More settings** - by clicking on the “**More settings**” button, an additional user settings window will open.
+    <img alt="TrikdisConfig User settings window. Assign schedule is blank. Valid from shows 13.10.2025 00:00 and Valid until shows 14.10.2025 00:00, with both date checkboxes unchecked. Enable counter is unchecked; Set counter and Current counter both show 0." src="./image59.webp" style="width:4.330708661417323in;height:3.9763779527559056in" />
+
+- **ID** – user serial number. Numbers with the letter "A" (1A to 7A) are administrator numbers that can make settings on the controller, control outputs, and receive messages from the gate controller. Other user numbers (11 to 1010) can control outputs.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Enabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>En, Enabled</strong><span class="trik-term-note">)</span></span></span> – if it is on, the user is allowed to control outputs OUT. In the app, administrators have no such switch.
+
+- **Name** – specify user’s name.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Email</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E-mail address</strong><span class="trik-term-note">)</span></span></span> – specify user’s e-mail address.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Phone/RFID</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Phone/RFID, Phone or RFID code</strong><span class="trik-term-note">)</span></span></span> – enter the user’s phone number (e.g.: +370xxxxxxxx) or the ID number of the RFID pendant (card).
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Code, Keypad code</strong><span class="trik-term-note">)</span></span></span> – if an RFID reader with keypad (Wiegand 26/34) is connected to the controller, then the user can enter the control code.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Send greeting SMS</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>GRE, Greetings</strong><span class="trik-term-note">)</span></span></span> – turn it on to send a welcome SMS message to the user by the GATOR controller.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Controlled outputs</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Output, Can control outputs</strong><span class="trik-term-note">)</span></span></span> – mark the outputs that will be controlled by the user.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>Automatic call control</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Dial, Automatic call control</strong><span class="trik-term-note">)</span></span></span> – mark the outputs that will be automatically activated when making a call (if the user has several OUT outputs assigned), after which the call will be rejected.
 
 !!! note
-    If box "**En.**" is unticked for user "**No.10**" with the name "**Not
-    authorized**"**,** users not on the users list will be banned from
-    controlling the controller with phone call.
+    If <span class="trik-term"><span class="trik-term-app"><strong>Unauthorised access → Enabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>En. of user No. 10, “Not authorized”</strong><span class="trik-term-note">)</span></span></span> is off, users not on the users list will be banned from controlling the controller with phone call.
+
 **Administrator settings (numbers from 1A to 7A)**
 
-- ID – administrator number.
+- **ACK for SMS message** – administrator will get answer SMS messages when they control and configure the controller with SMS messages.
 
-- Enabled – boxed is ticked, user is allowed to control outputs OUT.
-
-- Name – specify administrator’s name.
-
-- E-mail address – specify administrator’s e-mail address.
-
-- Phone or RFID code – enter the administrator phone number or the ID number of the RFID pendant (card).
-
-- Keypad code – if an RFID reader with keypad (Wiegand 26/34) is connected to the controller, then the user can enter the control code.
-
-- ACK for SMS message – administrator will get answer SMS messages when they control and configure the controller with SMS messages.
-
-- Receive test SMS – check the box and administrator will receive test messages.
-
-<img alt="TrikdisConfig User settings window. Enabled is checked. SMS notification for IN1 and OUT5 is checked; ACK for SMS message, Receive test SMS, Forward unknown SMS, and Can control outputs OUT5 are unchecked." src="./image58.webp" style="width:4.330708661417323in;height:3.4803149606299213in" />
+- **Receive test SMS** – turn it on and administrator will receive test messages.
 
 - **Forward unknown SMS** – SMS message forwarding from unknown numbers.
 
-- **SMS notification for** – specify events (IN1, IN2, OUT3, OUT4, OUT5) that the administrator will receive SMS notifications about.
+- **SMS notification for** – specify the inputs and outputs (IN1, IN2, OUT3, OUT4, OUT5) that the administrator will receive SMS notifications about.
 
-- **Can control output** - mark the output number that will be controlled by the administrator.
+**User settings (numbers from 11 to 1010)**
 
-- **Greetings** – check the box to send a welcome SMS message to the user by the GATOR controller**.**
+- <span class="trik-term"><span class="trik-term-app"><strong>Assigned to schedules</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Schedule, Assign schedule</strong><span class="trik-term-note">)</span></span></span> – assign a schedule (in TrikdisConfig, the numbers of the required schedules) for when the user can control outputs OUT.
 
-- **Automatic call control** - check the outputs that will be automatically activated on a call (if the user has multiple OUT outputs assigned), after which the call will be rejected.
+- **Valid from** – specify date and time from when the user can control the controller.
 
-  **User settings (numbers from 11 to 1010)**
-- ID – user number.
+- **Valid until** – specify date and time until when the user can control the controller.
 
-- Enabled – boxed is ticked, user is allowed to control outputs OUT.
-
-- Name – specify user’s name.
-
-- E-mail address – specify user’s e-mail address.
-
-- Phone or RFID code – enter the user phone number or the ID number of the RFID pendant (card).
-
-- Keypad code – enter user code of RFID reader with keypad.
-
-- Assign schedule – assign a schedule (specify the required schedules numbers) for when the user can control outputs OUT.
-
-- Valid from – specify date and time from when the user can control the controller.
-
-- Valid until – specify date and time until when the user can control the controller.
-
-<img alt="TrikdisConfig User settings window. Assign schedule is blank. Valid from shows 13.10.2025 00:00 and Valid until shows 14.10.2025 00:00, with both date checkboxes unchecked. Enable counter is unchecked; Set counter and Current counter both show 0." src="./image59.webp" style="width:4.330708661417323in;height:3.9763779527559056in" />
-
-- **Enable counter** – check the box to enable the counter.
+- **Enable counter** – turn it on to enable the counter.
 
 - **Set counter** – specify number of times that user can control the controller during the chosen time.
 
-- **Current counter** - current number of control times.
-
-- **Can control outputs** - mark the number of the output that will be controlled by the user.
-
-- **Greetings** – check the box to send a welcome SMS message to the user by the GATOR controller**.**
-
-- **Automatic call control** - check the outputs that will be automatically activated on a call (if the user has multiple OUT outputs assigned), after which the call will be rejected.
+- **Current counter** – current number of control times.
 
 #### RFID pendant (card) registration 
 
-1.  Connect the RFID reader to the controller (see p.2.6 " Schematic for connecting for RFID reader (Wiegand 26/34)"). Turn on the power to the controller. Connect the USB Mini-B cable to the controller. Specify how many RFID readers are connected in the TrikdisConfig window "IN / OUT".
+Connect the RFID reader to the controller (see p.2.6 " Schematic for connecting for RFID reader (Wiegand 26/34)"). Turn on the power to the controller. Specify how many RFID readers are connected: **Wiegand reader mode** in **IN/OUT**.
 
-<img alt="TrikdisConfig IN/OUT window. The Wiegand reader mode menu is open with Dual Reader selected and Single Reader available." src="./image60.webp" style="width:7.086614173228346in;height:2.97244094488189in" />
+=== "Protegus app"
 
-Click “**Register RFID**” in the “User list” window.
+    You can add an RFID pendant (card) as a new user of the system, or in **Advanced settings**. The app does not read the card with the reader: enter its ID number.
 
-<img alt="TrikdisConfig User list window with the Register RFID button highlighted above the Users table." src="./image61.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+    **As a new user.** In the *Protegus2* application, select “Add New User”. Enter e-mail address, user name, RFID pendant (card) ID number, user 4-character code (when using an RFID keypad reader). Mark the controlled “Output”. Press “NEXT”. New user with RFID pendant (card) added to user list.
 
-The RFID pendants (cards) registration window will open.
+    <img alt="Protegus2 Edit user screen. Email, Name, Phone number or RFID code, and Code fields are highlighted. The Output5 control switch is on, and Save is highlighted." src="./image66.webp" style="width:2.7559055118110236in;height:5.6141732283464565in" />
 
-<img alt="TrikdisConfig RFID registration mode window prompts Add RFID tag/card to reader and shows a STOP registration button." src="./image62.webp" style="width:2.854330708661417in;height:2.3070866141732282in" />
+    **In Advanced settings.** Open **Advanced settings → Users → Users** and tap an empty row. Enter **Name** and the card’s ID number in **Phone/RFID**, turn on **Enabled** and the output under **Controlled outputs**. Go back to **Advanced settings** and tap **Write**.
 
-Attach the RFID pendant (card) to the RFID reader. A new window will open when the reader scans the pendant (card). In it, “**Enter user name**” and select the “**User can control PGM Output 5**”. Press the “**ADD**” button. / Repeat the steps above to add more RFID pendant (cards). When the registration of all RFID pendant (cards) is completed, press the “**STOP registration**” button. / Press the button **Write [F5]** to save the RFID pendant list to the controller.
+=== "TrikdisConfig"
 
-<img alt="TrikdisConfig RFID registration mode window after a card is found. Enter user name is filled in, User can control PGM Output 5 and Device administrator are checked, and the ADD button is highlighted." src="./image63.webp" style="width:2.858267716535433in;height:2.6653543307086616in" />
+    Connect the USB Mini-B cable to the controller. Specify how many RFID readers are connected in the TrikdisConfig window "IN / OUT".
 
-RFID pendants (cards) can be registered in *TrikdisConfig* by entering their ID numbers in the “Phone/RFID” field. Give the user a Name, check field the “En.” and a managed “Outputs” field. Press the Write [F5] button to save the list of RFID pendants (cards) to the controller.
+    <img alt="TrikdisConfig IN/OUT window. The Wiegand reader mode menu is open with Dual Reader selected and Single Reader available." src="./image60.webp" style="width:7.086614173228346in;height:2.97244094488189in" />
+
+    Click “**Register RFID**” in the “User list” window.
+
+    <img alt="TrikdisConfig User list window with the Register RFID button highlighted above the Users table." src="./image61.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+
+    The RFID pendants (cards) registration window will open.
+
+    <img alt="TrikdisConfig RFID registration mode window prompts Add RFID tag/card to reader and shows a STOP registration button." src="./image62.webp" style="width:2.854330708661417in;height:2.3070866141732282in" />
+
+    Attach the RFID pendant (card) to the RFID reader. A new window will open when the reader scans the pendant (card). In it, “**Enter user name**” and select the “**User can control PGM Output 5**”. Press the “**ADD**” button. / Repeat the steps above to add more RFID pendant (cards). When the registration of all RFID pendant (cards) is completed, press the “**STOP registration**” button. / Press the button **Write [F5]** to save the RFID pendant list to the controller.
+
+    <img alt="TrikdisConfig RFID registration mode window after a card is found. Enter user name is filled in, User can control PGM Output 5 and Device administrator are checked, and the ADD button is highlighted." src="./image63.webp" style="width:2.858267716535433in;height:2.6653543307086616in" />
+
+    RFID pendants (cards) can be registered in *TrikdisConfig* by entering their ID numbers in the “Phone/RFID” field. Give the user a Name, check field the “En.” and a managed “Outputs” field. Press the Write [F5] button to save the list of RFID pendants (cards) to the controller.
+
+    <img alt="TrikdisConfig User list window. A newly added user row is highlighted, with Phone/RFID and Name filled in, En checked, and output 5 checked." src="./image65.webp" style="width:7.086614173228346in;height:1.9133858267716535in" />
+
+The ID number is printed on the RFID pendant (card):
 
 <img alt="RFID card with its printed ID number highlighted along the lower edge." src="./image64.webp" style="width:2.3818897637795278in;height:1.515748031496063in" />
 
-<img alt="TrikdisConfig User list window. A newly added user row is highlighted, with Phone/RFID and Name filled in, En checked, and output 5 checked." src="./image65.webp" style="width:7.086614173228346in;height:1.9133858267716535in" />
+**Scheduler of users**
 
-2. RFID pendant (card) registration with Protegus2 application.
+The user can control the outputs according to the set schedule. The schedule must be assigned to the user. These schedules have no holiday settings.
 
-In the *Protegus2* application, select “Add New User”. Enter e-mail address, user name, RFID pendant (card) ID number, user 4-character code (when using an RFID keypad reader). Mark the controlled “Output”. Press “NEXT”. New user with RFID pendant (card) added to user list.
+=== "Protegus app"
 
-<img alt="Protegus2 Edit user screen. Email, Name, Phone number or RFID code, and Code fields are highlighted. The Output5 control switch is on, and Save is highlighted." src="./image66.webp" style="width:2.7559055118110236in;height:5.6141732283464565in" />
+    Open **Advanced settings → Users → Scheduler**. Tap the pencil to rename a schedule and a time to change it. Tap the arrow to open the days of the week and **Assigned users**, where you choose the users of this schedule.
 
-**“Scheduler” tab**
+    ![Protegus app, Users, Scheduler: note Settings have been changed press Write to save them; Schedule 1 open, switch off, Start time and Stop time 00:00, each with the days of the week below it, Assigned users None; Schedules 2 and 3 closed, 00:00 to 00:00, off. The list goes on.](./protegus-app/gator-users-scheduler-phone.webp){ .trik-mob-img }
 
-The user can control the Outputs according to the set schedule. Schedule must be assigned to user.
+=== "TrikdisConfig"
 
-<img alt="TrikdisConfig User list Scheduler tab. Schedule 1 through Schedule 5 each have an Enable checkbox, Start time and weekdays, and Stop time and weekdays; the visible times are 00:00 and the checkboxes are unchecked." src="./image67.webp" style="width:7.086614173228346in;height:2.2125984251968505in" />
+    **“Scheduler” tab**
+    {: .trik-tab-title }
 
-- **Name** - enter a name for the schedule.
+    <img alt="TrikdisConfig User list Scheduler tab. Schedule 1 through Schedule 5 each have an Enable checkbox, Start time and weekdays, and Stop time and weekdays; the visible times are 00:00 and the checkboxes are unchecked." src="./image67.webp" style="width:7.086614173228346in;height:2.2125984251968505in" />
 
-- **Enable** – enable time schedule when the user will be able to control the controller’s outputs.
+- <span class="trik-term"><span class="trik-term-app"><strong>Schedule name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Name</strong><span class="trik-term-note">)</span></span></span> – enter a name for the schedule.
+
+- <span class="trik-term"><span class="trik-term-app"><strong>The switch next to the name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enable</strong><span class="trik-term-note">)</span></span></span> – enable time schedule when the user will be able to control the controller’s outputs.
 
 - **Start time** – specify time and days of the week from when the user can control controller’s outputs.
 
 - **Stop time** – specify time and days of the week until when the user can control controller’s outputs.
 
-**“Black list” tab**
-
-<img alt="TrikdisConfig User list Black list tab showing an empty Email/Phone no table." src="./image68.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+**Black list**
 
 The “**Black list**” contains e-mail addresses, phone numbers, RFID pendant (card) ID numbers of users who are banned from controlling the controller.
 
-There is an easy way to add new items to the black list straight from the events log. Right-click on a telephone number, e-mail address, RFID pendant (card) ID number and choose “**Add to black list**”.
+=== "Protegus app"
 
-### “System events” window 
+    Open **Advanced settings → Users → Black list**, tap an empty row and enter the phone number or email.
 
-<img alt="TrikdisConfig System events window. The table lists event names and CID codes, including IPcom registration 700, Test 602, Output ON/OFF 780, Configuration changed 306, RS485 bus fault 333, Exit button 779, Access denied 421, Working start/end 786, Automatic work end 787, and Test when work status 601. Enabled, CMS, and Cloud are checked for each visible event." src="./image69.webp" style="width:7.086614173228346in;height:2.295275590551181in" />
+    ![Protegus app, Users, Black list: row 1 with a phone number, rows 2 to 7 empty. The list goes on.](./protegus-app/gator-users-blacklist-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **“Black list” tab**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig User list Black list tab showing an empty Email/Phone no table." src="./image68.webp" style="width:7.086614173228346in;height:1.7401574803149606in" />
+
+    There is an easy way to add new items to the black list straight from the events log. Right-click on a telephone number, e-mail address, RFID pendant (card) ID number and choose “**Add to black list**”.
+
+### System events <span id="57-system-events-window"></span>
 
 Setting up sending controller events to the CMS (central monitoring station) and to the Protegus2 application.
 
-- **ID** – event’s number on the list.
+=== "Protegus app"
+
+    Open **Advanced settings → System events** (shown from firmware 2.16). The switch in the row turns the event on or off; tap the arrow for the rest of its settings.
+
+    ![Protegus app, System events: IPcom registration open, switched on, Report to CMS on, Report to cloud on, CID code 700; below it Test 602, Output ON/OFF 780, Configuration changed 306, RS485 bus fault 333 and Exit button 779, all on. The list goes on.](./protegus-app/gator-events-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **“System events” window**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig System events window. The table lists event names and CID codes, including IPcom registration 700, Test 602, Output ON/OFF 780, Configuration changed 306, RS485 bus fault 333, Exit button 779, Access denied 421, Working start/end 786, Automatic work end 787, and Test when work status 601. Enabled, CMS, and Cloud are checked for each visible event." src="./image69.webp" style="width:7.086614173228346in;height:2.295275590551181in" />
+
+- **ID** – event’s number on the list. *Only in TrikdisConfig.*
 
 - **Event name** – event name.
 
-- **Enabled** – enable event recognition.
+- <span class="trik-term"><span class="trik-term-app"><strong>The switch next to the name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Enabled</strong><span class="trik-term-note">)</span></span></span> – enable event recognition.
 
-- **CMS** – messages about chosen events will be sent to CMS.
+- <span class="trik-term"><span class="trik-term-app"><strong>Report to CMS</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>CMS</strong><span class="trik-term-note">)</span></span></span> – messages about chosen events will be sent to CMS.
 
-- **Cloud** – notifications about chosen events will be sent to Protegus2 app.
+- <span class="trik-term"><span class="trik-term-app"><strong>Report to cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Cloud</strong><span class="trik-term-note">)</span></span></span> – notifications about chosen events will be sent to Protegus2 app.
 
-- **CID Code** – event’s Contact ID code.
+- **CID code** – event’s Contact ID code.
 
-### “Events Log” window 
+### Event log <span id="58-events-log-window"></span>
 
-<img alt="TrikdisConfig Events Log window with Read Log and Clear Log buttons. The table has Event No., Name / E-mail, Tel number, Time, and Event definition columns; visible entries include System start, Low Power, and Output OFF, OUT 5." src="./image70.webp" style="width:7.086614173228346in;height:2.1141732283464565in" />
+=== "Protegus app"
 
-Click the button “**Read Log**”. The events log will be read from the controller’s memory. The “**Events log**“ provides information about the controller’s actions and its internal events.
+    Open **Advanced settings → Event log** and tap **Read log**. The newest event is at the top. **Clear log** erases the log.
+
+    ![Protegus app, Event log: Read log and Clear log buttons; seven events, newest first, each with its number, event, user or source and time, for example Output ON. OUT 5, Emma Brown, 2025-10-07 17:14:05.](./protegus-app/gator-eventlog-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    **“Events Log” window**
+    {: .trik-tab-title }
+
+    <img alt="TrikdisConfig Events Log window with Read Log and Clear Log buttons. The table has Event No., Name / E-mail, Tel number, Time, and Event definition columns; visible entries include System start, Low Power, and Output OFF, OUT 5." src="./image70.webp" style="width:7.086614173228346in;height:2.1141732283464565in" />
+
+    Click the button “**Read Log**”.
+
+The events log will be read from the controller’s memory. It provides information about the controller’s actions and its internal events.
 
 ### Restore default settings 
 
-To restore the default settings of the controller you need to click the “**Restore**” button in the TrikdisConfig program window.
+*Only in TrikdisConfig.* To restore the default settings of the controller you need to click the “**Restore**” button in the TrikdisConfig program window.
 
 <img alt="TrikdisConfig Default settings section with the Restore button highlighted above the IMEI/Unique ID field." src="./image71.webp" style="width:7.086614173228346in;height:1.0118110236220472in" />
 
@@ -1031,19 +1205,34 @@ To restore the default settings of the controller you need to click the “**Res
 
 Protegus2 app and Widget can show the current state of the gates (closed or open). For this to work, the controller‘s input IN1 must be connected to the automatic gate‘s state output as shown in chapter 2.5 “Schematic for connecting an automatic gate opener to the controller”.
 
-In the TrikdisConfig window “**IN/OUT**”, assign the connected input to the controller output that will control the gates:
+=== "Protegus app"
 
-<img alt="TrikdisConfig IN/OUT window. The highlighted 1 IN row has Function Input, Name Input1_1, SMS event Open, SMS restore Close, Type NO, Inactive 0, and Delay 400. In the 5 OUT row, Assign I is set to 1 IN." src="./image72.webp" style="width:7.086614173228346in;height:2.0826771653543306in" />
+    1. Open **Advanced settings → IN/OUT → IN/OUT → Input/Output settings** and tap terminal 1. Check that **Function** is **Input**. If you want to receive SMS messages about the gates opening/closing, enter **SMS Event text** and **SMS Restore text**.
+    2. Go back, tap the output that controls the gates and choose the input in **Assigned input**.
 
-If you want to receive SMS messages about the gates opening/closing, enter SMS texts for input 1IN event/restore.
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, settings of terminal 1 for the gate state: Function Input, Terminal name Input1_1, SMS Event text Open, SMS Restore text Close, Type NO, Delay 400, Inactive for 0, Event CID code 130, CMS on, Do not send restore events off." src="./protegus-app/gator-gate-input-phone.webp" /><span class="trik-mob-pair__caption">1 IN: SMS texts</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, settings of terminal 5 for the gate state: Function Output, Terminal name PGM5_5, Type Pulse, Pulse time 5, Assigned input Input1_1, Confirm and Control by input N/A." src="./protegus-app/gator-gate-output-phone.webp" /><span class="trik-mob-pair__caption">5 OUT: Assigned input</span></span>
+    </span>
 
-In the "**Users**" window, click on the “**More settings**” button.
+    3. To send the SMS messages to an administrator, open **Advanced settings → Users → Users**, tap the administrator and turn on the input under **SMS notification for**.
+    4. Go back to **Advanced settings** and tap **Write**.
 
-<img alt="TrikdisConfig Gator, Users tab: the More Settings button is highlighted for a user row." src="./image73.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
+=== "TrikdisConfig"
 
-In the “User settings” window, tick the IN1 box if you want the user to receive SMS messages about the state of the gate. Click “Save”.
+    In the TrikdisConfig window “**IN/OUT**”, assign the connected input to the controller output that will control the gates:
 
-<img alt="TrikdisConfig User settings window: under SMS notification for, IN1 and OUT5 are checked. The IN1 checkbox is highlighted, and Save is below." src="./image74.webp" style="width:4.330708661417323in;height:3.4606299212598426in" />
+    <img alt="TrikdisConfig IN/OUT window. The highlighted 1 IN row has Function Input, Name Input1_1, SMS event Open, SMS restore Close, Type NO, Inactive 0, and Delay 400. In the 5 OUT row, Assign I is set to 1 IN." src="./image72.webp" style="width:7.086614173228346in;height:2.0826771653543306in" />
+
+    If you want to receive SMS messages about the gates opening/closing, enter SMS texts for input 1IN event/restore.
+
+    In the "**Users**" window, click on the “**More settings**” button.
+
+    <img alt="TrikdisConfig Gator, Users tab: the More Settings button is highlighted for a user row." src="./image73.webp" style="width:7.086614173228346in;height:1.7440944881889764in" />
+
+    In the “User settings” window, tick the IN1 box if you want the user to receive SMS messages about the state of the gate. Click “Save”.
+
+    <img alt="TrikdisConfig User settings window: under SMS notification for, IN1 and OUT5 are checked. The IN1 checkbox is highlighted, and Save is below." src="./image74.webp" style="width:4.330708661417323in;height:3.4606299212598426in" />
 
 ## Setting parameters remotely 
 
