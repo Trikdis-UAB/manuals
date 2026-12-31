@@ -210,7 +210,7 @@ Ce manuel concerne les transmetteurs 4G.
 
 2.  Ouvrez le boîtier du GT avec un tournevis plat, comme indiqué ci-dessous :
 
-    <img alt="Dessin au trait montrant comment ouvrir le boîtier du GT avec un tournevis plat : l'insérer dans la jointure supérieure près de l'antenne et faire levier vers l'extérieur, puis l'insérer dans la jointure inférieure et faire levier vers le bas. Un détail indique l'emplacement du port USB-C au bord de la carte." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+    <img alt="Trois dessins au trait montrant comment ouvrir le boîtier du GT avec un tournevis plat : introduire la pointe dans la fente du bord supérieur du boîtier, puis abaisser le manche pour faire levier et ouvrir le boîtier. Le dernier dessin montre l’emplacement du connecteur USB-C sur la carte électronique." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
 3.  Raccordez le GT à l’ordinateur avec un câble USB-C.
 
@@ -249,7 +249,7 @@ Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/
 
 6.  Modifiez le **PROTEGUS Cloud access Code** de connexion à Protegus2 si vous voulez que les utilisateurs le saisissent pour ajouter le système à l’application Protegus2 (mot de passe par défaut : 123456). Important : si vous modifiez le code dans TrikdisConfig, vous devez aussi le modifier dans l’application Protegus2.
 
-**Dans la fenêtre Network settings :**
+**Dans la fenêtre Network settings :**
 
 <img alt="Logiciel TrikdisConfig, fenêtre Network settings, onglet SIM1, groupe SIM card : SIM card PIN réglé sur 1111 (en surbrillance), APN réglé sur « internet » (en surbrillance), champs DNS 1 et DNS 2 vides (tous deux en surbrillance)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
@@ -257,9 +257,9 @@ Lorsqu’une centrale DSC est raccordée à la fois au Keybus et aux bornes TIP/
 
 8.  Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-9.  **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+9.  **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-10.  **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+10.  **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur le bouton **Write \[F5\]** et débranchez le câble USB.
 
@@ -300,7 +300,7 @@ Une fois la configuration terminée, cliquez sur le bouton **Write \[F5\]** et d
 
 10. (Recommandé) Configurez les réglages **Primary channel Backup**.
 
-**Dans la fenêtre Network settings :**
+**Dans la fenêtre Network settings :**
 
 <img alt="Fenêtre « Network settings » de TrikdisConfig, onglet SIM1 : SIM card PIN est mis en évidence, réglé sur 1111 ; APN est mis en évidence, réglé sur internet ; les champs DNS 1 et DNS 2, vides, sont mis en évidence." src="./image15.webp" style="width:7.086614173228346in;height:3.059055118110236in" />
 
@@ -308,9 +308,9 @@ Une fois la configuration terminée, cliquez sur le bouton **Write \[F5\]** et d
 
 12. Modifiez le nom de l’**APN**. L’**APN** se trouve sur le site de l’opérateur de la carte SIM (« internet » est universel et fonctionne sur les réseaux de nombreux opérateurs).
 
-13. **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+13. **DNS1** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-14. **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
+14. **DNS2** : le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
 Une fois la configuration terminée, cliquez sur **Write \[F5\]** et débranchez le câble USB.
 

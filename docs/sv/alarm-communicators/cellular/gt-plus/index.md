@@ -207,7 +207,7 @@ Denna manual gäller 4G-larmsändare.
 
 2.  Öppna kapslingen på GT+ med en spårskruvmejsel enligt bilden nedan:
 
-    <img alt="Linjeritning som visar hur larmsändarens kapsling öppnas med en spårskruvmejsel: sätt in den i övre skarven nära antennen och bänd utåt, sätt sedan in den i nedre skarven och bänd nedåt. En detaljbild visar USB-C-portens läge vid kretskortets kant." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+    <img alt="Tre linjeritningar som visar hur GT+-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB-C-kontakten sitter på kretskortet." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
 3.  Anslut GT+ till datorn med en USB-C-kabel.
 

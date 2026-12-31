@@ -210,7 +210,7 @@ Denna manual gäller dessa G16T-modeller:
 
 2.  Öppna kapslingen på G16T med en spårskruvmejsel enligt bilden nedan:
 
-    <img alt="Tre linjeritningar som visar hur G16:s kapsling öppnas med en spårskruvmejsel: bänd upp fliken på framsidan, bänd sedan upp spärren på sidan, samt en detaljbild av den invändiga USB Mini-B-kontakten." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+    <img alt="Tre linjeritningar som visar hur G16T-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB Mini-B-kontakten sitter på kretskortet." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Anslut G16T till datorn med en USB Mini-B-kabel.
 

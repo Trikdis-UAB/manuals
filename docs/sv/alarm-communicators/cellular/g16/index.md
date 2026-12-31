@@ -212,7 +212,7 @@ Denna manual gäller 2G/3G/4G-larmsändare.
 
 2.  Öppna kapslingen på G16 med en spårskruvmejsel enligt bilden nedan:
 
-    <img alt="Tre linjeritningar som visar hur G16:s kapsling öppnas med en spårskruvmejsel: bänd upp fliken på framsidan, bänd sedan upp spärren på sidan, samt en detaljbild av den invändiga USB Mini-B-kontakten." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+    <img alt="Tre linjeritningar som visar hur G16-larmsändarens kapsling öppnas med en spårskruvmejsel: för in spetsen i skåran i kapslingens överkant och tryck sedan ned handtaget så att kapslingen bänds upp. Den sista ritningen visar var USB Mini-B-kontakten sitter på kretskortet." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Anslut G16 till datorn med en USB Mini-B-kabel.
 

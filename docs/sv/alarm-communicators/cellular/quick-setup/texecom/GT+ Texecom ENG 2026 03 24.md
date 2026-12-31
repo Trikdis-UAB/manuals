@@ -32,7 +32,7 @@ Texecom-centralapparater måste programmeras både för avläsning av händelser
 
 1. Öppna **Communication Options** i **Wintex** och gå till fliken **Options**.
 2. Ange den fyrsiffriga **UDL passcode**.
-3. Kontrollera att **UDL passcode** är samma som larmsändarens **PC login password**, som används för fjärrstyrning.
+3. Kontrollera att **UDL passcode** är samma som larmsändarens **Security panel PC download password**, som används för fjärrstyrning.
 4. Vid programmering från en knappsats: ange den fyrsiffriga installatörskoden och tryck på **[Menu]** för att gå in i programmeringsläget.
 5. Tryck på **[9]**, därefter **[7][6][2]**, och ange den fyrsiffriga **UDL passcode**.
 6. Tryck på **[Yes]** och lämna programmeringsläget genom att trycka på **[Menu]**.

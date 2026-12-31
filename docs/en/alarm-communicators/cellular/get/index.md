@@ -228,7 +228,7 @@ You can make these settings in the Protegus app or in TrikdisConfig; each sectio
 
     2.  Open the casing of the communicator with a flat-head screwdriver as shown below:
 
-        <img alt="Line drawing showing how to open the communicator case with a flat-head screwdriver: insert it at the top seam near the antenna and pry outward, then insert it at the bottom seam and pry downward. A detail view shows the USB-C port location on the PCB edge." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+        <img alt="Three line drawings showing how to open the GET case with a flat-head screwdriver: push the tip into the slot at the top edge of the case, then press the handle down to lever the case open. The last drawing shows where the USB-C connector is on the circuit board." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
     3.  Using a USB-C cable connect the communicator to the computer.
 

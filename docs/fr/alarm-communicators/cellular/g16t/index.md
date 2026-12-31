@@ -211,7 +211,7 @@ Ce manuel concerne les modèles G16T suivants :
 
 2.  Ouvrez le boîtier du G16T avec un tournevis plat, comme indiqué ci-dessous :
 
-<img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16T avec un tournevis plat : faire levier sur la languette du capot avant, puis sur le verrou latéral, et un détail du connecteur USB Mini-B interne." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+<img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16T avec un tournevis plat : introduire la pointe dans la fente du bord supérieur du boîtier, puis abaisser le manche pour faire levier et ouvrir le boîtier. Le dernier dessin montre l’emplacement du connecteur USB Mini-B sur la carte électronique." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Raccordez le G16T à l’ordinateur avec un câble USB Mini-B.
 

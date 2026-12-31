@@ -32,7 +32,7 @@ Texecom control panels must be programmed for both event reading and remote cont
 
 1. In **Wintex**, open **Communication Options** and go to the **Options** tab.
 2. Enter the 4-digit **UDL passcode**.
-3. Make sure the **UDL passcode** matches the communicator **PC login password** used for remote control.
+3. Make sure the **UDL passcode** matches the communicator **Security panel PC download password** used for remote control.
 4. If programming from a keypad, enter the 4-digit installer code and press **[Menu]** to enter programming mode.
 5. Press **[9]**, then **[7][6][2]**, and enter the 4-digit **UDL passcode**.
 6. Press **[Yes]** and leave programming mode by pressing **[Menu]**.

@@ -213,7 +213,7 @@ Ce manuel concerne les transmetteurs 2G/3G/4G.
 
 2.  Ouvrez le boîtier du G16 avec un tournevis plat, comme indiqué ci-dessous :
 
-    <img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16 avec un tournevis plat : faire levier sur la languette du capot avant, puis sur le verrou latéral, et un détail du connecteur USB Mini-B interne." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+    <img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16 avec un tournevis plat : introduire la pointe dans la fente du bord supérieur du boîtier, puis abaisser le manche pour faire levier et ouvrir le boîtier. Le dernier dessin montre l’emplacement du connecteur USB Mini-B sur la carte électronique." src="./image8.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Raccordez le G16 à l’ordinateur avec un câble USB Mini-B.
 
@@ -229,7 +229,7 @@ Les paramètres à définir pour que le transmetteur commence à envoyer des év
 
 <img alt="Fenêtre System settings de TrikdisConfig, avec repères numérotés. 1 liste déroulante du modèle de centrale (Security panel model) : « 5. PARADOX SP4000, S... ». 2 case Remote Arm/Disarm, cochée. 3 champ du mot de passe de téléchargement PC de la centrale (Security panel PC download password) : 0000. Sont aussi visibles : Object ID 1111, Administrator code 123456, Installer code 654321." src="./image9.webp" style="width:7.086614173228346in;height:1.7834645669291338in" />
 
-1.  Sélectionnez le **Panel type** (type de centrale) qui sera raccordé au transmetteur.
+1.  Sélectionnez le **Security panel model** (modèle de centrale) qui sera raccordé au transmetteur.
 
 2.  Cochez **Remote Arm/Disarm** si vous voulez que les utilisateurs puissent commander la centrale dans l’application Protegus2 avec leur code de clavier. Ce paramètre n’apparaît que pour les centrales commandées directement.
 
@@ -709,7 +709,7 @@ Après un appui sur **Read [F4]**, le logiciel lit et affiche les paramètres en
 
 - **Object ID** : si les événements sont envoyés au centre de télésurveillance, saisissez le numéro de compte fourni par le centre de télésurveillance (nombre hexadécimal de 4 caractères, 0-9, A-F. **N’utilisez pas les Object ID FFFE et FFFF**).
 
-- Sélectionnez le **Security panel model** (type de centrale) qui sera raccordé au transmetteur.
+- Sélectionnez le **Security panel model** (modèle de centrale) qui sera raccordé au transmetteur.
 
 - **Remote Arm/Disarm** : si la case est cochée, le G16 commande directement la centrale à distance. Ce paramètre n’est visible que pour les centrales commandées directement. Pour la commande directe des centrales, vous devez modifier les paramètres de la centrale, comme décrit à la section 4 « Programmation de la centrale ».
 
