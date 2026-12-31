@@ -155,7 +155,7 @@ Sends events to monitoring station receiver:
 | TROUBLE | Red solid | (Configuration mode) Firmware is corrupted |
 
 !!! note
-    The rows marked “(Configuration mode)” refer to configuring the communicator from a computer. To check normal operation or the connection, disconnect the USB cable first.
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
 
 ### Structural schematic with *E16* usage
 

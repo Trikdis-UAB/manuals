@@ -185,7 +185,7 @@ Denna manual gäller dessa G16T-modeller:
 | Fast rött sken | *(Konfigurationsläge)* Firmware är skadad. |
 
 !!! note "Obs!"
-    Raderna märkta ”(Konfigurationsläge)” gäller konfigurering av larmsändaren från en dator. Koppla bort USB-kabeln innan du kontrollerar normal drift eller anslutningen.
+    Raderna märkta ”(Konfigurationsläge)” beskriver lysdioderna när larmsändaren är i konfigurationsläge. Koppla bort USB-kabeln innan du kontrollerar normal drift.
 
 ### Principschema för användning av G16T 
 

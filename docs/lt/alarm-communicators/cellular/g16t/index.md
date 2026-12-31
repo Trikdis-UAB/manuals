@@ -184,7 +184,7 @@ Siunčia įvykius į stebėjimo pulto imtuvą:
 | Šviečia raudona | *(Konfigūravimo režimas)* programinės įrangos klaida. |
 
 !!! note "Pastaba"
-    Eilutės su žyma „(konfigūravimo režimas)“ skirtos komunikatoriaus konfigūravimui iš kompiuterio. Prieš tikrindami įprastą veikimą arba ryšį, atjunkite USB kabelį.
+    Eilutėse su žyma „(konfigūravimo režimas)“ aprašyta, ką šviesos diodai rodo komunikatoriui veikiant konfigūravimo režimu. Prieš tikrindami įprastą veikimą, atjunkite USB kabelį.
 
 ### Komunikatoriaus G16T panaudojimo struktūrinė schema 
 

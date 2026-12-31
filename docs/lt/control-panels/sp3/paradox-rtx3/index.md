@@ -164,7 +164,7 @@ Prijungus belaidžių zonų išplėtimo modulį RTX3 „FLEXi“ SP3 gali dirbti
 
 19. Belaidis valdymo pultelis pilnai priregistruotas.
 
-Norėdami pamatyti, ar apsauga įjungta, paspauskite pultelio REM25 mygtuką **i**: kai apsauga įjungta, šviesos diodas šviečia raudonai, kai išjungta – žaliai.
+Norėdami patikrinti, ar apsauga įjungta, paspauskite pultelio REM25 mygtuką **i**: kai apsauga įjungta, šviesos diodas šviečia raudonai, kai išjungta – žaliai.
 
 !!! note
     Belaidžio valdymo pultelio ištrynimas iš „FLEXi" SP3 atminties:

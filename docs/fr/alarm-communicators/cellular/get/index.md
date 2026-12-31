@@ -176,7 +176,7 @@ Ce manuel concerne les transmetteurs LTE.
 !!! note
     Le voyant TROUBLE est orange sur les premiers GET et rouge sur les appareils de fabrication plus récente. Le nombre de clignotements a la même signification dans les deux cas.
 
-    Les lignes marquées « (Mode configuration) » concernent la configuration du transmetteur depuis un ordinateur. Pour vérifier le fonctionnement normal ou la connexion, débranchez d’abord le câble USB.
+    Les lignes marquées « (Mode configuration) » décrivent les voyants lorsque le transmetteur est en mode configuration. Pour vérifier le fonctionnement normal, débranchez d’abord le câble USB.
 
 ### Schéma fonctionnel d’utilisation du transmetteur GET 
 

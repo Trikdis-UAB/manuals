@@ -18,7 +18,7 @@ Temperature sensor (1 pcs.) and readers of contact ("iButton") keys can be conne
 
 - Line-of-sight wireless range up to 5000 m.
 
-- Up to 8 *iO-LORA* wireless expanders can be connected to the *"FLEXi" SP3* control panel. The 8 places are shared with the other modules in the control panel’s “RS485 modules” list, including the RF-LORA if it is in the list.
+- Up to 8 *iO-LORA* wireless expanders can be connected to the *"FLEXi" SP3* control panel. The control panel’s “RS485 modules” list has 8 slots, shared by all the modules in it, including the RF-LORA if it is in the list.
 
 - Products from HW iO-LO_x30x_7_230418 version come with a standard antenna suitable for most applications. <u>In cases where it is necessary to provide high-quality communication at the maximum possible distance, an antenna (AX-ANT-KIT – 433 MHz, AX-ANT01S SF – 868 MHz) with a higher radio signal gain should be used</u>.
 

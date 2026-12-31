@@ -185,7 +185,7 @@ Ce manuel concerne les transmetteurs 2G/3G/4G.
 | BAND / (uniquement pour les transmetteurs 3G/4G) | 6 clignotements verts | LTE TDD, LTE FDD |
 
 !!! note
-    Les lignes marquées « (Mode configuration) » concernent la configuration du transmetteur depuis un ordinateur. Pour vérifier le fonctionnement normal ou la connexion, débranchez d’abord le câble USB.
+    Les lignes marquées « (Mode configuration) » décrivent les voyants lorsque le transmetteur est en mode configuration. Pour vérifier le fonctionnement normal, débranchez d’abord le câble USB.
 
 ### Schéma fonctionnel d’utilisation du transmetteur G16 
 

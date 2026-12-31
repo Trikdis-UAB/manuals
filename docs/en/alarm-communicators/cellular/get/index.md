@@ -176,7 +176,7 @@ This manual is for LTE communicators.
 !!! note
     The TROUBLE indicator is orange on earlier GET units and red on units from newer production. The number of blinks means the same in both cases.
 
-    The rows marked “(Configuration mode)” refer to configuring the communicator from a computer. To check normal operation or the connection, disconnect the USB cable first.
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
 
 ### Structural schematic of using the GET communicator 
 

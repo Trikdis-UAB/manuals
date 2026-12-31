@@ -177,7 +177,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 !!! note "Pastaba"
     Ankstesnės gamybos GET komunikatoriuose indikatorius TROUBLE yra oranžinis, o naujesnės gamybos komunikatoriuose raudonas. Mirksnių skaičius abiem atvejais reiškia tą patį.
 
-    Eilutės su žyma „(konfigūravimo režimas)“ skirtos komunikatoriaus konfigūravimui iš kompiuterio. Prieš tikrindami įprastą veikimą arba ryšį, atjunkite USB kabelį.
+    Eilutėse su žyma „(konfigūravimo režimas)“ aprašyta, ką šviesos diodai rodo komunikatoriui veikiant konfigūravimo režimu. Prieš tikrindami įprastą veikimą, atjunkite USB kabelį.
 
 ### Komunikatoriaus GET panaudojimo struktūrinė schema
 

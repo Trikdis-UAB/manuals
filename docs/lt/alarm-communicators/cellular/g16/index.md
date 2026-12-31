@@ -185,7 +185,7 @@ Veikia su Protegus2 programėle:
 | BAND / (tik 3G ir 4G modeliams) | 6 žali mirksniai | Ryšys LTE TDD, LTE FDD |
 
 !!! note "Pastaba"
-    Eilutės su žyma „(konfigūravimo režimas)“ skirtos komunikatoriaus konfigūravimui iš kompiuterio. Prieš tikrindami įprastą veikimą arba ryšį, atjunkite USB kabelį.
+    Eilutėse su žyma „(konfigūravimo režimas)“ aprašyta, ką šviesos diodai rodo komunikatoriui veikiant konfigūravimo režimu. Prieš tikrindami įprastą veikimą, atjunkite USB kabelį.
 
 ### GSM komunikatoriaus G16 panaudojimo struktūrinė schema
 

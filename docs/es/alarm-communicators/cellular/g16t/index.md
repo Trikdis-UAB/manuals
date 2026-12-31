@@ -175,7 +175,7 @@ Este manual se aplica a estos modelos G16T:
 | Rojo sólido | *(Modo de configuración)* el firmware está dañado. |
 
 !!! note "Nota"
-    Las filas marcadas “(Modo de configuración)” se refieren a la configuración del comunicador desde la computadora. Para comprobar el funcionamiento normal o la conexión, desconecte primero el cable USB.
+    Las filas marcadas “(Modo de configuración)” describen los LED cuando el comunicador está en modo de configuración. Para comprobar el funcionamiento normal, desconecte primero el cable USB.
 
 ### Esquema estructural del uso del dispositivo G16T 
 

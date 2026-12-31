@@ -10,7 +10,7 @@ The product PB-LORA is designed to transmit the emergency call message wirelessl
 
 Compatible with the [SP3](../../control-panels/sp3/index.md) security control panel.
 
-8 PB-LORA panic buttons can be assigned to the control panel if the firmware version 1.17 or higher is used (eg: SP3_xxxx_0117.fw). When the control panel is loaded release 2 firmware with version 1.16 or higher (eg: SP3_xxx2_0116.fw), 250 PB-LORA panic buttons can be assigned to the control panel. Buttons registered as modules (up to 8) take places in the control panel’s “RS485 modules” list, whose 8 places are shared with the other modules in it, including the RF-LORA if it is in the list. The 250 buttons are registered as wireless devices and take no places in that list.
+8 PB-LORA panic buttons can be assigned to the control panel if the firmware version 1.17 or higher is used (eg: SP3_xxxx_0117.fw). When the control panel is loaded release 2 firmware with version 1.16 or higher (eg: SP3_xxx2_0116.fw), 250 PB-LORA panic buttons can be assigned to the control panel. Buttons registered as modules (up to 8) take slots in the control panel’s “RS485 modules” list, whose 8 slots are shared with the other modules in it, including the RF-LORA if it is in the list. The 250 buttons are registered as wireless devices and take no slots in that list.
 
 ### Features
 

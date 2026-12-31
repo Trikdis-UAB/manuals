@@ -25,7 +25,7 @@
 
 Les colonnes principales sont les suivantes :
 
-- Identification : `OID`, `UID` et `ICCID` identifient l’équipement et sa carte SIM. Un objet n’a pas de champ de nom.
+- Identification : `OID`, `UID` et `ICCID` identifient l’équipement et sa carte SIM. Ni l’interface web ni l’API n’ont de champ pour le nom d’un objet.
 - État : `Status` et `Last Activity` indiquent la disponibilité et l’heure du dernier signalement.
 - Connectivité : `Ping`, `IP`, `Lvl` (niveau du signal), `Com Type` (GSM/WiFi/LAN) et `Con` (TCP/UDP) renseignent sur l’état du transport.
 - Version de l’équipement : `HW` et `FW` aident à relier un comportement aux versions de firmware.

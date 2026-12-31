@@ -175,7 +175,7 @@ Este manual es para comunicadores LTE.
 !!! note "Nota"
     El indicador TROUBLE es naranja en las unidades GET anteriores y rojo en las de producción más reciente. El número de parpadeos significa lo mismo en ambos casos.
 
-    Las filas marcadas “(Modo de configuración)” se refieren a la configuración del comunicador desde la computadora. Para comprobar el funcionamiento normal o la conexión, desconecte primero el cable USB.
+    Las filas marcadas “(Modo de configuración)” describen los LED cuando el comunicador está en modo de configuración. Para comprobar el funcionamiento normal, desconecte primero el cable USB.
 
 ### Esquema estructural del uso del dispositivo GET 
 

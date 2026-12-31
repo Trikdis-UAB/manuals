@@ -50,7 +50,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 - Event reporting via SMS messages to 8 cellular numbers.
 
-- Reporting about events using pre-recorded voice notifications (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive.).
+- Reporting about events using pre-recorded voice notifications (up to 8 cellular numbers. For control panel SP3_12xx with firmware version up to 1.13 inclusive.).
 
 - Remote control of selected premises’ protection mode (Arm/Disarm/Stay/Sleep).
 
@@ -114,8 +114,8 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | 4G modem frequencies “FLEXi” SP3_14E /​ “FLEXi” SP3_24E /​ EMEA/​Thailand | B1/​B3/​B7/​B8/​B20/​B28 |
 | 4G modem frequencies “FLEXi” SP3_24S /​ Latin America/​Australia/​New Zealand | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
 | 4G modem frequencies “FLEXi” SP3_24A /​ North America | B2/​B4/​B12 |
-| Report transmission directions | To main and backup receivers of 2 different security companies;​ To Protegus cloud, to iOS/​Android Protegus2 mobile apps;​ To 8 mobile phones via SMS messages. Calls 8 mobile phones. If a user answers the call, announces what happened using voice (For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive). |
-| Event reporting transmission channels | GPRS or 4G, WiFi, LAN (built in on hardware revisions starting with 3E, 3L, 4 or 6, or with module E485), SMS, Voice call (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
+| Report transmission directions | To main and backup receivers of 2 different security companies;​ To Protegus cloud, to iOS/​Android Protegus2 mobile apps;​ To 8 mobile phones via SMS messages. Calls 8 mobile phones. If a user answers the call, announces what happened using voice (For control panel SP3_12xx with firmware version up to 1.13 inclusive). |
+| Event reporting transmission channels | GPRS or 4G, WiFi, LAN (built in on hardware revisions starting with 3E, 3L, 4 or 6, or with module E485), SMS, Voice call (up to 8 cellular numbers. For control panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
 | Protocols for connection to CMS | TCP /​ IP or UDP /​ IP, or SMS |
 | Event encoding | Contact ID codes |
 | Report encryption | TRK AES 128, SIA IP AES 128 |
@@ -2012,7 +2012,7 @@ The SMS message text is case-sensitive.
 
 - **Module type** – choose a temperature sensor to assign to the ID.
 
-- **Serial No.** - serial number of the temperature sensor that is connected to the сontrol panel.
+- **Serial No.** - serial number of the temperature sensor that is connected to the control panel.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sensor name</strong><span class="trik-term-note">)</span></span></span> – give the temperature sensor a name.
 

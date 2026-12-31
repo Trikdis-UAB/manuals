@@ -25,7 +25,7 @@
 
 Key columns include:
 
-- Identification: `OID`, `UID`, and `ICCID` identify the device and SIM. An object has no name field.
+- Identification: `OID`, `UID`, and `ICCID` identify the device and SIM. Neither the web interface nor the API has a name field for an object.
 - Status: `Status` and `Last Activity` show availability and the last reported time.
 - Connectivity: `Ping`, `IP`, `Lvl` (signal level), `Com Type` (GSM/WiFi/LAN), and `Con` (TCP/UDP) reveal transport health.
 - Device version: `HW` and `FW` help relate behavior to firmware levels.

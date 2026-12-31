@@ -25,7 +25,7 @@
 
 Pagrindiniai stulpeliai:
 
-- Identifikavimas: `OID`, `UID` ir `ICCID` identifikuoja įrenginį bei SIM kortelę. Objektas neturi pavadinimo lauko.
+- Identifikavimas: `OID`, `UID` ir `ICCID` identifikuoja įrenginį bei SIM kortelę. Nei žiniatinklio sąsajoje, nei API nėra objekto pavadinimo lauko.
 - Būsena: `Status` ir `Last Activity` rodo pasiekiamumą ir paskutinio atsiskaitymo laiką.
 - Ryšys: `Ping`, `IP`, `Lvl` (signalo lygis), `Com Type` (GSM / WiFi / LAN) ir `Con` (TCP / UDP) parodo perdavimo būklę.
 - Įrenginio versija: `HW` ir `FW` padeda susieti elgseną su programinės arba aparatinės įrangos leidimu.
