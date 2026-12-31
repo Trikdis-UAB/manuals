@@ -176,6 +176,8 @@ async function runWalks(lang, t) {
   const values = { imei: sampleUid(model), model, ...perLang };
   const fillIn = (v) => String(v).replace(/\{(\w+)\}/g, (_, k) => values[k] ?? `{${k}}`);
   const wanted = args.screen ? args.screen.split(',') : null;
+  // Sample names in the page's language (def.sampleTexts): the clicks look for the same text the app shows.
+  const texts = def.sampleTexts?.[lang] ?? {};
   for (const layout of layouts) {
     if (def.layouts && !def.layouts.includes(layout)) { console.log(`skip ${layout}: ${args.flow} is captured in ${def.layouts.join(', ')} only`); continue; }
     for (const walk of def.walks) {
@@ -183,7 +185,7 @@ async function runWalks(lang, t) {
       if (walk.layouts && !walk.layouts.includes(layout)) continue; // a walk that exists in some layouts only
       const label = `${lang} ${layout} ${model} ${walk.id}`;
       // The sample state this walk needs (lib/mocks.mjs, createMocks): the flow's system plus the walk's changes.
-      const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company, otherSystems: walk.otherSystems, account: walk.account };
+      const scenario = { sampleSystem: def.sampleSystem, system: walk.system ?? def.system, zoneStatus: walk.zoneStatus, openZones: walk.openZones, deviceOffline: walk.deviceOffline, me: walk.me ?? def.me, company: walk.company ?? def.company, otherSystems: walk.otherSystems, account: walk.account, sampleTexts: texts };
       const app = await openOrFail(label, { lang, model, layout, timezoneId: def.timezones?.[lang], frontend: fe, scenario, nativeApp: walk.nativeApp ?? def.nativeApp ?? false, storage: walk.cacheReactions ? cachedReactions() : {} });
       if (!app) continue;
       const { page, browser, guard, errors, mocks } = app;
@@ -192,7 +194,7 @@ async function runWalks(lang, t) {
         for (const step of walk.steps) {
           if (step.eval) await page.evaluate(step.eval);
           if (step.fill) await page.locator(step.fill.css).nth(step.fill.nth ?? 0).fill(fillIn(step.fill.value), { timeout: 10000 });
-          if (step.click) await clickStep(page, t, step.click);
+          if (step.click) await clickStep(page, t, step.click.text ? { ...step.click, text: texts[step.click.text] ?? step.click.text } : step.click);
           if (step.waitUrl) await page.waitForURL((u) => u.pathname.endsWith(step.waitUrl), { timeout: 20000 });
           await settle(page, step.shot ? 1000 : 400);
           if (!step.shot) continue;
