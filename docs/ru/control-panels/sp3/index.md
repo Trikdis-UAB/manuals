@@ -685,7 +685,7 @@
 
 2.  Нажмите на полученную ссылку в электронном письме, чтобы подтвердить создание аккаунта. Запустите приложение Protegus2 на своем телефоне и войдите под своим именем пользователя и паролем.
 
-!!! note
+!!! warning "Важно"
     При добавлении охранной панели „FLEXi” SP3 к Protegus2 должно быть:
 
     1.  Установлена активированная SIM карта и введен или отключен PIN код
@@ -696,9 +696,9 @@
 
     3.  Включено напряжение питания (индикатор „**PWR**" мигает зеленым);
 
-    4.  Зарегистрирован в сети (индикатор „**NET**" светит зеленым, когда
-        зарегистрирован в мобильной сети; и/или индикатор „**MOD**" светит
-        зеленым, при подключении к WiFi сети).
+    4.  Панель зарегистрирована в сети (индикатор „**NET**" постоянно светится зеленым
+        при регистрации в мобильной сети; и/или индикатор „**MOD**" светится
+        зеленым при подключении к сети WiFi).
 
 3.  Нажмите „Add new system“ и введите „Unique ID/IMEI“ номер *„Flexi” SP3*, который найдете на изделии или на упаковке. Нажмите кнопку „Next“.
 
@@ -801,7 +801,7 @@
 
 === "TrikdisConfig"
 
-    1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
+    1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
 
     2.  Кабелем USB Mini-B (для плат SP3_8xx – USB Type-C) подключите „FLEXi” SP3 к компьютеру.
 
@@ -816,7 +816,7 @@
 
 ### Строка состояния TrikdisConfig
 
-Подключив “FLEXI” SP3 к TrikdisConfig и нажав на кнопку **Считать \[F4\],** программа в строке состояния предоставит информацию о подключенном изделии.
+Когда “FLEXI” SP3 подключен, TrikdisConfig показывает в строке состояния информацию о подключенном изделии.
 
 <img alt="Строка состояния TrikdisConfig: показаны поля IMEI/Уникальный №, состояние «запись завершена», модуль SP3_1E74, версии BL 1.02 и FW 1.23, состояние USB и роль «Администратор»." src="./image52.webp" style="width:7.086614173228346in;height:0.6023622047244095in" />
 
@@ -832,7 +832,7 @@
 | Состояние | Подключение программы к изделию (USB или Remote (удаленно)) |
 | Роль | Уровень доступа (показывается после подтверждения кода доступа) |
 
-Нажав кнопку **Считать \[F4\]**, программа TrikdisConfig считает и покажет настройки охранной панели „FLEXi” SP3. С TrikdisConfig сделайте необходимые настройки, по приведенному ниже описанию.
+После нажатия кнопки **Считать \[F4\]** программа TrikdisConfig считает и покажет настройки охранной панели „FLEXi” SP3. С TrikdisConfig сделайте необходимые настройки, по приведенному ниже описанию.
 
 ### Окно „Системные параметры“
 
@@ -858,17 +858,17 @@
 
 <strong>Группа „</strong><span class="trik-term"><span class="trik-term-app"><strong>General</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Основные</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Account No.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Объектовый номер</strong><span class="trik-term-note">)</span></span></span> – если сообщения будут отправляться на ПЦН (пульт централизованного наблюдения), то необходимо указать номер объекта (4-значный шестнадцатеричный номер. 0-9, А-F. **Не используйте FFFE, FFFF объектовые номера**), который предоставлен ПЦН.
+- <span class="trik-term"><span class="trik-term-app"><strong>Account No.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Объектовый номер</strong><span class="trik-term-note">)</span></span></span> – если сообщения будут отправляться на ПЦН (пульт централизованного наблюдения), то необходимо указать номер объекта (4-значный шестнадцатеричный номер. 0-9, А-F. **Не используйте объектовые номера FFFE и FFFF**), который предоставлен ПЦН.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>System name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Название объекта</strong><span class="trik-term-note">)</span></span></span> – будет вписано в SMS сообщение события (до 20 символов, можно использовать буквы и числа).
+- <span class="trik-term"><span class="trik-term-app"><strong>System name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Название объекта</strong><span class="trik-term-note">)</span></span></span> – будет вписано в SMS сообщение события (до 20 символов в TrikdisConfig, до 19 в приложении; можно использовать буквы и цифры).
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Test period</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Период теста</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и будет включено периодическое отправление тестовых сообщений в установленный период.
+- <span class="trik-term"><span class="trik-term-app"><strong>Test period</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Период теста</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и тестовые сообщения будут отправляться периодически, через установленный промежуток времени, если не отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span> и не указано время.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и укажите время, когда должно быть отправлено тестовое сообщение.
 
 - **Разделы в тестовом SMS** – укажите номера разделов, состояние статусов охранных режимов которых будет включено в периодическое тестовое сообщение. *Только в TrikdisConfig.*
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Clear events after reset</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Очистить память после сброса</strong><span class="trik-term-note">)</span></span></span> – при перезапуске охранной панели все неотправленные сообщения о событиях, которые были в буферной памяти, будут удалены.
+- <span class="trik-term"><span class="trik-term-app"><strong>Clear events after reset</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Очистить память после сброса</strong><span class="trik-term-note">)</span></span></span> – если поле отмечено, при перезапуске охранной панели все неотправленные сообщения о событиях, которые были в буферной памяти, будут удалены.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Text language</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Язык текста</strong><span class="trik-term-note">)</span></span></span> – укажите язык и в сообщениях будут применяться специфические символы этого языка.
 
@@ -876,7 +876,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Restore event reporting</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Продолжить передачу сообщений после</strong><span class="trik-term-note">)</span></span></span> – укажите период времени (0-999 минут), после которого передача приостановленных сообщений будет продолжена.
 
-- **Звонок** – при происшествии события, „FLEXi“ SP3 позвонит пользователю указанное количество раз. Если пользователь отклонит или ответит на звонок, „FLEXi“ SP3 прекратит звонки. Длительность звонка 20 сек.. *Только в TrikdisConfig.*
+- **Звонок** – при возникновении события „FLEXi“ SP3 позвонит пользователю указанное количество раз. Если пользователь отклонит или ответит на звонок, „FLEXi“ SP3 прекратит звонки. Длительность звонка 20 сек.. *Только в TrikdisConfig.*
 
 - <span class="trik-term"><span class="trik-term-app"><strong>EOL type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип EOL</strong><span class="trik-term-note">)</span></span></span> – укажите номиналы сопротивлений, которые будут подключены к датчикам (англ. EOL – End Of Line resistor. RT+R1+R2. Резистор RT – тампер; резистор R1 – датчик №1; резистор R2 – датчик №2). Можно выбрать 2k2+2k2+4k7, 1k+1k+2k2, 5k6+5k6+3k3, 5k6+3k3+5k6, 3k3+6k8+3k3 и 2k2+4k7+8k2, а с прошивки 1.19 – также 4k7+4k7+2k2.
 
@@ -902,7 +902,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Time zone</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Часовой пояс (час)</strong><span class="trik-term-note">)</span></span></span> – укажите часовой пояс страны.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Update time through</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Установить время</strong><span class="trik-term-note">)</span></span></span> – укажите, с которым сервером охранная панель синхронизирует внутренние часы. Синхронизация осуществляется, когда охранная панель включена.
+- <span class="trik-term"><span class="trik-term-app"><strong>Update time through</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Установить время</strong><span class="trik-term-note">)</span></span></span> – укажите, с каким сервером охранная панель синхронизирует внутренние часы. Синхронизация осуществляется, когда охранная панель включена.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Daylight saving time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Летнее время</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и внутренние часы охранной панели будут автоматически переводиться на летнее или зимнее время.
 
@@ -966,7 +966,7 @@
 
 - **Включить** – включите график, чтобы система охраны автоматически включала или выключала режимы охраны.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Area</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Раздел</strong><span class="trik-term-note">)</span></span></span> – укажите раздел охранной системы, которой будет предназначен этот график.
+- <span class="trik-term"><span class="trik-term-app"><strong>Area</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Раздел</strong><span class="trik-term-note">)</span></span></span> – укажите раздел охранной системы, для которого предназначен этот график.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Время</strong><span class="trik-term-note">)</span></span></span> – укажите время, когда должно быть выполнено действие.
 
@@ -999,9 +999,9 @@
 
 - **Включить** – отметьте поле, для включения графика праздничных дней.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Start date</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Дата от</strong><span class="trik-term-note">)</span></span></span> – укажите период начала праздничных дней.
+- <span class="trik-term"><span class="trik-term-app"><strong>Start date</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Дата от</strong><span class="trik-term-note">)</span></span></span> – укажите дату начала праздничных дней.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Stop date</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Дата до</strong><span class="trik-term-note">)</span></span></span> – укажите период окончания праздничных дней. Если праздничный день только один, то значение должно соответствовать значению, указанному в графе <span class="trik-term"><span class="trik-term-app"><strong>Start date</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Дата от</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Stop date</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Дата до</strong><span class="trik-term-note">)</span></span></span> – укажите дату окончания праздничных дней. Если праздничный день только один, то значение должно соответствовать значению, указанному в графе <span class="trik-term"><span class="trik-term-app"><strong>Start date</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Дата от</strong><span class="trik-term-note">)</span></span></span>.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Group</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Группа1, Группа2, Группа3, Группа4</strong><span class="trik-term-note">)</span></span></span> – сгруппируйте праздничные дни.
 
@@ -1043,12 +1043,12 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Administrator code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Код администратора</strong><span class="trik-term-note">)</span></span></span> – (заводской код - 123456) дает полный доступ к конфигурации системы (код должен быть длиной 6 символов, он может состоять из латинских букв и / или цифр). Из соображений безопасности измените его на новый шестизначный код, который будете знать только вы.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>SMS code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>SMS пароль</strong><span class="trik-term-note">)</span></span></span> – (заводской код – 123456) используется для безопасного управления SMS сообщениями. Из соображений безопасности измените его на новый шестизначный код, который будете знать только вы.
+- <span class="trik-term"><span class="trik-term-app"><strong>SMS code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>SMS пароль</strong><span class="trik-term-note">)</span></span></span> – (заводской код – 123456) используется для безопасного управления системой с помощью SMS сообщений. Из соображений безопасности измените его на новый шестизначный код, который будете знать только вы.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Installer code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Код инсталлятора</strong><span class="trik-term-note">)</span></span></span> – (заводской код - 654321) дает доступ к конфигурации системы инсталлятору. Из соображений безопасности измените его на новый шестизначный код, который будете знать только вы.
 
 !!! note
-    Если установленный код администратора (123456), то программа не будет требовать его ввести и после нажатия на кнопку **Считать \[F4\]** будут считаны все значения настроек охранной панели.
+    Если установлен заводской код администратора (123456), программа не будет требовать его ввести и после нажатия на кнопку **Считать \[F4\]** будут считаны все значения настроек охранной панели.
 
 <strong>Группа „</strong><span class="trik-term"><span class="trik-term-app"><strong>Installer permissions</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Права инсталлятора</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
 
@@ -1095,25 +1095,25 @@
 
 Группа „<span class="trik-term"><span class="trik-term-app"><strong>Primary channel</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Основной канал</strong><span class="trik-term-note">)</span></span></span>“ и „<span class="trik-term"><span class="trik-term-app"><strong>Backup channel</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Резервный канал</strong><span class="trik-term-note">)</span></span></span>“
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Communication type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Протокол</strong><span class="trik-term-note">)</span></span></span> – выберите тип связи с приемником (TCP/IP, UDP/IP, SMS). В TrikdisConfig это верхнее из двух полей с названием **Протокол**.
+- <span class="trik-term"><span class="trik-term-app"><strong>Communication type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Протокол</strong><span class="trik-term-note">)</span></span></span> – выберите тип связи с приемником (TCP/IP, UDP/IP; SMS – только в TrikdisConfig). В TrikdisConfig это верхнее из двух полей с названием **Протокол**.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Domain or IP</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Домен или IP</strong><span class="trik-term-note">)</span></span></span> – введите адрес домена или IP адрес приемника.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Port</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Порт</strong><span class="trik-term-note">)</span></span></span> - введите номер порта приемника в сети.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Protocol</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Протокол</strong><span class="trik-term-note">)</span></span></span> – **TRK** передача данных на приемники Trikdis; **SIA DC-09** передача данных на универсальные приемники.
+- <span class="trik-term"><span class="trik-term-app"><strong>Protocol</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Протокол</strong><span class="trik-term-note">)</span></span></span> – **TRK** передача данных на приемники Trikdis; **SIA DC-09** передача данных на IP приемники, которые принимают сообщения по протоколам SIA DC-09.
 
 - **Номер телефона** – (только для SMS сообщений) телефонный номер ПЦН Trikdis SMS приемника, который может принять SMS сообщения. Номер телефона должен быть с международным кодом страны (например: 370хххххххх). *Только в TrikdisConfig.*
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Encryption key</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Ключ шифрования</strong><span class="trik-term-note">)</span></span></span> – для протокола **TRK**: шестизначный ключ шифрования сообщений, который должен совпасть с ключом шифрования ПЦН приемника сообщения.
+- <span class="trik-term"><span class="trik-term-app"><strong>Encryption key</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Ключ шифрования</strong><span class="trik-term-note">)</span></span></span> – для протокола **TRK**: шестизначный ключ шифрования сообщений, который должен совпадать с ключом шифрования приемника ПЦН.
 
-Установив параметры параллельного канала связи, сообщения будут одновременно отправляться по двум каналам. Оба канала не могут иметь одинаковые настройки приемника.
+Если установлены параметры параллельного канала связи, сообщения будут одновременно отправляться по двум каналам. Оба канала нельзя настроить на один и тот же приемник.
 
 Группа „Резервный 2“ и „Параллельный резервный канал 2“ *Только в TrikdisConfig.*
 
 Сообщения отправляются резервным SMS каналом связи, когда не удается отправить сообщения по основному, параллельному и резервным каналам связи. Резервный SMS канал связи особенно полезен, когда пропадает IP связь у оператора мобильной сети.
 
-Этот канал связи работает только в том случае, если на основном канале и на его резервном канале установлен режим IP. SMS сообщения будут отправляться на приемник ПЦН: 1) сразу после первого включения охранной панели; 2) после прерывания TCP/IP и UDP/IP связи на Основном и Резервном каналах связи.
+Этот канал связи работает только в том случае, если на основном канале и на его резервном канале установлен режим IP. SMS сообщения будут отправляться на приемник ПЦН: 1) сразу после первого включения охранной панели; 2) после прерывания TCP/IP или UDP/IP связи на Основном и Резервном каналах связи.
 
 - **Номер телефона** – (только для SMS сообщений) телефонный номер ПЦН Trikdis SMS приемника, который может принять SMS сообщения. Номер телефона должен быть с международным кодом страны (например: 370хххххххх).
 
@@ -1163,7 +1163,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Local time in SIA</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Местное время в SIA</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, чтобы в сообщениях, отправляемых на ПЦН указывалось время установленное в модуле.
 
-!!! note
+!!! warning "Важно"
     Независимо от настроек IP, убедитесь, что адреса DNS соответствуют адресам, поддерживаемым вашим интернет-провайдером.
 
 <strong>Группа „</strong><span class="trik-term"><span class="trik-term-app"><strong>Reporting mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Приоритет отправки сообщений</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
@@ -1176,13 +1176,13 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Backup type 2</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Запасной 2</strong><span class="trik-term-note">)</span></span></span> – укажите типы второго запасного канала связи (SIM, WiFi, <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span>) с приемниками ПЦН и Protegus2. <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span> – канал связи через подключенный к RS485 шине модуль связи E485.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span> – отметьте поле только тогда, если радиопередатчик T16 подключен проводами к шине RS485. T16 установленным порядком будет отправлять сообщения на ПЦН VHF или UHF радиоволнами. Передатчик T16 применяется только для передачи сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено <span class="trik-term"><span class="trik-term-app"><strong>Disabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Выключено</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве основного и единственного отправителя сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено **SIM, WiFi** или <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве запасного канала связи отправления сообщений на ПЦН.
+- <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span> – отметьте поле только тогда, если радиопередатчик T16 подключен проводами к шине RS485. T16 будет в установленном порядке отправлять сообщения на ПЦН VHF или UHF радиоволнами. Передатчик T16 применяется только для передачи сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено <span class="trik-term"><span class="trik-term-app"><strong>Disabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Выключено</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве основного и единственного отправителя сообщений на ПЦН. Если в полях каналов связи с ПЦН установлено **SIM, WiFi** или <span class="trik-term"><span class="trik-term-app"><strong>LAN (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>E485(LAN)</strong><span class="trik-term-note">)</span></span></span> и отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Radio T16 (RS485)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Радио T16/SF485</strong><span class="trik-term-note">)</span></span></span>, то радиопередатчик T16 будет выступать в качестве запасного канала связи отправления сообщений на ПЦН.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Return to main (both channels)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Вернуться к основному (оба канала)</strong><span class="trik-term-note">)</span></span></span> – с заданной периодичностью (в минутах) охранная панель будет пытаться восстановить связь с приемником ПЦН и с Protegus2 по указанному **Основному** каналу связи.
 
 <strong>Группа „</strong><span class="trik-term"><span class="trik-term-app"><strong>WiFi network parameters</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Параметры сети коммуникатора</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
 
-- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите режим регистрации к WiFi сети (DHCP – автоматический; или ручной – Статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
+- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите режим регистрации в сети WiFi (DHCP – автоматический; или ручной – Статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Static IP</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Статический IP</strong><span class="trik-term-note">)</span></span></span> – введите статический IP адрес (при ручном режиме регистрации).
 
@@ -1246,7 +1246,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Can remotely control PGM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Вых.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и пользователь сможет позвонить на „FLEXi“ SP3 и DTMF тонами управлять (включать/выключать) выходами.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>User get response messages from module</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Отв.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и „FLEXi“ SP3 будет отвечать SMS сообщением на каждое полученное SMS сообщение.
+- <span class="trik-term"><span class="trik-term-app"><strong>User get response messages from module</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Отв.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, и „FLEXi“ SP3 будет отправлять пользователю SMS сообщение с **текстом SMS ответа** о выполнении полученной команды.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Readdress SMS messages from unknown sender</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Пер.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и будет включена переадресация SMS сообщений от неизвестных телефонных номеров.
 
@@ -1258,7 +1258,7 @@
 
 === "TrikdisConfig"
 
-    Регистрация RFID карточек (брелоков) производится в программе *TrikdisConfig*, вводя их идентификационные номера в поле Код iButton или RFID брелока. Нажмите кнопку Записать \[F5\], чтобы идентификационные номера RFID карточек были записаны в охранную панель.
+    Чтобы зарегистрировать RFID карточки (брелоки) в программе *TrikdisConfig*, введите их идентификационные номера в поле Код iButton или RFID брелока. Нажмите кнопку Записать \[F5\], чтобы идентификационные номера RFID карточек были записаны в охранную панель.
 
 --8<-- "ru/faq/index.md:sp3-wiegand-reader-door-output"
 
@@ -1290,8 +1290,8 @@
 
 5.  Удаление всех контактных ключей (и **Основного ключа**) из памяти „FLEXi“ SP3. К iButton считывателю приложите и удерживайте **Основной ключ** не менее 20 секунд.
 
-!!! note
-    **Основной ключ** предназначен для регистрации дополнительных контактных ключей. Применяя **Основной ключ,** выполнение команд (ARM/DISARM) будет иметь задержку времени.
+!!! warning "Важно"
+    **Основной ключ** предназначен для регистрации дополнительных контактных ключей. Если использовать **Основной ключ** для постановки и снятия с охраны (ARM/DISARM), команды выполняются с задержкой.
 
 **Protegus2**
 
@@ -1363,7 +1363,7 @@
 
     <img alt="Программа TrikdisConfig, окно Модули, вкладка Клавиатуры. Слева список клавиатур с полями Серийный №, Тип клавиатуры и Разделы; справа параметры клавиатуры: Быстрая постановка на охрану включена, Неверные коды до блокировки — 3, Время блокировки — 1 мин, Тип тревоги, Тип медицинской тревоги и Тип пожарной тревоги — Тихий." src="./image64.webp" style="width:7.086614173228346in;height:3.6653543307086616in" />
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Serial</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Серийный №</strong><span class="trik-term-note">)</span></span></span> – серийный номер клавиатуры, который охранная панель определяет автоматически. Чтобы удалить клавиатуру, необходимо записать нули в поле или нажать на кнопку <span class="trik-term"><span class="trik-term-app"><strong>Delete</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Удалить</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Serial</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Серийный №</strong><span class="trik-term-note">)</span></span></span> – серийный номер клавиатуры, который охранная панель определяет автоматически. Чтобы удалить клавиатуру, нажмите на кнопку <span class="trik-term"><span class="trik-term-app"><strong>Delete</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Удалить</strong><span class="trik-term-note">)</span></span></span>. В TrikdisConfig можно также записать в это поле нули.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Keypad type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип клавиатуры</strong><span class="trik-term-note">)</span></span></span> – тип клавиатуры, который считывает охранная панель.
 
@@ -1428,7 +1428,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Serial number</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Серийный №</strong><span class="trik-term-note">)</span></span></span> – обязательно укажите серийный номер модуля в шестнадцатеричном формате (0–9, A–F), который указан на наклейках на корпусе и на упаковке модуля.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Assigned area</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Раздел</strong><span class="trik-term-note">)</span></span></span> – присвоение модуля разделу сигнализации (индикация TM17 будет показывать состояние раздела, к которому присвоен, и состояние зон этого раздела).
+- <span class="trik-term"><span class="trik-term-app"><strong>Assigned area</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Раздел</strong><span class="trik-term-note">)</span></span></span> – привязка модуля к разделу сигнализации (индикация TM17 будет показывать состояние раздела, к которому он привязан, и состояние зон этого раздела).
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Expander name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Название</strong><span class="trik-term-note">)</span></span></span> – введите название модуля.
 
@@ -1451,7 +1451,7 @@
 
 **Группа „Параметры сети коммуникатора“**
 
-- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите режим регистрации к LAN сети (DHCP – автоматический; или ручной – Статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
+- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите режим регистрации в сети LAN (DHCP – автоматический; или ручной – Статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Static IP</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Статический IP</strong><span class="trik-term-note">)</span></span></span> – введите статический IP адрес (при ручном режиме регистрации).
 
@@ -1477,16 +1477,16 @@
 
 “FLEXI” SP3, с подключенным RF-LORA модулем, может использовать беспроводные датчики, сирены, брелоки фирмы „Maximum“.
 
-#### Регистрация RF-LORA приемника беспроводных датчиков к панели „FLEXi“ SP3
+#### Регистрация RF-LORA приемника беспроводных датчиков в панели „FLEXi“ SP3
 
-На охранную панель „FLEXi“ SP3 установлена прошивка 4 ревизии **SP3_xxx4_0121.fw** (версия прошивки 1.21 или выше), чтобы охранная панель могла бы работать с беспроводными датчиками, сиренами фирмы „Maximum”. К охранной панели должен быть подключен беспроводной приемопередатчик RF-LORA.
+На охранную панель „FLEXi“ SP3 установлена прошивка 4 ревизии **SP3_xxx4_0121.fw** (версия прошивки 1.21 или выше), чтобы охранная панель могла работать с беспроводными датчиками, сиренами фирмы „Maximum”. К охранной панели должен быть подключен беспроводной приемопередатчик RF-LORA.
 
 === "Protegus app"
 
     1. Включите питание охранной панели „FLEXi“ SP3 и подождите 1 минуту.
     2. В приложении Protegus откройте **Settings → Advanced settings** и нажмите **Read**.
     3. Откройте **Modules → RS485 modules**. Если в списке есть **RF-LORA**, нажмите на него: если показана **Firmware version** (версия прошивки), модуль уже зарегистрирован и больше ничего делать не нужно.
-    4. Если RF-LORA в списке нет, нажмите **&lt;Add module&gt;**, в поле **Module** выберите **RF-LORA**, в поле **Serial number** введите серийный номер RF-LORA (он указан на изделии и на этикетке упаковки) и нажмите **Ok**.
+    4. Нажмите **&lt;Add module&gt;**, в поле **Module** выберите **RF-LORA**, в поле **Serial number** введите серийный номер RF-LORA (он указан на изделии и на этикетке упаковки) и нажмите **Ok**.
     5. Нажмите **Advanced settings → Write**.
     6. Подождите 1 минуту, пока „FLEXi“ SP3 и RF-LORA установят связь, и нажмите **Read**.
     7. В окне **Modules → RS485 modules** нажмите на строку RF-LORA. Если показана **Firmware version**, модуль зарегистрирован.
@@ -1501,7 +1501,7 @@
 
     4.  Подключите „FLEXi” SP3 к компьютеру с помощью кабеля USB Mini-B (для плат SP3_8xx – USB Type-C).
 
-    5.  В списке модулей должен появиться **„RF-LORA трансивер“**, так же будет указан серийный номер и версия микропрограммы. Если вы видите версию прошивки трансивера RF-LORA, вы можете пропустить шаги 6-13.
+    5.  В списке модулей должен появиться **„RF-LORA трансивер“**, также будут указаны серийный номер и версия микропрограммы. Если вы видите версию прошивки трансивера RF-LORA, вы можете пропустить шаги 6-13.
 
         <img alt="Программа TrikdisConfig, окно Модули, вкладка RS485 модули. Красной рамкой выделена строка RF-LORA трансивер: Раздел — 1, Название — Expander ID1, Версия прошивки — RF-Lora 433 02.39, RSSI,% — N/A; рядом показано поле Серийный №." src="./image68.webp" style="width:7.086614173228346in;height:1.7519685039370079in" />
 
@@ -1513,7 +1513,7 @@
 
     8.  Нажмите кнопку **Записать \[F5\]**.
 
-    9.  Отсоедините кабель USB Mini-B.
+    9.  Отсоедините USB кабель.
 
     10.  Подождите 1 минуту, чтобы „FLEXi“ SP3 идентифицировала модуль RF-LORA.
 
@@ -1527,7 +1527,7 @@
 
     14. „FLEXi“ SP3 зарегистрировала модуль RF-LORA.
 
-    15. Отсоедините кабель USB Mini-B.
+    15. Отсоедините USB кабель.
 
     16. Нажмите кнопку **„Отсоединить“**.
 
@@ -1558,11 +1558,11 @@
 
     Выполним удаленное подключение с TrikdisConfig к охранной панели „FLEXi“ SP3.
 
-    !!! note
+    !!! warning "Важно"
         Удаленная настройка охранной панели „FLEXi” SP3 будет работать, если:
 
         1.  Установлена активированная SIM карта и введен или отключен PIN код
-            или подключено к WiFi сети.
+            или панель подключена к сети WiFi.
 
         2.  Если используется SIM карта, на ней включен мобильный интернет.
 
@@ -1570,10 +1570,10 @@
 
         4.  Включено напряжение питания (индикатор „**PWR**" мигает зеленым).
 
-        5.  Зарегистрирован в сети (индикатор „**NET**" светит зеленым и мигает
+        5.  Панель зарегистрирована в сети (индикатор „**NET**" светит зеленым и мигает
             желтым).
 
-    В поле **„Уникальный №“** введите IMEI номер охранной панели „FLEXi“ SP3, который указан на упаковке или на изделии.
+    В поле **„Уникальный №“** введите IMEI (уникальный номер) охранной панели „FLEXi“ SP3, который указан на упаковке или на изделии.
 
     <img alt="TrikdisConfig, раздел «Удаленный доступ». Для подключения к охранной панели выделены поле «Уникальный №» и кнопка «Конфигурировать»." src="./image71.webp" style="width:7.086614173228346in;height:2.1181102362204722in" />
 
@@ -1625,7 +1625,7 @@
 
     Подождите несколько минут. Нажмите кнопку **Считать \[F4\]**.
 
-    TrikdisConfig окно **„Беспроводные датчики“** будет содержать список зарегистрированных беспроводных устройств. В поле **„Серийный №“** будут написаны 7-значные серийные номера.
+    Окно TrikdisConfig **„Беспроводные датчики“** будет содержать список зарегистрированных беспроводных устройств. В поле **„Серийный №“** будут написаны 7-значные серийные номера.
 
     <img alt="TrikdisConfig, окно 'Беспроводные датчики', вкладка 'Датчики': выделена строка зарегистрированного устройства 'Угловой PIR' с заполненным полем 'Серийный №'." src="./image79.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
@@ -1640,7 +1640,7 @@
     !!! note
         Удаление беспроводных датчиков из памяти „FLEXi” SP3:
 
-        1.  Подсоедините кабель USB Mini-B (для плат SP3_8xx – USB Type-C) к „FLEXi" SP3.
+        1.  Подсоедините кабель USB Mini-B (для плат SP3_8xx – USB Type-C) к „FLEXi" SP3 или подключитесь к панели удаленно.
 
         2.  Запустите программу TrikdisConfig и нажмите кнопку
             **Считать [F4]**.
@@ -1660,7 +1660,7 @@
 
 3.  Снимите крышку с трансивера RF-LORA.
 
-4.  Нажмите и удерживайте нажатой кнопку „**LEARN“** на модуле RF-LORA пока начнет мигать индикатор **„DATA/TROUBLE“** зеленым/красным.
+4.  Нажмите и удерживайте нажатой кнопку „**LEARN“** на модуле RF-LORA, пока не начнет мигать индикатор **„DATA/TROUBLE“** зеленым/красным.
 
 5.  Отпустите кнопку „**LEARN“**.
 
@@ -1676,7 +1676,7 @@
 
 10.  Если необходимо привязать следующий датчик, то нажмите в датчике кнопку „**TAMPER**“.
 
-11.  Чтобы завершить регистрацию беспроводных датчиков, необходимо нажать и подержать кнопку **„LEARN“** пока индикатор “**DATA/TROUBLE**” перестанет мигать зеленым/красным. Отпустите кнопку **„LEARN“**. Трансивер RF- LORA вышел из режима регистрации.
+11.  Чтобы завершить регистрацию беспроводных датчиков, необходимо нажать и подержать кнопку **„LEARN“**, пока индикатор “**DATA/TROUBLE**” не перестанет мигать зеленым/красным. Отпустите кнопку **„LEARN“**. Трансивер RF- LORA вышел из режима регистрации.
 
 Затем проверьте результат:
 
@@ -1693,7 +1693,7 @@
 
     2.  Запустите программу TrikdisConfig. Нажмите кнопку **Считать \[F4\]**.
 
-    3.  TrikdisConfig окно **„Беспроводные датчики“** будет содержать список зарегистрированных беспроводных устройств. В поле **„Серийный №“** будут написаны 7-значные серийные номера.
+    3.  Окно TrikdisConfig **„Беспроводные датчики“** будет содержать список зарегистрированных беспроводных устройств. В поле **„Серийный №“** будут написаны 7-значные серийные номера.
 
         <img alt="TrikdisConfig, окно 'Беспроводные датчики', вкладка 'Датчики': выделена строка зарегистрированного устройства 'Угловой PIR' с заполненным полем 'Серийный №'." src="./image79.webp" style="width:7.086614173228346in;height:1.562992125984252in" />
 
@@ -1738,39 +1738,39 @@
 
   - <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Входа</strong><span class="trik-term-note">)</span></span></span> – подключение магнитоконтактного извещателя входной двери. Для этого типа зоны устанавливается время задержки на вход и на выход.
 
-Сигнализация включена. Зону можно нарушить на время установленной задержки времени входа. Если за установленную задержку времени сигнализация не будет снята с охраны выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
+Сигнализация включена. Нарушение зоны запускает отсчет задержки времени входа. Если за это время сигнализация не будет снята с охраны, выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
 
-Сигнализация выключена. Нарушение зоны допустимо. При включении сигнализации зона может быть нарушена в течение задержки времени выхода. Если по истечению задержки времени выхода зона осталась нарушенной, то выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
+Сигнализация выключена. Нарушение зоны допустимо. При включении сигнализации зона может быть нарушена в течение задержки времени выхода. Если по истечении задержки времени выхода зона осталась нарушенной, то выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Interior</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутренний</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пассивного инфракрасного извещателя около входной двери. Сигнализация включена. Нарушив зону выходы OUT „Сирена“ и „Вспышка“ срабатывают мгновенно и отправляется сигнал тревоги о срабатывании сигнализации. Если сначала нарушается зона <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Входа</strong><span class="trik-term-note">)</span></span></span>, то после можно нарушить <span class="trik-term"><span class="trik-term-app"><strong>Interior</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутреннюю</strong><span class="trik-term-note">)</span></span></span> зону, в течение задержки времени входа нужно выключить сигнализацию. Если сигнализация не будет выключена, то выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
+- <span class="trik-term"><span class="trik-term-app"><strong>Interior</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутренний</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пассивного инфракрасного извещателя около входной двери. Сигнализация включена. При нарушении зоны выходы OUT „Сирена“ и „Вспышка“ срабатывают мгновенно и отправляется сигнал тревоги о срабатывании сигнализации. Если сначала нарушается зона <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Входа</strong><span class="trik-term-note">)</span></span></span>, то после можно нарушить <span class="trik-term"><span class="trik-term-app"><strong>Interior</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутреннюю</strong><span class="trik-term-note">)</span></span></span> зону, в течение задержки времени входа нужно выключить сигнализацию. Если сигнализация не будет выключена, то выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Interior stay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутренний (Stay)</strong><span class="trik-term-note">)</span></span></span> – предназначен для подключения пассивного инфракрасного извещателя около входной двери.
 
-Сигнализация включена в ARM режиме. Нарушив зону выходы OUT „Сирена“ и „Вспышка“ срабатывают мгновенно и отправляется сигнал тревоги о срабатывании сигнализации.
+Сигнализация включена в ARM режиме. При нарушении зоны выходы OUT „Сирена“ и „Вспышка“ срабатывают мгновенно и отправляется сигнал тревоги о срабатывании сигнализации.
 
 Сигнализация включена в ARM режиме. Если сначала нарушается зона <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Входа</strong><span class="trik-term-note">)</span></span></span>, то после можно нарушить <span class="trik-term"><span class="trik-term-app"><strong>Interior stay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутреннюю (Stay)</strong><span class="trik-term-note">)</span></span></span> зону, в течение задержки времени входа нужно выключить сигнализацию. Если сигнализация не будет выключена, то выходы OUT „Сирена“ и „Вспышка“ срабатывают и отправляется сигнал тревоги о срабатывании сигнализации.
 
 Сигнализация включена в STAY режиме. <span class="trik-term"><span class="trik-term-app"><strong>Interior stay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Внутренняя (Stay)</strong><span class="trik-term-note">)</span></span></span> зона не охраняется.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Instant</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мгновенный</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пассивного инфракрасного извещателя или магнитоконтактного извещателя. Когда сигнализация включена, нарушив зону мгновенно срабатывают выходы OUT „Сирена“ и „Вспышка“ и отправляется сигнал тревоги о срабатывании сигнализации.
+- <span class="trik-term"><span class="trik-term-app"><strong>Instant</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мгновенный</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пассивного инфракрасного извещателя или магнитоконтактного извещателя. Когда сигнализация включена, при нарушении зоны мгновенно срабатывают выходы OUT „Сирена“ и „Вспышка“ и отправляется сигнал тревоги о срабатывании сигнализации.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Instant stay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мгновенный (Stay)</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пассивного инфракрасного извещателя или магнитоконтактного извещателя.
 
-Сигнализация включена в ARM режиме. Нарушив зону выходы OUT „Сирена“ и „Вспышка“ срабатывают мгновенно и отправляется сигнал тревоги о срабатывании сигнализации.
+Сигнализация включена в ARM режиме. При нарушении зоны выходы OUT „Сирена“ и „Вспышка“ срабатывают мгновенно и отправляется сигнал тревоги о срабатывании сигнализации.
 
 Сигнализация включена в STAY режиме. <span class="trik-term"><span class="trik-term-app"><strong>Instant stay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мгновенная (Stay)</strong><span class="trik-term-note">)</span></span></span> зона не охраняется.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Fire</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Пожарная</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пожарных извещателей. Нарушив зону, мгновенно срабатывают выходы OUT „Сирена“ и „Вспышка“ и отправляется сигнал тревоги о срабатывании сигнализации.
+- <span class="trik-term"><span class="trik-term-app"><strong>Fire</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Пожарная</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения пожарных извещателей. При нарушении зоны мгновенно срабатывают выходы OUT „Сирена“ и „Вспышка“ и отправляется сигнал тревоги о срабатывании сигнализации.
 
-  - <span class="trik-term"><span class="trik-term-app"><strong>Keyswitch</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Переключатель</strong><span class="trik-term-note">)</span></span></span> – предназначен для подключения кодовой клавиатуры или выключателя. Нарушив зону, будет переключен режим охранной сигнализации (включена или выключена). Сигнализация включится через задержку времени выхода.
+  - <span class="trik-term"><span class="trik-term-app"><strong>Keyswitch</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Переключатель</strong><span class="trik-term-note">)</span></span></span> – предназначен для подключения кодовой клавиатуры или выключателя. При нарушении зоны будет переключен режим охранной сигнализации (включена или выключена). Сигнализация включится через задержку времени выхода.
 
-  - <span class="trik-term"><span class="trik-term-app"><strong>24 hours</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>24-х час</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения акустического извещателя разбития стекла или антисаботажной зоны. Нарушив зону, мгновенно срабатывают выходы OUT „Сирена“ и „Вспышка“ и отправляется сигнал тревоги о срабатывании сигнализации.
+  - <span class="trik-term"><span class="trik-term-app"><strong>24 hours</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>24-х час</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения акустического извещателя разбития стекла или датчика вскрытия (тампера). При нарушении зоны мгновенно срабатывают выходы OUT „Сирена“ и „Вспышка“ и отправляется сигнал тревоги о срабатывании сигнализации.
 
-  - <span class="trik-term"><span class="trik-term-app"><strong>Silent</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тихий</strong><span class="trik-term-note">)</span></span></span> – сигнализация включена, нарушив зону мгновенно отправляется сигнал тревоги о срабатывании сигнализации, а выходы OUT „Сирена“ и „Вспышка“ остаются выключены.
+  - <span class="trik-term"><span class="trik-term-app"><strong>Silent</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тихий</strong><span class="trik-term-note">)</span></span></span> – если сигнализация включена, при нарушении зоны мгновенно отправляется сигнал тревоги о срабатывании сигнализации, а выходы OUT „Сирена“ и „Вспышка“ остаются выключены.
 
   - <span class="trik-term"><span class="trik-term-app"><strong>Silent 24h</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тихий 24-х час</strong><span class="trik-term-note">)</span></span></span> – предназначена для подключения тревожной кнопки. При нарушении зоны, независимо от того, включена сигнализация или нет, мгновенно отправляется сигнал тревоги о срабатывании сигнализации, а выходы OUT „Сирена“ и „Вспышка“ остаются выключены.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип</strong><span class="trik-term-note">)</span></span></span> – из списка выберите тип подключенной зоны: NC – нормально закрытый контакт; NO – нормально открытый контакт; EOL – с резистором в конце линии; EOL_T – с резистором в конце линии и контролем тампера; ATZ – двух зонная нормально замкнутая цепь с резисторами в конце линии, без контроля тампера (при использовании этого типа в списке зон необходимо выбрать вторую ATZ зону); ATZ_T – двух зонная нормально замкнутая цепь с резисторами в конце линии, с контролем тампера (при использовании этого типа в списке зон необходимо выбрать вторую ATZ зону); 3EOL – с резистором в конце линии и контролем тампера (эта настройка предназначена когда применяется детектор движения с функцией антимаскинга).
+- <span class="trik-term"><span class="trik-term-app"><strong>Type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип</strong><span class="trik-term-note">)</span></span></span> – из списка выберите тип подключенной зоны: NC – нормально закрытый контакт; NO – нормально открытый контакт; EOL – с резистором в конце линии; EOL_T – с резистором в конце линии и контролем тампера; ATZ – двухзонная нормально замкнутая цепь с резисторами в конце линии, без контроля тампера (при использовании этого типа в списке входов необходимо выбрать вторую ATZ зону); ATZ_T – двухзонная нормально замкнутая цепь с резисторами в конце линии, с контролем тампера (при использовании этого типа в списке входов необходимо выбрать вторую ATZ зону); 3EOL – с резистором в конце линии и контролем тампера (эта настройка предназначена для случаев, когда применяется детектор движения с функцией антимаскинга).
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Enable chime</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Колокольчик</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и включите функцию колокольчик для зоны. Клавиатура будет издавать звуковой оповещающий сигнал, когда зона будет активирована.
 
@@ -1780,7 +1780,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Report to CMS</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ПЦН</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и сообщения о событиях будут отправляться на ПЦН (пульт централизованного наблюдения).
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Report to Protegus2 cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и сообщения о событиях будут отправляться в приложение Protegus2.
+- <span class="trik-term"><span class="trik-term-app"><strong>Report to Protegus2 cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и сообщения о событиях будут отправляться в облако Protegus2.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Reaction time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Реакция</strong><span class="trik-term-note">)</span></span></span> – время реакции входов, миллисекунды.
 
@@ -1792,11 +1792,11 @@
 
 <img alt="TrikdisConfig, окно 'Зоны', вкладка 'Сообщения SMS и звонком': для пользователя 1 показаны зоны и события с флажками 'SMS' и 'Звонок'." src="./image82.webp" style="width:7.086614173228346in;height:2.1023622047244093in" />
 
-Это окно появится, если хоть один номер телефона пользователя будет описан в окне „Пользователи и сообщения“.
+Это окно появится, если хоть один номер телефона пользователя будет указан в окне „Пользователи и сообщения“.
 
 - **Зона** – номер зоны с идентификационным словом (Событие или Восстановление).
 
-- **Пользователь / SMS и Звонок** – отметьте поле, каким образом пользователь будет информирован о событии в зоне – SMS сообщением и/или звонком.
+- **Пользователь / SMS и Звонок** – выберите, каким образом пользователь будет информирован о событии в зоне – SMS сообщением и/или звонком.
 
 ### Окно „PGM выходы“
 
@@ -1847,7 +1847,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Report to CMS</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ПЦН</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, чтобы события о срабатывании/восстановлении выхода OUT отправлялись на ПЦН.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Report to Protegus2 cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, чтобы события о срабатывании/восстановлении выхода OUT отправлялись в приложение Protegus2.
+- <span class="trik-term"><span class="trik-term-app"><strong>Report to Protegus2 cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, чтобы события о срабатывании/восстановлении выхода OUT отправлялись в облако Protegus2.
 
 **Автоматическое управление выходами**
 
@@ -1894,9 +1894,9 @@
 
 **%…..%** - часть входящего SMS сообщения должна соответствовать тексту, записанному между знаками % (например: **%dOm%**. В SMS сообщении должен быть текст „**dOm**“. Пример SMS сообщения: **NadodOmoj**).
 
-**…..%** - начало входящего SMS сообщения должно содержать текст записанного до знака % (например: **dOm%**. SMS сообщение должно начинаться текстом „**dOm**“. Пример SMS сообщения: **dOm1144**).
+**…..%** - начало входящего SMS сообщения должно содержать текст, записанный до знака % (например: **dOm%**. SMS сообщение должно начинаться текстом „**dOm**“. Пример SMS сообщения: **dOm1144**).
 
-**%…..** - конец входящего SMS сообщения должен содержать текст записанного после знака % (например: **%dOm**. SMS сообщение должно заканчиваться текстом „**dOm**“. Пример SMS сообщения: **1144dOm**).
+**%…..** - конец входящего SMS сообщения должен содержать текст, записанный после знака % (например: **%dOm**. SMS сообщение должно заканчиваться текстом „**dOm**“. Пример SMS сообщения: **1144dOm**).
 
 В SMS сообщении важны прописные и строчные буквы.
 
@@ -1926,7 +1926,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Enabled</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Вкл.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, чтобы считыватель мог управлять PGM выходом.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Код</strong><span class="trik-term-note">)</span></span></span> - отметьте поле, чтобы считыватель мог управлять указанным PGM выходом с помощью кода.
+- <span class="trik-term"><span class="trik-term-app"><strong>Code</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Код</strong><span class="trik-term-note">)</span></span></span> - отметьте поле, чтобы с помощью кода пользователя можно было управлять указанным PGM выходом или режимом охраны.
 
 - **PGM** – укажите PGM выход, которым будет управлять считыватель. PGM выходу должен быть установлен режим работы <span class="trik-term"><span class="trik-term-app"><strong>Remote control</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Удаленное управление</strong><span class="trik-term-note">)</span></span></span>.
 
@@ -1996,7 +1996,7 @@
 
 <img alt="TrikdisConfig, окно 'PGM выходы', вкладка 'Сообщения SMS и звонком'. Для 'Пользо. 1' таблица содержит события и восстановления PGM 1–3 с отдельными флажками 'SMS' и 'Звонок'." src="./image88.webp" style="width:7.086614173228346in;height:2.2716535433070866in" />
 
-Закладка „Сообщения SMS и звонком“ появится, если хоть один номер телефона пользователя будет описан в окне „Пользователи и сообщения“*.* Только для восьми первых пользователей можно сделать эти настройки.
+Закладка „Сообщения SMS и звонком“ появится, если хоть один номер телефона пользователя будет указан в окне „Пользователи и сообщения“*.* Только для восьми первых пользователей можно сделать эти настройки.
 
 - **PGM** – указывается номер выхода и тип события Событие/Восстановление (Событие – включение выхода OUT / Восстановление – выключение выхода OUT).
 
@@ -2020,17 +2020,17 @@
 
 - **№** – порядковый номер датчика температуры.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Module type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Устройство</strong><span class="trik-term-note">)</span></span></span> – датчик температуры („FLEXi“ SP3 автоматически определяет подключенные датчики температуры).
+- <span class="trik-term"><span class="trik-term-app"><strong>Module type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Устройство</strong><span class="trik-term-note">)</span></span></span> – выберите датчик, который будет присвоен этому номеру („FLEXi“ SP3 автоматически определяет подключенные датчики температуры).
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Serial No.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Серийный номер</strong><span class="trik-term-note">)</span></span></span> - серийный номер датчика температуры, который считывает охранная панель.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Датчик</strong><span class="trik-term-note">)</span></span></span> – введите название датчика температуры.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Max. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span> – наибольшее значение температуры, выше которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when max reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Max. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span> – наибольшее измеряемое значение (температуры, влажности или напряжения), выше которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when max reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span>.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Min. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span> – наименьшее значение температуры, ниже которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when min reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Min. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span> – наименьшее измеряемое значение (температуры, влажности или напряжения), ниже которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when min reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span>.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Задержка</strong><span class="trik-term-note">)</span></span></span> – событие будет отправлено, если измеренное значение (Макс или Мин) датчиком будет превышено в течение установленного времени. Время задержки вводится в минутах.
+- <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Задержка</strong><span class="trik-term-note">)</span></span></span> – событие будет отправлено, если измеренное датчиком значение (Макс или Мин) будет выходить за установленную границу в течение установленного времени. Время задержки вводится в минутах.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Sensor type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип датчика</strong><span class="trik-term-note">)</span></span></span> – укажите тип датчика температуры: **Dallas 1Wire** – можно подключить до 8 шт. датчиков температуры, которые будут автоматически зарегистрированы охранной панелью; <span class="trik-term"><span class="trik-term-app"><strong>Humidity and temperature (AM23xx series)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Влажности и температуры (тип AM23xx)</strong><span class="trik-term-note">)</span></span></span> – можно подключить один AM2301 датчик температуры и влажности. В поле <span class="trik-term"><span class="trik-term-app"><strong>Module type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Устройство</strong><span class="trik-term-note">)</span></span></span> необходимо вручную указать датчик.
 
@@ -2055,7 +2055,7 @@
 
 - **Название события** – наименование события.
 
-- **Включить** – отметьте поле, чтобы разрешить отправлять сообщение о событии.
+- **Включить** – отметьте поле, чтобы охранная панель распознавала это событие и формировала сообщение о нем.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Report to CMS / Report to cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ПЦН / Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, чтобы разрешить отправлять сообщения на ПЦН (пульт централизованного наблюдения) и/или в приложение Protegus2.
 
@@ -2069,13 +2069,13 @@
 
 <img alt="TrikdisConfig, окно 'Список событий', вкладка 'Сообщения SMS и звонком'. Для 'Пользо. 1' показаны номер и тип события, текст SMS о событии, а также отдельные флажки 'SMS' и 'Звонок' для события и восстановления." src="./image91.webp" style="width:7.086614173228346in;height:2.2755905511811023in" />
 
-Закладка „Сообщения SMS и звонком“ появится, если хоть один номер телефона пользователя будет описан в окне „Пользователи и сообщения“*.*
+Закладка „Сообщения SMS и звонком“ появится, если хоть один номер телефона пользователя будет указан в окне „Пользователи и сообщения“*.*
 
 - **№** – номер и тип события Событие/Восстановление.
 
 - **Текст SMS о событии** – текст о событии, который будет включен в SMS сообщение.
 
-- **Пользователь / SMS и Звонок**– отметьте поле каким способом (SMS сообщением и/или звонком) пользователь будет извещен о событии.
+- **Пользователь / SMS и Звонок**– выберите, каким способом (SMS сообщением и/или звонком) пользователь будет извещен о событии.
 
 ### Окно „Журнал событий“
 
@@ -2101,9 +2101,9 @@
 
 <img alt="Нижняя часть окна TrikdisConfig: рядом с надписью 'Заводские настройки' красной рамкой выделена кнопка восстановления заводских настроек." src="./image93.webp" style="width:7.086614173228346in;height:1.0866141732283465in" />
 
-### Удаленное управление с TrikdisConfig
+### Удаленная конфигурация с TrikdisConfig
 
-!!! note
+!!! warning "Важно"
     Удаленная настройка параметров возможна, если:
 
     1.  Установлена активированная SIM карта и введен или отключен PIN код
@@ -2114,17 +2114,17 @@
 
     3.  Включено питание (индикатор „**PWR**" мигает зеленым цветом);
 
-    4.  Зарегистрирован в сети (индикатор „**NET**" светит зеленым цветом и
-        мигает желтым; и/или индикатор „**MOD**" светит зеленым, когда есть
-        подсоединение к WIFI сети).
+    4.  Панель зарегистрирована в сети (индикатор „**NET**" постоянно светится зеленым
+        при регистрации в мобильной сети; и/или индикатор „**MOD**" постоянно светится
+        зеленым при подключении к сети WiFi).
 
 1.  В компьютере запустите программу TrikdisConfig.
 
-2.  В поле „Уникальный №“ введите IMEI номер, который указан на упаковке или на изделии
+2.  В поле „Уникальный №“ введите IMEI (уникальный номер) панели, который указан на упаковке или на изделии
 
 <img alt="TrikdisConfig, раздел «Удаленный доступ». Для подключения к охранной панели выделены поле «Уникальный №» и кнопка «Конфигурировать»." src="./image71.webp" style="width:7.086614173228346in;height:2.1181102362204722in" />
 
-3.  В поле „**Название системы**“ напишите название охранной панели.
+3.  (Необязательно) В поле „**Название системы**“ напишите название охранной панели.
 
 4.  Нажмите кнопку „**Конфигурировать“**.
 
@@ -2175,17 +2175,17 @@
 
 ## Гарантия и ограничение ответственности
 
-Охранной панели предоставляется 24 месяцев гарантия со дня купли-продажи. В течение гарантийного периода осуществляется бесплатный гарантийный ремонт изделия из-за неисправностей по вине производителя.
+На охранную панель предоставляется гарантия 24 месяца со дня купли-продажи. В течение гарантийного периода осуществляется бесплатный гарантийный ремонт изделия из-за неисправностей по вине производителя.
 
-Гарантия действует, если панель управления была установлена квалифицированными специалистами в соответствии с правилами установки электрооборудования.
+Гарантия действует, если охранная панель была установлена квалифицированными специалистами в соответствии с этой инструкцией и правилами установки электрооборудования и эксплуатировалась в соответствии с этой инструкцией и правилами безопасной эксплуатации электрооборудования.
 
-Во время гарантийного периода, при дефекте охранная панель предоставляется производителю в упаковке производителя и дефектным актом, где указан характер неисправности.
+Для ремонта охранная панель передается производителю в упаковке производителя вместе с дефектным актом, где указан характер неисправности.
 
-После окончания гарантийного периода обслуживание и ремонт охранной панели осуществляется за счет покупателя.
+После окончания гарантийного периода обслуживание и ремонт охранной панели осуществляются за счет покупателя.
 
 Гарантия может быть прекращена преждевременно, если:
 
-- Охранная панель была отремонтирована или принималась попытка ремонта посторонним лицом;
+- Охранная панель была отремонтирована или ее пытались отремонтировать посторонние лица;
 
 - Охранная панель не использовалась по прямому назначению;
 
@@ -2199,9 +2199,9 @@
 
 - За неисправности охранной панели, если она установлена или используется не в соответствии с ее инструкцией;
 
-- При неисправностях охранной панели, которые произошли при потере GSM/GPRS/Интернета связи или из-за сбоев в сети оператора мобильной связи;
+- При неисправностях охранной панели, которые произошли из-за сбоев или потери связи GSM/GPRS/Интернет или из-за сбоев в сети оператора мобильной связи;
 
-- За прекращение или ограничение услуг связи (GSM/GRPRS/Интернет) покупателю или пользователю охранной системы. В связи с этим, производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
+- За прекращение или ограничение услуг связи (GSM/GPRS/Интернет) покупателю или пользователю охранной системы. В связи с этим, производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
 
 - За прекращение или ограничение подачи электроэнергии покупателю или пользователю охранной системы. В связи с этим, производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
 
@@ -2211,11 +2211,11 @@
 
 Ознакомьтесь с руководством перед использованием охранной панели.
 
-Устанавливать и обслуживать систему охранной сигнализации могут только квалифицированные специалисты.
+Устанавливать и обслуживать систему охранной сигнализации могут только квалифицированные специалисты в соответствии с этой инструкцией и правилами установки электрооборудования.
 
-Выполняя работы по установке оборудования, обязательно должно быть выключено его внешнее питание.
+Во время установки питание охранной панели обязательно должно быть отключено!
 
-Охранная панель должна быть установлена в помещениях с ограниченным доступом и на безопасном расстоянии от чувствительного электронного оборудования. Охранная панель не устойчива к вибрациям, другим механическим воздействиям, влаге и агрессивной химической среде. Охранная панель соответствует требованиям стандарта EN50131 II классу устойчивости к окружающей среде.
+Охранная панель должна быть установлена в помещениях с ограниченным доступом и на безопасном расстоянии от чувствительного электронного оборудования. Охранная панель не устойчива к вибрациям, другим механическим воздействиям, влаге и агрессивной химической среде. Охранная панель соответствует требованиям стандарта EN 50131 к II классу устойчивости к воздействию окружающей среды.
 
 !!! warning
 
