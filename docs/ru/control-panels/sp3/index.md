@@ -801,7 +801,7 @@
 
 === "TrikdisConfig"
 
-    1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com/ru](http://www.trikdis.com/ru) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
+    1.  Загрузите программу конфигурации TrikdisConfig со странички [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите ее.
 
     2.  Кабелем USB Mini-B (для плат SP3_8xx – USB Type-C) подключите „FLEXi” SP3 к компьютеру.
 
@@ -862,7 +862,7 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>System name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Название объекта</strong><span class="trik-term-note">)</span></span></span> – будет вписано в SMS сообщение события (до 20 символов в TrikdisConfig, до 19 в приложении; можно использовать буквы и цифры).
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Test period</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Период теста</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и тестовые сообщения будут отправляться периодически, через установленный промежуток времени, если не задано время в поле <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Test period</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Период теста</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, и тестовые сообщения будут отправляться периодически, через установленный промежуток времени, если не задано время в поле <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span>.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Start test at</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Начать тест в</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и укажите время, когда должно быть отправлено тестовое сообщение.
 
@@ -1182,7 +1182,7 @@
 
 <strong>Группа „</strong><span class="trik-term"><span class="trik-term-app"><strong>WiFi network parameters</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Параметры сети коммуникатора</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
 
-- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите, как задается IP адрес в сети WiFi: автоматически (DHCP) или вручную (статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
+- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите, как задается IP адрес в сети WiFi: автоматически (DHCP) или вручную (статический). Отметьте поле (автоматический режим регистрации), и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Static IP</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Статический IP</strong><span class="trik-term-note">)</span></span></span> – введите статический IP адрес (при ручном режиме регистрации).
 
@@ -1451,7 +1451,7 @@
 
 **Группа „Параметры сети коммуникатора“**
 
-- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите режим регистрации в сети LAN (DHCP – автоматический; или ручной – Статический). Отметьте поле (автоматический режим регистрации) и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
+- <span class="trik-term"><span class="trik-term-app"><strong>DHCP mode</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>DHCP режим</strong><span class="trik-term-note">)</span></span></span> – выберите, как задается IP адрес в сети LAN: автоматически (DHCP) или вручную (статический). Отметьте поле (автоматический режим регистрации), и охранная панель „FLEXi“ SP3 автоматически считает настройки сети (маска подсети, шлюз) и ей будет присвоен IP адрес.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Static IP</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Статический IP</strong><span class="trik-term-note">)</span></span></span> – введите статический IP адрес (при ручном режиме регистрации).
 
@@ -1603,7 +1603,7 @@
 
         <img alt="Вид задней стороны открытого беспроводного датчика. Красная стрелка с надписью «Тампер» указывает на подпружиненный тамперный переключатель в верхней левой части." src="./image75.webp" style="width:1.7433366141732283in;height:2.37667104111986in" />
 
-    4.  На модуле RF- LORA индикатор **„DATA/TROUBLE“** на короткое время загорится зеленым (это означает, что датчик зарегистрирован). Через несколько секунд индикатор **„DATA/TROUBLE“** снова начнет мигать зеленым/красным.
+    4.  На модуле RF-LORA индикатор **„DATA/TROUBLE“** на короткое время загорится зеленым (это означает, что датчик зарегистрирован). Через несколько секунд индикатор **„DATA/TROUBLE“** снова начнет мигать зеленым/красным.
 
     5.  TrikdisConfig откроет новое окно, в котором необходимо беспроводному датчику назначить „**Номер зоны“** и „**Определение зоны“**.
 
@@ -1670,13 +1670,13 @@
 
     <img alt="Вид задней стороны открытого беспроводного датчика. Красная стрелка с надписью «Тампер» указывает на подпружиненный тамперный переключатель в верхней левой части." src="./image75.webp" style="width:1.7433366141732283in;height:2.37667104111986in" />
 
-8.  На модуле RF- LORA индикатор **„DATA/TROUBLE“** на короткое время загорится зеленым (это означает, что датчик зарегистрирован).
+8.  На модуле RF-LORA индикатор **„DATA/TROUBLE“** на короткое время загорится зеленым (это означает, что датчик зарегистрирован).
 
 9.  Через несколько секунд индикатор **„DATA/TROUBLE“** снова начнет мигать зеленым/красным.
 
 10.  Если необходимо привязать следующий датчик, то нажмите в датчике кнопку „**TAMPER**“.
 
-11.  Чтобы завершить регистрацию беспроводных датчиков, необходимо нажать и подержать кнопку **„LEARN“**, пока индикатор “**DATA/TROUBLE**” не перестанет мигать зеленым/красным. Отпустите кнопку **„LEARN“**. Трансивер RF- LORA вышел из режима регистрации.
+11.  Чтобы завершить регистрацию беспроводных датчиков, необходимо нажать и подержать кнопку **„LEARN“**, пока индикатор “**DATA/TROUBLE**” не перестанет мигать зеленым/красным. Отпустите кнопку **„LEARN“**. Трансивер RF-LORA вышел из режима регистрации.
 
 Затем проверьте результат:
 
@@ -1778,9 +1778,9 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Force ARM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Форс</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, если хотите включать систему охраны с нарушенной зоной (англ. Force). Включив сигнализацию, активная зона с атрибутом <span class="trik-term"><span class="trik-term-app"><strong>Force ARM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Форс</strong><span class="trik-term-note">)</span></span></span> будет временно снята с охраны. Зона будет вновь под охраной после ее восстановления. Активация зоны вызовет тревогу.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Report to CMS</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ПЦН</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и сообщения о событиях будут отправляться на ПЦН (пульт централизованного наблюдения).
+- <span class="trik-term"><span class="trik-term-app"><strong>Report to CMS</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ПЦН</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, и сообщения о событиях будут отправляться на ПЦН (пульт централизованного наблюдения).
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Report to Protegus2 cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле и сообщения о событиях будут отправляться в облако Protegus2.
+- <span class="trik-term"><span class="trik-term-app"><strong>Report to Protegus2 cloud</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Прот.</strong><span class="trik-term-note">)</span></span></span> – отметьте поле, и сообщения о событиях будут отправляться в облако Protegus2.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Reaction time</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Реакция</strong><span class="trik-term-note">)</span></span></span> – время реакции входов, миллисекунды.
 
@@ -1796,7 +1796,7 @@
 
 - **Зона** – номер зоны с идентификационным словом (Событие или Восстановление).
 
-- **Пользователь / SMS и Звонок** – выберите, каким образом пользователь будет информирован о событии в зоне – SMS сообщением и/или звонком.
+- **Пользователь / SMS и Звонок** – отметьте, как сообщать пользователю о событии в зоне: SMS сообщением, звонком или обоими способами.
 
 ### Окно „PGM выходы“
 
@@ -2026,11 +2026,11 @@
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Датчик</strong><span class="trik-term-note">)</span></span></span> – введите название датчика температуры.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Max. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span> – наибольшее измеряемое значение (температуры, влажности или напряжения), выше которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when max reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Max. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span> – верхний порог (температуры, влажности или напряжения), при превышении которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when max reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Макс</strong><span class="trik-term-note">)</span></span></span>.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Min. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span> – наименьшее измеряемое значение (температуры, влажности или напряжения), ниже которого будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when min reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Min. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span> – нижний порог (температуры, влажности или напряжения): если измеренное значение опустится ниже, будет сформировано сообщение о событии. Чтобы сообщение было отправлено, должно быть отмечено поле <span class="trik-term"><span class="trik-term-app"><strong>Send event when min reached</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Мин</strong><span class="trik-term-note">)</span></span></span>.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Задержка</strong><span class="trik-term-note">)</span></span></span> – событие будет отправлено, если измеренное датчиком значение (Макс или Мин) будет выходить за установленную границу в течение установленного времени. Время задержки вводится в минутах.
+- <span class="trik-term"><span class="trik-term-app"><strong>Delay</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Задержка</strong><span class="trik-term-note">)</span></span></span> – событие будет отправлено, если измеренное датчиком значение будет выше верхнего или ниже нижнего порога в течение установленного времени. Время задержки вводится в минутах.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Sensor type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Тип датчика</strong><span class="trik-term-note">)</span></span></span> – укажите тип датчика температуры: **Dallas 1Wire** – можно подключить до 8 шт. датчиков температуры, которые будут автоматически зарегистрированы охранной панелью; <span class="trik-term"><span class="trik-term-app"><strong>Humidity and temperature (AM23xx series)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Влажности и температуры (тип AM23xx)</strong><span class="trik-term-note">)</span></span></span> – можно подключить один AM2301 датчик температуры и влажности. В поле <span class="trik-term"><span class="trik-term-app"><strong>Module type</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Устройство</strong><span class="trik-term-note">)</span></span></span> необходимо вручную указать датчик.
 
@@ -2075,7 +2075,7 @@
 
 - **Текст SMS о событии** – текст о событии, который будет включен в SMS сообщение.
 
-- **Пользователь / SMS и Звонок**– выберите, каким способом (SMS сообщением и/или звонком) пользователь будет извещен о событии.
+- **Пользователь / SMS и Звонок**– отметьте, как сообщать пользователю о событии: SMS сообщением, звонком или обоими способами.
 
 ### Окно „Журнал событий“
 
@@ -2175,17 +2175,17 @@
 
 ## Гарантия и ограничение ответственности
 
-На охранную панель предоставляется гарантия 24 месяца со дня купли-продажи. В течение гарантийного периода осуществляется бесплатный гарантийный ремонт изделия из-за неисправностей по вине производителя.
+На охранную панель предоставляется гарантия на 24 месяца со дня продажи. В течение гарантийного периода осуществляется бесплатный гарантийный ремонт изделия из-за неисправностей по вине производителя.
 
 Гарантия действует, если охранная панель была установлена квалифицированными специалистами в соответствии с этой инструкцией и правилами установки электрооборудования и эксплуатировалась в соответствии с этой инструкцией и правилами безопасной эксплуатации электрооборудования.
 
-Для ремонта охранная панель передается производителю в упаковке производителя вместе с дефектным актом, где указан характер неисправности.
+Для гарантийного ремонта охранная панель передается производителю в упаковке производителя вместе с дефектным актом, где указан характер неисправности.
 
 После окончания гарантийного периода обслуживание и ремонт охранной панели осуществляются за счет покупателя.
 
 Гарантия может быть прекращена преждевременно, если:
 
-- Охранная панель была отремонтирована или ее пытались отремонтировать посторонние лица;
+- Посторонние лица отремонтировали охранную панель или пытались ее отремонтировать;
 
 - Охранная панель не использовалась по прямому назначению;
 
@@ -2201,11 +2201,11 @@
 
 - При неисправностях охранной панели, которые произошли из-за сбоев или потери связи GSM/GPRS/Интернет или из-за сбоев в сети оператора мобильной связи;
 
-- За прекращение или ограничение услуг связи (GSM/GPRS/Интернет) покупателю или пользователю охранной системы. В связи с этим, производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
+- За прекращение или ограничение услуг связи (GSM/GPRS/Интернет) покупателю или пользователю охранной системы. В связи с этим производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
 
-- За прекращение или ограничение подачи электроэнергии покупателю или пользователю охранной системы. В связи с этим, производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
+- За прекращение или ограничение подачи электроэнергии покупателю или пользователю охранной системы. В связи с этим производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки;
 
-- За ограбление, пожар или другие убытки, причиненные пользователю охранной панели, производитель не несет ответственности. В связи с этим, производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки.
+- За ограбление, пожар или другие убытки, причиненные пользователю охранной панели, производитель не несет ответственности. В связи с этим производитель не возмещает покупателю или пользователю охранной системы возникшие имущественные и неимущественные убытки.
 
 **Требования безопасности**
 
