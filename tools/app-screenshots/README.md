@@ -97,6 +97,10 @@ depend on the device, so the files are named `protegus-<screen>-phone.png`:
 node capture.mjs --model GET --flow protegus --lang en --layout phone
 ```
 
+For another language, `sampleTexts` in `screens/protegus.json` gives the sample's names (areas, zones, outputs,
+people, event titles) in that language; without an entry they stay in English. Lithuanian is filled in. The
+server writes the event titles in the user's language, and our wording has not been compared with a real account.
+
 Four configurators are covered, each with its own screen list and sample configuration:
 
 | Configurator | Models | Screens | Sample configuration |

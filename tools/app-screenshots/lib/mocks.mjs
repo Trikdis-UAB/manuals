@@ -27,6 +27,8 @@ export function fakeToken() {
 // account 'general-user' signs in as the sample owner with an ordinary account (the server's General user
 // rule) instead of the sample installer; otherSystems are that user's further systems (patches on the plain
 // sample system);
+// sampleTexts ({ "Garage": "Garažas" }) gives the sample's names in the page's language: every string in an
+// answer that equals a key is replaced, so the fixtures and walks stay in English;
 // company ({id, name}) is the monitoring company the VideoHub's detections belong to.
 export function createMocks({ lang, model, configPatch = null, timezoneId = null, frontend = FRONTENDS.released, scenario = {} }) {
   const routes = [];
@@ -140,9 +142,18 @@ export function createMocks({ lang, model, configPatch = null, timezoneId = null
     sampleSystem: system,
     resolve(method, endpoint) {
       const r = routes.find((x) => (x.method === '*' || x.method === method) && x.endpoint === endpoint);
-      return r?.fn;
+      const texts = scenario.sampleTexts ?? {};
+      return r && Object.keys(texts).length ? (call) => localize(r.fn(call), texts) : r?.fn;
     },
   };
+}
+
+// The answer with every string that equals a key of texts replaced by its value.
+function localize(x, texts) {
+  if (typeof x === 'string') return Object.hasOwn(texts, x) ? texts[x] : x;
+  if (Array.isArray(x)) return x.map((v) => localize(v, texts));
+  if (x && typeof x === 'object') return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, localize(v, texts)]));
+  return x;
 }
 
 // Events given in short form (with `at`) get the full shape and a time relative to today (sample.mjs, fullEvent).
