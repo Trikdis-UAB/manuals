@@ -10,7 +10,7 @@ Le PB-LORA sert à transmettre sans fil un message d’appel d’urgence. L’ap
 
 Compatible avec la centrale d’alarme [SP3](../../control-panels/sp3/index.md).
 
-Avec un firmware de version 1.17 ou supérieure (p. ex. SP3_xxxx_0117.fw), 8 boutons de panique PB-LORA peuvent être affectés à la centrale. Avec un firmware release 2 de version 1.16 ou supérieure (p. ex. SP3_xxx2_0116.fw) chargé dans la centrale, 250 boutons de panique PB-LORA peuvent lui être affectés. Les 8 boutons s’ajoutent à la liste « RS485 modules » de la centrale, dont les 8 emplacements sont partagés avec les autres modules de la liste, y compris le RF-LORA s’il y figure.
+Avec un firmware de version 1.17 ou supérieure (p. ex. SP3_xxxx_0117.fw), 8 boutons de panique PB-LORA peuvent être affectés à la centrale. Avec un firmware release 2 de version 1.16 ou supérieure (p. ex. SP3_xxx2_0116.fw) chargé dans la centrale, 250 boutons de panique PB-LORA peuvent lui être affectés. Les boutons enregistrés comme modules (jusqu’à 8) occupent des emplacements dans la liste « RS485 modules » de la centrale, dont les 8 emplacements sont partagés avec les autres modules de la liste, y compris le RF-LORA s’il y figure. Les 250 boutons sont enregistrés comme appareils sans fil et n’occupent aucun emplacement dans cette liste.
 
 ### Caractéristiques
 

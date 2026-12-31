@@ -176,7 +176,7 @@ Denna manual gäller LTE-larmsändare.
 !!! note "Obs!"
     Indikeringen TROUBLE är orange på äldre GET-enheter och röd på enheter från nyare produktion. Antalet blinkningar betyder detsamma i båda fallen.
 
-    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+    Raderna märkta ”(Konfigurationsläge)” gäller konfigurering av larmsändaren från en dator. Koppla bort USB-kabeln innan du kontrollerar normal drift eller anslutningen.
 
 ### Principschema för användning av GET-larmsändaren 
 

@@ -179,7 +179,7 @@ Este manual es para comunicadores 4G.
 | BAND | 6 parpadeos verdes | LTE TDD, LTE FDD |
 
 !!! note "Nota"
-    Las filas marcadas “(Modo de configuración)” se aplican mientras el comunicador está conectado a la computadora con un cable USB. Desconecte el cable USB antes de comprobar los indicadores LED o la conexión.
+    Las filas marcadas “(Modo de configuración)” se refieren a la configuración del comunicador desde la computadora. Para comprobar el funcionamiento normal o la conexión, desconecte primero el cable USB.
 
 ### Esquema estructural del uso del dispositivo GT 
 

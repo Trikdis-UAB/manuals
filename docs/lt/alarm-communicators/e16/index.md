@@ -154,7 +154,7 @@ Veikia su Protegus2 programėle:
 | TROUBLE | Šviečia raudonai | (konfigūravimo režimas) programinės įrangos klaida. |
 
 !!! note "Pastaba"
-    Eilutės su žyma „(konfigūravimo režimas)“ galioja, kol komunikatorius USB kabeliu prijungtas prie kompiuterio. Prieš tikrindami šviesinę indikaciją arba ryšį, atjunkite USB kabelį.
+    Eilutės su žyma „(konfigūravimo režimas)“ skirtos komunikatoriaus konfigūravimui iš kompiuterio. Prieš tikrindami įprastą veikimą arba ryšį, atjunkite USB kabelį.
 
 ### „Ethernet“ komunikatoriaus E16 panaudojimo struktūrinė schema
 

@@ -185,7 +185,7 @@ Denna manual gäller 2G/3G/4G-larmsändare.
 | BAND / (endast för 3G/4G-larmsändare) | 6 gröna blinkningar | LTE TDD, LTE FDD |
 
 !!! note "Obs!"
-    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+    Raderna märkta ”(Konfigurationsläge)” gäller konfigurering av larmsändaren från en dator. Koppla bort USB-kabeln innan du kontrollerar normal drift eller anslutningen.
 
 ### Principschema för användning av *G16* 
 

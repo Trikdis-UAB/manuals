@@ -185,7 +185,7 @@ Ce manuel concerne les modèles G16T suivants :
 | Rouge fixe | *(Mode configuration)* Le firmware est corrompu. |
 
 !!! note
-    Les lignes marquées « (Mode configuration) » s’appliquent tant que le transmetteur est raccordé à un ordinateur par un câble USB. Débranchez le câble USB avant de vérifier les voyants ou la connexion.
+    Les lignes marquées « (Mode configuration) » concernent la configuration du transmetteur depuis un ordinateur. Pour vérifier le fonctionnement normal ou la connexion, débranchez d’abord le câble USB.
 
 ### Schéma fonctionnel d’utilisation du transmetteur G16T 
 

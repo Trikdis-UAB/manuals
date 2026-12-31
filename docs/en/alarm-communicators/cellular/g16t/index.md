@@ -185,7 +185,7 @@ This manual applies to these G16T models:
 | Red solid | *(Configuration mode)* Firmware is corrupted. |
 
 !!! note
-    The rows marked “(Configuration mode)” apply while the communicator is connected to a computer with a USB cable. Disconnect the USB cable before you check the LED indicators or the connection.
+    The rows marked “(Configuration mode)” refer to configuring the communicator from a computer. To check normal operation or the connection, disconnect the USB cable first.
 
 ### Structural schematic with G16T usage 
 

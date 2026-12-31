@@ -16,7 +16,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 ## Description
 
-**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. Depending on the hardware revision, it comes with a built-in WiFi module, a 2G/4G cellular modem and (or) a wired LAN connection. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi and (or) via cellular network if a SIM card is inserted.
+**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. Depending on the hardware revision, it comes with a built-in WiFi module, a 2G/4G cellular modem and (or) a wired LAN connection. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi, wired LAN and (or) the cellular network (if a SIM card is inserted), depending on the hardware revision.
 
 **When it’s recommended to choose the *“FLEXi” SP3* control panel?**
 
@@ -106,7 +106,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | Siren output [BELL] | 1 A |
 | Output [LED] | 0,1 A |
 | PGM output | 0,1 A |
-| WiFi module | Built in on hardware revisions starting with 1, 2, 3E, 5 or 8 (for example, SP3_1xxx, SP3_8xxx). Revisions starting with 3L, 4 or 6 have no WiFi; they have a wired LAN connection |
+| WiFi module | Built in on hardware revisions starting with 1, 2, 3E, 5 or 8 (for example, SP3_1xxx, SP3_8xxx). Revisions starting with 3L, 4 or 6 have no WiFi. Revisions starting with 3E, 3L, 4 or 6 have a wired LAN connection |
 | WiFi frequency, protocol, encryption type | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixed |
 | WiFi network configuration type | DHCP or manual |
 | SIM card | 1, NANO size |
@@ -115,7 +115,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | 4G modem frequencies “FLEXi” SP3_24S /​ Latin America/​Australia/​New Zealand | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
 | 4G modem frequencies “FLEXi” SP3_24A /​ North America | B2/​B4/​B12 |
 | Report transmission directions | To main and backup receivers of 2 different security companies;​ To Protegus cloud, to iOS/​Android Protegus2 mobile apps;​ To 8 mobile phones via SMS messages. Calls 8 mobile phones. If a user answers the call, announces what happened using voice (For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive). |
-| Event reporting transmission channels | GPRS or 4G, WiFi, LAN (with module E485), SMS, Voice call (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
+| Event reporting transmission channels | GPRS or 4G, WiFi, LAN (built in on hardware revisions starting with 3E, 3L, 4 or 6, or with module E485), SMS, Voice call (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
 | Protocols for connection to CMS | TCP /​ IP or UDP /​ IP, or SMS |
 | Event encoding | Contact ID codes |
 | Report encryption | TRK AES 128, SIA IP AES 128 |

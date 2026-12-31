@@ -178,7 +178,7 @@ Ce manuel concerne les transmetteurs 4G.
 | BAND | 6 clignotements verts | LTE TDD, LTE FDD |
 
 !!! note
-    Les lignes marquées « (Mode configuration) » s’appliquent tant que le transmetteur est raccordé à un ordinateur par un câble USB. Débranchez le câble USB avant de vérifier les voyants ou la connexion.
+    Les lignes marquées « (Mode configuration) » concernent la configuration du transmetteur depuis un ordinateur. Pour vérifier le fonctionnement normal ou la connexion, débranchez d’abord le câble USB.
 
 ### Schéma fonctionnel d’utilisation du transmetteur *GT+*
 

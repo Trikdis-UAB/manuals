@@ -16,7 +16,7 @@ Vous ne trouvez pas votre question ? Contactez [support@trikdis.lt](mailto:supp
 
 ## Description
 
-**La centrale d’alarme *« FLEXi » SP3*** est l’unité de traitement d’un système d’alarme intrusion et incendie. Selon la révision matérielle, elle intègre un module Wi-Fi, un modem cellulaire 2G/4G et (ou) une connexion LAN filaire. La « FLEXi » SP3 permet de regrouper 64 zones filaires et sans fil dans un système à 8 partitions. Les utilisateurs peuvent changer simplement et à distance le mode de protection des différentes parties des locaux (avec l’application mobile Protegus2, par SMS ou par appel téléphonique) ou avec des dispositifs d’identification personnelle (claviers filaires et sans fil, clés électroniques, cartes RFID, etc.). Chaque événement du système est transmis au centre de télésurveillance (CTS) et au cloud Protegus par Wi-Fi et (ou) par le réseau mobile si une carte SIM est insérée.
+**La centrale d’alarme *« FLEXi » SP3*** est l’unité de traitement d’un système d’alarme intrusion et incendie. Selon la révision matérielle, elle intègre un module Wi-Fi, un modem cellulaire 2G/4G et (ou) une connexion LAN filaire. La « FLEXi » SP3 permet de regrouper 64 zones filaires et sans fil dans un système à 8 partitions. Les utilisateurs peuvent changer simplement et à distance le mode de protection des différentes parties des locaux (avec l’application mobile Protegus2, par SMS ou par appel téléphonique) ou avec des dispositifs d’identification personnelle (claviers filaires et sans fil, clés électroniques, cartes RFID, etc.). Chaque événement du système est transmis au centre de télésurveillance (CTS) et au cloud Protegus par Wi-Fi, par le LAN filaire et (ou) par le réseau mobile (si une carte SIM est insérée), selon la révision matérielle.
 
 **Dans quels cas choisir la centrale *« FLEXi » SP3* ?**
 
@@ -105,7 +105,7 @@ Vous ne trouvez pas votre question ? Contactez [support@trikdis.lt](mailto:supp
 | Sortie sirène [BELL] | 1 A |
 | Sortie [LED] | 0,1 A |
 | Sortie PGM | 0,1 A |
-| Module Wi-Fi | Intégré dans les révisions matérielles commençant par 1, 2, 3E, 5 ou 8 (p. ex. SP3_1xxx, SP3_8xxx). Les révisions commençant par 3L, 4 ou 6 n’ont pas de Wi-Fi, mais une connexion LAN filaire |
+| Module Wi-Fi | Intégré dans les révisions matérielles commençant par 1, 2, 3E, 5 ou 8 (p. ex. SP3_1xxx, SP3_8xxx). Les révisions commençant par 3L, 4 ou 6 n’ont pas de Wi-Fi. Les révisions commençant par 3E, 3L, 4 ou 6 ont une connexion LAN filaire |
 | Fréquence, protocole et type de chiffrement Wi-Fi | 2,4 GHz, 802.11 b/g/n, WPA, WPA2, WPA mixte |
 | Type de configuration du réseau Wi-Fi | DHCP ou manuelle |
 | Carte SIM | 1, format NANO |
@@ -114,7 +114,7 @@ Vous ne trouvez pas votre question ? Contactez [support@trikdis.lt](mailto:supp
 | Fréquences du modem 4G « FLEXi » SP3_24S / Amérique latine/Australie/Nouvelle-Zélande | B1/B3/B4/B5/B7/B8/B28 |
 | Fréquences du modem 4G « FLEXi » SP3_24A / Amérique du Nord | B2/B4/B12 |
 | Destinations de transmission des événements | Récepteurs principal et de secours de 2 sociétés de télésurveillance différentes ; cloud Protegus, applications mobiles Protegus2 iOS/Android ; 8 téléphones mobiles par SMS. Appel de 8 téléphones mobiles : si l’utilisateur décroche, un message vocal annonce ce qui s’est passé (pour la centrale SP3_12xx avec une version de firmware jusqu’à 1.13 incluse). |
-| Canaux de transmission des événements | GPRS ou 4G, Wi-Fi, LAN (avec le module E485), SMS, appel vocal (jusqu’à 8 numéros de téléphone mobile. Pour la centrale SP3_12xx avec une version de firmware jusqu’à 1.13 incluse), ondes radio VHF/UHF (avec l’émetteur T16) |
+| Canaux de transmission des événements | GPRS ou 4G, Wi-Fi, LAN (intégré dans les révisions matérielles commençant par 3E, 3L, 4 ou 6, ou avec le module E485), SMS, appel vocal (jusqu’à 8 numéros de téléphone mobile. Pour la centrale SP3_12xx avec une version de firmware jusqu’à 1.13 incluse), ondes radio VHF/UHF (avec l’émetteur T16) |
 | Protocoles de connexion au CTS | TCP / IP ou UDP / IP, ou SMS |
 | Codage des événements | Codes Contact ID |
 | Chiffrement des messages | TRK AES 128, SIA IP AES 128 |

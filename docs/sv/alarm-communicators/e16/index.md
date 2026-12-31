@@ -155,7 +155,7 @@ Skickar händelser till larmcentralens mottagare:
 | TROUBLE | Fast rött sken | (Konfigurationsläge) Firmware är skadad |
 
 !!! note "Obs!"
-    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+    Raderna märkta ”(Konfigurationsläge)” gäller konfigurering av larmsändaren från en dator. Koppla bort USB-kabeln innan du kontrollerar normal drift eller anslutningen.
 
 ### Principschema för användning av larmsändaren *E16*
 
