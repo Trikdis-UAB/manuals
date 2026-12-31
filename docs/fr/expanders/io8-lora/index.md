@@ -18,7 +18,7 @@ Le module d’extension sans fil iO-8-LORA dispose de 8 bornes E/S, chacune conf
 
 - Portée radio jusqu’à 5 000 m en champ libre.
 
-- Jusqu’à 8 modules d’extension sans fil *iO-8-LORA* peuvent être raccordés à la centrale *« FLEXi » SP3*.
+- Jusqu’à 8 modules d’extension sans fil *iO-8-LORA* peuvent être raccordés à la centrale *« FLEXi » SP3*. Ces 8 emplacements sont partagés avec les autres modules de la liste « RS485 modules » de la centrale, y compris le RF-LORA s’il figure dans la liste.
 
 - Les produits à partir de la version matérielle iO8_x5xx_7_230419 sont livrés avec une antenne standard adaptée à la plupart des applications. <u>Lorsqu’il faut garantir une communication de qualité à la distance maximale, utilisez une antenne à gain radio plus élevé (AX-ANT-KIT – 433 MHz, AX-ANT01S SF – 868 MHz)</u>.
 

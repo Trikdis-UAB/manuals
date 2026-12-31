@@ -18,7 +18,7 @@ Den trådlösa utbyggnadsmodulen iO-8-LORA har 8 I/O-plintar som kan ställas in
 
 - Trådlös räckvidd i fri sikt upp till 5000 m.
 
-- Upp till 8 trådlösa utbyggnadsmoduler *iO-8-LORA* kan anslutas till centralapparaten *”FLEXi” SP3*.
+- Upp till 8 trådlösa utbyggnadsmoduler *iO-8-LORA* kan anslutas till centralapparaten *”FLEXi” SP3*. De 8 platserna delas med övriga moduler i centralapparatens lista ”RS485 modules”, även RF-LORA om den finns i listan.
 
 - Produkter från HW-versionen iO8_x5xx_7_230419 levereras med en standardantenn som passar de flesta tillämpningar. <u>Om kommunikationen måste vara av hög kvalitet på största möjliga avstånd ska en antenn med högre förstärkning av radiosignalen användas (AX-ANT-KIT – 433 MHz, AX-ANT01S SF – 868 MHz)</u>.
 
