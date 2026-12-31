@@ -158,7 +158,8 @@ async function walkTo(page, t, screen) {
     appPath.push(text);
     await settle(page, 300);
   }
-  for (const text of screen.click ?? []) { // items labelled by data rather than a label key
+  for (const item of screen.click ?? []) { // a text from the sample data, or { key } for a label the app translates
+    const text = typeof item === 'string' ? item : t(item.key);
     await configurator.getByText(text, { exact: true }).first().click({ timeout: 10000 });
     appPath.push(text);
     await settle(page, 300);

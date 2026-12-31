@@ -3,7 +3,7 @@
   "models": [
     "SP3"
   ],
-  "_fields": "As in g16.json: id is the file-name part; menu is the label keys clicked from the configurator root (System options opens its submenu in place); route is where the app lands, relative to configure/sp3; config is a patch merged into fixtures/config/sp3.json for this screen only. Sample values follow the manual's TrikdisConfig screenshots, so the two tabs agree. A menu entry can be {\"key\", \"last\": true} when an earlier menu item shows the same text (Wireless's subtitle is also \"Sensors\").",
+  "_fields": "As in g16.json: id is the file-name part; menu is the label keys clicked from the configurator root (System options opens its submenu in place); route is where the app lands, relative to configure/sp3; config is a patch merged into fixtures/config/sp3.json for this screen only. Sample values follow the manual's TrikdisConfig screenshots, so the two tabs agree. A menu entry can be {\"key\", \"last\": true} when an earlier menu item shows the same text (Wireless's subtitle is also \"Sensors\"). click items are texts from the sample data, or {\"key\"} for a label the app translates.",
   "screens": [
     {
       "id": "menu",
@@ -157,7 +157,7 @@
       ],
       "route": "modules/keypads/0",
       "click": [
-        "Keypad FLEXi LCD Button"
+        "52001A3C"
       ]
     },
     {
@@ -176,7 +176,9 @@
       ],
       "route": "modules/rs485/1",
       "click": [
-        "iO-8 expander"
+        {
+          "key": "config_sp3.sections.modulesRs485.modules.4"
+        }
       ]
     },
     {
@@ -187,7 +189,9 @@
       ],
       "route": "modules/rs485/2",
       "click": [
-        "E485 communicator"
+        {
+          "key": "config_sp3.sections.modulesRs485.modules.6"
+        }
       ]
     },
     {
@@ -197,7 +201,9 @@
       ],
       "route": "wireless",
       "click": [
-        "Update"
+        {
+          "key": "config_sp3.sections.wireless.updateSensors"
+        }
       ],
       "maxHeight": 900
     },
@@ -208,7 +214,9 @@
       ],
       "route": "wireless/0",
       "click": [
-        "Update",
+        {
+          "key": "config_sp3.sections.wireless.updateSensors"
+        },
         "Corner Pir"
       ]
     },
@@ -304,7 +312,9 @@
       ],
       "route": "eventLog",
       "click": [
-        "Read log"
+        {
+          "key": "config_sp3.sections.eventsLog.read"
+        }
       ]
     }
   ]
