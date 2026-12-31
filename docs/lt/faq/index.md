@@ -50,7 +50,7 @@ Klausimai apie Protegus programėlę (Protegus2): telefono programėlę ir [web.
 
     Apribojimai galioja tik tada, kai įrenginio nustatymai atveriami įvedus montuotojo kodą (**Instaliuotojo kodas**). Kad jie veiktų:
 
-    1. Pakeiskite gamyklinį administratoriaus kodą ir niekam jo neatskleiskite. Protegus programėlėje jis yra **Sistemos nustatymai → Prieiga → Administratoriaus kodas** (kai kurių įrenginių – **Administrator code**), o programoje TrikdisConfig – lange „Sistemos parinktys“.
+    1. Pakeiskite gamyklinį administratoriaus kodą ir niekam jo neatskleiskite. Protegus programėlėje jis yra **Sistemos nustatymai → Prieiga → Administratoriaus kodas** (kai kurių įrenginių – **Administrator code**), o programoje TrikdisConfig – lange „Sistemos parinktys“, prie prieigos kodų.
     2. Montuotojui duokite montuotojo kodą. Jį montuotojas įves, kai programėlėje atsivers laukas **Prisijungimo kodas**, o nustatymus, kurių keisti neleidote, galės tik peržiūrėti.
 <!-- --8<-- [end:protegus-installer-restrictions-body] -->
 <!-- --8<-- [end:protegus-installer-restrictions] -->

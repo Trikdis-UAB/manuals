@@ -93,7 +93,7 @@ Telefonas įsimena visas paskyras, kuriomis jame prisijungta. Jos rodomos lange 
 
 ### „Face ID“ arba piršto atspaudas
 
-Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį prisijungimą: **Log in faster next time?** (kitą kartą prisijungti greičiau?). Jį įjungti arba išjungti galima ir lange **Profilis** (jungiklis **Face ID login** – prisijungimas veidu – arba atitinkamas piršto atspaudo jungiklis). Įjungus **Require biometric auth. on every app activation** (tapatybę patvirtinti kaskart atveriant programėlę), veido arba piršto atspaudo prašoma kaskart atveriant programėlę.
+Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį prisijungimą: **Log in faster next time?** (kitą kartą prisijungti greičiau?). Jį įjungti arba išjungti galima ir lange **Profilis** (jungiklis **Face ID login** – prisijungimas veidu – arba atitinkamas piršto atspaudo jungiklis). Įjungus **Require biometric auth. on every app activation** (tapatybę patvirtinti kiekvieną kartą), veido arba piršto atspaudo prašoma kaskart, kai programėlę atveriate arba į ją grįžtate.
 
 Šis prisijungimo būdas išsijungia, kai atsijungiate, pakeičiate arba iš naujo nustatote slaptažodį ir kai išjungiate dviejų lygių autorizaciją. Jei programėlė rašo „Biometric login is no longer valid. Please log in with your password.“ (prisijungimas veidu arba piršto atspaudu nebegalioja, prisijunkite su slaptažodžiu), vieną kartą prisijunkite su slaptažodžiu ir įjunkite jį iš naujo.
 
@@ -131,7 +131,7 @@ Jei sistemą įrengė montuotojas, jos iš naujo nepridėkite. Paprašykite, kad
 
 Sistemos savininkas arba vartotojas, kuriam leista redaguoti vartotojų sąrašą, prideda jus pagal el. pašto adresą (**Nustatymai → Vartotojai → +**). Savininkas taip pat nustato, ką galėsite daryti: valdyti sritis ir išėjimus, matyti įvykius, apeiti zonas ir pan.
 
-- **Protegus programėle dar nesinaudojate:** gausite el. laišką su nuoroda. Atverkite ją per 7 dienas, languose **Sukurkite slaptažodį** ir **Įveskite savo vardą** įrašykite slaptažodį ir vardą. Sistema jau bus jūsų programėlėje.
+- **Protegus paskyros dar neturite:** gausite el. laišką su nuoroda. Atverkite ją per 7 dienas, languose **Sukurkite slaptažodį** ir **Įveskite savo vardą** įrašykite slaptažodį ir vardą. Sistema jau bus jūsų programėlėje.
 - **Jau turite paskyrą:** prisijunkite kaip įprastai. Sistema jūsų paskyroje atsiranda iš karto, kai savininkas jus išsaugo kaip vartotoją.
 
 Jei nuorodos galiojimas pasibaigė, programėlė rodo „Activation failed. This link or code is no longer valid, or your account has already been activated.“ (aktyvuoti nepavyko: nuoroda ar kodas nebegalioja arba paskyra jau aktyvuota). Paprašykite savininko pridėti jus dar kartą.
@@ -201,7 +201,7 @@ Kai įrenginys neatsako, programėlė atveria langą **Patikrinkite įrenginį**
 2. Ar įrenginio indikatorius **POWER** nuolat šviečia žaliai.
 3. Ką rodo indikatorius **NETWORK**.
 
-![Protegus programėlės langas „Patikrinkite įrenginį“: „Įrenginys neprisijungęs“, unikalus ID 123456789012345, trys patikrinimai, mygtukas „Kartoti“, tada „ARBA“ ir du „WiFi“ konfigūravimo mygtukai – įrenginiams WP17 ir SP3, apačioje „Atšaukti“.](./protegus-app/get-add-system-offline-phone.webp){ .trik-mob-img }
+![Protegus programėlės langas „Patikrinkite įrenginį“: „Įrenginys neprisijungęs“, unikalus ID 123456789012345, trys patikrinimai, mygtukas „Kartoti“, tada „ARBA“ ir du mygtukai Pradėkite „WiFi“ konfigūravimą – įrenginiams WP17 ir SP3, apačioje „Atšaukti“.](./protegus-app/get-add-system-offline-phone.webp){ .trik-mob-img }
 
 Tada paspauskite **Kartoti**. „Wi-Fi“ įrenginį, pvz., FLEXi SP3, telefonu galima čia pat prijungti prie „Wi-Fi“ tinklo: paspauskite **Pradėkite „WiFi“ konfigūravimą**.
 
@@ -376,7 +376,7 @@ Kartu su viena sritimi gali įsijungti arba išsijungti ir kitų sričių apsaug
 Pati programėlė laikmačio neturi. Grafiką reikia nustatyti apsaugos centralėje:
 
 - **FLEXi SP3:** atverkite **Išplėstiniai nustatymai → Sistemos nustatymai → Grafikai**. Nustatykite sritį, laiką, savaitės dienas ir veiksmą (įjungti, dienos, nakties ar išjungti), įjunkite grafiką ir paspauskite **Įrašyti**. Jums turi būti leista redaguoti išplėstinius nustatymus (teisė **Redaguoti**). Centralė turi būti prisijungusi, o jos programinės įrangos versija – 1.12 arba naujesnė. Tie patys grafikai aprašyti SP3 instrukcijoje, lango [„Sistemos parinktys“](../control-panels/sp3/index.md#52-langas-sistemos-parinktys) skirtuke „Grafikas“.
-- **Kito gamintojo centralė su GET, GT, GT+ arba E16 komunikatoriumi:** centralės instrukcijoje pasižiūrėkite, ar ji gali automatiškai įjungti apsaugą, ir tai nustatykite centralėje. Kai centralė praneša, kad apsauga įjungta, programėlė tai parodo.
+- **Kito gamintojo centralė su GET, GT, GT+ arba E16 komunikatoriumi:** centralės instrukcijoje pasižiūrėkite, ar ji gali automatiškai įjungti apsaugą, ir tai nustatykite centralėje. Kai centralė praneša, kad apsauga įjungta, programėlėje ta sritis rodoma kaip įjungta.
 
 <span id="arming-fails"></span>
 
@@ -394,7 +394,7 @@ Programėlė parodo priežastį. Kai kurių centralių pranešimai gali šiek ti
 | Atsiprašome, bet jūs negalite pakeisti srities būsenos. Susisiekite su Jūsų montuotoju. | Sritis centralėje išjungta arba nesukonfigūruota. | Kreipkitės į montuotoją. |
 | Jūs neturite leidimo atlikti šią operaciją. | Jums neleista valdyti šios srities. | Paprašykite sistemos savininko suteikti teisę. |
 | Šiuo metu vykdoma operacija. Palaukite, kol baigsis. | Sistema dar vykdo kitą komandą. | Palaukite ir bandykite dar kartą. |
-| Nėra interneto ryšio arba Ryšys nestabilus. Užklausa išsiųsta 3 kartus, bet vis tiek nepavyko. | Telefonas nepasiekia Protegus. | Patikrinkite telefono interneto ryšį. |
+| Nėra interneto ryšio arba Ryšys nestabilus. Užklausa išsiųsta 3 kartus, bet vis tiek nepavyko. | Telefonas nepasiekia Protegus. | Patikrinkite telefono interneto ryšį ir bandykite dar kartą. |
 
 <span id="sos"></span>
 
@@ -470,8 +470,8 @@ Jei GATOR naudojamas pažangusis vartų stebėjimas ir vartai valdomi, kai apeit
 | Jūs neturite leidimo atlikti šią operaciją. arba Access denied. You do not have permission to perform this operation. (prieiga uždrausta, neturite leidimo) | Jums neleista valdyti šio išėjimo. | Paprašykite sistemos savininko suteikti teisę. |
 | Sistema yra nepasiekiama. Bandykite dar kartą arba patikrinkite ryšį | Įrenginys neprisijungęs prie Protegus. | Patikrinkite įrenginio maitinimą ir ryšį. |
 | Failed to change status. Make sure device is online or try again later. (būsenos pakeisti nepavyko; patikrinkite, ar įrenginys prisijungęs, arba bandykite vėliau) | Įrenginys neatsakė. | Po akimirkos bandykite dar kartą. |
-| There is no such user in the device (įrenginyje tokio vartotojo nėra) arba This user does not have permission to control the device (šiam vartotojui neleista valdyti įrenginio) | Jūsų komandą atmetė pats įrenginys. | Paprašykite sistemos savininko arba montuotojo patikrinti, ar esate tinkamai įrašyti įrenginio vartotojų sąraše. |
-| Nėra interneto ryšio arba Ryšys nestabilus. Užklausa išsiųsta 3 kartus, bet vis tiek nepavyko. | Telefonas nepasiekia Protegus. | Patikrinkite telefono interneto ryšį. |
+| There is no such user in the device (įrenginyje tokio vartotojo nėra) arba This user does not have permission to control the device (šiam vartotojui neleista valdyti įrenginio) | Jūsų komandą atmetė pats įrenginys. | Paprašykite sistemos savininko arba montuotojo patikrinti, ar esate įrašyti įrenginio vartotojų sąraše ir ar jums ten leista jį valdyti. |
+| Nėra interneto ryšio arba Ryšys nestabilus. Užklausa išsiųsta 3 kartus, bet vis tiek nepavyko. | Telefonas nepasiekia Protegus. | Patikrinkite telefono interneto ryšį ir bandykite dar kartą. |
 
 <span id="system-settings"></span>
 
@@ -543,7 +543,7 @@ Kameros lange ją galima susieti su zonomis. HTTP ir HTTPS srautai atveriami ats
 
 ### Temperatūros ir gaisro jutikliai
 
-Puslapyje **Temperatūros jutikliai** išvardyti sistemos jutikliai ir termostatai, jei centralė jų turi. Paspaudę jutiklį galite jį pervadinti, o FLEXi SP3 ir FC centralėse – ir nustatyti aukštos bei žemos temperatūros ribas pranešimams.
+Puslapyje **Temperatūros jutikliai** išvardyti sistemos jutikliai, o jei centralė turi termostatų – ir jie. Paspaudę jutiklį galite jį pervadinti, o FLEXi SP3 ir FC centralėse – ir nustatyti aukštos bei žemos temperatūros ribas pranešimams.
 
 **Perkrauti priešgaisrinius jutiklius** grąžina gaisro jutiklius į pradinę būseną po gaisro aliarmo. Pirmiausia patikrinkite visus jutiklius ir įsitikinkite, kad niekas nedega, tada paspauskite **Perkrauti gaisro jutiklius**. Komanda išsiunčiama iš karto, be klausimo.
 
@@ -551,7 +551,7 @@ Puslapyje **Temperatūros jutikliai** išvardyti sistemos jutikliai ir termostat
 
 ### Sistema nesinchronizuota?
 
-Protegus pati sinchronizuoja programėlės duomenis su įrenginiu. Jei programėlėje matomi pavadinimai, būsenos ar reikšmės vis tiek skiriasi nuo esančių įrenginyje, paspauskite **Sistema nesinchronizuota?** → **Sinchronizuoti**. Programėlė duomenis iš naujo nuskaitys iš įrenginio; tai gali užtrukti kelias minutes. Jei per 3 minutes nuskaityti nepavyksta, programėlė rašo „Sinchronizavimas užtruko per ilgai. Pabandykite dar kartą.“
+Protegus pati sinchronizuoja programėlės duomenis su įrenginiu. Jei programėlėje matomi pavadinimai, būsenos ar reikšmės vis tiek skiriasi nuo esančių įrenginyje, paspauskite **Sistema nesinchronizuota?** → **Sinchronizuoti**. Programėlė duomenis iš naujo nuskaitys iš įrenginio; tai gali užtrukti kelias minutes. Jei po 3 minučių nuskaitymas dar nebaigtas, programėlė rašo „Sinchronizavimas užtruko per ilgai. Pabandykite dar kartą.“
 
 <span id="delete-system"></span>
 
@@ -732,7 +732,7 @@ Jei nesate savininkas, o sistemos puslapyje **Nustatymai** yra punktas **Pašali
 | Neįvestas valdymo kodas. Vartotojas negalės valdyti sričių, tol kol neturės valdymo kodo. Ar tikrai norite tęsti? | Vartotojas neturi klaviatūros kodo. | Paspauskite **Taip**, jei vis tiek norite jį pridėti, arba įveskite kodą. |
 | Vartotojo sąrašas yra pilnas arba Pasiektas prižiūrėtojų limitas 8 | Įrenginyje nebėra laisvos vietos. | Pirmiausia ištrinkite kurį nors vartotoją. |
 | Sistema turi būti išjungta prieš atliekant pakeitimus | Programėlė pakeitimą įrašo į centralę. | Išjunkite sistemos apsaugą ir tada išsaugokite. |
-| Access denied. You do not have permission to perform this operation. (prieiga uždrausta, neturite leidimo) | Bandėte suteikti teisę, sritį ar išėjimą, kurių patys neturite, arba pakeisti savo teises. | Kreipkitės į sistemos savininką. |
+| Access denied. You do not have permission to perform this operation. (prieiga uždrausta, neturite leidimo) | Bandėte suteikti teisę, sritį ar išėjimą, kurių patys neturite, arba pakeisti savo teises, sritis ar išėjimus. | Kreipkitės į sistemos savininką. |
 | Sistema yra nepasiekiama. Bandykite dar kartą arba patikrinkite ryšį | Įrenginys neprisijungęs, todėl vartotojo į jį įrašyti negalima. | Patikrinkite įrenginio maitinimą ir ryšį. |
 
 <span id="events"></span>
@@ -749,7 +749,7 @@ Naujausi įvykiai rodomi pagrindinio ekrano bloke **Įvykiai**. Visas sąrašas 
 
 - Įvykiai sugrupuoti pagal dienas (**Šiandien**, **Vakar**, toliau – data), naujausi viršuje.
 - Kiekvienoje eilutėje matyti įvykis, sritis, kuriai jis priklauso, ir laikas. Laikas rodomas pagal jūsų telefono laiko juostą.
-- Jei įvykio metu kamera padarė nuotrauką, ji rodoma vietoj ženklo. Vietos ženklas reiškia, kad įvykis turi buvimo vietą: paspauskite jį, ir atsivers žemėlapis.
+- Jei kamera padarė įvykio nuotrauką, ji rodoma vietoj ženklo. Vietos ženklas reiškia, kad įvykis turi buvimo vietą: paspauskite jį, ir atsivers žemėlapis.
 - Senesni įvykiai įkeliami slenkant žemyn. Sąraše matyti maždaug paskutinio mėnesio įvykiai.
 - Norėdami sąrašą atnaujinti, patraukite jį žemyn. Kol sąrašas atvertas, nauji įvykiai pasirodo ir savaime.
 
@@ -857,7 +857,7 @@ Atverkite meniu (☰) ir paspauskite **Pagalba**. Ten rasite:
 ### Kaip parašyti techninei pagalbai
 
 1. Atverkite meniu (☰), paspauskite **Pagalba** → **Pagalbos užklausa**.
-2. Lauke **Aprašykite savo problemą** aprašykite, kas neveikia, ir paspauskite **Pateikti**.
+2. Lauke **Aprašykite savo problemą** aprašykite, kas nutiko, ir paspauskite **Pateikti**.
 
 Žinutę gauna įmonės, kuriai priklauso jūsų sistema (dažniausiai tai jūsų montuotojo įmonė), techninė pagalba. Jei sistema jokiai įmonei nepriklauso, žinutę gauna bendra Protegus techninė pagalba. Atsakymas ateina jums į el. paštą.
 
