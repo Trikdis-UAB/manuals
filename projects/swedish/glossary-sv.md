@@ -447,9 +447,9 @@ Nothing in the Teletec samples covers gates. Everything in this section is stand
 
 | EN | SV — use | Do not use | Evidence / note |
 |---|---|---|---|
-| gate | **port** | grind (only for a pedestrian swing gate) | ⚠ no sample evidence, standard term. Sliding gate *skjutport*, swing gate *slagport*, barrier *bom*. |
-| gate controller | **styrenhet för port** | — | ⚠ no sample evidence, standard term. *Styrenhet* only for gate controllers, never for an alarm panel. |
-| automatic gate opener / operator | **portautomatik** | — | ⚠ no sample evidence, standard term. |
+| gate | **grind** | port (for the GATOR gate) | Erik Haversten (Teletec) 2026-12-04: "we mainly would use the word Grind" for the gate GATOR controls. Gate automation *grindautomatik*, barrier *bom*, garage door stays *garageport*. |
+| gate controller | **styrenhet för grind** | styrenhet för port | Erik 2026-12-04. *Styrenhet* only for gate controllers, never for an alarm panel. |
+| automatic gate opener / operator | **grindautomatik** | portautomatik | Erik 2026-12-04 (grind for the gate). |
 | gate state (open/closed) | **portens läge** | — | ⚠ no sample evidence, standard term. |
 | open / close / stop (gate) | **öppna** / **stänga** / **stopp** | — | ⚠ no sample evidence, standard term. |
 | pulse / pulse time (output) | **puls** / **pulstid** | — | ⚠ no sample evidence, standard term. |
@@ -515,8 +515,8 @@ Terms settled while translating. Translators add candidates in their report; the
 | void the warranty | **upphäver garantin** | — | Standard wording. |
 | Contact ID format | **Contact ID-format** | — | Hyphen after a name (style guide §5). |
 | enter / exit programming mode | **gå in i / lämna programmeringsläget** | — | NEO. |
-| gate controller (GATOR) | **styrenhet för port**, then *styrenheten* | portstyrning (that is the wiring/function) | GATOR page. ⚠ native check (open question 13). |
-| cellular (device type) | **mobilansluten** | — | *mobilansluten styrenhet för port*. |
+| gate controller (GATOR) | **styrenhet för grind**, then *styrenheten* | grindstyrning (that is the wiring/function) | GATOR page. Settled by Erik 2026-12-04. |
+| cellular (device type) | **mobilansluten** | — | *mobilansluten styrenhet för grind*. |
 | gate state (open/closed) | **portens läge** | — | GATOR. |
 | pulse time | **pulstid** | — | GATOR. |
 | intermediate relay | **mellanrelä** | — | GATOR. |

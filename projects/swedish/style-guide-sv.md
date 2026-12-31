@@ -120,19 +120,19 @@ Typical sentences from our English pages and the Swedish to use. Written fresh, 
 | 1 | Click **Write [F5]** and disconnect the USB cable. | Klicka på **Write [F5]** och koppla bort USB-kabeln. |
 | 2 | The communicator sends event messages to the monitoring station receiver. | Larmsändaren skickar händelsemeddelanden till larmcentralens mottagare. |
 | 3 | Tick the box if users should receive notifications in the Protegus app. | Markera kryssrutan om användarna ska få aviseringar i Protegus-appen. |
-| 4 | Enter the 6-digit installer or administrator code. | Ange installatörs- eller administratörskoden (sex siffror). |
-| 5 | If the communicator is connected to the TIP/RING terminals, set **Security panel model** to **AUTO**. | Om larmsändaren är ansluten till TIP/RING-plintarna ställer du in **Security panel model** på **AUTO**. |
-| 6 | Make sure the SIM card is activated and the PIN request is turned off. | Kontrollera att SIM-kortet är aktiverat och att PIN-kodsbegäran är avstängd. |
+| 4 | Enter the 6-digit installer or administrator code. | **Settled 2026-12-04 (Erik): inpasseringstid / utpasseringstid**, "cannot be misunderstood". |
+| 5 | If the communicator is connected to the TIP/RING terminals, set **Security panel model** to **AUTO**. | **Settled 2026-12-04 (Erik): abonnentkod.** |
+| 6 | Make sure the SIM card is activated and the PIN request is turned off. | **Settled 2026-12-04 (Erik): slutmotstånd (EOL).** |
 | 7 | Solid green: connected to the cellular network. | Fast grönt sken: ansluten till mobilnätet. |
-| 8 | "TROUBLE" blinks 3 times: cannot connect to the cellular network. | Lysdioden "TROUBLE" blinkar 3 gånger: det går inte att ansluta till mobilnätet. |
+| 8 | "TROUBLE" blinks 3 times: cannot connect to the cellular network. | **Settled 2026-12-04 (Erik): tillkoppla / frånkoppla**, also for end users. |
 | 9 | The default value is 123456. Change it for security reasons. | Förvalet är 123456. Ändra det av säkerhetsskäl. |
 | 10 | Check the cellular signal strength at the mounting location before installation. | Kontrollera mobilnätets signalstyrka på monteringsplatsen innan du installerar enheten. |
 | 11 | Connect the control panel's PGM output to input IN1 of the communicator. | Anslut centralapparatens PGM-utgång till larmsändarens ingång IN1. |
 | 12 | Up to 8 keypads can be connected to the bus. | Upp till 8 knappsatser kan anslutas till bussen. |
-| 13 | Disconnect the power supply before wiring. | Koppla bort matningen innan du drar ledningarna. |
+| 13 | Disconnect the power supply before wiring. | **Settled 2026-12-04 (Erik): grind** for the gate GATOR controls (*grindautomatik*, *styrenhet för grind*), not *port*. |
 | 14 | Do not use FFFE or FFFF as **Object ID**. | Använd inte FFFE eller FFFF som **Object ID**. |
 | 15 | A message is sent when the zone is triggered. | Ett meddelande skickas när sektionen påverkas. |
-| 16 | The output can be controlled by SMS, phone call or the app. | Utgången kan styras med SMS, telefonsamtal eller appen. |
+| 16 | The output can be controlled by SMS, phone call or the app. | **Settled 2026-12-04 (Erik): centralapparat.** |
 | 17 | See chapter 5.2 for details. | Se avsnitt 5.2 för mer information. |
 | 18 | The panel's date and time must be set to receive exact timestamps. | Centralapparatens datum och tid måste vara inställda för att meddelandena ska få rätt tidsstämpel. |
 

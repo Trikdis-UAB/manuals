@@ -205,7 +205,7 @@ Denna manual gäller 4G-larmsändare.
 
 ## Snabbkonfiguration med programmet *TrikdisConfig*
 
-1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Öppna GT:s kapsling med en spårskruvmejsel enligt bilden nedan:
 
@@ -244,21 +244,21 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 <img alt="Programmet TrikdisConfig, fliken User reporting, underfliken PROTEGUS Cloud: kryssrutan ”Enable connection” ikryssad (markerad), fältet ”PROTEGUS Cloud access Code” inställt på 123456 (markerat)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-4.  Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
+5.  Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
 
-5.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om du vill att användarna ska behöva ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
+6.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om du vill att användarna ska behöva ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
 
 **I fönstret ”SIM card”:**
 
 <img alt="Programmet TrikdisConfig, fliken Network settings, underfliken SIM1, gruppen SIM card: ”SIM card PIN” inställd på 1111 (markerad), ”APN” inställd på internet (markerad), fälten ”DNS 1” och ”DNS 2” tomma (båda markerade)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
-3.  Ange PIN-koden i ”**SIM card PIN”**.
+7.  Ange PIN-koden i ”**SIM card PIN”**.
 
-4.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
+8.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-5.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+9.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-6.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+10.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -275,29 +275,29 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 
 <img alt="Programmet TrikdisConfig, fliken Panel settings, gruppen TLC: rullgardinslistan Communication protocol är inställd på ”2. Dual Tone” (markerad)." src="./image12.webp" style="width:7.086614173228346in;height:1.2401574803149606in" />
 
-1.  Om larmsändaren är ansluten till centralapparatens TIP/RING-plintar måste du välja inställningen ”**Dual tone**”.
+2.  Om larmsändaren är ansluten till centralapparatens TIP/RING-plintar måste du välja inställningen ”**Dual tone**”.
 
 <img alt="Programmet TrikdisConfig, fliken Panel settings: Communication protocol är inställd på ”1. DISABLED”; gruppen Serial Bus: Event coding protocol ”CID”, Security panel model ”5. PARADOX SP/MG se...” (markerad), kryssrutan Remote Arm/Disarm ikryssad." src="./image13.webp" style="width:7.086614173228346in;height:1.5984251968503937in" />
 
-2.  Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. Välj den ”**Security panel model**” som ska anslutas till larmsändaren.
+3.  Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. Välj den ”**Security panel model**” som ska anslutas till larmsändaren.
 
 **I fönstret ”CMS reporting”, inställningar för ”Primary channel”:**
 
 <img alt="Programmet TrikdisConfig, fliken CMS reporting, underfliken CMS settings, gruppen Primary channel: Communication type ”Disable”, Protocol tomt, Encryption key ”1234567890ABCDEF” (hex ej ikryssad), Domain or IP tomt, Port tomt, TCP or UDP ”TCP” (alla markerade); gruppen Primary channel Backup nedanför upprepar samma fält (också markerade); gruppen Parallel channel till höger visar Communication type ”Disable” (inte markerad)." src="./image14.webp" style="width:7.086614173228346in;height:3.3503937007874014in" />
 
-3.  **Communication type** - välj anslutningsmetoden **IP**.
+4.  **Communication type** - välj anslutningsmetoden **IP**.
 
-4.  **Protocol** - välj protokolltyp för händelsemeddelandena: **TRK8** (till TRIKDIS-mottagare), **DC-09_2007** eller **DC-09_2012** (till universella mottagare), **TL150** (till SUR-GARD-mottagare).
+5.  **Protocol** - välj protokolltyp för händelsemeddelandena: **TRK8** (till TRIKDIS-mottagare), **DC-09_2007** eller **DC-09_2012** (till universella mottagare), **TL150** (till SUR-GARD-mottagare).
 
-5.  **Encryption key** - ange den krypteringsnyckel som är inställd i mottagaren.
+6.  **Encryption key** - ange den krypteringsnyckel som är inställd i mottagaren.
 
-6.  **Domain or IP** - ange mottagarens domän eller IP-adress.
+7.  **Domain or IP** - ange mottagarens domän eller IP-adress.
 
-7.  **Port** - ange mottagarens nätverksportnummer.
+8.  **Port** - ange mottagarens nätverksportnummer.
 
-8.  **TCP or UDP** - välj det överföringsprotokoll (**TCP** eller **UDP**) som händelserna ska skickas med.
+9.  **TCP or UDP** - välj det överföringsprotokoll (**TCP** eller **UDP**) som händelserna ska skickas med.
 
-9.  (Rekommenderas) Konfigurera inställningarna för ”**Primary channel Backup”**.
+10. (Rekommenderas) Konfigurera inställningarna för ”**Primary channel Backup”**.
 
 **I fönstret ”SIM card”:**
 
@@ -307,9 +307,9 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 
 12. Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-13. Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+13. **DNS1** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-14. Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+14. **DNS2** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på **Write [F5]** och kopplar bort USB-kabeln.
 

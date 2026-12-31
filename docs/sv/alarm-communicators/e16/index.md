@@ -174,7 +174,7 @@ Skickar händelser till larmcentralens mottagare:
     Beställ nödvändiga komponenter separat från din lokala distributör.
 ## Snabbkonfiguration med programmet *TrikdisConfig* 
 
-1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Öppna E16:s kapsling med en spårskruvmejsel enligt bilden nedan:
 
@@ -247,9 +247,9 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 !!! note "Obs!"
     Om du har valt protokollet **DC-09** anger du dessutom objekt-, linje-
     och mottagarnummer på fliken **Settings** i fönstret **CMS reporting**.
-7. (Rekommenderas) Konfigurera inställningarna för **Primary channel Backup**.
+9. (Rekommenderas) Konfigurera inställningarna för **Primary channel Backup**.
 
-2.  (Rekommenderas) Konfigurera **Parallel Channel** och dess **Parallel Channel** **Backup**.
+10.  (Rekommenderas) Konfigurera **Parallel Channel** och dess **Parallel Channel** **Backup**.
 
 När konfigureringen är klar klickar du på **Write [F5]** och kopplar bort USB-kabeln.
 

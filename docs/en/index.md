@@ -22,6 +22,9 @@ class: language-home
   <span class="nav-callout__text--mobile">Use the ☰ menu to browse manuals by product.</span>
 </div>
 
+<!-- Joy's invitation: support-chat.js fills and shows it where the chat is on. -->
+<div class="trikdocs-chat-invite" data-chat-placement="home" data-pagefind-ignore hidden></div>
+
 ### Quick actions
 
 - Use Search to jump straight to a model or keyword.
@@ -34,4 +37,4 @@ class: language-home
 ### Helpful resources
 
 - [Trikdis Support](https://www.trikdis.com/support-ticket/){: target="_blank" rel="noopener" } — open a ticket or contact the help desk.
-- [Find a distributor](https://www.trikdis.com/all-distributors/){: target="_blank" rel="noopener" } — connect with a regional partner for training and certification.
+- [Find a distributor](https://trikdis.com/en/partners/){: target="_blank" rel="noopener" } — connect with a regional partner for training and certification.

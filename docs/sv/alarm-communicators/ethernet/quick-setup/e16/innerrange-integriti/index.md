@@ -16,7 +16,7 @@ Korta anvisningar för att ansluta larmsändaren E16 till en centralapparat Inne
 
 ## Snabbkonfiguration med programmet *TrikdisConfig*
 
-1. Ladda ned **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) och installera det.
+1. Ladda ned **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 2. Öppna E16:s kapsling med en spårskruvmejsel.
 
 ![Två teckningar visar en spårskruvmejsel som sätts in i spåret för att öppna kapslingen på E16 och sedan förs nedåt för att lossa frontlocket. En separat detaljbild anger USB Mini-B-kontakten.](../../../../e16/image6.webp)

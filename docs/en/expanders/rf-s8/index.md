@@ -6,7 +6,7 @@
 
 ## Description 
 
-By connecting the RF-S8 transceiver, the *„**FLEXi“ SP3 can work with “S8***” wireless sensors, sirens, and remote controls.
+By connecting the RF-S8 transceiver, the *“**FLEXi” SP3 can work with “S8***” wireless sensors, sirens, and remote controls.
 
 Compatible with the [SP3](../../control-panels/sp3/index.md) security control panel.
 
@@ -242,8 +242,8 @@ After making changes, press **Write [F5]**.
     
     1.  Launch ***TrikdisConfig**.*
     
-    2.  Connect the „FLEXi" SP3 to a computer using a USB Mini-B cable
-        or connect to the „FLEXi" SP3 remotely. Click the
+    2.  Connect the “FLEXi” SP3 to a computer using a USB Mini-B cable
+        or connect to the “FLEXi” SP3 remotely. Click the
         **Read [F4]** button.
     
     3.  In the TrikdisConfig window "**Wireless sensors**", in the
@@ -255,7 +255,7 @@ After making changes, press **Write [F5]**.
 
 All wireless sensors can be linked simultaneously. Insert batteries into the wireless sensors (PIR, magnetic contact, flood detector, smoke detector, siren). **When enrolling sensors, the *RF-S8* module must be at least 1 m from the sensors.**
 
-1.  Make sure that the RF-S8 transceiver is registered with the „FLEXi“ SP3 control panel.
+1.  Make sure that the RF-S8 transceiver is registered with the “FLEXi” SP3 control panel.
 
 2.  Switch on the power supply to the “FLEXi” SP3 control panel.
 

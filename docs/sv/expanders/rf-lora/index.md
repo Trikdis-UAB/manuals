@@ -9,7 +9,7 @@
 Radiotransceivern **RF-LORA** ökar tillsammans med de trådlösa utbyggnadsmodulerna iO-LORA och iO-8-LORA antalet ingångar och utgångar i centralapparaten ”FLEXi” SP3 med hjälp av dubbelriktad radiokommunikation.
 
 
-Kompatibel med centralapparaten [SP3](../../control-panels/sp3/index.md) för inbrottslarm samt styrenheterna för port och dörr [GATOR Cellular](../../gate-controllers/gator/index.md) och [GATOR WiFi](../../gate-controllers/gator-wifi/index.md).
+Kompatibel med centralapparaten [SP3](../../control-panels/sp3/index.md) för inbrottslarm samt styrenheterna för grind och dörr [GATOR Cellular](../../gate-controllers/gator/index.md) och [GATOR WiFi](../../gate-controllers/gator-wifi/index.md).
 Upp till 8 LORA-moduler (iO-LORA, iO-8-LORA, PB-LORA) kan anslutas till centralapparaten ”FLEXi” SP3 med hjälp av radiotransceivern RF-LORA.
 
 ### Funktioner

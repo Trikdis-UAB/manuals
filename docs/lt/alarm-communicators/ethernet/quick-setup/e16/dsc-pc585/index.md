@@ -14,7 +14,7 @@ Trumpi prijungimo ir programavimo žingsniai, skirti prijungti E16 komunikatori�
 
 ## Greitas konfigūravimas su programa *TrikdisConfig*
 
-1. Parsisiųskite **TrikdisConfig** iš [www.trikdis.com](http://www.trikdis.com) ir ją įdiekite.
+1. Parsisiųskite **TrikdisConfig** iš [www.trikdis.com](http://www.trikdis.com) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
 2. Plokščiu atsuktuvu atidarykite E16 korpusą.
 
 ![Atidarykite E16 korpusą](../../../../e16/image6.webp)

@@ -37,15 +37,11 @@ copyrighted documents, so they stay in the private Workspace:
 `Workspace/Accounts/Teletec — Nordics/Swedish manual samples/` (PDFs and extracted text).
 Only the term list and style rules derived from them live here.
 
-## Swedish is hidden until reviewed
+## Launched 2026-12-04
 
-The `sv` pages build and are reachable by URL (`/sv/...`), but:
-
-- the language menu hides Svenska (rule at the end of `docs/stylesheets/base.user.v2.css`),
-- `docs/robots.txt` disallows `/sv/`.
-
-**Launch** = remove both, add a Swedish homepage text to `generate_homepage.py` if not done,
-and check the language switch from an English page that has no Swedish twin yet.
+Erik answered the open terminology questions on 2026-12-04 (all our choices kept except
+*grind* for the GATOR gate). Svenska is in the language menu and `/sv/` is open to search
+engines. Erik said he would also read the pages; apply his comments as they come, glossary first.
 
 ## Images
 

@@ -11,7 +11,8 @@ Checked against the code on 2026-10-28 (manuals main 5433af4).
 - **Google Analytics** (`_ga`, `_ga_*`). Set only after the visitor presses Accept in the
   banner. Analytics.
 - **Chatwoot widget** (chat.trikdis.com). Nothing from Chatwoot loads until the visitor
-  clicks the chat button. The widget then stores a visitor id so the conversation can
+  clicks one of the chat buttons (the corner button, the home page's invitation or a button
+  under a section). The widget then stores a visitor id so the conversation can
   continue. Functional, on request.
 - None from PostHog: it runs with `cookieless_mode: "always"`.
 
@@ -42,7 +43,16 @@ None of the sessionStorage or functional keys leave the browser.
 
 Sent for every visitor, without consent: `$pageview`, `$pageleave`, `file_download`,
 `search` (the settled term; never anything with "@" or 7+ digits in a row, at most 80
-characters), `joy_chat_started` (chat number, language and `via`), and `joy_teaser_eligible`,
-`joy_teaser_shown` and `joy_teaser_action` (the invitation). No search terms or identifiers
-in the joy_ events. The IP address and the full browser string are deleted once the daily
+characters), the chat's path (since 2026-11-29): `joy_cta_shown` (a chat button was on
+screen), `joy_cta_click`, `joy_widget_opened` (with how long it took to load) or
+`joy_widget_failed` (with why), each with where it started (`placement`: launcher, home,
+section, teaser, restored, bubble for Chatwoot's own button, or auto when Chatwoot opens by
+itself to show an unread reply), the page's product, the section for a button under one, the
+language and the device class (mobile or desktop); `joy_chat_started` (chat number,
+language, `via` and device class, sent for the visitor's own message once per chat per page
+load; reports take each chat_id's earliest event as the start. Before 2026-11-29 Joy's replies
+counted too), and `joy_teaser_eligible`, `joy_teaser_shown` and
+`joy_teaser_action` (the invitation). No search terms, typed text or visitor identifiers in
+the joy_ events; the one number is `chat_id` in `joy_chat_started`, the conversation's number
+in Chatwoot, so starts can be counted once and checked against Chatwoot. The IP address and the full browser string are deleted once the daily
 visitor hash is computed. Details: `~/.codex/tool-registry.md`, docs site entry.

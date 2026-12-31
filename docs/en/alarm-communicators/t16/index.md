@@ -334,15 +334,15 @@ The E485 “Ethernet” module is compatible with T16 radio transmitters. The E4
 
 ## Setting parameters with TrikdisConfig software 
 
-1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com/lt) (you can find the program by typing “TrikdisConfig” into the search field) and install it.
+1.  Download the configuration software TrikdisConfig from [www.trikdis.com](http://www.trikdis.com/lt) ([direct download](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) and install it.
 
 2.  Remove the front cover of the T16 using a flat-head screwdriver as shown below:
 
 <img alt="Three drawings show a flat-head screwdriver inserted into the T16 cover notch and pressed downward, the front cover pulled away to the left, and the USB Mini-B socket on the side of the opened unit." src="./image20.webp" style="width:6.208661417322834in;height:1.6456692913385826in" />
 
-1.  Connect the T16 to a computer using a USB Mini-B cable.
+3.  Connect the T16 to a computer using a USB Mini-B cable.
 
-2.  Launch the configuration program TrikdisConfig. The program will automatically recognize the connected device. If required, enter the administrator or installer code in a pop-up window and TrikdisConfig will automatically open the T16 configuration window.
+4.  Launch the configuration program TrikdisConfig. The program will automatically recognize the connected device. If required, enter the administrator or installer code in a pop-up window and TrikdisConfig will automatically open the T16 configuration window.
 
 ### Description of TrikdisConfig status bar 
 

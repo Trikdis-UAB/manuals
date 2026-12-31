@@ -8,7 +8,7 @@
 
 Larmsändaren är avsedd att överföra händelsemeddelanden från centralapparaten till larmcentralen (CMS, Central Monitoring Station) och till appen Protegus2.
 
-Larmsändaren GET med mobil- och Ethernetanslutning kan anslutas direkt till centralapparater från DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange och Honeywell. Larmsändaren kan också anslutas till centralapparaternas telefonuppringare (som stöder protokollet Contact ID överfört med DTMF-toner).
+Larmsändaren GET med mobil- och Ethernetanslutning kan anslutas direkt till centralapparater från DSC, Paradox, UTC Interlogix (CADDX), Texecom, Innerrange och Honeywell. Larmsändaren kan också anslutas till centralapparaternas telefonuppringare (som stöder Contact ID överfört med DTMF-toner eller SIA FSK).
 
 Larmsändaren överför fullständig händelseinformation till larmcentralen.
 
@@ -18,7 +18,7 @@ Larmsändaren fungerar med appen Protegus2. Med Protegus2 kan användarna styra 
 
 **Ansluts till centralapparatens seriella buss, knappsatsbuss eller telefonlinje (TIP/RING).**
 
-DSC-centralapparater kan anslutas till knappsatsbussen och till centralapparatens TIP/RING-plintar samtidigt. Knappsatsbussen används för styrning och för centralapparatens status, och händelserna rapporteras med centralapparatens egna Contact ID-koder.
+DSC-centralapparater kan anslutas till knappsatsbussen och till centralapparatens TIP/RING-plintar samtidigt. Knappsatsbussen används för styrning och för centralapparatens status, och händelserna rapporteras med centralapparatens egna Contact ID- eller SIA-koder.
 
 Skickar händelser till larmcentralens mottagare:
 
@@ -223,7 +223,7 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
 === "TrikdisConfig"
 
-    1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+    1.  Ladda ned konfigurationsprogrammet **TrikdisConfig** från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
     2.  Öppna larmsändarens kapsling med en spårskruvmejsel enligt bilden nedan:
 
@@ -296,9 +296,9 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
     <img alt="Programmet TrikdisConfig, fönstret User reporting, fliken PROTEGUS Cloud, två markerade fält: kryssrutan Enable connection (5) markerad och PROTEGUS Cloud access Code (6) inställd på 123456." src="./image9.webp" style="width:7.086614173228346in;height:1.9606299212598426in" />
 
-    4. Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
+    5. Markera kryssrutan ”**Enable connection”** till Protegus Cloud.
 
-    2.  Ändra ”**PROTEGUS Cloud access Code”** för inloggning i Protegus2 om användarna ska uppmanas att ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456).
+    6.  Ändra ”**PROTEGUS Cloud access Code”** för inloggning i Protegus2 om användarna ska uppmanas att ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456).
 
     **I fönstret ”Network settings”:**
 
@@ -306,17 +306,17 @@ Du kan göra inställningarna i Protegus-appen eller i TrikdisConfig. Varje avsn
 
     Dessa inställningar måste göras om larmsändaren är ansluten till ett LAN.
 
-    3. Markera kryssrutan ”**Use DHCP”** så att larmsändaren automatiskt läser datornätverkets inställningar (nätmask, gateway) och tilldelas en IP-adress.
+    7. Markera kryssrutan ”**Use DHCP”** så att larmsändaren automatiskt läser datornätverkets inställningar (nätmask, gateway) och tilldelas en IP-adress.
 
     <img alt="Programmet TrikdisConfig, fönstret Network settings, fliken SIM1, fyra markerade fält: SIM card PIN (8) inställd på 1111, APN (9) inställd på ”internet”, DNS 1 (10) och DNS 2 (11) lämnade tomma." src="./image11.webp" style="width:7.086614173228346in;height:2.9173228346456694in" />
 
     Dessa inställningar måste göras om ett SIM-kort (eller två SIM-kort) är isatt i larmsändaren.
 
-    4. Ange PIN-koden i ”**SIM card PIN”**.
+    8. Ange PIN-koden i ”**SIM card PIN”**.
 
-    2.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
+    9.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-    3.  **DNS1, DNS2**: Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+    10.  **DNS1, DNS2**: Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
     **I fönstret ”CMS reporting”:**
 
@@ -473,13 +473,13 @@ Anslut larmsändaren till centralapparaten enligt något av kopplingsschemana ne
 <img class="wiring-diagram" alt="Kopplingsschema: DSC-centralapparatens knappsatsbuss till GET. RED till +DC (+12V), BLK till -DC, YEL till CLK, GRN till DATA." src="./wiring-dsc.webp" width="503" height="516" />
 
 !!! note "Obs!"
-    Enbart med knappsatsbussen får larmsändaren sektionernas allmänna tillstånd från centralapparaten och kan inte avgöra sektionstypen (brand, inbrott, vattenläckage osv.). Alla larm rapporteras som ett allmänt larm, Contact ID E130, och en del larmcentraler hanterar dessa händelser på ett annat sätt än den sektionstyp som faktiskt löstes ut. För att rapportera händelser med centralapparatens egna Contact ID-koder (till exempel E110 för brandlarm), anslut även TIP/RING-plintarna, se 3.3.1.2.
+    Enbart med knappsatsbussen får larmsändaren sektionernas allmänna tillstånd från centralapparaten och kan inte avgöra sektionstypen (brand, inbrott, vattenläckage osv.). Alla larm rapporteras som ett allmänt larm, Contact ID E130, och en del larmcentraler hanterar dessa händelser på ett annat sätt än den sektionstyp som faktiskt löstes ut. För att rapportera händelser med centralapparatens egna Contact ID- eller SIA-koder (till exempel E110 för brandlarm), anslut även TIP/RING-plintarna, se 3.3.1.2.
 
 ##### Knappsatsbuss och TIP/RING
 
 <img class="wiring-diagram" alt="Kopplingsschema: DSC-centralapparat till GET. Knappsatsbuss: RED till +DC (+12V), BLK till -DC, YEL till CLK, GRN till DATA. Plintar för telefonuppringare: centralapparatens TIP till GET TIP, centralapparatens RING till GET RING." src="./wiring-dsc-tip-ring.webp" width="650" height="547" />
 
-Knappsatsbussen används för styrning och för centralapparatens status: fjärrstyrd tillkoppling/frånkoppling samt tillstånd för områden och sektioner. Händelserna rapporteras via centralapparatens uppringare som är ansluten till TIP/RING-plintarna, så de skickas med centralapparatens egna Contact ID-koder. Händelser från knappsatsbussen skickas inte en andra gång så länge TIP/RING används.
+Knappsatsbussen används för styrning och för centralapparatens status: fjärrstyrd tillkoppling/frånkoppling samt tillstånd för områden och sektioner. Händelserna rapporteras via centralapparatens uppringare som är ansluten till TIP/RING-plintarna, så de skickas med centralapparatens egna Contact ID- eller SIA-koder. Händelser från knappsatsbussen skickas inte en andra gång så länge TIP/RING används.
 
 När du ansluter larmsändaren både till knappsatsbussen och till centralapparatens TIP/RING-plintar måste du göra följande inställningar för GET-larmsändaren i fönstret ”**Panel settings**”:
 

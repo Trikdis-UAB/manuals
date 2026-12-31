@@ -15,7 +15,7 @@
 
 ## Быстрая настройка с программой *TrikdisConfig*
 
-1. Загрузите **TrikdisConfig** со страницы [www.trikdis.com](http://www.trikdis.com) и установите программу.
+1. Загрузите **TrikdisConfig** со страницы [www.trikdis.com](http://www.trikdis.com) ([прямая ссылка](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) и установите программу.
 2. Плоской отверткой откройте корпус E16T.
 
 ![Откройте корпус E16T](../../../e16t/image5.webp)

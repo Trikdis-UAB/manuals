@@ -206,17 +206,17 @@ Dirba su „Protegus2“ programėle:
 
 ## Greitas konfigūravimas su programa *TrikdisConfig*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) (programą rasite paieškos lauke surinkę „TrikdisConfig“), ir ją įdiekite*.*
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)), ir ją įdiekite*.*
 
 2.  Plokščiu atsuktuvu nuimkite CG17 dangtelį kaip parodyta žemiau:
 
 <img alt="Trys brėžinio žingsniai: plokščiu atsuktuvu atveriamas CG17 korpuso šonas ir apačia, tada stambesniu vaizdu parodyta vidinės USB Mini-B jungties vieta." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Su USB Mini-B kabeliu sujunkite CG17 su kompiuteriu.
+3.  Su USB Mini-B kabeliu sujunkite CG17 su kompiuteriu.
 
-2.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys CG17 konfigūravimo langą.
+4.  Paleiskite TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir atidarys CG17 konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas CG17 veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas CG17 veikimo parametrų reikšmes. Jei atsivers administratoriaus arba instaliatoriaus kodo įvedimo reikalavimo langelis, įveskite 6 skaitmenų kodą.
 
 Žemiau aprašome nustatymus, kuriuos reikia pakeisti, kad CG17 pradėtų siųsti pranešimus į Stebėjimo pultą ir kad apsaugos centralę būtų galima valdyti su Protegus2 programėle.
 
@@ -469,19 +469,19 @@ Kuro jutiklį „STRELA S485“ (http://strela-fls.com/products/fuel_level_sens
 
 <img alt="DUTConfig 3.7.2 jutiklio konfigūravimo langas su jutiklio parametrais ir Omnicomm nustatymais. Meniu „View“, kuriame pasirinkta „Standart“, ir žalias mygtukas „Connect“ išskirti numeruotomis žymomis „3“ ir „4“." src="./image29.webp" style="width:5.917322834645669in;height:2.4015748031496065in" />
 
-3. Kai kuro jutiklis prisijungia prie DUTConfig atsiranda langas **Connection: ON**.
+5. Kai kuro jutiklis prisijungia prie DUTConfig atsiranda langas **Connection: ON**.
 
     <img alt="DUTConfig pagrindinis langas: žalias indikatorius „Connection: on“ ir mygtukas „Edit“ apibrėžti raudonai ir pažymėti skaičiais 5 ir 6." src="./image30.webp" style="width:6.244094488188976in;height:2.4015748031496065in" />
 
-2.  Paspauskite mygtuką „**Edit**“ ir kalibruokite jutiklį su pilno ir tuščio kuro bako parinktimis.
+6.  Paspauskite mygtuką „**Edit**“ ir kalibruokite jutiklį su pilno ir tuščio kuro bako parinktimis.
 
-3.  Kalibravimas realiomis sąlygomis: a) Pilnas kuro bakas ir jutiklis yra degalų bake – nuspauskite mygtuką „**Full tank**“; b) Tuščias kuro bakas, kai jutiklis yra ištrauktas iš kuro bako – nuspauskite mygtuką „**Empty tank**“**.**
+7.  Kalibravimas realiomis sąlygomis: a) Pilnas kuro bakas ir jutiklis yra degalų bake – nuspauskite mygtuką „**Full tank**“; b) Tuščias kuro bakas, kai jutiklis yra ištrauktas iš kuro bako – nuspauskite mygtuką „**Empty tank**“**.**
 
-4.  Paspauskite „**OK**“ mygtuką, kad reikšmės būtų įrašytos.
+8.  Paspauskite „**OK**“ mygtuką, kad reikšmės būtų įrašytos.
 
     <img alt="DUTConfig langas: mygtukai „Empty tank“, „Full tank“ ir „OK“ apibrėžti raudonai ir pažymėti skaičiais 7 ir 8." src="./image31.webp" style="width:5.925196850393701in;height:2.4015748031496065in" />
 
-5.  Perjungti „**View**“ režimą į „**Extended**“.
+9.  Perjungti „**View**“ režimą į „**Extended**“.
 
 <img alt="DUTConfig langas su atvertu meniu „View“, kuriame matomos parinktys „Standart“ ir „Extended“. „Extended“ apibrėžta raudonai ir pažymėta skaičiumi 9." src="./image32.webp" style="width:5.917322834645669in;height:2.393700787401575in" />
 
@@ -594,17 +594,17 @@ Atlikus pakeitimus nuspauskite **Įrašyti [F5]**. Palaukite, kol bus atlikti a
 
 ## Veikimo parametrų nustatymas su programa *TrikdisConfig*
 
-1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt)/ (programą rasite paieškos lauke surinkę „TrikdisConfig“) ir ją įdiekite.
+1.  Parsisiųskite konfigūravimo programą TrikdisConfig iš [www.trikdis.com/lt](http://www.trikdis.com/lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) ir ją įdiekite.
 
 2.  Plokščiu atsuktuvu nuimkite CG17 dangtelį kaip parodyta žemiau:
 
 <img alt="Trys brėžinio žingsniai: plokščiu atsuktuvu atveriamas CG17 korpuso šonas ir apačia, tada stambesniu vaizdu parodyta vidinės USB Mini-B jungties vieta." src="./image6.webp" style="width:6.0236220472440944in;height:1.594488188976378in" />
 
-1.  Su USB Mini-B kabeliu prijunkite CG17 prie kompiuterio.
+3.  Su USB Mini-B kabeliu prijunkite CG17 prie kompiuterio.
 
-2.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir automatiškai atidarys CG17 konfigūravimo langą.
+4.  Paleiskite konfigūravimo programą TrikdisConfig. Programa automatiškai atpažins prijungtą gaminį ir automatiškai atidarys CG17 konfigūravimo langą.
 
-3.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas CG17 veikimo parametrų reikšmes. Jei reikalaujama, įveskite *administratoriaus* arba *instaliuotojo* kodą iššokančiame langelyje.
+5.  Spustelkite programos mygtuką **Skaityti [F4]**, kad ji pateiktų esamas CG17 veikimo parametrų reikšmes. Jei reikalaujama, įveskite *administratoriaus* arba *instaliuotojo* kodą iššokančiame langelyje.
 
 ### TrikdisConfig būklės juostos aprašymas
 
@@ -828,7 +828,8 @@ Kontaktinių raktų registravimas su skaitytuvu TM17.
 
 5.  Norint ištrinti visus raktus (ir pagrindinį), reikia palaikyti **„Pagrindinį raktą“** priglaudus prie skaitytuvo ne trumpiau 20 s.
 
-    Kontaktinių raktų registravimas su iButton raktų skaitytuvu.
+Kontaktinių raktų registravimas su iButton raktų skaitytuvu.
+
 1.  Jei „iButton raktai“ sąrašas tuščias, pirmas priregistruotas raktas įrašomas į pirmąją sąrašo eilutę ir jam priskiriama „**Pagrindinio rakto“** funkcija.
 
 2.  Norint įjungti kontaktinių raktų registravimo režimą, reikia „**Pagrindinį raktą**“ priglausti prie raktų skaitytuvo ir palaikyti jį ne trumpiau nei 10 sekundžių.
@@ -1539,6 +1540,7 @@ Su Protegus2 vartotojai galės valdyti savo signalizaciją nuotoliniu būdu. Jie
         <img src="./protegus-ios.webp" alt="Download on the App Store" style="height:50px;">
       </a>
     </div>
+
 2. Prisijunkite savo vartotojo vardu ir slaptažodžiu arba registruokitės ir susikurkite naują paskyrą.
 
 2.  Paspauskite „Pridėti sistemą“ ir įveskite *CG17* „Unikalus ID“ numerį. Šį numerį rasite ant gaminio arba pakuotės lipduko.
@@ -1577,29 +1579,29 @@ Paleiskite Protegus2 programėlę telefone. Prisijunkite savo vartotojo vardu ir
 
 <img alt="Protegus2 programėlės CG17 pagrindinis ekranas. Raudonu rėmeliu pažymėta viršutiniame dešiniajame kampe esanti trijų taškų meniu piktograma." src="./image82.webp" style="width:2.7559055118110236in;height:2.421259842519685in" />
 
-1.  Nuspauskite „Sistemos konfigūracija“.
+2.  Nuspauskite „Sistemos konfigūracija“.
 
 <img alt="Protegus2 programėlės CG17 pagrindiniame ekrane atvertas trijų taškų meniu. Raudonu rėmeliu pažymėtas punktas 'Sistemos konfigūracija'." src="./image83.webp" style="width:2.7559055118110236in;height:2.421259842519685in" />
 
-2. Nuspauskite „**Vartotojai**“.
+3. Nuspauskite „**Vartotojai**“.
 
 <img alt="Protegus2 programėlės ekranas 'Konfigūruoti CG17'. Nustatymų sąrašo apačioje raudonu rėmeliu pažymėtas punktas 'Vartotojai'." src="./image84.webp" style="width:2.7559055118110236in;height:4.618110236220472in" />
 
-3. Nuspauskite „**Pridėti naują vartotoją**“.
+4. Nuspauskite „**Pridėti naują vartotoją**“.
 
 <img alt="Protegus2 programėlės ekranas 'Vartotojai'. Po savininko ir įrenginio administratorių sąrašais raudonu rėmeliu pažymėtas rožinis pridėjimo mygtukas su pliuso ženklu." src="./image85.webp" style="width:2.7559055118110236in;height:3.2440944881889764in" />
 
-4. Įveskite vartotojo el. pašto adresą arba vartotojo vardą.
+5. Įveskite vartotojo el. pašto adresą arba vartotojo vardą.
 
-2.  Įveskite vartotojo telefono numerį.
+6.  Įveskite vartotojo telefono numerį.
 
-3.  Įveskite kodą.
+7.  Įveskite kodą.
 
-4.  Pažymėkite sritį, kurią valdys vartotojas.
+8.  Pažymėkite sritį, kurią valdys vartotojas.
 
-5.  Pažymėkite PGM išėjimą, kurį valdys vartotojas.
+9.  Pažymėkite PGM išėjimą, kurį valdys vartotojas.
 
-6.  Nuspauskite „**Pridėti vartotoją**“.
+10.  Nuspauskite „**Pridėti vartotoją**“.
 
 <img alt="Protegus2 programėlės ekranas 'Pridėti naują vartotoją'. Pažymėti užpildyti laukai 'Vardas/el. paštas', 'Telefono numeris' ir 'Kodas', įjungtas srities Area '1' valdymo jungiklis ir mygtukas 'Pridėti vartotoją'. Įvykių peržiūra bei zonų išjungimas leidžiami, vartotojų sąrašo redagavimas ir išplėstinių nustatymų peržiūra išjungti." src="./image86.webp" style="width:2.7559055118110236in;height:5.122047244094488in" />
 
@@ -1736,7 +1738,7 @@ Išėjimų OUT ir signalizacijos sričių valdymas skambučiu:
     
     4.  Prisiregistravęs prie tinklo („**NETWORK**" LED šviečia žaliai ir
         mirksi geltonai).
-1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt)
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV))
 
 2.  Įsitikinkite, kad valdiklis yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus2.
 
@@ -1752,7 +1754,7 @@ Išėjimų OUT ir signalizacijos sričių valdymas skambučiu:
 
 ### Nuotolinis valdymas su TrikdisConfig
 
-1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt)
+1.  Parsisiųskite programą TrikdisConfig iš [www.trikdis.lt](http://www.trikdis.lt) ([tiesioginė nuoroda](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV))
 
 2.  Įsitikinkite, kad valdiklis yra prisijungęs prie interneto ir jam įjungtas ryšys su Protegus2.
 
@@ -1760,23 +1762,23 @@ Išėjimų OUT ir signalizacijos sričių valdymas skambučiu:
 
 <img alt="TrikdisConfig lango skiltyje Nuotolinė prieiga raudonai pažymėtas užpildytas laukas Unikalus ID ir mygtukas Valdymas." src="./image89.webp" style="width:7.086614173228346in;height:2.3897637795275593in" />
 
-1.  Spauskite „**Valdymas**“.
+4.  Spauskite „**Valdymas**“.
 
-2.  Įveskite savitarnos kodą (gamyklinis – 123456) ir nuspauskite mygtuką „**Gerai**“.
+5.  Įveskite savitarnos kodą (gamyklinis – 123456) ir nuspauskite mygtuką „**Gerai**“.
 
 <img alt="TrikdisConfig lange atvertas dialogas Prieiga. Raudonai pažymėti užmaskuoto Savitarnos kodo įvedimo laukas ir mygtukas Gerai." src="./image90.webp" style="width:7.086614173228346in;height:2.3897637795275593in" />
 
-3. Atsivers nuotolinio valdymo langas, kuriame galima valdyti apsaugos centralės „**Sritis**“, stebėti „**Zonų“** būsenas, valdyti „**PGM išėjimus**“, stebėti „**Temperatūrą**“.
+6. Atsivers nuotolinio valdymo langas, kuriame galima valdyti apsaugos centralės „**Sritis**“, stebėti „**Zonų“** būsenas, valdyti „**PGM išėjimus**“, stebėti „**Temperatūrą**“.
 
-2.  Skirtukas „**Sritys**“**.** Nuspauskite mygtuką „**Saugoti**“ (arba „**Nesaugoti**“) ir įveskite vartotojo kodą ir apsaugos centralės sritis bus užrakinta (arba atrakinta).
+7.  Skirtukas „**Sritys**“**.** Nuspauskite mygtuką „**Saugoti**“ (arba „**Nesaugoti**“) ir įveskite vartotojo kodą ir apsaugos centralės sritis bus užrakinta (arba atrakinta).
 
 <img alt="Langas „CG17 nuotolinis valdymas“, skirtukas „Sritys“. Išvardytos aštuonios sritys, jų būsena „Saugoma“ arba „Nesaugoma“ ir kiekvienos srities mygtukai „Saugoti“ bei „Nesaugoti“." src="./image91.webp" style="width:7.086614173228346in;height:3.7283464566929134in" />
 
-3. Skirtukas „**Zonos**“. Šiame lange matomos zonų būsenos. Galima įjungti zonos apėjimą (Bypass).
+8. Skirtukas „**Zonos**“. Šiame lange matomos zonų būsenos. Galima įjungti zonos apėjimą (Bypass).
 
 <img alt="CG17 nuotolinio valdymo langas, skirtukas Zonos. Rodomos aštuonios zonos: visų būsena Nepažeista; pirmųjų dviejų apėjimas Išjungta ir mygtukas Įjungti, kitų šešių mygtukas Išjungti." src="./image92.webp" style="width:7.086614173228346in;height:3.925196850393701in" />
 
-4. Skirtukas „**PGM išėjimai**“. Šiame lange galima valdyti PGM išėjimus, kuriems nustatytas režimas „**Nuotolinis valdymas**“**.**
+9. Skirtukas „**PGM išėjimai**“. Šiame lange galima valdyti PGM išėjimus, kuriems nustatytas režimas „**Nuotolinis valdymas**“**.**
 
 <img alt="CG17 nuotolinio valdymo langas, skirtukas PGM išėjimai. PGM10 būsena išjungta, mygtukas Įjungti; PGM12 būsena įjungta, mygtukas Išjungti. Abiejų laukelyje Impulso trukmė įrašyta 0 s; pastaba nurodo, kad tada išėjimas veiks lygio režimu." src="./image93.webp" style="width:7.086614173228346in;height:3.47244094488189in" />
 

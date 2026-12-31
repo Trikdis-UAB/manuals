@@ -143,7 +143,7 @@ Skickar händelser till larmcentralens mottagare:
     Beställ nödvändiga komponenter separat från din lokala distributör.
 ## Snabbkonfiguration med programmet *TrikdisConfig* 
 
-1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) (skriv ”TrikdisConfig” i sökfältet) och installera det.
+1.  Ladda ned konfigurationsprogrammet TrikdisConfig från [www.trikdis.com](http://www.trikdis.com) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) och installera det.
 
 2.  Öppna E16T:s kapsling med en spårskruvmejsel enligt bilden nedan:
 
@@ -413,7 +413,7 @@ Följ anvisningarna nedan om centralapparaten ska styras med en PGM-utgång på 
 
     3.  E16T är ansluten till internet (LAN-kabeln är ansluten).
         Lysdioden ”NETWORK” lyser grönt när det finns en anslutning.
-1.  Ladda ned TrikdisConfig från [www.trikdis.lt](http://www.trikdis.lt).
+1.  Ladda ned TrikdisConfig från [www.trikdis.lt](http://www.trikdis.lt) ([direktlänk](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Kontrollera att larmsändaren E16T är ansluten till internet och att tjänsten Protegus är aktiverad.
 

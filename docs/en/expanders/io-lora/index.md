@@ -76,7 +76,7 @@ Connection:
 | D0              | Not used                                                  |
 | D1              | Not used                                                  |
 | +5V             | Positive 5 V power terminal for "**1-Wire**" devices      |
-| 1Wire /​ OUT wgd | "**1-Wire**" data bus terminal („**OUT wgd**“ – not used) |
+| 1Wire /​ OUT wgd | "**1-Wire**" data bus terminal (“**OUT wgd**” – not used) |
 | COM             | Common negative terminal                                  |
 | IN1             | 1 input, of selectable type NO, NC (factory setting: NO)  |
 | NC              | Relay terminal NC                                         |
@@ -132,7 +132,7 @@ iO-LORA has one input. Input type can be set: NC, NO.
 
 ### Schematic for connecting a temperature sensor 
 
-Temperature sensors should be connected according to the given schematic. Maxim®/Dallas® DS18S20, DS18B20 temperature sensor (1 pcs.) can be connected to the *iO-LORA* wireless expander. If a wire longer than 0,5 meters is used to connect a temperature sensor, we recommend using twisted pair cable (UTP4x2x0,5 or STP4x2x0,5). The „+5V” terminal on the board is for supplying devices connected to the "1-Wire" data bus with 5 V DC voltage.
+Temperature sensors should be connected according to the given schematic. Maxim®/Dallas® DS18S20, DS18B20 temperature sensor (1 pcs.) can be connected to the *iO-LORA* wireless expander. If a wire longer than 0,5 meters is used to connect a temperature sensor, we recommend using twisted pair cable (UTP4x2x0,5 or STP4x2x0,5). The “+5V” terminal on the board is for supplying devices connected to the "1-Wire" data bus with 5 V DC voltage.
 
 <img alt="Wiring diagram: iO-LORA to DS18B20 temperature sensor. Red wire: +5V to +Vdd. Yellow wire: 1 Wire to DQ. Black wire: C to GND." src="./image10.webp" style="display: block; margin: 1rem auto; max-width: 480px; height: auto;" />
 
