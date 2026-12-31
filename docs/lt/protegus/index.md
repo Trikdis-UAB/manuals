@@ -12,7 +12,7 @@ Kai kurie programėlės mygtukai ir pranešimai dar neišversti į lietuvių kal
 
     --8<-- "lt/faq/index.md:protegus-incorrect-keypad-code-body"
 
-??? question "Apribojau, ką gali keisti montuotojas, bet Protegus programėlėje vis tiek galima keisti visus nustatymus. Kodėl?"
+??? question "Apribojau, ką gali keisti montuotojas, bet Protegus programėlėje vis tiek galiu keisti visus nustatymus. Kodėl?"
 
     --8<-- "lt/faq/index.md:protegus-installer-restrictions-body"
 
@@ -57,7 +57,7 @@ Jei jus pakvietė sistemos savininkas, naudokite kvietimo el. laiške esančią 
     ![Protegus programėlės langas „Prisijungti“ su užrašu „Norėdami prisijungti, įveskite savo paskyros el. pašto adresą.“: pasirinktas regionas Europe v2, tuščias el. pašto adreso laukas, mygtukas „Toliau“ ir nuoroda „Atgal“; žemiau „Jungtis su Google“, „Pamiršau slaptažodį“, „Registruokite vartotoją“, „Užregistruokite įmonės paskyrą“ ir „Pagalba“.](./protegus-app/protegus-login-email-phone.webp){ .trik-mob-img }
 
 2. Įveskite slaptažodį ir paspauskite **Prisijungti**. Jei registravotės su „Google“ arba „Apple“ paskyra, spauskite **Jungtis su Google** arba **Jungtis su Apple**.
-3. Jei įjungta dviejų lygių autorizacija, įveskite 6 skaitmenų kodą iš autentifikavimo programėlės. Kad šiame telefone kodo nebereikėtų įvesti 30 dienų, pažymėkite **Remember this device for 30 days**.
+3. Jei įjungta dviejų lygių autorizacija, įveskite 6 skaitmenų kodą iš autentifikavimo programėlės. Kad šiame telefone kodo nebereikėtų įvesti 30 dienų, pažymėkite **Remember this device for 30 days** (prisiminti šį įrenginį 30 dienų).
 
 Prisijungus atsiveria sistema, kuria naudojotės paskutinį kartą.
 
@@ -93,7 +93,7 @@ Telefonas įsimena visas paskyras, kuriomis jame prisijungta. Jos rodomos lange 
 
 ### „Face ID“ arba piršto atspaudas
 
-Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį prisijungimą: **Log in faster next time?** Jį įjungti arba išjungti galima ir lange **Profilis** (**Face ID login** arba atitinkamas piršto atspaudo jungiklis). Įjungus **Require biometric auth. on every app activation**, veido arba piršto atspaudo prašoma kaskart atveriant programėlę.
+Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį prisijungimą: **Log in faster next time?** (kitą kartą prisijungti greičiau?). Jį įjungti arba išjungti galima ir lange **Profilis** (jungiklis **Face ID login** – prisijungimas veidu – arba atitinkamas piršto atspaudo jungiklis). Įjungus **Require biometric auth. on every app activation** (tapatybę patvirtinti kaskart atveriant programėlę), veido arba piršto atspaudo prašoma kaskart atveriant programėlę.
 
 Šis prisijungimo būdas išsijungia, kai atsijungiate, pakeičiate arba iš naujo nustatote slaptažodį ir kai išjungiate dviejų lygių autorizaciją. Jei programėlė rašo „Biometric login is no longer valid. Please log in with your password.“ (prisijungimas veidu arba piršto atspaudu nebegalioja, prisijunkite su slaptažodžiu), vieną kartą prisijunkite su slaptažodžiu ir įjunkite jį iš naujo.
 
@@ -111,7 +111,7 @@ Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį p
 
 **Profilis → Keisti slaptažodį**: įveskite dabartinį ir naują slaptažodžius. Pakeitus slaptažodį, programėlė jus atjungia.
 
-**Profilis → Panaikinti profilį**: paskyra ištrinama visam laikui. Kartu ištrinamos ir jums priklausančios sistemos, tad kiti jų vartotojai prie jų nebeprieis.
+**Profilis → Panaikinti profilį**: paskyra ištrinama visam laikui. Kartu ištrinamos ir jums priklausančios sistemos, todėl jų neteks ir kiti tų sistemų vartotojai.
 
 <span id="get-a-system"></span>
 
@@ -123,13 +123,13 @@ Sistema jūsų Protegus programėlėje atsiranda vienu iš trijų būdų:
 - **Sistemą perdavė jums:** montuotojas perdavė jums sistemos nuosavybę.
 - **Sistemą pridedate patys:** pridedate naują įrenginį pagal jo unikalų ID.
 
-Jei sistemą įrengė montuotojas, patys jos nepridėkite. Paprašykite, kad montuotojas jus pakviestų arba perduotų sistemą jums.
+Jei sistemą įrengė montuotojas, jos iš naujo nepridėkite. Paprašykite, kad montuotojas jus pakviestų arba perduotų sistemą jums.
 
 <span id="invited"></span>
 
 ### Jus pakvietė į sistemą
 
-Sistemos savininkas arba vartotojas, kuriam leista redaguoti vartotojų sąrašą, prideda jus pagal el. pašto adresą (**Nustatymai → Vartotojai → +**). Jis taip pat parenka, ką galėsite daryti: valdyti sritis ir išėjimus, matyti įvykius, apeiti zonas ir pan.
+Sistemos savininkas arba vartotojas, kuriam leista redaguoti vartotojų sąrašą, prideda jus pagal el. pašto adresą (**Nustatymai → Vartotojai → +**). Savininkas taip pat nustato, ką galėsite daryti: valdyti sritis ir išėjimus, matyti įvykius, apeiti zonas ir pan.
 
 - **Protegus programėle dar nesinaudojate:** gausite el. laišką su nuoroda. Atverkite ją per 7 dienas, languose **Sukurkite slaptažodį** ir **Įveskite savo vardą** įrašykite slaptažodį ir vardą. Sistema jau bus jūsų programėlėje.
 - **Jau turite paskyrą:** prisijunkite kaip įprastai. Sistema jūsų paskyroje atsiranda iš karto, kai savininkas jus išsaugo kaip vartotoją.
@@ -201,7 +201,7 @@ Kai įrenginys neatsako, programėlė atveria langą **Patikrinkite įrenginį**
 2. Ar įrenginio indikatorius **POWER** nuolat šviečia žaliai.
 3. Ką rodo indikatorius **NETWORK**.
 
-![Protegus programėlės langas „Patikrinkite įrenginį“: „Įrenginys neprisijungęs“, unikalus ID 123456789012345, trys patikrinimai, mygtukas „Kartoti“, tada „ARBA“ ir du mygtukai „Pradėkite „WiFi“ konfigūravimą“ įrenginiams WP17 ir SP3, apačioje „Atšaukti“.](./protegus-app/get-add-system-offline-phone.webp){ .trik-mob-img }
+![Protegus programėlės langas „Patikrinkite įrenginį“: „Įrenginys neprisijungęs“, unikalus ID 123456789012345, trys patikrinimai, mygtukas „Kartoti“, tada „ARBA“ ir du „WiFi“ konfigūravimo mygtukai – įrenginiams WP17 ir SP3, apačioje „Atšaukti“.](./protegus-app/get-add-system-offline-phone.webp){ .trik-mob-img }
 
 Tada paspauskite **Kartoti**. „Wi-Fi“ įrenginį, pvz., FLEXi SP3, telefonu galima čia pat prijungti prie „Wi-Fi“ tinklo: paspauskite **Pradėkite „WiFi“ konfigūravimą**.
 
@@ -225,13 +225,13 @@ Tada paspauskite **Kartoti**. „Wi-Fi“ įrenginį, pvz., FLEXi SP3, telefonu 
 
 Protegus veikia atskirais regionais: **Europe v2**, **North America v2** ir **Asia v2**. **Europe v1** yra senoji Protegus. Įrenginys vienu metu veikia tik viename iš jų. Jei jūsų įrenginys prijungtas prie kito regiono, programėlė tai nustato, kai jį pridedate:
 
-- **Ten sistema priklauso jums ir el. pašto adresas tas pats.** Jei programėlė atveria langą **Perleisti įrenginį**, patikrinkite regioną po užrašu „Šiuo metu jūsų įrenginys veikia“ ir sistemą po užrašu „Tai yra veikianti sistema“, tada paspauskite **Perduoti** ir pridėkite įrenginį kaip naują sistemą. Įrenginį perkėlus, senoji sistema nustoja veikti.
-- **Ten sistema priklauso jums, bet kitu el. pašto adresu.** Prisijunkite prie Protegus2 tuo adresu regione, kuriame norite naudoti įrenginį, ir pridėkite įrenginį. Jei paskyros tuo adresu ten neturite, ją sukurkite.
+- **Ten sistema priklauso jums ir el. pašto adresas tas pats.** Jei programėlė atveria langą **Perleisti įrenginį**, patikrinkite regioną po užrašu „Šiuo metu jūsų įrenginys veikia“ ir sistemą po užrašu „Tai yra veikianti sistema“, tada paspauskite **Perduoti** ir užbaikite naujos sistemos pridėjimą. Įrenginį perkėlus, senoji sistema nustoja veikti.
+- **Ten sistema priklauso jums, bet užregistruota kitu jūsų el. pašto adresu.** Prisijunkite prie Protegus2 tuo adresu regione, kuriame norite naudoti įrenginį, ir pridėkite įrenginį. Jei paskyros tuo adresu ten neturite, ją sukurkite.
 - **Ten sistema priklauso kitam asmeniui.** Programėlė rašo „Only the owner of that system can move it here.“ (perkelti gali tik tos sistemos savininkas). Paprašykite savininko ten ištrinti sistemą ir pridėkite įrenginį dar kartą. Tas pats pranešimas rodomas, kai sistema savininko neturi ir liko įmonei: tada kreipkitės į įmonę.
 - **Ten įrenginys nepriskirtas jokiai sistemai.** Pridedant programėlė pati bando jį perkelti. Įrenginys turi būti prisijungęs, o jo programinė įranga – palaikyti perkėlimą.
 - **„… negalime jo perkelti čia dėl nepalaikomos programinės įrangos versijos“.** Jei įrenginiui yra naujesnė programinė įranga, atnaujinkite ją, kaip aprašyta įrenginio instrukcijoje, ir pridėkite įrenginį dar kartą. Jei naujesnės nėra arba pranešimas kartojasi, [parašykite techninei pagalbai](#support-ticket).
 
-Jei jūsų turima sistema neprisijungusi, o Protegus jos įrenginį randa veikiantį kitame regione, pagrindiniame ekrane klausiama: „Jūsų įrenginys yra kitame regione, ar norėtumėte perkelti jį į esamą regioną?“ Paspauskite **Taip**, jei įrenginį norite naudoti čia. Programėlė iki minutės laukia, kol sistema prisijungs. Jei perkelti nepavyksta, pabandykite vėliau arba [parašykite techninei pagalbai](#support-ticket).
+Jei jūsų turima sistema neprisijungusi, o Protegus randa, kad jos įrenginys prisijungęs kitame regione, pagrindiniame ekrane klausiama: „Jūsų įrenginys yra kitame regione, ar norėtumėte perkelti jį į esamą regioną?“ Paspauskite **Taip**, jei įrenginį norite naudoti čia. Programėlė iki minutės laukia, kol sistema prisijungs. Jei perkelti nepavyksta, pabandykite vėliau arba [parašykite techninei pagalbai](#support-ticket).
 
 <span id="home-screen"></span>
 
@@ -257,7 +257,7 @@ Norėdami atnaujinti ekraną, traukite jį žemyn, kol pasirodys „Atleiskite, 
 
 Atverkite meniu (☰). Po atverta sistema išvardytos kitos jūsų sistemos; paspauskite tą, kurią norite atverti. Jei sąrašo nematyti, paspauskite atvertos sistemos pavadinimą.
 
-![Protegus programėlės šoninis meniu, kaip jį mato paprastas vartotojas: „Pavyzdinis savininkas“; „Skydelis“; „Pridėti sistemą“; sistemų sąrašas su atverta sistema „Pavyzdinė sistema“ ir sistema „Sodyba“, prie kurios rodoma atrakinta spyna; toliau „Įvykiai“, „Vartotojai“, „Nustatymai“ ir „Mano kameros“; apačioje „Įrenginio konfigūracija“, „Pagalba“ ir „Aplikacijos nustatymai“.](./protegus-app/protegus-menu-general-phone.webp){ .trik-mob-img }
+![Protegus programėlės šoninis meniu, kaip jį mato paprastas vartotojas: „Pavyzdinis savininkas“ su žyma „GENERAL USER“; „Skydelis“; „Pridėti sistemą“; sistemų sąrašas su atverta sistema „Pavyzdinė sistema“ ir sistema „Sodyba“, prie kurios rodoma atrakinta spyna; toliau „Įvykiai“, „Vartotojai“, „Nustatymai“ ir „Mano kameros“; apačioje „Įrenginio konfigūracija“, „Pagalba“ ir „Aplikacijos nustatymai“.](./protegus-app/protegus-menu-general-phone.webp){ .trik-mob-img }
 
 Jei sistema turi vieną sritį, jos būsena matoma sistemos ženkle. Paspauskite ženklą, ir pasirodys mygtukai **Įjungti** ir **Išjungti** (jei centralė palaiko – ir **Dienos** bei **Nakties**).
 
@@ -314,7 +314,7 @@ Mygtukai yra **Įjungti**, **Išjungti**, **Dienos** ir **Nakties**. DSC central
 
     ![Protegus programėlės srities „Garažas“ langas: mygtukai „Nakties“, „Įjungti“, „Išjungti“ ir „Dienos“, eilutė „Zonų būsenos“ ir šiandienos įvykiai: „Sritis išjungta“ 17:18 ir „Sritis įjungta“ 07:42, po jais mygtukas „Daugiau“.](./protegus-app/protegus-area-view-phone.webp){ .trik-mob-img }
 
-2. Jei programėlė prašo kodo (**Įveskite klaviatūros kodą**), įveskite vartotojo kodą, kurį centralė priima šiai sričiai, ir paspauskite žalią rodyklę. Kad kitą kartą kodo vesti nereikėtų, prieš tai pažymėkite **Įsiminti**.
+2. Jei programėlė prašo kodo (**Įveskite klaviatūros kodą**), įveskite šiai sričiai galiojantį centralės vartotojo kodą ir paspauskite žalią rodyklę. Kad kitą kartą kodo vesti nereikėtų, prieš tai pažymėkite **Įsiminti**.
 
     ![Protegus programėlės klaviatūra virš srities „Garažas“ lango: „Įveskite klaviatūros kodą“, tuščias laukas su akies ženklu kodui parodyti, nepažymėtas langelis „Įsiminti“, skaitmenys nuo 0 iki 9, trynimo mygtukas ir žalia rodyklė kodui patvirtinti.](./protegus-app/protegus-area-keypad-phone.webp){ .trik-mob-img }
 
@@ -323,13 +323,13 @@ Mygtukai yra **Įjungti**, **Išjungti**, **Dienos** ir **Nakties**. DSC central
 
 Jei centralė per maždaug dvi minutes komandos nepatvirtina, prie srities rodoma **Nežinoma**.
 
-Kai srities apsauga išjungta, po jos pavadinimu rodoma **Pasiruošęs įjungti** arba **Neparuošta** ir atvirų zonų skaičius.
+Kai srities apsauga išjungta, po jos pavadinimu rodoma **Pasiruošęs įjungti** arba **Neparuošta**. Prie **Neparuošta** nurodomas ir atvirų zonų skaičius.
 
 <span id="arming-keypad-code"></span>
 
 ### Klaviatūros kodas
 
-Klaviatūros kodas – vienas iš apsaugos centralės vartotojų kodų, sudarytas iš 4–6 skaitmenų. Tai ne jūsų Protegus slaptažodis.
+Klaviatūros kodas – vienas iš apsaugos centralės vartotojų kodų, sudarytas iš 4 arba 6 skaitmenų. Tai ne jūsų Protegus slaptažodis.
 
 Pažymėjus **Įsiminti**, po pirmos sėkmingos komandos kodas išsaugomas jūsų paskyrai ir šiai sričiai, ir programėlė jo nebeprašo. Kiti sistemos vartotojai išsaugo savo kodus. Norėdami išsaugotą kodą ištrinti, atverkite sritį ir paspauskite **Pamiršti PIN**.
 
@@ -339,7 +339,7 @@ Pažymėjus **Įsiminti**, po pirmos sėkmingos komandos kodas išsaugomas jūs�
 
 ### Kai yra atvirų zonų
 
-Jei įjungiant apsaugą kuri nors zona yra atvira arba sugedusi, centralė apsaugos neįjungia. Tada programėlė atveria langą **Apeiti pažeistas zonas (bypass)** su atvirų zonų sąrašu.
+Jei įjungiant apsaugą kuri nors zona yra atvira arba joje yra gedimas, centralė apsaugos neįjungia. Tada programėlė atveria langą **Apeiti pažeistas zonas (bypass)** su atvirų zonų sąrašu.
 
 1. Pažymėkite zonas, kurias norite apeiti, arba **Pasirinkti viską**.
 2. Paspauskite **Patvirtinti**. Programėlė apeina pažymėtas zonas ir dar kartą siunčia komandą įjungti apsaugą.
@@ -387,7 +387,7 @@ Programėlė parodo priežastį. Kai kurių centralių pranešimai gali šiek ti
 | Pranešimas | Ką jis reiškia | Ką daryti |
 |---|---|---|
 | Neteisingas klaviatūros kodas. Prašome pabandyti dar kartą. | Centralė kodo nepriėmė. | Įveskite galiojantį vartotojo kodą; žr. [Klaviatūros kodas](#arming-keypad-code). |
-| Atsiveria langas **Apeiti pažeistas zonas (bypass)** | Yra atvirų arba sugedusių zonų. | Uždarykite jas arba apeikite. |
+| Atsiveria langas **Apeiti pažeistas zonas (bypass)** | Yra atvirų zonų arba zonų su gedimu. | Uždarykite jas arba apeikite. |
 | Sistema yra nepasiekiama. Bandykite dar kartą arba patikrinkite ryšį | Įrenginys neprisijungęs prie Protegus. | Patikrinkite įrenginio maitinimą ir ryšį. |
 | Įrenginys negalėjo apdoroti užklausos, ji galėjo būti neteisinga | Centralė atmetė komandą. | Bandykite dar kartą. Jei pranešimas kartojasi, kreipkitės į montuotoją. |
 | Įrenginys atsakė, kad sistemos būsena nepasikeitė, todėl išjungimas nepavyko. | Centralė atsakė, bet apsaugos neišjungė. | Bandykite dar kartą arba išjunkite apsaugą klaviatūra. |
@@ -413,11 +413,11 @@ Pagrindiniame ekrane esantis mygtukas **SOS** iš jūsų telefono į Protegus si
 Jei **SOS** nematote, bet norėtumėte jį turėti, arba jei paspaudus nieko nevyksta, kreipkitės į jūsų sistemą prižiūrinčią įmonę. Kad galėtumėte išsiųsti SOS, jūsų paskyrai turi būti prieinama bent viena sritis.
 
 1. Paspauskite **SOS**.
-2. **Matote vieną sritį:** prie užrašo „SOS bus išsiųstas po“ skaičiuojamos 4 sekundės, tada programėlė išsiunčia signalą. Jei signalo siųsti nenorite, iki tol paspauskite **Atšaukti**.
-   **Matote kelias sritis:** programėlė rodo **Pasirinkite sritį** ir išsiunčia signalą iš karto, kai paspaudžiate sritį. Laikas neskaičiuojamas.
+2. **Matote vieną sritį:** prie užrašo „SOS bus išsiųstas po“ prasideda 4 sekundžių atgalinis skaičiavimas, tada programėlė išsiunčia signalą. Jei signalo siųsti nenorite, iki tol paspauskite **Atšaukti**.
+   **Matote kelias sritis:** programėlė rodo **Pasirinkite sritį** ir išsiunčia signalą iš karto, kai paspaudžiate sritį. Atgalinio skaičiavimo tada nėra.
 3. „SOS signalas išsiųstas“ reiškia, kad Protegus signalą priėmė. Tai nereiškia, kad jį kas nors pamatė. Ar signalas rodomas tarp įvykių ir ar jis perduodamas į stebėjimo pultą, įmonė nustato atskirai. Paklauskite jos, kaip ji reaguoja į SOS signalą.
 
-**Jūsų buvimo vieta.** Jei lange **Sistemos informacija** įjungta **Siųsti GPS su SOS paspaudimu** (kai kuriose paskyrose – **Sistemos funkcijos → SOS su GPS**), telefono programėlė jūsų buvimo vietą gali perduoti vos paspaudus **SOS**, net jei paskui siuntimą atšaukiate. Pirmą kartą telefonas gali paprašyti leidimo naudoti buvimo vietą.
+**Jūsų buvimo vieta.** Jei lange **Sistemos informacija** įjungta **Siųsti GPS su SOS paspaudimu** (kai kuriose paskyrose – **Sistemos funkcijos → SOS su GPS**), telefono programėlė jūsų buvimo vietą gali perduoti vos paspaudus **SOS**, net jei paskui siuntimą atšaukiate. Prieš tai telefonas gali paprašyti leidimo naudoti buvimo vietą.
 
 **Sirena.** Mygtukas **SOS** sirenos neįjungia. Ją įjungia pačios centralės panikos funkcija, jei nustatytas garsinis aliarmas. Kaip tai nustatyti FLEXi SP3 klaviatūrai, žr. „Pavojaus tipas“ SP3 instrukcijos skyriuje [„Moduliai“](../control-panels/sp3/index.md#55-langas-moduliai) (programėlėje šis nustatymas vadinasi **Panikos aliarmo tipas**).
 
@@ -459,7 +459,7 @@ Paspauskite **Išsaugoti**. Išėjimus keisti gali tik vartotojai, kuriems leist
 
 Sistemos savininkas gali valdyti visus išėjimus. Kitiems vartotojams išėjimus savininkas parenka jų nustatymuose: prie **Leisti valdyti išėjimus** (FLEXi centralėse – **Can control outputs**, t. y. gali valdyti išėjimus) kiekvienas išėjimas turi savo jungiklį. Žr. [Ką vartotojui galima leisti](#user-permissions).
 
-Jei GATOR naudojamas pažangusis vartų stebėjimas ir vartai valdomi, kai apeitas saugos įėjimas, programėlė parodo **Reikalingas saugumo patvirtinimas**: patvirtinkite, kad patikrinote ir prie vartų nieko nėra.
+Jei GATOR naudojamas pažangusis vartų stebėjimas ir vartai valdomi, kai apeitas saugos įėjimas, programėlė parodo **Reikalingas saugumo patvirtinimas**: patvirtinkite, kad apžiūrėjote vartų zoną ir ji laisva: joje nėra nei žmonių, nei kliūčių.
 
 <span id="outputs-fail"></span>
 
@@ -551,7 +551,7 @@ Puslapyje **Temperatūros jutikliai** išvardyti sistemos jutikliai ir termostat
 
 ### Sistema nesinchronizuota?
 
-Protegus pati sinchronizuoja programėlės duomenis su įrenginiu. Jei programėlėje matomi pavadinimai, būsenos ar reikšmės vis tiek skiriasi nuo esančių įrenginyje, paspauskite **Sistema nesinchronizuota?** → **Sinchronizuoti**. Programėlė jas iš naujo nuskaitys iš įrenginio; tai gali užtrukti kelias minutes. Jei per 3 minutes nuskaityti nepavyksta, programėlė rašo „Sinchronizavimas užtruko per ilgai. Pabandykite dar kartą.“
+Protegus pati sinchronizuoja programėlės duomenis su įrenginiu. Jei programėlėje matomi pavadinimai, būsenos ar reikšmės vis tiek skiriasi nuo esančių įrenginyje, paspauskite **Sistema nesinchronizuota?** → **Sinchronizuoti**. Programėlė duomenis iš naujo nuskaitys iš įrenginio; tai gali užtrukti kelias minutes. Jei per 3 minutes nuskaityti nepavyksta, programėlė rašo „Sinchronizavimas užtruko per ilgai. Pabandykite dar kartą.“
 
 <span id="delete-system"></span>
 
@@ -583,7 +583,7 @@ Jei nesate savininkas, **Pašalinti sistemą** pašalina tik jus; žr. [Kaip pas
 
     ![Protegus programėlės langas „Išplėstiniai nustatymai“: įspėjimas „Tęskite atsargiai“, kad šie nustatymai skirti tik profesionalams, langelis „Daugiau nerodyti.“ ir mygtukas „Prisiimti riziką ir tęsti“.](./protegus-app/get-advanced-intro-phone.webp){ .trik-mob-img }
 
-4. Jei sistema turi susijusių sistemų, programėlė klausia „Your system has related systems. Please choose which one you would like to configure.“ (pasirinkite, kurią iš susijusių sistemų konfigūruosite). Paspauskite **Main** (pagrindinė) arba **Related** (susijusi) su jos IMEI.
+4. Jei sistema turi susijusių sistemų, programėlė klausia „Your system has related systems. Please choose which one you would like to configure.“ (jūsų sistema turi susijusių sistemų; pasirinkite, kurią norite konfigūruoti). Paspauskite **Main** (pagrindinė) arba **Related** (susijusi) su jos IMEI.
 5. Jei atsiveria laukas **Prieigos kodas**, įveskite įrenginio Protegus paslaugos prieigos kodą (6 skaitmenys, gamyklinis – 123456).
 6. Atsiveria įrenginio nustatymų meniu. Jei nustatymai dar nenuskaityti, paspauskite **Nuskaityti**.
 
@@ -598,7 +598,7 @@ Jei išeinate neįrašę pakeitimų, programėlė klausia **Išeiti iš konfigū
 
 ### Administratoriaus ir montuotojo kodai
 
-**Administratoriaus kodas** suteikia visas teises. **Montuotojo kodas** (programėlėje – **Instaliuotojo kodas**) suteikia ribotas teises: nustatymus, kurių administratorius neleido keisti montuotojui, galima tik peržiūrėti. Gamyklinis administratoriaus kodas – 123456 (VideoHub – 12345678). Pakeiskite jį, kad visas teises turėtumėte tik jūs; žr. įrenginio instrukciją.
+**Administratoriaus kodas** (kai kurių įrenginių nustatymuose – **Administrator code**) suteikia visas teises. **Montuotojo kodas** (programėlėje – **Instaliuotojo kodas**) suteikia ribotas teises: nustatymus, kurių administratorius neleido keisti montuotojui, galima tik peržiūrėti. Gamyklinis administratoriaus kodas – 123456 (VideoHub – 12345678). Pakeiskite jį, kad visas teises turėtumėte tik jūs; žr. įrenginio instrukciją.
 
 --8<-- "lt/faq/index.md:protegus-installer-restrictions"
 
@@ -643,7 +643,7 @@ Kitų įrenginių instrukcijose nustatymai taip pat aprašyti pagal programą Tr
 | FLEXi SP3 | **Sistemos nustatymai → Grafikai** ir **Sistemos nustatymai → Atostogos** |
 | GATOR | **IN/OUT → Grafikai** – išėjimams, **IN/OUT → Atostogos** – šventinėms datoms ir valandoms, **Vartotojai → Grafikai** – laikui, kada vartotojai gali valdyti vartus |
 
-Valdiklyje GATOR šventinę dieną įjunkite skiltyje **IN/OUT → Atostogos**, tada atverkite išėjimo grafiką ir nustatykite jo **Atostogų režimas**. Jei tą dieną turi galioti atskiros valandos, ten pat įjunkite ir **Kai šventinės dienos ateina**. Grafikas veikia tik ten, kur priskirtas: išėjimo grafikas – išėjimui, vartotojo grafikas – vartotojui. Kad pakeitimai būtų išsaugoti įrenginyje, paspauskite **Įrašyti**.
+Valdiklyje GATOR šventinę dieną įjunkite skiltyje **IN/OUT → Atostogos**, tada atverkite išėjimo grafiką ir prie **Atostogų režimas** pasirinkite režimą. Jei tą dieną turi galioti atskiros valandos, ten pat įjunkite ir **Kai šventinės dienos ateina**. Grafikas veikia tik ten, kur priskirtas: išėjimo grafikas – išėjimui, vartotojo grafikas – vartotojui. Kad pakeitimai būtų išsaugoti įrenginyje, paspauskite **Įrašyti**.
 
 <span id="users"></span>
 
@@ -745,7 +745,7 @@ Programėlėje kaupiamas sistemos įvykių sąrašas: apsaugos įjungimas ir iš
 
 Naujausi įvykiai rodomi pagrindinio ekrano bloke **Įvykiai**. Visas sąrašas atsiveria paspaudus **Rodyti daugiau** arba meniu (☰) punktą **Įvykiai**.
 
-![Protegus programėlės langas „Įvykiai“: „Paskutinis lango atnaujinimas“ su data ir laiku; „Šiandien“: „Sritis įjungta“ Namai 08:05, „Sritis įjungta“ Garažas 07:42, „Sritis išjungta“ Namai 06:50; „Vakar“: „Sritis įjungta“ Namai 22:30, „Sritis išjungta“ Namai 18:06, „Zonos „Lauko durys“ aliarmas“ Namai 18:05 su raudonu varpelio ženklu, „Sritis išjungta“ Garažas 17:18, „Sritis įjungta“ Namai 08:10 ir „Sritis įjungta“ Garažas 07:45; viršuje dešinėje trijų taškų meniu.](./protegus-app/protegus-events-phone.webp){ .trik-mob-img }
+![Protegus programėlės langas „Įvykiai“: „Paskutinis lango atnaujinimas“ su data ir laiku; „Šiandien“: „Sritis įjungta“ Namai 08:05, „Sritis įjungta“ Garažas 07:42, „Sritis išjungta“ Namai 06:50; „Vakar“: „Sritis įjungta“ Namai 22:30, „Sritis išjungta“ Namai 18:06, zonos „Lauko durys“ aliarmas Namai 18:05 su raudonu varpelio ženklu, „Sritis išjungta“ Garažas 17:18, „Sritis įjungta“ Namai 08:10 ir „Sritis įjungta“ Garažas 07:45; viršuje dešinėje trijų taškų meniu.](./protegus-app/protegus-events-phone.webp){ .trik-mob-img }
 
 - Įvykiai sugrupuoti pagal dienas (**Šiandien**, **Vakar**, toliau – data), naujausi viršuje.
 - Kiekvienoje eilutėje matyti įvykis, sritis, kuriai jis priklauso, ir laikas. Laikas rodomas pagal jūsų telefono laiko juostą.
@@ -804,7 +804,7 @@ Pakeitimai išsaugomi iš karto, mygtuko **Išsaugoti** nėra. Šie nustatymai g
 - Patikrinkite, ar tai sistemai įjungta **Leisti pranešimus** ir ar reikiamam įvykių tipui nenustatyta **Pranešimas išjungtas**.
 - Patikrinkite, ar telefonas leidžia Protegus programėlės pranešimus. „Android“ telefone programėlė įspėja: „Šios programos pranešimai gali būti išjungti telefono nustatymuose.“ Paspauskite šalia esantį telefono ženklą, ir atsivers telefono nustatymai šiai programėlei. Telefono programėlėje juos atveria ir meniu (☰) → **Aplikacijos nustatymai**.
 - **Slėpti / rodyti įvykius** pranešimų nekeičia, todėl apie sąraše paslėptus įvykių tipus vis tiek pranešama.
-- Interneto naršyklėje pranešimai rodomi tik tada, kai atvertas programėlės puslapis ir naršyklėje leidote pranešimus.
+- Jei naudojatės interneto naršykle, jos pranešimai rodomi tik tada, kai atvertas programėlės puslapis ir naršyklėje leidote pranešimus.
 
 Paspaudus pranešimą, programėlėje atsiveria sistema.
 
@@ -859,7 +859,7 @@ Atverkite meniu (☰) ir paspauskite **Pagalba**. Ten rasite:
 1. Atverkite meniu (☰), paspauskite **Pagalba** → **Pagalbos užklausa**.
 2. Lauke **Aprašykite savo problemą** aprašykite, kas neveikia, ir paspauskite **Pateikti**.
 
-Žinutę gauna įmonė, kuriai priklauso jūsų sistema (dažniausiai jūsų montuotojo įmonė). Jei sistema jokiai įmonei nepriklauso, žinutę gauna bendra Protegus techninė pagalba. Atsakymas ateina jums į el. paštą.
+Žinutę gauna įmonės, kuriai priklauso jūsų sistema (dažniausiai tai jūsų montuotojo įmonė), techninė pagalba. Jei sistema jokiai įmonei nepriklauso, žinutę gauna bendra Protegus techninė pagalba. Atsakymas ateina jums į el. paštą.
 
 Programėlė išsiunčia tik jūsų tekstą ir nurodo, kuri sistema atverta. Kad jums galėtų padėti iš karto, parašykite:
 
