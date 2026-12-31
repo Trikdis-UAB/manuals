@@ -16,7 +16,7 @@
 
 ## Descripción
 
-El panel de control *„FLEXi“ SP3* es el procesador de un sistema de alarma contra incendios y de allanamiento (a las instalaciones) con un módulo WiFi incorporado y un módem celular 2G o 4G. El panel de control permite agrupar 64 zonas alámbricas e inalámbricas en un sistema de 8 particiones. Los usuarios pueden cambiar los modos de protección para estas áreas de forma remota (por ejemplo, a través de la aplicación móvil Protegus2, SMS, llamadas telefónicas) y mediante el uso de varios dispositivos que permiten la identificación personal (por ejemplo, teclados alámbricos e inalámbricos, llaves electrónicas, tarjetas RFID, etc.). Después de cualquier evento del sistema, se enviará un informe a la estación central de monitoreo (CRA) y/o a la aplicación Protegus2 del usuario a través de redes de internet usando WiFi, y/o a través de redes móviles usando una tarjeta SIM.
+El panel de control *„FLEXi“ SP3* es el procesador de un sistema de alarma contra incendios y de allanamiento (a las instalaciones). Según la revisión de hardware, incorpora un módulo WiFi, un módem celular 2G o 4G y/o una conexión LAN por cable. El panel de control permite agrupar 64 zonas alámbricas e inalámbricas en un sistema de 8 particiones. Los usuarios pueden cambiar los modos de protección para estas áreas de forma remota (por ejemplo, a través de la aplicación móvil Protegus2, SMS, llamadas telefónicas) y mediante el uso de varios dispositivos que permiten la identificación personal (por ejemplo, teclados alámbricos e inalámbricos, llaves electrónicas, tarjetas RFID, etc.). Después de cualquier evento del sistema, se enviará un informe a la estación central de monitoreo (CRA) y/o a la aplicación Protegus2 del usuario a través de redes de internet usando WiFi, y/o a través de redes móviles usando una tarjeta SIM.
 
 **¿Cuándo recomendamos implementar el panel de control „FLEXi“ SP3?**
 
@@ -32,7 +32,7 @@ El panel de control *„FLEXi“ SP3* es el procesador de un sistema de alarma c
 
 Transmite informes a la estación central de monitoreo (CRA) de la compañía de seguridad:
 
-- Transmisión de informes de eventos utilizando el módulo WiFi incorporado (red WiFi), o con prioridad elegida entre la red WiFi y la tarjeta SIM, es decir, utilizando el módem 2G o 4G integrado.
+- Transmisión de informes de eventos a través del módulo WiFi incorporado, el módem celular 2G o 4G o la conexión LAN por cable, según la revisión de hardware, con prioridad elegida entre las conexiones disponibles.
 
 - Es posible conectar otros módulos al *„FLEXi“ SP3* para enviar informes a través de Ethernet u ondas de radio VHF o UHF o del canal de comunicación Sigfox con prioridad elegida.
 
@@ -109,7 +109,7 @@ Transmite informes a la estación central de monitoreo (CRA) de la compañía de
 | Salida de sirena [BELL] | 1 A |
 | Salida [LED] | 0.1 A |
 | Salida PGM | 0.1 A |
-| Módulo WiFi | Sí, incorporado |
+| Módulo WiFi | Incorporado en las revisiones de hardware que empiezan por 1, 2, 3E, 5 u 8 (por ejemplo, SP3_1xxx, SP3_8xxx). Las revisiones que empiezan por 3L, 4 o 6 no tienen WiFi; tienen una conexión LAN por cable |
 | Frecuencia WiFi, protocolo, tipo de cifrado | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixto |
 | Tipo de configuración de red WiFi | DHCP o manual |
 | Tarjeta SIM | 1, tamaño NANO |

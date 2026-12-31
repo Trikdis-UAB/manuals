@@ -18,7 +18,7 @@ Neradote atsakymo į savo klausimą? Susisiekite el. paštu [support@trikdis.lt]
 
 ## Aprašymas
 
-Apsaugos centralė *“FLEXi” SP3 – tai apsaugos ir gaisro signalizavimo sistema su integruotu WiFi moduliu ir 2G/4G mobiliojo ryšio modemu. Centralė leidžia sukurti į 8 sritis sugrupuotų 64 laidinių ir bevielių zonų sistemą. Patalpų apsaugą galima valdyti tiek nuotoliniu būdu (su mobiliąja programa Protegus2, SMS, skambučiu), tiek klaviatūromis ir RFID. Informacija apie sistemos būklę gali būti siunčiama į saugos tarnybos centralizuoto stebėjimo pultą (CSP) ir objekto šeimininkui į programėlę Protegus2* per WiFi ir (arba) per mobiliojo interneto tinklus, jei įdėta SIM kortelė.
+Apsaugos centralė *“FLEXi” SP3 – tai apsaugos ir gaisro signalizavimo sistema, kurioje, priklausomai nuo aparatinės įrangos revizijos, integruotas WiFi modulis, 2G/4G mobiliojo ryšio modemas ir (arba) laidinio LAN tinklo jungtis. Centralė leidžia sukurti į 8 sritis sugrupuotų 64 laidinių ir bevielių zonų sistemą. Patalpų apsaugą galima valdyti tiek nuotoliniu būdu (su mobiliąja programa Protegus2, SMS, skambučiu), tiek klaviatūromis ir RFID. Informacija apie sistemos būklę gali būti siunčiama į saugos tarnybos centralizuoto stebėjimo pultą (CSP) ir objekto šeimininkui į programėlę Protegus2* per WiFi ir (arba) per mobiliojo interneto tinklus, jei įdėta SIM kortelė.
 
 **Kada rekomenduojame rinktis centralę *“FLEXi” SP3*?**
 
@@ -32,7 +32,7 @@ Apsaugos centralė *“FLEXi” SP3 – tai apsaugos ir gaisro signalizavimo sis
 
 Pranešimų perdavimas į saugos tarnybos centralizuoto stebėjimo pultą (CSP):
 
-- Per vietinį WiFi tinklą ir (arba) per 2G/4G mobilų internetą.
+- Per vietinį WiFi tinklą, 2G/4G mobilųjį internetą arba laidinį LAN tinklą, priklausomai nuo aparatinės įrangos revizijos.
 
 - Prijungus papildomus ryšio modulius, pranešimus galima siųsti „LAN Ethernet“, VHF/UHF radijo ir Sigfox ryšio kanalais.
 
@@ -109,7 +109,7 @@ Pranešimų perdavimas į saugos tarnybos centralizuoto stebėjimo pultą (CSP):
 | Sirenos išėjimas \[BELL\] | 1 A |
 | Išėjimas \[LED\] | 0,1 A |
 | PGM išėjimas | 0,1 A |
-| WiFi modulis | Taip, integruotas |
+| WiFi modulis | Integruotas, kai aparatinės įrangos revizija prasideda 1, 2, 3E, 5 arba 8 (pvz., SP3_1xxx, SP3_8xxx). Kai revizija prasideda 3L, 4 arba 6, WiFi nėra; yra laidinio LAN tinklo jungtis |
 | WiFi dažnis, protokolas, šifravimo tipas | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixed |
 | WiFi tinklo konfigūracijos tipas | DHCP arba rankinis |
 | SIM kortelė | 1 vnt., NANO dydžio |
