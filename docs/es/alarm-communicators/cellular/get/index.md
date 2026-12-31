@@ -665,7 +665,7 @@ El panel de control puede ser programado con el software de Texecom – Wintex. 
 
 También, puede programar con el teclado conectado al panel de control:
 
-1.  Ingrese el código de 4-digitos del instalador y presione el botón de [Menu] para entrar al menú de programación.
+1.  Ingrese el código de 4 dígitos del instalador y presione el botón de [Menu] para entrar al menú de programación.
 
 2.  Presione el [9] inmediatamente después de esto.
 
@@ -734,7 +734,7 @@ Para que el panel de control envíe eventos a través del comunicador telefónic
 
 1.  Active el comunicador telefónico del panel PSTN.
 
-2.  Introduzca el número de teléfono receptor de la Centro de Monitoreo (se puede utilizar cualquier número de más de 4 dígitos. El GET recogerá y responderá cuando la central llama a cualquier número de teléfono).
+2.  Introduzca el número de teléfono receptor del Centro de Monitoreo (se puede utilizar cualquier número de más de 4 dígitos. El GET recogerá y responderá cuando la central llama a cualquier número de teléfono).
 
 3.  Elegir el modo DTMF.
 
