@@ -1,0 +1,352 @@
+{
+  "configurator": "gv17",
+  "models": [
+    "GATOR"
+  ],
+  "_fields": "As in sp3.json: id is the file-name part; menu is the label keys clicked from the configurator root; route is where the app lands, relative to configure/gv17; config is a patch merged into fixtures/config/gv17.json for this screen only. Sample values follow the manual's TrikdisConfig screenshots, so the two tabs agree.",
+  "_notes": {
+    "inout-tagreader": "The manual's TrikdisConfig picture has the reader mode Disabled, with the other boxes greyed out; the app hides them, so this screen has Single mode to show them.",
+    "gate-input, gate-output": "The values of the manual's gate state example (1 IN: Open/Close; 5 OUT follows 1 IN)."
+  },
+  "liveOnly": [],
+  "screens": [
+    {
+      "id": "menu",
+      "menu": [],
+      "route": ""
+    },
+    {
+      "id": "system-general",
+      "menu": [
+        "config_gv17.navigation.systemOptions",
+        "config_gv17.navigation.systemOptionsTree.systemGeneral"
+      ],
+      "route": "systemOptions/systemGeneral"
+    },
+    {
+      "id": "system-periodicaltest",
+      "menu": [
+        "config_gv17.navigation.systemOptions",
+        "config_gv17.navigation.systemOptionsTree.periodicTest"
+      ],
+      "route": "systemOptions/periodicTest"
+    },
+    {
+      "id": "system-sim",
+      "menu": [
+        "config_gv17.navigation.systemOptions",
+        "config_gv17.navigation.systemOptionsTree.sim"
+      ],
+      "route": "systemOptions/sim"
+    },
+    {
+      "id": "system-timezone",
+      "menu": [
+        "config_gv17.navigation.systemOptions",
+        "config_gv17.navigation.systemOptionsTree.timeZone"
+      ],
+      "route": "systemOptions/timeZone"
+    },
+    {
+      "id": "system-smsacks",
+      "menu": [
+        "config_gv17.navigation.systemOptions",
+        "config_gv17.navigation.systemOptionsTree.smsAcks"
+      ],
+      "route": "systemOptions/smsAcks"
+    },
+    {
+      "id": "inout-terminals",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.inOutSettings"
+      ],
+      "route": "inOut/inOutGeneral/inOutSettings"
+    },
+    {
+      "id": "inout-input",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.inOutSettings"
+      ],
+      "click": [
+        "Input1_1"
+      ],
+      "route": "inOut/inOutGeneral/inOutSettings/terminal/0"
+    },
+    {
+      "id": "inout-output",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.inOutSettings"
+      ],
+      "click": [
+        "PGM5_5"
+      ],
+      "route": "inOut/inOutGeneral/inOutSettings/terminal/4"
+    },
+    {
+      "id": "inout-tagreader",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.tagSettings"
+      ],
+      "route": "inOut/inOutGeneral/tagSettings",
+      "config": {
+        "inOutOptions": {
+          "inOut": {
+            "tagReader": {
+              "wiegandMode": 2
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "inout-workstatus",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.workFeature"
+      ],
+      "route": "inOut/inOutGeneral/workFeature"
+    },
+    {
+      "id": "inout-scheduler",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        "config_gv17.navigation.inOutTree.scheduler"
+      ],
+      "route": "inOut/scheduler",
+      "maxHeight": 925,
+      "steps": [
+        {
+          "css": ".rlt_expand_arrow"
+        }
+      ]
+    },
+    {
+      "id": "inout-holidays",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        "config_gv17.navigation.inOutTree.holidays"
+      ],
+      "route": "inOut/holidays",
+      "maxHeight": 540
+    },
+    {
+      "id": "modules",
+      "menu": [
+        "config_gv17.navigation.modules"
+      ],
+      "route": "modules"
+    },
+    {
+      "id": "module-w485",
+      "menu": [
+        "config_gv17.navigation.modules"
+      ],
+      "click": [
+        "Expander ID1"
+      ],
+      "route": "modules/0"
+    },
+    {
+      "id": "reporting-primary",
+      "menu": [
+        "config_gv17.navigation.reporting",
+        "config_gv17.navigation.reportingTree.primary"
+      ],
+      "route": "reporting/primary"
+    },
+    {
+      "id": "reporting-backup",
+      "menu": [
+        "config_gv17.navigation.reporting",
+        "config_gv17.navigation.reportingTree.backup"
+      ],
+      "route": "reporting/backup"
+    },
+    {
+      "id": "reporting-settings",
+      "menu": [
+        "config_gv17.navigation.reporting",
+        "config_gv17.navigation.reportingTree.settings"
+      ],
+      "route": "reporting/settings"
+    },
+    {
+      "id": "reporting-cloud",
+      "menu": [
+        "config_gv17.navigation.reporting",
+        "config_gv17.navigation.reportingTree.cloud"
+      ],
+      "route": "reporting/cloud"
+    },
+    {
+      "id": "users",
+      "menu": [
+        "config_gv17.navigation.users",
+        {
+          "key": "config_gv17.navigation.usersTree.usersGeneral",
+          "last": true
+        }
+      ],
+      "route": "users/usersGeneral",
+      "maxHeight": 868
+    },
+    {
+      "id": "user-admin",
+      "menu": [
+        "config_gv17.navigation.users",
+        {
+          "key": "config_gv17.navigation.usersTree.usersGeneral",
+          "last": true
+        }
+      ],
+      "click": [
+        "John Smith"
+      ],
+      "route": "users/usersGeneral/0"
+    },
+    {
+      "id": "user",
+      "menu": [
+        "config_gv17.navigation.users",
+        {
+          "key": "config_gv17.navigation.usersTree.usersGeneral",
+          "last": true
+        }
+      ],
+      "click": [
+        "Emma Brown"
+      ],
+      "route": "users/usersGeneral/11"
+    },
+    {
+      "id": "users-scheduler",
+      "menu": [
+        "config_gv17.navigation.users",
+        "config_gv17.navigation.usersTree.userSchedules"
+      ],
+      "route": "users/userSchedules",
+      "maxHeight": 800,
+      "steps": [
+        {
+          "css": ".rlt_expand_arrow"
+        }
+      ]
+    },
+    {
+      "id": "users-blacklist",
+      "menu": [
+        "config_gv17.navigation.users",
+        "config_gv17.navigation.usersTree.blackList"
+      ],
+      "route": "users/blackList",
+      "maxHeight": 560
+    },
+    {
+      "id": "events",
+      "menu": [
+        "config_gv17.navigation.events"
+      ],
+      "route": "events",
+      "steps": [
+        {
+          "css": ".rlt_expand_arrow"
+        }
+      ],
+      "maxHeight": 846
+    },
+    {
+      "id": "eventlog",
+      "menu": [
+        "config_gv17.navigation.eventLog"
+      ],
+      "click": [
+        "Read log"
+      ],
+      "route": "eventLog"
+    },
+    {
+      "id": "gate-input",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.inOutSettings"
+      ],
+      "click": [
+        "Input1_1"
+      ],
+      "route": "inOut/inOutGeneral/inOutSettings/terminal/0",
+      "config": {
+        "inOutOptions": {
+          "inOut": {
+            "inOutSettings": {
+              "0": {
+                "eventText": "Open",
+                "restoreText": "Close"
+              },
+              "4": {
+                "inputAssociation": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "gate-output",
+      "menu": [
+        "config_gv17.navigation.inOut",
+        {
+          "key": "config_gv17.navigation.inOutTree.inOutGeneral",
+          "last": true
+        },
+        "config_gv17.navigation.inOutTree.inOutGeneralTree.inOutSettings"
+      ],
+      "click": [
+        "PGM5_5"
+      ],
+      "route": "inOut/inOutGeneral/inOutSettings/terminal/4",
+      "config": {
+        "inOutOptions": {
+          "inOut": {
+            "inOutSettings": {
+              "0": {
+                "eventText": "Open",
+                "restoreText": "Close"
+              },
+              "4": {
+                "inputAssociation": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -43,6 +43,9 @@ export const MODELS = {
   // bootloader 1.02 (revision ends in 4: RF-LORA and RF-S8 receivers, up to 64 zones). Whether 1.23 is
   // the current release is not confirmed.
   'SP3':   { configurator: 'sp3', fixture: 'sp3.json', hwId: '3B', deviceId: 0x3b, hwType: 'SP3', name: 'SP3', firmware: '1.23', revision: '1E74', bt: '1.02', fwFormat: 'dotted', comType: 1, revisionConfirmed: true },
+  // GATOR: the controller in the manual's TrikdisConfig screenshots reports GV17_2200, firmware 2.16, bootloader
+  // 2.02. 2.16 is the newest version the manual names; whether it is the current release is not confirmed.
+  'GATOR': { configurator: 'gv17', fixture: 'gv17.json', hwId: '24', deviceId: 0x24, hwType: 'GV17', name: 'GV17', firmware: '2.16', revision: '2200', bt: '2.02', fwFormat: 'dotted', comType: 1, revisionConfirmed: true },
 };
 
 // How the device connects, which the dashboard draws next to "Online": 1 = cellular (signal bars),
