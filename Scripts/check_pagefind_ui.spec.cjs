@@ -586,4 +586,93 @@ test.describe("Pagefind modal scoped search", () => {
 
     await page.screenshot({ path: path.join(ARTIFACT_DIR, "result-identity-labels.png"), fullPage: false });
   });
+
+  // 2026-12-31: Pagefind has one index per language and picks it from <html lang> as it starts,
+  // and instant navigation leaves both as the first page had them.
+  test("search and <html lang> follow the language after instant navigation", async ({ page, browserName }) => {
+    test.skip(browserName !== "chromium", "Scoped to Chromium runtime.");
+
+    // Instant navigation follows only the sitemap's addresses, so give them the test server's.
+    await page.route("**/sitemap.xml", async (route) => {
+      const response = await route.fetch();
+      const body = (await response.text()).replaceAll("https://docs.trikdis.com", BASE_URL);
+      await route.fulfill({ response, body });
+    });
+    const sitemapRead = page.waitForResponse("**/sitemap.xml");
+    await page.goto(`${BASE_URL}/ru/`, { waitUntil: "load" });
+    await sitemapRead;
+    await page.waitForTimeout(500);
+    await page.evaluate(() => {
+      window.__sameDocument = true;
+    });
+
+    const expectOwnLanguage = async (lang, term) => {
+      expect(await page.evaluate(() => window.__sameDocument)).toBe(true);
+      await expect(page.locator("html")).toHaveAttribute("lang", lang);
+      const state = await query(page, term);
+      expect(state.links.length).toBeGreaterThan(0);
+      expect(state.links.every((href) => href.startsWith(`/${lang}/`))).toBeTruthy();
+      await page.locator(".md-search input[name='query']").press("Escape");
+    };
+    const follow = async (lang) => {
+      await page.evaluate((code) => {
+        const link = document.createElement("a");
+        link.href = `/${code}/`;
+        document.querySelector(".md-content__inner").append(link);
+        link.click();
+      }, lang);
+      await page.waitForFunction(
+        (code) => document.querySelector(".pagefind-scope-marker")?.dataset.languageScope === code,
+        lang,
+      );
+      await page.waitForTimeout(300);
+    };
+
+    await expectOwnLanguage("ru", "клавиатура");
+    await follow("en");
+    await expectOwnLanguage("en", "battery");
+    for (const [lang, term] of [["lt", "centralė"], ["fr", "centrale"], ["sv", "knappsats"], ["es", "teclado"]]) {
+      await follow(lang);
+      await expectOwnLanguage(lang, term);
+    }
+    await page.goBack();
+    await page.waitForFunction(() => document.querySelector(".pagefind-scope-marker")?.dataset.languageScope === "sv");
+    await page.waitForTimeout(300);
+    await expectOwnLanguage("sv", "knappsats");
+  });
+
+  test("a missing page under /lt/ is in English and searches the Lithuanian manuals", async ({ page, browserName }) => {
+    test.skip(browserName !== "chromium", "Scoped to Chromium runtime.");
+
+    const missing = await (await page.request.get(`${BASE_URL}/404.html`)).text();
+    await page.route("**/lt/no-such-page/", (route) =>
+      route.fulfill({ status: 404, contentType: "text/html; charset=utf-8", body: missing }));
+    await page.goto(`${BASE_URL}/lt/no-such-page/`, { waitUntil: "load" });
+    const state = await query(page, "centralė");
+    expect(state.links.length).toBeGreaterThan(0);
+    expect(state.links.every((href) => href.startsWith("/lt/"))).toBeTruthy();
+    await expect(page.locator("html")).toHaveAttribute("lang", "en");
+  });
+
+  test("the home page's hints don't hide the manuals, and unknown words find nothing", async ({ page, browserName }) => {
+    test.skip(browserName !== "chromium", "Scoped to Chromium runtime.");
+
+    // French word endings tie "utilisateurs" to the home page's "Utilisez la recherche...".
+    await page.goto(`${BASE_URL}/fr/`, { waitUntil: "domcontentloaded" });
+    const users = await query(page, "utilisateurs");
+    expect(users.links.length).toBeGreaterThan(5);
+    expect(includesPath(users.links, "/fr/control-panels/sp3/")).toBeTruthy();
+    // Compounds on the page ("RF-LORA", "l'émetteur-récepteur") are matches for their parts.
+    const heading = await query(page, "Raccordement de l’émetteur-récepteur RF-LORA à la centrale d’alarme « FLEXi » SP3");
+    expect(includesPath(heading.links, "/fr/control-panels/sp3/")).toBeTruthy();
+
+    // Pagefind would answer "onvif" with every "on".
+    await page.goto(`${BASE_URL}/en/`, { waitUntil: "domcontentloaded" });
+    const unknown = await query(page, "onvif");
+    expect(unknown.links).toEqual([]);
+    expect(unknown.fallbackEmpty).toContain("No matching documents in this language.");
+    // "settings" shares its stem with "set": a real match, not a cut-off word.
+    const settings = await query(page, "zone settings");
+    expect(settings.links.length).toBeGreaterThan(5);
+  });
 });
