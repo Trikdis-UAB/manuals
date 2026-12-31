@@ -16,7 +16,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 ## Description
 
-**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. It comes with a built-in WiFi module and 2G/4G cellular modem. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi and (or) via cellular network if a SIM card is inserted.
+**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. Depending on the hardware revision, it comes with a built-in WiFi module, a 2G/4G cellular modem and (or) a wired LAN connection. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi and (or) via cellular network if a SIM card is inserted.
 
 **When it’s recommended to choose the *“FLEXi” SP3* control panel?**
 
@@ -30,7 +30,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 **Reporting to the security company‘s central monitoring station (CMS):**
 
-- Event reporting either via the built-in WiFi module or cellular 2G/4G modem.
+- Event reporting via the built-in WiFi module, cellular 2G/4G modem or wired LAN connection, depending on the hardware revision.
 
 - Additional modules to send reports via Ethernet or VHF/UHF radio waves or Sigfox with chosen priority.
 
@@ -106,7 +106,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | Siren output [BELL] | 1 A |
 | Output [LED] | 0,1 A |
 | PGM output | 0,1 A |
-| WiFi module | Yes, built-in |
+| WiFi module | Built in on hardware revisions starting with 1, 2, 3E, 5 or 8 (for example, SP3_1xxx, SP3_8xxx). Revisions starting with 3L, 4 or 6 have no WiFi; they have a wired LAN connection |
 | WiFi frequency, protocol, encryption type | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixed |
 | WiFi network configuration type | DHCP or manual |
 | SIM card | 1, NANO size |

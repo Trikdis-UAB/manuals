@@ -16,7 +16,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 
 ## Beskrivning
 
-**Centralapparaten *FLEXi SP3*** är processordelen i ett inbrotts- och brandlarmsystem. Den har en inbyggd WiFi-modul och ett 2G/4G-mobilmodem. Med FLEXi SP3 kan 64 trådbundna och trådlösa sektioner grupperas i ett system med 8 områden. Användarna kan enkelt och på distans (med mobilappen Protegus2, SMS eller telefonsamtal) ändra skyddsläget i olika delar av lokalen, eller med enheter som stöder personlig identifiering (trådbundna och trådlösa knappsatser, elektroniska nycklar, RFID-kort m.m.). Alla händelser i systemet rapporteras till larmcentralen (CMS, Central Monitoring Station) och till molntjänsten Protegus Cloud via WiFi och/eller via mobilnätet om ett SIM-kort är isatt.
+**Centralapparaten *FLEXi SP3*** är processordelen i ett inbrotts- och brandlarmsystem. Beroende på hårdvarurevision har den en inbyggd WiFi-modul, ett 2G/4G-mobilmodem och/eller en kabelansluten LAN-anslutning. Med FLEXi SP3 kan 64 trådbundna och trådlösa sektioner grupperas i ett system med 8 områden. Användarna kan enkelt och på distans (med mobilappen Protegus2, SMS eller telefonsamtal) ändra skyddsläget i olika delar av lokalen, eller med enheter som stöder personlig identifiering (trådbundna och trådlösa knappsatser, elektroniska nycklar, RFID-kort m.m.). Alla händelser i systemet rapporteras till larmcentralen (CMS, Central Monitoring Station) och till molntjänsten Protegus Cloud via WiFi och/eller via mobilnätet om ett SIM-kort är isatt.
 
 **När rekommenderas centralapparaten *FLEXi SP3*?**
 
@@ -30,7 +30,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 
 **Rapportering till larmbolagets larmcentral (CMS):**
 
-- Händelserapportering antingen via den inbyggda WiFi-modulen eller via 2G/4G-mobilmodemet.
+- Händelserapportering via den inbyggda WiFi-modulen, 2G/4G-mobilmodemet eller den kabelanslutna LAN-anslutningen, beroende på hårdvarurevision.
 
 - Extra moduler som skickar rapporter via Ethernet, VHF/UHF-radio eller Sigfox, med valfri prioritet.
 
@@ -108,7 +108,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 | Sirenutgång [BELL] | 1 A |
 | Utgång [LED] | 0,1 A |
 | PGM-utgång | 0,1 A |
-| WiFi-modul | Ja, inbyggd |
+| WiFi-modul | Inbyggd i hårdvarurevisioner som börjar på 1, 2, 3E, 5 eller 8 (t.ex. SP3_1xxx, SP3_8xxx). Revisioner som börjar på 3L, 4 eller 6 har inget WiFi men en kabelansluten LAN-anslutning |
 | WiFi: frekvens, protokoll, krypteringstyp | 2,4 GHz, 802.11 b/g/n, WPA, WPA2, WPA mixed |
 | WiFi: typ av nätverkskonfiguration | DHCP eller manuell |
 | SIM-kort | 1, storlek NANO |

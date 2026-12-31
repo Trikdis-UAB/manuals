@@ -16,7 +16,7 @@ Vous ne trouvez pas votre question ? Contactez [support@trikdis.lt](mailto:supp
 
 ## Description
 
-**La centrale d’alarme *« FLEXi » SP3*** est l’unité de traitement d’un système d’alarme intrusion et incendie. Elle intègre un module Wi-Fi et un modem cellulaire 2G/4G. La « FLEXi » SP3 permet de regrouper 64 zones filaires et sans fil dans un système à 8 partitions. Les utilisateurs peuvent changer simplement et à distance le mode de protection des différentes parties des locaux (avec l’application mobile Protegus2, par SMS ou par appel téléphonique) ou avec des dispositifs d’identification personnelle (claviers filaires et sans fil, clés électroniques, cartes RFID, etc.). Chaque événement du système est transmis au centre de télésurveillance (CTS) et au cloud Protegus par Wi-Fi et (ou) par le réseau mobile si une carte SIM est insérée.
+**La centrale d’alarme *« FLEXi » SP3*** est l’unité de traitement d’un système d’alarme intrusion et incendie. Selon la révision matérielle, elle intègre un module Wi-Fi, un modem cellulaire 2G/4G et (ou) une connexion LAN filaire. La « FLEXi » SP3 permet de regrouper 64 zones filaires et sans fil dans un système à 8 partitions. Les utilisateurs peuvent changer simplement et à distance le mode de protection des différentes parties des locaux (avec l’application mobile Protegus2, par SMS ou par appel téléphonique) ou avec des dispositifs d’identification personnelle (claviers filaires et sans fil, clés électroniques, cartes RFID, etc.). Chaque événement du système est transmis au centre de télésurveillance (CTS) et au cloud Protegus par Wi-Fi et (ou) par le réseau mobile si une carte SIM est insérée.
 
 **Dans quels cas choisir la centrale *« FLEXi » SP3* ?**
 
@@ -30,7 +30,7 @@ Vous ne trouvez pas votre question ? Contactez [support@trikdis.lt](mailto:supp
 
 **Transmission des événements au centre de télésurveillance (CTS) de la société de télésurveillance :**
 
-- Transmission des événements par le module Wi-Fi intégré ou par le modem cellulaire 2G/4G.
+- Transmission des événements par le module Wi-Fi intégré, le modem cellulaire 2G/4G ou la connexion LAN filaire, selon la révision matérielle.
 
 - Modules complémentaires pour transmettre les événements par Ethernet, par ondes radio VHF/UHF ou par Sigfox, selon la priorité choisie.
 
@@ -105,7 +105,7 @@ Vous ne trouvez pas votre question ? Contactez [support@trikdis.lt](mailto:supp
 | Sortie sirène [BELL] | 1 A |
 | Sortie [LED] | 0,1 A |
 | Sortie PGM | 0,1 A |
-| Module Wi-Fi | Oui, intégré |
+| Module Wi-Fi | Intégré dans les révisions matérielles commençant par 1, 2, 3E, 5 ou 8 (p. ex. SP3_1xxx, SP3_8xxx). Les révisions commençant par 3L, 4 ou 6 n’ont pas de Wi-Fi, mais une connexion LAN filaire |
 | Fréquence, protocole et type de chiffrement Wi-Fi | 2,4 GHz, 802.11 b/g/n, WPA, WPA2, WPA mixte |
 | Type de configuration du réseau Wi-Fi | DHCP ou manuelle |
 | Carte SIM | 1, format NANO |
