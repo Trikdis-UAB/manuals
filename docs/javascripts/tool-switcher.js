@@ -17,17 +17,28 @@
     en: "Configure with",
     lt: "Konfigūruoti per",
     es: "Configurar con",
-    ru: "Настройка через"
+    ru: "Настройка через",
+    fr: "Configurer avec",
+    sv: "Konfigurera med"
   };
   // One line under the switcher, outside its sticky part, saying what it does.
   var HINT = {
     en: "The steps below change with your choice.",
     lt: "Toliau pateikti žingsniai keičiasi pagal jūsų pasirinkimą.",
     es: "Los pasos siguientes cambian según su elección.",
-    ru: "Шаги ниже меняются в зависимости от вашего выбора."
+    ru: "Шаги ниже меняются в зависимости от вашего выбора.",
+    fr: "Les étapes ci-dessous changent selon votre choix.",
+    sv: "Stegen nedan ändras efter ditt val."
   };
 
   var resizeListening = false;
+
+  // The theme writes <html lang="en"> on every page, so the page's language is
+  // read from its address: /lt/…, /fr/….
+  function pageLanguage() {
+    var match = window.location.pathname.match(/^\/([a-z]{2})\//);
+    return match ? match[1] : "en";
+  }
 
   function measureHeader() {
     var root = document.documentElement.style;
@@ -160,7 +171,7 @@
     }
     article.dataset.toolSwitcher = "true";
 
-    var lang = (document.documentElement.lang || "en").slice(0, 2);
+    var lang = pageLanguage();
     var caption = CAPTION[lang] || CAPTION.en;
     var bars = [];
 
