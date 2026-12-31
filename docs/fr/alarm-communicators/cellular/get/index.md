@@ -176,6 +176,8 @@ Ce manuel concerne les transmetteurs LTE.
 !!! note
     Le voyant TROUBLE est orange sur les premiers GET et rouge sur les appareils de fabrication plus récente. Le nombre de clignotements a la même signification dans les deux cas.
 
+    Les lignes marquées « (Mode configuration) » s’appliquent tant que le transmetteur est raccordé à un ordinateur par un câble USB. Débranchez le câble USB avant de vérifier les voyants ou la connexion.
+
 ### Schéma fonctionnel d’utilisation du transmetteur GET 
 
 <img alt="Schéma fonctionnel d'utilisation du GET : de la centrale d'alarme au transmetteur LTE (GET). Le transmetteur accède à Internet de deux façons : par LTE ou par un routeur. D'Internet, le serveur Protegus joint un téléphone équipé de l'application Protegus, et une liaison bidirectionnelle mène au récepteur du centre de télésurveillance de la société de télésurveillance, qui alimente le logiciel de télésurveillance Monas MS." src="./image5.webp" style="width:7.0875in;height:2.9in" />

@@ -154,6 +154,9 @@ Envoie les événements au récepteur du centre de télésurveillance :
 | TROUBLE | Rouge clignotant | (Mode configuration) Défaut de mémoire |
 | TROUBLE | Rouge fixe | (Mode configuration) Le firmware est corrompu |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » s’appliquent tant que le transmetteur est raccordé à un ordinateur par un câble USB. Débranchez le câble USB avant de vérifier les voyants ou la connexion.
+
 ### Schéma fonctionnel d’utilisation du transmetteur E16
 
 <img alt="Schéma fonctionnel : de la centrale d'alarme au transmetteur Ethernet E16, puis au routeur et à Internet. D'Internet, un chemin mène au serveur Protegus puis à un téléphone équipé de l'application Protegus ; un autre mène à un récepteur puis au logiciel de télésurveillance du centre de télésurveillance de la société de télésurveillance." src="./image5.webp" style="width:7.0875in;height:2.975in" />

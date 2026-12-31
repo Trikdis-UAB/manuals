@@ -178,6 +178,9 @@ Este manual es para comunicadores 4G.
 | BAND | 5 parpadeos verdes | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 parpadeos verdes | LTE TDD, LTE FDD |
 
+!!! note "Nota"
+    Las filas marcadas “(Modo de configuración)” se aplican mientras el comunicador está conectado a la computadora con un cable USB. Desconecte el cable USB antes de comprobar los indicadores LED o la conexión.
+
 ### Esquema estructural del uso del dispositivo GT 
 
 <img alt="Diagrama de conexión: el panel de control se conecta al comunicador LTE. El comunicador envía llamadas y SMS por GSM a un teléfono con la app Protegus y se conecta a Internet por LTE. Desde Internet, el servidor Protegus llega al mismo teléfono; un enlace bidireccional conecta Internet con el receptor de la central receptora de alarmas, que alimenta el software de monitoreo monas ms." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />

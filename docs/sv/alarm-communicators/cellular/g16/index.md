@@ -184,6 +184,9 @@ Denna manual gäller 2G/3G/4G-larmsändare.
 | BAND / (endast för 3G/4G-larmsändare) | 5 gröna blinkningar | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (endast för 3G/4G-larmsändare) | 6 gröna blinkningar | LTE TDD, LTE FDD |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+
 ### Principschema för användning av *G16* 
 
 <img alt="Blockschema över användningen av G16: centralapparat till larmsändaren 2G/3G/LTE. Larmsändaren skickar över GSM som samtal och SMS till en telefon med Protegus, över GPRS till internet, varifrån Protegus-servern når samma telefon och en dubbelriktad förbindelse går till mottagaren, och över GSM direkt till mottagaren. Mottagaren hos larmbolaget matar larmcentralens övervakningsprogram Monas MS." src="./image7.webp" style="width:7.0875in;height:2.970138888888889in" />

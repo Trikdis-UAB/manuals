@@ -178,6 +178,9 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 | BAND | 5 žali mirksniai | Ryšys HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 žali mirksniai | Ryšys LTE TDD, LTE FDD |
 
+!!! note "Pastaba"
+    Eilutės su žyma „(konfigūravimo režimas)“ galioja, kol komunikatorius USB kabeliu prijungtas prie kompiuterio. Prieš tikrindami šviesinę indikaciją arba ryšį, atjunkite USB kabelį.
+
 ### GSM komunikatoriaus GT panaudojimo struktūrinė schema
 
 <img alt="GT naudojimo struktūrinė schema: apsaugos centralė prijungta prie LTE komunikatoriaus. Komunikatorius per GSM siunčia skambučius ir SMS į telefoną su Protegus programėle, o per LTE jungiasi prie interneto. Per internetą Protegus serveris pasiekia tą patį telefoną; dvikryptis ryšys jungia internetą su saugos tarnybos stebėjimo pulto imtuvu, kuris perduoda duomenis į monas ms stebėjimo programinę įrangą." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />

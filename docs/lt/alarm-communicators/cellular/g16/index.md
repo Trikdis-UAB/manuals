@@ -184,6 +184,9 @@ Veikia su Protegus2 programėle:
 | BAND / (tik 3G ir 4G modeliams) | 5 žali mirksniai | Ryšys HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (tik 3G ir 4G modeliams) | 6 žali mirksniai | Ryšys LTE TDD, LTE FDD |
 
+!!! note "Pastaba"
+    Eilutės su žyma „(konfigūravimo režimas)“ galioja, kol komunikatorius USB kabeliu prijungtas prie kompiuterio. Prieš tikrindami šviesinę indikaciją arba ryšį, atjunkite USB kabelį.
+
 ### GSM komunikatoriaus G16 panaudojimo struktūrinė schema
 
 <img alt="Struktūrinė schema: apsaugos centralė perduoda duomenis TRIKDIS 2G/3G/LTE komunikatoriui. Iš komunikatoriaus GSM skambutis arba SMS siunčiamas į telefoną; GPRS ryšys eina per internetą ir PROTEGUS serverį į telefoną su PROTEGUS programėle; atskiras GSM ryšys eina į imtuvą, o iš jo – į stebėjimo programinę įrangą. Tarp interneto ir imtuvo pavaizduotas abipusis ryšys." src="./image7.webp" style="width:7.0875in;height:3.022222222222222in" />

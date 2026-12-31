@@ -184,6 +184,9 @@ Ce manuel concerne les transmetteurs 2G/3G/4G.
 | BAND / (uniquement pour les transmetteurs 3G/4G) | 5 clignotements verts | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (uniquement pour les transmetteurs 3G/4G) | 6 clignotements verts | LTE TDD, LTE FDD |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » s’appliquent tant que le transmetteur est raccordé à un ordinateur par un câble USB. Débranchez le câble USB avant de vérifier les voyants ou la connexion.
+
 ### Schéma fonctionnel d’utilisation du transmetteur G16 
 
 <img alt="Schéma fonctionnel d’utilisation du G16 : de la centrale d’alarme au transmetteur 2G/3G/LTE. Le transmetteur envoie, par GSM, des appels et des SMS vers un téléphone équipé du logiciel Protegus ; par GPRS, vers Internet, d’où le serveur Protegus joint ce même téléphone et une liaison bidirectionnelle mène au récepteur ; et par GSM directement vers le récepteur. Le récepteur, au centre de télésurveillance de la société de télésurveillance, alimente le logiciel de télésurveillance Monas MS." src="./image7.webp" style="width:7.0875in;height:2.970138888888889in" />

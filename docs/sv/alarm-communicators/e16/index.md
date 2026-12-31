@@ -154,6 +154,9 @@ Skickar händelser till larmcentralens mottagare:
 | TROUBLE | Blinkar rött | (Konfigurationsläge) Minnesfel |
 | TROUBLE | Fast rött sken | (Konfigurationsläge) Firmware är skadad |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+
 ### Principschema för användning av larmsändaren *E16*
 
 <img alt="Blockschema: centralapparat till Ethernet-larmsändaren E16 till router till internet. Från internet går en väg till Protegus-servern och vidare till en telefon med Protegus; en annan går till en mottagare och vidare till övervakningsprogrammet på larmbolagets larmcentral." src="./image5.webp" style="width:7.0875in;height:2.975in" />

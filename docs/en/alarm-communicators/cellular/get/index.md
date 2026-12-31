@@ -176,6 +176,8 @@ This manual is for LTE communicators.
 !!! note
     The TROUBLE indicator is orange on earlier GET units and red on units from newer production. The number of blinks means the same in both cases.
 
+    The rows marked “(Configuration mode)” apply while the communicator is connected to a computer with a USB cable. Disconnect the USB cable before you check the LED indicators or the connection.
+
 ### Structural schematic of using the GET communicator 
 
 <img alt="Block diagram of GET use: alarm panel to the LTE communicator (GET). The communicator reaches the Internet two ways: over LTE, or through a router. From the Internet, the Protegus server reaches a phone with Protegus software, and a two-way link connects to the receiver at the monitoring station in the security company, which feeds the Monas MS monitoring software." src="./image5.webp" style="width:7.0875in;height:2.9in" />

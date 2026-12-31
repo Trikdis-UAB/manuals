@@ -180,6 +180,9 @@ Ce manuel concerne les transmetteurs 4G.
 | BAND | 5 clignotements verts | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 clignotements verts | LTE TDD, LTE FDD |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » s’appliquent tant que le transmetteur est raccordé à un ordinateur par un câble USB. Débranchez le câble USB avant de vérifier les voyants ou la connexion.
+
 ### Schéma fonctionnel d’utilisation du transmetteur *GT*
 
 <img alt="Schéma fonctionnel d'utilisation du GT : de la centrale d'alarme au transmetteur LTE (GT). Le transmetteur envoie des appels et des SMS par GSM vers un téléphone équipé de l'application Protegus, et accède à Internet par LTE. D'Internet, le serveur Protegus joint le même téléphone, et une liaison bidirectionnelle mène au récepteur du centre de télésurveillance de la société de télésurveillance, qui alimente le logiciel de télésurveillance Monas MS." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />

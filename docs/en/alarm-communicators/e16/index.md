@@ -154,6 +154,9 @@ Sends events to monitoring station receiver:
 | TROUBLE | Red blinking | (Configuration mode) Memory fault |
 | TROUBLE | Red solid | (Configuration mode) Firmware is corrupted |
 
+!!! note
+    The rows marked “(Configuration mode)” apply while the communicator is connected to a computer with a USB cable. Disconnect the USB cable before you check the LED indicators or the connection.
+
 ### Structural schematic with *E16* usage
 
 <img alt="Block diagram: alarm panel to Ethernet communicator E16 to router to internet. From the internet, one path goes to the Protegus server and then to a phone with Protegus software; another goes to a receiver and then to monitoring software at a security company monitoring station." src="./image5.webp" style="width:7.0875in;height:2.975in" />

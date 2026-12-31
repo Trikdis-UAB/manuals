@@ -180,6 +180,9 @@ Denna manual gäller 4G-larmsändare.
 | BAND | 5 gröna blinkningar | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 gröna blinkningar | LTE TDD, LTE FDD |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+
 ### Principschema för användning av GT-larmsändaren
 
 <img alt="Blockschema över användningen av GT: centralapparat till LTE-larmsändaren (GT). Larmsändaren skickar över GSM som samtal och SMS till en telefon med Protegus och över LTE till internet. Från internet når Protegus-servern samma telefon, och en dubbelriktad förbindelse går till mottagaren hos larmbolaget i larmcentralen, som matar övervakningsprogrammet Monas MS." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />

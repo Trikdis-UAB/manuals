@@ -181,6 +181,9 @@ Este manual es para comunicadores 2G/3G/4G.
 | BAND / (solo para comunicadores 3G/4G) | 5 parpadeos verdes | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (solo para comunicadores 3G/4G) | 6 parpadeos verdes | LTE TDD, LTE FDD |
 
+!!! note "Nota"
+    Las filas marcadas “(Modo de configuración)” se aplican mientras el comunicador está conectado a la computadora con un cable USB. Desconecte el cable USB antes de comprobar los indicadores LED o la conexión.
+
 ### Esquema estructural del uso del dispositivo G16 
 
 <img alt="Esquema de uso del G16: el panel de control se conecta al comunicador 2G/3G/LTE. Por GSM, el comunicador envía llamadas y SMS al teléfono con la app Protegus y se comunica con el receptor de la central de alarmas. Por GPRS, se conecta a Internet, que enlaza con el servidor Protegus y después con el teléfono. El diagrama muestra una conexión bidireccional entre Internet y el receptor. El receptor se conecta al software de monitoreo monas ms." src="./image7.webp" style="width:7.0875in;height:2.995138888888889in" />

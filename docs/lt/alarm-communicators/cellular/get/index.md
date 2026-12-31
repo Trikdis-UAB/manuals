@@ -177,6 +177,8 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 !!! note "Pastaba"
     Ankstesnės gamybos GET komunikatoriuose indikatorius TROUBLE yra oranžinis, o naujesnės gamybos komunikatoriuose raudonas. Mirksnių skaičius abiem atvejais reiškia tą patį.
 
+    Eilutės su žyma „(konfigūravimo režimas)“ galioja, kol komunikatorius USB kabeliu prijungtas prie kompiuterio. Prieš tikrindami šviesinę indikaciją arba ryšį, atjunkite USB kabelį.
+
 ### Komunikatoriaus GET panaudojimo struktūrinė schema
 
 <img alt="GET panaudojimo struktūrinė schema: apsaugos centralė sujungta su LTE komunikatoriumi GET. Komunikatorius pasiekia internetą per LTE arba per maršrutizatorių. Iš interneto ryšys eina į Protegus serverį, o iš jo – į telefoną su Protegus programėle. Dvikryptis ryšys jungia internetą su apsaugos tarnybos stebėjimo pulto imtuvu; imtuvas perduoda duomenis į Monas MS stebėjimo programinę įrangą." src="./image5.webp" style="width:7.0875in;height:2.9in" />

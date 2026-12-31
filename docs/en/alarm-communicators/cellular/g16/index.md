@@ -184,6 +184,9 @@ This manual is for 2G/3G/4G communicators.
 | BAND / (only for 3G/4G communicators) | 5 green blinks | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (only for 3G/4G communicators) | 6 green blinks | LTE TDD, LTE FDD |
 
+!!! note
+    The rows marked “(Configuration mode)” apply while the communicator is connected to a computer with a USB cable. Disconnect the USB cable before you check the LED indicators or the connection.
+
 ### Structural schematic with *G16* usage 
 
 <img alt="Block diagram of G16 use: alarm panel to the 2G/3G/LTE communicator. The communicator sends over GSM as calls and SMS to a phone with Protegus software; over GPRS to the Internet, from where the Protegus server reaches the same phone and a two-way link connects to the receiver; and over GSM directly to the receiver. The receiver, at the monitoring station in the security company, feeds the Monas MS monitoring software." src="./image7.webp" style="width:7.0875in;height:2.970138888888889in" />

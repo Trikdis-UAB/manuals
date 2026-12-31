@@ -176,6 +176,8 @@ Denna manual gäller LTE-larmsändare.
 !!! note "Obs!"
     Indikeringen TROUBLE är orange på äldre GET-enheter och röd på enheter från nyare produktion. Antalet blinkningar betyder detsamma i båda fallen.
 
+    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+
 ### Principschema för användning av GET-larmsändaren 
 
 <img alt="Blockschema över användningen av GET: larmcentralen i kedjan centralapparat till LTE-larmsändaren (GET). Larmsändaren når internet på två sätt: över LTE eller via en router. Från internet når Protegus-servern en telefon med Protegus och en dubbelriktad förbindelse går till mottagaren hos larmbolaget, som matar larmcentralens övervakningsprogram Monas MS." src="./image5.webp" style="width:7.0875in;height:2.9in" />

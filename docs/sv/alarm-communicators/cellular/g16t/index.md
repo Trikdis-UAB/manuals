@@ -184,6 +184,9 @@ Denna manual gäller dessa G16T-modeller:
 | Blinkar rött | *(Konfigurationsläge)* Minnesfel. |
 | Fast rött sken | *(Konfigurationsläge)* Firmware är skadad. |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” gäller när larmsändaren är ansluten till en dator med USB-kabel. Koppla bort USB-kabeln innan du kontrollerar lysdioderna eller anslutningen.
+
 ### Principschema för användning av G16T 
 
 <img alt="Blockschema över användningen av G16T: centralapparat till larmsändaren 2G/3G/LTE. Larmsändaren skickar över GSM som samtal och SMS till en telefon med Protegus, över GPRS till internet, varifrån Protegus-servern når samma telefon och en dubbelriktad förbindelse går till mottagaren, och över GSM direkt till mottagaren. Mottagaren hos larmbolaget matar larmcentralens övervakningsprogram Monas MS." src="./image5.webp" style="width:7.0875in;height:2.970138888888889in" />

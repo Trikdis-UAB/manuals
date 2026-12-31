@@ -179,6 +179,9 @@ This manual is for 4G communicators.
 | BAND | 5 green blinks | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 green blinks | LTE TDD, LTE FDD |
 
+!!! note
+    The rows marked “(Configuration mode)” apply while the communicator is connected to a computer with a USB cable. Disconnect the USB cable before you check the LED indicators or the connection.
+
 ### Structural schematic with *GT+* usage 
 
 <img alt="Block diagram of GT+ use: alarm panel to the LTE communicator. The communicator sends over GSM as calls and SMS to a phone with Protegus software, and over LTE to the Internet. From the Internet, the Protegus server reaches the same phone, and a two-way link connects to the receiver at the monitoring station in the security company, which feeds the Monas MS monitoring software." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />

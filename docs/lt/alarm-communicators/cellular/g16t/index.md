@@ -183,6 +183,9 @@ Siunčia įvykius į stebėjimo pulto imtuvą:
 | Mirksi raudona | *(Konfigūravimo režimas)* atminties klaida. |
 | Šviečia raudona | *(Konfigūravimo režimas)* programinės įrangos klaida. |
 
+!!! note "Pastaba"
+    Eilutės su žyma „(konfigūravimo režimas)“ galioja, kol komunikatorius USB kabeliu prijungtas prie kompiuterio. Prieš tikrindami šviesinę indikaciją arba ryšį, atjunkite USB kabelį.
+
 ### Komunikatoriaus G16T panaudojimo struktūrinė schema 
 
 <img alt="G16T panaudojimo struktūrinė schema: apsaugos centralė prijungta prie TRIKDIS 2G/3G/LTE komunikatoriaus. Komunikatorius per GSM siunčia skambučius ir SMS į telefoną su PROTEGUS programėle; per GPRS jungiasi prie interneto, iš kurio PROTEGUS serveris pasiekia tą patį telefoną, o dvipusis ryšys jungia internetą su imtuvu; per GSM komunikatorius taip pat tiesiogiai jungiasi prie imtuvo. Saugos tarnybos stebėjimo pulte imtuvas perduoda duomenis stebėjimo programinei įrangai „monas ms“." src="./image5.webp" style="width:7.0875in;height:3.022222222222222in" />
