@@ -140,7 +140,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 | Gnybtas | Aprašymas |
 |---------|-----------|
 | +12 VDC | maitinimo gnybtas (10-18 V nuolatinės srovės teigiamas gnybtas) |
-| -12 VDC | maitinimo gnybtas (10-18 V nuolatinės srovės neigiamas gnybtas) |
+| -12 VDC | maitinimo gnybtas (0 V, neigiamas gnybtas) |
 | CLK | Nuosekliojo prievado gnybtai tiesioginiam prijungimui prie centralės |
 | I/​O 1 | 1as įėjimo/​išėjimo gnybtas (gamyklinis nustatymas - OUT) |
 | I/​O 2 | 2as įėjimo/​išėjimo gnybtas (gamyklinis nustatymas – OUT) |
@@ -252,7 +252,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 
     4.  Paradox centralių tiesioginiam valdymui užpildykite laukelį **PC atsisiuntimo slaptažodis**, o Texecom centralių – **Apsaugos centralės UDL slaptažodis**. Slaptažodis turi sutapti su slaptažodžiu, kuris įvestas centralėje.
 
-    5.  **Vartotojų pranešimai → Debesija**: įjunkite jungiklį **Įjungta** ir pakeiskite kodą laukelyje **Debesijos prieigos kodas**, jei norite, kad vartotojų prašytų jį įvesti pridedant sistemą programėlėje Protegus (gamyklinis – 123456).
+    5.  **Vartotojų pranešimai → Debesija**: įjunkite jungiklį **Įjungta**. Jei norite, kad pridedant sistemą programėlėje Protegus vartotojų būtų prašoma kodo, pakeiskite jį laukelyje **Debesijos prieigos kodas** (gamyklinis – 123456).
 
     6.  **Tinklo nustatymai → LAN** (komunikatorius prijungtas prie LAN tinklo): įjunkite **Naudoti DHCP**.
 
@@ -463,9 +463,9 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 
 **Montavimas apsaugos centralės korpuse**
 
-Komunikatorius GET turi būti montuojamas apsaugos centralės korpuse, kurio dangtelis apsaugotas nuo atidarymo (angl. *tamper*). Jis tvirtinamas prie vidinės galinės korpuso sienelės pridedama pramonine dvipuse akriline putų juosta. Paviršius turi būti švarus ir sausas, o juostą reikia tvirtai prispausti.
+Komunikatorius GET turi būti montuojamas apsaugos centralės korpuse, kurio dangtelio atidarymą fiksuoja sabotažo kontaktas (angl. *tamper*). Jis tvirtinamas prie vidinės galinės korpuso sienelės pridedama pramonine dvipuse akriline putų juosta. Paviršius turi būti švarus ir sausas, o juostą reikia tvirtai prispausti.
 
-Jei centralės korpuse taip patikimai pritvirtinti negalima, komunikatorių galima montuoti atskirame nuo atidarymo apsaugotame korpuse.
+Jei centralės korpuse taip patikimai pritvirtinti negalima, komunikatorių galima montuoti atskirame korpuse su sabotažo kontaktu.
 
 ### Komunikatoriaus prie centralės nuosekliosios arba klaviatūros sąsajos prijungimo schemos
 
@@ -542,7 +542,7 @@ Centralė Paradox turi būti užprogramuota perduoti pranešimus stebėjimo pult
 
 <img class="wiring-diagram" alt="Prijungimo schema: INNERRANGE INCEPTION centralė prie GET. VOUT + (+12V) jungiamas prie +DC, VOUT 0V – prie -DC; iš centralės USB jungties per USB kabelį juodas laidas jungiamas prie 0V/-DC linijos, žalias – prie CLK, baltas – prie DATA." src="./wiring-innerrange-inception.webp" width="617" height="489" />
 
-Prijungimui naudokite „Inner Range“ kabelį 993030USB.
+Centralei prijungti naudokite „Inner Range“ kabelį 993030USB.
 
 #### INNERRANGE INTEGRITI
 
@@ -667,7 +667,7 @@ Texecom centrales reikia programuoti tiek pranešimų nuskaitymui, tiek ir nuoto
 
 Reikia nustatyti Texecom centralės „**UDL** **passcode“**. Šis slaptažodis turi sutapti su slaptažodžiu, kurį nustatėte TrikdisConfig lange „**Centralės sąsaja**“ uždėjus varnelę „**Nuotolinis centralės valdymas“** atsiradusiame lauke.
 
-Centralę galite programuoti su Texecom programine įranga Wintex. Įveskite „**UDL passcode“** (4 skaičių kodas) lange „**Communication Options“**, skirtuke „**Options“**.
+Centralę galite programuoti su Texecom programine įranga Wintex. Įveskite „**UDL passcode“** (4 skaitmenų kodas) lange „**Communication Options“**, skirtuke „**Options“**.
 
 Taip pat galite programuoti ir su prie apsaugos centralės prijungta klaviatūra:
 

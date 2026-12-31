@@ -463,9 +463,9 @@ Puede hacer estos ajustes en la aplicación Protegus o en TrikdisConfig; cada se
 
 **Instalación en la caja del panel de control**
 
-El comunicador GET debe instalarse dentro de la caja del panel de control, cuya tapa está protegida contra apertura (tamper). Se fija a la superficie interior trasera de la caja con la cinta acrílica de espuma de doble cara de calidad industrial suministrada. Aplique la cinta sobre una superficie limpia y seca y presione con firmeza.
+El comunicador GET debe instalarse dentro de la caja del panel de control, cuya tapa está protegida con un contacto antisabotaje (tamper). Se fija a la superficie interior trasera de la caja con la cinta acrílica de espuma de doble cara de calidad industrial suministrada. Aplique la cinta sobre una superficie limpia y seca y presione con firmeza.
 
-Si la caja del panel no permite una instalación segura como la descrita, el comunicador puede instalarse en una caja separada con protección contra apertura.
+Si la caja del panel no permite una instalación segura como la descrita, el comunicador puede instalarse en una caja separada con contacto antisabotaje.
 
 ### Diagramas para conectar un comunicador a paneles de control 
 
@@ -598,7 +598,7 @@ Prenda la fuente de alimentación del panel de control. El indicador de luz LED 
 
 - El LED de “POWER” se iluminará de color verde cuando se encuentre prendido;
 
-- El LED de “NETWORK LTE” se iluminará de color verde y parpadeará de color amarillo cuando se registre a una red.
+- El LED de “NETWORK LTE” se iluminará de color verde y parpadeará de color amarillo cuando se registre en la red móvil.
 
 !!! note "Nota"
     Nivel de señal 4G suficiente - 3 (3 destellos amarillos del indicador
@@ -980,7 +980,7 @@ Nota: Si el campo " **Sólo un administrador puede restaurar** " está marcado y
 - **Permitir que el instalador cambie** – el administrador establece qué parámetros podrá cambiar el instalador: **Número de cuenta**, **CRA informe** (**Informes de CRA**), **Informes para el usuario** (**Informes de usuarios**), **Tarjeta SIM** y **Resumen del incidente** (**Resumen del evento**).
 
 !!! note "Acceso del instalador en la aplicación Protegus"
-    Cuando se accede a los ajustes del comunicador con el código de instalador, la aplicación Protegus oculta **Código de administrador** y **Solo Administrador puede restaurar**, y muestra los ajustes que el administrador no permitió cambiar en modo de solo lectura. En la aplicación, el permiso **Tarjeta SIM** también se aplica a los ajustes de **LAN**, y cuando los números de cuenta están en la configuración de CRA (véase más arriba), dependen del permiso **Informes de CRA**.
+    Cuando se accede a los ajustes del comunicador con el código de instalador, la aplicación Protegus oculta **Código de administrador** y **Solo Administrador puede restaurar**, y muestra en modo de solo lectura los ajustes que el administrador no permitió cambiar. En la aplicación, el permiso **Tarjeta SIM** también se aplica a los ajustes de **LAN**, y cuando los números de cuenta están en la configuración de CRA (véase más arriba), dependen del permiso **Informes de CRA**.
 
 !!! note "Nota"
     Los códigos de Administrador y de Instalador deben consistir de 6
@@ -1037,7 +1037,7 @@ El comunicador está conectado al bus del teclado o al bus serie del panel de co
 
 **Pestaña de parámetros “CRA ajustes”**
 
-Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. El canal de respaldo puede ser asignado para los primeros y segundos canales, y se usará cuando se interrumpa la conexión por el canal primario o por el paralelo.
+Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. Se puede asignar un canal de respaldo tanto al canal primario como al paralelo, que se usará cuando se interrumpa la conexión por el canal primario o por el paralelo.
 
 La comunicación está codificada y está protegida por una contraseña. Con los protocolos TRK, se requiere un receptor TRIKDIS para recibir la información de los eventos y enviarla al software de monitoreo (DC-09 y TL150 son para receptores universales y SUR-GARD, consulte **Protocolo** más abajo).
 
@@ -1086,7 +1086,7 @@ Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuan
 
 === "Protegus app"
 
-    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Ajustes** (prueba, ping, número de intentos antes de pasar al canal de respaldo y tiempo para volver de él, números de receptor y de línea) y **Reportando al CRA → Configuración de CRA → Modo de informe** (orden de las conexiones).
+    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Ajustes** (prueba, ping, número de intentos fallidos antes de pasar al canal de respaldo y tiempo para volver de él, números de receptor y de línea) y **Reportando al CRA → Configuración de CRA → Modo de informe** (orden de las conexiones).
 
     <span class="trik-mob-pair">
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Reportando al CRA → Ajustes» en un GET con hardware x1x1: «Habilitar Test» activado, Período de Test 24 h 0 min, «Habilitar Ping» activado, Período de IP ping 3 min 0 s, Informes de copia de seguridad después: 3 intentos, Regresar de copia de seguridad después: 1 min 0 s, Nº de cuenta del dispositivo 0123456789, Nº de receptor 01, Nº de línea 1." src="./protegus-app/get-reporting-settings-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x1</span></span>
@@ -1517,7 +1517,7 @@ El comunicador convierte los códigos Contact ID que recibe del panel de control
 | Auto armado fallido | E455 | "CI" |
 | Armado parcial por el usuario: <v> | E456 | "CG" |
 | Violación de salida por usuario: <v> | E457 | "EE" |
-| Sistema desarmado después de una alarma por el usuario: <v> | E458 | "OR" |
+| El usuario <v> desarmó el sistema después de una alarma | E458 | "OR" |
 | Armado reciente, usuario: <v> | E459 | "CR" |
 | Introducido código incorrecto | E461 | "JA" |
 | Tiempo de auto-armado ampliado por usuario: <v> | E464 | "CE" |
