@@ -206,7 +206,7 @@ Antes de comenzar la instalación, asegúrese de tener los componentes necesario
 
 ## Configuración rápida con el software TrikdisConfig 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del CG17 con el desatornillador de cabeza plana como se muestra a continuación:
 
@@ -1791,7 +1791,7 @@ El firmware del CG17 puede ser actualizado o cambiado de forma manual. Después 
 
     <img alt="TrikdisConfig, página «Firmware»: campos para abrir un archivo de firmware y seleccionar un archivo de audio, con los botones «Abrir firmware», «Actualizar (F12)» e «Iniciar», y una barra de progreso." src="./image96.webp" style="width:7.086614173228346in;height:2.937007874015748in" />
 
-4.  Presione “Abrir firmware” y seleccione el archivo de firmware requerido. Si no tiene el archivo, el archivo de la versión más nueva del firmware puede ser descargado por usuario registrado desde [www.trikdis.com](http://www.trikdis.com), bajo la sección de descargar del CG17.
+4.  Presione “Abrir firmware” y seleccione el archivo de firmware requerido. Si no tiene el archivo, el archivo de la versión más nueva del firmware puede ser descargado por usuario registrado desde [www.trikdis.com/es](http://www.trikdis.com/es), bajo la sección de descargar del CG17.
 
 5.  Presione **Actualizar [F12]**.
 

@@ -90,7 +90,7 @@ El receptor se alimenta con fuente de corriente alterna (CA). Para asegurar un f
 
 !!! note
     1) Los cables SPROG-1 o UP2 para la programación del receptor no se incluyen con el receptor.
-    2) Para configurar los parámetros que necesita para instalar el software GProg2. Para descargar el archivo de instalación de GProg2, vaya a [www.trikdis.com](http://www.trikdis.com/)
+    2) Para configurar los parámetros que necesita para instalar el software GProg2. Para descargar el archivo de instalación de GProg2, vaya a [www.trikdis.com/es](http://www.trikdis.com/es)
 
 1. Si el dispositivo recibido no tiene parámetros de uso predefinidos, configúrelos como se describe en **Ajuste de los parámetros de uso** a continuación.
 2. Conecte el receptor al ordenador usando el cable RS232 para reenviar eventos al software de monitoreo.
@@ -128,7 +128,7 @@ Si no se recibe nada: compruebe el LED "Line" — debe ser amarillo. Si no lo es
 
 ### Configuración de los parámetros de uso del RTH2 con GProg2
 
-Los parámetros del receptor se pueden configurar mediante el programador *SPROG-1* o *UP2* con el software GProg2. También puede necesitar instalar el controlador USB. GProg2 y los controladores USB están disponibles en nuestro sitio web [www.trikdis.lt](http://www.trikdis.lt).
+Los parámetros del receptor se pueden configurar mediante el programador *SPROG-1* o *UP2* con el software GProg2. También puede necesitar instalar el controlador USB. GProg2 y los controladores USB están disponibles en nuestro sitio web [www.trikdis.com/es](http://www.trikdis.com/es).
 
 !!! note
     El software GProg2 debe instalarse en un PC con sistema operativo MS *Windows* 2000/XP/Vista/Win 7.
@@ -143,7 +143,7 @@ Los parámetros del receptor se pueden configurar mediante el programador *SPROG
 
 Los controladores USB deben estar instalados en el ordenador. Cuando el módulo se conecta a un ordenador por primera vez, el sistema operativo MS Windows debe abrir la ventana *Asistente para nuevo hardware encontrado* para instalar los controladores USB.
 
-4. Descargue el archivo del controlador USB *\*.inf* para MS Windows OS desde el sitio web www.trikdis.lt.
+4. Descargue el archivo del controlador USB *\*.inf* para MS Windows OS desde el sitio web www.trikdis.com/es.
 5. En la ventana del asistente, seleccione la función [*Sí, sólo esta vez*] y pulse el botón [*Siguiente*].
 6. Cuando se abra la ventana *Por favor elija su búsqueda y abra las opciones de instalación*, pulse el botón [*Examinar*] y seleccione el lugar donde se guardó el archivo *\*.inf*.
 7. Siga las restantes instrucciones del asistente para finalizar la instalación del controlador USB.

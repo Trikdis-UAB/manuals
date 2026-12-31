@@ -209,7 +209,7 @@ Este manual es para comunicadores 2G/3G/4G.
     local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig? 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
+1.  Descargue el software de TrikdisConfig de [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
 
 2.  Abra la cubierta del G16 con el desatornillador de cabeza plana como se muestra a continuación:
 
@@ -1107,7 +1107,7 @@ El firmware del comunicador puede ser actualizado o cambiado de forma manual. De
 
 4.  Presione Abrir firmware y seleccione el archivo de firmware requerido.
 
-    - Si no tiene el archivo, el archivo de la versión más nueva del firmware puede ser descargado por usuario registrado desde [www.trikdis.com](http://www.trikdis.com), bajo la sección de descargar del comunicador G16.
+    - Si no tiene el archivo, el archivo de la versión más nueva del firmware puede ser descargado por usuario registrado desde [www.trikdis.com/es](http://www.trikdis.com/es), bajo la sección de descargar del comunicador G16.
 
 5.  Presione **Actualizar [F12]**.
 

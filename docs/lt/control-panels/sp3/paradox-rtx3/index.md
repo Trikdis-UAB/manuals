@@ -7,7 +7,7 @@
 
 ## Apsaugos centralės programinės įrangos pakeitimas
 
-Centralės veikimo programą reikia pakeisti į programą, kuri veikia su bevieliais Paradox firmos jutikliais. Programinės įrangos bylą galite parsisiųsti <u>kaip registruotas vartotojas</u> iš [www.trikdis.com](http://www.trikdis.com), pagal „FLEXi” SP3 parsisiuntimo sekciją.
+Centralės veikimo programą reikia pakeisti į programą, kuri veikia su bevieliais Paradox firmos jutikliais. Programinės įrangos bylą galite parsisiųsti <u>kaip registruotas vartotojas</u> iš [www.trikdis.lt](http://www.trikdis.lt), pagal „FLEXi” SP3 parsisiuntimo sekciją.
 
 #### Centralės modifikacijos ir programinės versijos suderinamumo lentelė
 

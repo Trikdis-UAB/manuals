@@ -128,7 +128,7 @@ If nothing was received: check LED "Line" — it should be yellow. If not, reche
 
 ### Setting RTH2 Exploitation Parameters with GProg2
 
-The receiver parameters can be set via *SPROG-1* or *UP2* programmer using GProg2 software. Also you may need to install USB driver. The GProg2 and USB drivers are available on our website [www.trikdis.lt](https://www.trikdis.lt).
+The receiver parameters can be set via *SPROG-1* or *UP2* programmer using GProg2 software. Also you may need to install USB driver. The GProg2 and USB drivers are available on our website [www.trikdis.com](http://www.trikdis.com).
 
 !!! note
     The software GProg2 should be installed into PC, operating OS MS *Windows* 2000/XP/Vista/Win 7.
@@ -143,7 +143,7 @@ The receiver parameters can be set via *SPROG-1* or *UP2* programmer using GProg
 
 USB drivers must be installed on the computer. When the module connects to a computer for the first time, MS Windows OS should open the window *Found New Hardware Wizard* for installing USB drivers.
 
-4. Download the USB driver file *\*.inf* for MS Windows OS from the website www.trikdis.lt.
+4. Download the USB driver file *\*.inf* for MS Windows OS from the website www.trikdis.com.
 5. In the wizard window select the function [*Yes, this time only*] and press the button [*Next*].
 6. When the window *Please choose your search and installation options* opens, press the button [*Browse*] and select the place where the file *\*.inf* was saved.
 7. Follow the remaining wizard instructions to finish the USB driver installation.

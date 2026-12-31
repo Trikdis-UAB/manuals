@@ -90,7 +90,7 @@ Imtuvas maitinamas iš kintamosios srovės (AC) šaltinio. Siekiant užtikrinti 
 
 !!! note
     1) *SPROG-1 arba UP2* kabeliai imtuvo programavimui komplekte neįeina.
-    2) Parametrams nustatyti reikia įdiegti GProg2 programinę įrangą. Norėdami atsisiųsti GProg2 diegimo failą, eikite į [www.trikdis.com](http://www.trikdis.com/)
+    2) Parametrams nustatyti reikia įdiegti GProg2 programinę įrangą. Norėdami atsisiųsti GProg2 diegimo failą, eikite į [www.trikdis.lt](http://www.trikdis.lt)
 
 1. Jei gautas įrenginys neturi iš anksto nustatytų eksploatacinių parametrų, nustatykite juos kaip aprašyta skyriuje **Eksploatacinių parametrų nustatymas** žemiau.
 2. Prijunkite imtuvą prie kompiuterio RS232 kabeliu, kad perduotumėte įvykius į stebėjimo programinę įrangą.

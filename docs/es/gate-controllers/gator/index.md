@@ -1086,7 +1086,7 @@ En la ventana "Lista de Usuarios", marque la casilla IN1 si desea que el usuario
     
     3.  Conectado a la red ("NETWORK" LED es de color verde parpadeo sólido
         y amarillo).
-1.  Descargar el programa TrikdisConfig desde [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
+1.  Descargar el programa TrikdisConfig desde [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)).
 
 2.  Asegúrese de que el controlador está conectado a Internet y conexión a GATOR está activado.
 

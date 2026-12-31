@@ -6,7 +6,7 @@
 
 ## Panel de control
 
-El firmware del panel de seguridad debe reemplazarse con el firmware, que garantizará el funcionamiento de los sensores inalámbricos Paradox. El archivo de firmware se puede descargar como usuario registrado desde [www.trikdis.com](http://www.trikdis.com).
+El firmware del panel de seguridad debe reemplazarse con el firmware, que garantizará el funcionamiento de los sensores inalámbricos Paradox. El archivo de firmware se puede descargar como usuario registrado desde [www.trikdis.com/es](http://www.trikdis.com/es).
 
 #### Tabla de compatibilidad para la modificación del panel de control y la versión de firmware
 

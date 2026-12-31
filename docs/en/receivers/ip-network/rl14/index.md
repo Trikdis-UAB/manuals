@@ -157,7 +157,7 @@ There are multiple channels set for receiving messages and multiple ports for tr
 
 ## Configuring the receiver
 
-Operation parameters of receiver RL14 are set and edited using software *IPcomControl v4* on a computer with OS MS Windows operating in the same LAN. Software may be found in the supplied CD or on [www.trikdis.lt](http://www.trikdis.lt). Install software *IPcomControl v4* on the computer.
+Operation parameters of receiver RL14 are set and edited using software *IPcomControl v4* on a computer with OS MS Windows operating in the same LAN. Software may be found in the supplied CD or on [www.trikdis.com](http://www.trikdis.com). Install software *IPcomControl v4* on the computer.
 
 ### Connecting to a new receiver and setting LAN addresses
 

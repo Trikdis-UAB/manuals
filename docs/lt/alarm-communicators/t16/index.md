@@ -686,7 +686,7 @@ T16 veikimo programą galima atnaujinti ar pakeisti rankiniu būdu. Po atnaujini
 
     <img alt="TrikdisConfig T16 langas Programos atnaujinimas. Matomi mygtukai Atverti failą ir Naujinti (F12), pažymėta Išsaugoti nustatymus, atnaujinimo eiga – 0 %." src="./image34.webp" style="width:7.086614173228346in;height:3.0866141732283463in" />
 
-4.  Paspauskite gamyklinės programinės įrangos atidarymo langelį **Atverti failą** ir parinkite reikiamą gamyklinės programinės įrangos bylą. Jei neturite bylos, naujausią gamyklinės programinės įrangos bylą galite parsisiųsti <u>kaip registruotas vartotojas</u> iš [www.trikdis.com](http://www.trikdis.com) , pagal T16 parsisiuntimo sekciją.
+4.  Paspauskite gamyklinės programinės įrangos atidarymo langelį **Atverti failą** ir parinkite reikiamą gamyklinės programinės įrangos bylą. Jei neturite bylos, naujausią gamyklinės programinės įrangos bylą galite parsisiųsti <u>kaip registruotas vartotojas</u> iš [www.trikdis.lt](http://www.trikdis.lt) , pagal T16 parsisiuntimo sekciją.
 
 5.  Paspauskite atnaujinimo mygtuką **Naujinti [F12]**.
 
