@@ -32,7 +32,7 @@ Ange följande sekvenser på centralapparatens knappsats och ställ in dem enlig
 
 | **Knappsatsinmatning** | **Beskrivning** |
 | ---------------- | ----------------------------------------- |
-| *4112800 * | Gå in i programmeringsläget |
+| 4112800    | Gå in i programmeringsläget |
 | *591 * | Aktivera ”Exit Error Report Code”. |
 | *601 * | Aktivera ”Trouble Report Code”. |
 | *611 * | Aktivera ”Bypass reporting Code”. |

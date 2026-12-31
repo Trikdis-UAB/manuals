@@ -32,7 +32,7 @@ Naudodami centralės klaviatūrą įveskite šias sekcijas ir nustatykite kaip n
 
 | **Klaviatūros įvedimas** | **Veiksmo aprašymas**                     |
 | ------------------------ | ---------------------------------------- |
-| *4112800 *               | Įeiti į programavimo režimą              |
+| 4112800                  | Įeiti į programavimo režimą              |
 | *591 *                   | Įjungti „Exit Error Report Code“.        |
 | *601 *                   | Įjungti „Trouble Report Code“.           |
 | *611 *                   | Įjungti „Bypass reporting Code“.         |

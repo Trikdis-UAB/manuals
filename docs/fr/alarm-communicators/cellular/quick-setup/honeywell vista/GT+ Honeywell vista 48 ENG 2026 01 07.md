@@ -32,7 +32,7 @@ Avec le clavier de la centrale, saisissez ces sections et réglez-les comme indi
 
 | **Saisie au clavier** | **Description de l’action** |
 | --- | --- |
-| `*4112800 *` | Accédez au mode de programmation |
+| `4112800` | Accédez au mode de programmation |
 | `*591 *` | Activez **Exit Error Report Code** (code de transmission d’erreur de sortie). |
 | `*601 *` | Activez **Trouble Report Code** (code de transmission de défaut). |
 | `*611 *` | Activez **Bypass reporting Code** (code de transmission d’exclusion). |
