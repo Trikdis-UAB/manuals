@@ -53,7 +53,7 @@ Veikia su Protegus2 programėle:
 
 **Valdomi išėjimai ir įėjimai:**
 
-- 2 universalus I/O gnybtai, kurios galima nustatyti kaip įėjimo (IN) arba išėjimo (OUT) gnybtą.
+- 2 universalūs I/O gnybtai, kuriuos galima nustatyti kaip įėjimo (IN) arba išėjimo (OUT) gnybtus.
 
 - Išėjimai valdomi su Protegus2 programėle.
 
@@ -105,7 +105,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 | Modemas BG95-M5 (Cat M1) | EGPRS: 850/​900/​1800/​1900 MHz |
 | Maitinimo įtampa | 10-18 V nuolatinės srovės |
 | Naudojama srovė | Iki 100 mA (budėjimo režime) /​ Iki 300 mA (duomenų siuntimo metu) |
-| Perdavimo protokolai | TRK8, DC-09_2007, DC-09_2012 , TL150 |
+| Perdavimo protokolai | TRK8, DC-09_2007, DC-09_2012, TL150 |
 | Pranešimo šifravimas | AES 128 |
 | Atmintis | Iki 60 pranešimų |
 | Veikimo konfigūravimas | Su kompiuterine programa TrikdisConfig nuotoliniu būdu arba lokaliai per USB-C |
@@ -197,8 +197,8 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
     
     6.  Aktyvuotą SIM kortelę (PIN kodo reikalavimas gali būti išjungtas).
     
-    7.  Apsaugos centralės instrukcija, prie kurios bus jungiamas
-        komunikatorius.
+    7.  Apsaugos centralės, prie kurios bus jungiamas komunikatorius,
+        instrukciją.
     
     Reikalingas medžiagas galite užsisakyti iš vietinio platintojo.
 ## Greitas konfigūravimas su programa *TrikdisConfig*
@@ -454,7 +454,7 @@ DSC centrales galima prijungti tik prie klaviatūros magistralės arba kartu pri
 <img alt="GET komunikatoriaus plokštės vaizdas iš viršaus: SIM1 lizdas yra netoli centro, SIM2 lizdas – kairiajame krašte. Rodyklės žymi kortelių įdėjimo kryptis." src="./image21.webp" style="width:2.5366721347331582in;height:1.4066699475065616in" />
 
 !!! note "Pastaba"
-    Į komunikatorių galima įstatyti viena arba dvi SIM
+    Į komunikatorių galima įstatyti vieną arba dvi SIM
     korteles. / Įsitikinkite, kad SIM kortelė yra aktyvuota. / Įsitikinkite,
     kad įjungta mobilaus interneto paslauga, jei bus naudojama
     Protegus2 programėlė arba ryšys su pultu IP kanalu. / Jei norite
@@ -555,9 +555,9 @@ Vadovaukitės šia schema, jei apsaugos centralė bus valdoma su komunikatoriaus
     Komunikatorius GET turi 2 universalius įėjimo/išėjimo gnybtus,
     kuriems galima nustatyti išėjimo OUT (PGM) veikimo režimą. Išėjimai gali
     valdyti dvi apsaugos sistemos sritis. Valdant šiuo būdu,
-    TrikdisConfig lange „**Panel settings**" turi būti nuimta varnelė
+    TrikdisConfig lange „**Centralės sąsaja**" turi būti nuimta varnelė
     prie „**Nuotolinis centralės valdymas"**. Programėlėje Protegus2
-    reikia padaryti nustatymus, kurie aprašyti p. 6.2 „Papildomi nustatymai
+    reikia padaryti nustatymus, kurie aprašyti p. 5.2 „Papildomi nustatymai
     sistemos įjungimui/išjungimui su jungiklio zoną".
 Komunikatorius prijungtas prie centralės klaviatūros magistralės arba nuosekliosios magistralės. / Apsaugos įjungimas/išjungimas per jungiklio zoną
 
@@ -668,7 +668,7 @@ Taip pat galite programuoti ir su prie apsaugos centralės prijungta klaviatūra
 
 3.  Paspauskite [7][6], ir tada [2]. Įveskite 4 skaitmenų „**UDL** **passcode“** („**UDL passcode“** turi sutapti su GET komunikatoriaus „**PC prisijungimo slaptažodžiu“**).
 
-4.  Paspauskite [**Yes**] ir išeikite iš programavimo rėžimo paspaudę [**Menu**].
+4.  Paspauskite [**Yes**] ir išeikite iš programavimo režimo paspaudę [**Menu**].
 
 #### UTC INTERLOGIX(CADDX)
 
@@ -985,7 +985,7 @@ Komunikatorius yra prijungtas prie centralės telefoninio komunikatoriaus gnybt�
 
 - **First HSK tone / Second HSK tone** (**Pirmas HSK tonas**, **Antras HSK tonas**) – „handshake“ centralės tonas.
 
-- **Naudoti centralės obj. Nr** (**Naudoti apsaugos centralės paskyros ID**) – jei langelis pažymėtas varnele, tai komunikatorius siųs su pranešimais ne „**Objekto numeris**“ laukelyje nustatyta reikšmę, o centralėje įvestą objekto numerį.
+- **Naudoti centralės obj. Nr** (**Naudoti apsaugos centralės paskyros ID**) – jei langelis pažymėtas varnele, tai komunikatorius siųs su pranešimais ne „**Objekto numeris**“ laukelyje nustatytą reikšmę, o centralėje įvestą objekto numerį.
 
 - **Laukti patvirtinimo iš CSP** (**Palaukite CSP patvirtinimo**) – jei langelis pažymėtas varnele, tai po kiekvieno įvykio pranešimo išsiuntimo komunikatorius lauks patvirtinimo iš IP imtuvo, kad jis pranešimą sėkmingai priėmė. Jei komunikatorius negaus patvirtinimo signalo, jis neformuos ryšio pabaigos (kiss-off) signalo. Nesulaukęs ryšio pabaigos signalo, centralės telefoninis komunikatorius pakartotinai transliuos įvykio pranešimą.
 
@@ -1003,7 +1003,7 @@ Komunikatorius prie centralės yra prijungtas per nuosekliąją sąsają.
 
 - **Nuotolinis centralės valdymas** (**Nuotolinis įjungimas/išjungimas**) – kai langelį pažymėsite varnele, komunikatorius GET centralę valdys tiesiogiai nuotoliniu būdu. Šis nustatymas rodomas tiesiogiai valdomoms centralėms. Tiesioginiam centralės valdymui reikia pakeisti apsaugos centralės nustatymus, tai aprašyta skyriuje 4.1 „Centralės programavimas kai komunikatorius yra prijungtas prie centralės nuosekliosios magistralės arba prie klaviatūros magistralės“.
 
-- **Įvykiai** (**Įvykis**) – pažymėkite lauką varnele, kad komunikatorius siustu įvykius į CSP ir į Protegus2. Programėlėje Protegus šis jungiklis rodomas, bet jo pakeisti negalima.
+- **Įvykiai** (**Įvykis**) – pažymėkite lauką varnele, kad komunikatorius siųstų įvykius į CSP ir į Protegus2. Programėlėje Protegus šis jungiklis rodomas, bet jo pakeisti negalima.
 
 - **Centralės PC download slaptažodis** (**PC atsisiuntimo slaptažodis**; Texecom centralėms – **Apsaugos centralės UDL slaptažodis**) – Paradox ir Texecom centralių tiesioginiam valdymui reikia suvesti PC/UDL slaptažodį. Jis turi sutapti su slaptažodžiu, kuris įvestas centralėje. Kaip pakeisti šį slaptažodį centralėje aprašyta skyriuje 4.1 „Centralės programavimas kai komunikatorius yra prijungtas prie centralės nuosekliosios magistralės arba prie klaviatūros magistralės***“***.
 
@@ -1038,7 +1038,7 @@ Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodž
 
 - **Ryšio būdas** (**Komunikacijos tipas**) – pasirinkite ryšio su stebėjimo pulto imtuvu būdą (IP).
 
-- **Protokolas** – **TRK8** protokolu perduodamus įvykių pranešimus priims Trikdžio IP imtuvai; o **DC-09-2007, DC-09-2012** protokolais – IP imtuvai, gebantys priimti SIA DC-09 protokolais perduodamus įvykių pranešimus; **TL150** protokolu perduodamus įvykių pranešimus priims SUR-GARD IP imtuvai.
+- **Protokolas** – **TRK8** protokolu perduodamus įvykių pranešimus priims Trikdžio IP imtuvai; o **DC-09_2007, DC-09_2012** protokolais – IP imtuvai, gebantys priimti SIA DC-09 protokolais perduodamus įvykių pranešimus; **TL150** protokolu perduodamus įvykių pranešimus priims SUR-GARD IP imtuvai.
 
 - **Šifravimo raktas** (**TRK šifravimo raktas**; DC-09 protokolams – **Įgalinti šifravimo raktą** ir **DC-09 šifravimo raktas**, o šešioliktainiam raktui – dar ir **HEX**) – pranešimų šifravimo raktas. Į komunikatorių įrašytas šifravimo raktas turi būti toks, koks įrašytas į imtuvą, t.y. turi sutapti, būti vienodas. Programėlėje Protegus TRK šifravimo raktas gali būti iki 6 simbolių, o DC-09 šifravimo raktas – iki 16 (su HEX – iki 32).
 
@@ -1054,7 +1054,7 @@ Pranešimai į stebėjimo pultą perduodami užkoduoti ir apsaugoti slaptažodž
 
 **Parinkčių grupė „Lygiagretusis ryšio kanalas”**
 
-Šio kanalu pranešimai perduodami lygiagrečiai su pirmu kanalu. Įgalinus antrą kanalą pranešimai gali būti siunčiami vienu metu į du imtuvus (pvz., į lokalų ir į centralizuotą stebėjimo pultus). Lygiagretaus ryšio kanalo nustatymo laukai tokie patys kaip aprašyta aukščiau.
+Šiuo kanalu pranešimai perduodami lygiagrečiai su pirmu kanalu. Įgalinus antrą kanalą pranešimai gali būti siunčiami vienu metu į du imtuvus (pvz., į lokalų ir į centralizuotą stebėjimo pultus). Lygiagretaus ryšio kanalo nustatymo laukai tokie patys kaip aprašyta aukščiau.
 
 **Skirtukas „Parametrai“**
 
@@ -1105,7 +1105,7 @@ Nustatomi parametrai, kaip komunikatorius siųs pranešimus į CSP ir į Protegu
 
 - **Atsarginis 2** (**Backup type 2**) – nurodykite ryšio tipą (LAN, SIM1, SIM2) su CSP imtuvu ir Protegus2.
 
-- **Komunikacijos tikrinimas** (**Ryšio kanalo testas**) – nurodykite laiko periodą, kas kiek laiko būtu testuojami parinkti ryšio tipai (LAN, SIM1, SIM2).
+- **Komunikacijos tikrinimas** (**Ryšio kanalo testas**) – nurodykite laiko periodą, kas kiek laiko būtų testuojami parinkti ryšio tipai (LAN, SIM1, SIM2).
 
 ### Langas „Pranešimai vartotojui”
 
@@ -1152,21 +1152,22 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 **Parinkčių grupė „Ethernet parinktys“**
 
-- **Naudoti DHCP** – registracijos prie LAN tinklo režimas (rankinis arba automatinis). Pažymėkite langelį (automatinis registracijos režimas) komunikatorius GET automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jai bus priskirtas IP adresas.
+- **Naudoti DHCP** – registracijos prie LAN tinklo režimas (rankinis arba automatinis). Pažymėjus langelį (automatinis registracijos režimas), komunikatorius GET automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jam bus priskirtas IP adresas.
 
-- **Statinis IP** – statinis IP adresas įrašomas pasirinkus rankinį registracijos rėžimą.
+- **Statinis IP** – statinis IP adresas įrašomas pasirinkus rankinį registracijos režimą.
 
-- **Potinklio kaukė** (**Potinklis**) – potinklio kaukė įrašoma pasirinkus rankinį registracijos rėžimą.
+- **Potinklio kaukė** (**Potinklis**) – potinklio kaukė įrašoma pasirinkus rankinį registracijos režimą.
 
-- **Numatytasis šliuzas** (**Numatyta tinklo sąsaja**) – tinklų sietuvo adresas įrašomas pasirinkus rankinį registracijos rėžimą.
+- **Numatytasis šliuzas** (**Numatyta tinklo sąsaja**) – tinklų sietuvo adresas įrašomas pasirinkus rankinį registracijos režimą.
 
 - **DNS1, DNS2** - DNS serverių adresai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
   **Skirtukas „SIM1“**
 
 !!! note "Pastaba"
-    1\. Prieš naudodami SIM kortelę, įsitikinkite, ar ji aktyvuota. / 2.
-    Patikrinkite, ar įjungta mobiliųjų duomenų perdavimo paslauga.
+    1.  Prieš naudodami SIM kortelę, įsitikinkite, ar ji aktyvuota.
+
+    2.  Patikrinkite, ar įjungta mobiliųjų duomenų perdavimo paslauga.
 
 Šiuos nustatymus reikia atlikti jei į komunikatoriaus SIM1 lizdą yra įstatyta SIM kortelė.
 
@@ -1194,11 +1195,11 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 - **Vartotojas, Slaptažodis** (**Prisijungti**, **Slaptažodis**) – jei reikia, įveskite vardą ir slaptažodį prisijungimui prie APN.
 
-- **SIM ICCID** – - įveskite SIM kortelės ICCID numerį, jei norite, kad komunikatorius veiktų tik su šia SIM kortele.
+- **SIM ICCID** – įveskite SIM kortelės ICCID numerį, jei norite, kad komunikatorius veiktų tik su šia SIM kortele.
 
 - **DNS1, DNS2** - DNS serverių adresai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-- **Numatytasis operatorius** – įvedus mobilaus tinklo operatoriaus kodą, komunikatorius jungsis tik prie pasirinkto operatoriaus tinklo. Mobilaus tinklo operatoriaus kodas susideda iš MCC ir MNS kodų. *Tik programoje TrikdisConfig.*
+- **Numatytasis operatorius** – įvedus mobilaus tinklo operatoriaus kodą, komunikatorius jungsis tik prie pasirinkto operatoriaus tinklo. Mobilaus tinklo operatoriaus kodas susideda iš MCC ir MNC kodų. *Tik programoje TrikdisConfig.*
 
 **Skirtukas „SIM2“**
 
@@ -1212,17 +1213,17 @@ Protegus paslauga leidžia vartotojams nuotoliniu būdu stebėti ir valdyti komu
 
 - **Vartotojas, slaptažodis** (**Prisijungti**, **Slaptažodis**) – jei reikia, įveskite vardą ir slaptažodį prisijungimui prie APN.
 
-- **SIM ICCID** – - įveskite SIM kortelės ICCID numerį, jei norite, kad komunikatorius veiktų tik su šia SIM kortele.
+- **SIM ICCID** – įveskite SIM kortelės ICCID numerį, jei norite, kad komunikatorius veiktų tik su šia SIM kortele.
 
 - **DNS1, DNS2** - DNS serverių adresai. Nepriklausomai nuo IP nustatymų, įsitikinkite, kad DNS adresai atitinka tuos, kuriuos palaiko jūsų interneto tiekėjas.
 
-- **Numatytasis operatorius** – įvedus mobilaus tinklo operatoriaus kodą, komunikatorius jungsis tik prie pasirinkto operatoriaus tinklo. Mobilaus tinklo operatoriaus kodas susideda iš MCC ir MNS kodų. *Tik programoje TrikdisConfig.*
+- **Numatytasis operatorius** – įvedus mobilaus tinklo operatoriaus kodą, komunikatorius jungsis tik prie pasirinkto operatoriaus tinklo. Mobilaus tinklo operatoriaus kodas susideda iš MCC ir MNC kodų. *Tik programoje TrikdisConfig.*
 
 ### Langas „IN/OUT“
 
 Komunikatorius turi 2 universalius (įėjimo/išėjimo) gnybtus. Lentelėje galima nustatyti gnybtui veikimo režimą (Išjungta, IN, OUT). Įėjimui reikia nurodyti prijungiamos grandinės tipą NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL.
 
-Prie komunikatoriaus įėjimų galima prijungti papildomus jutiklius. Suveikus jutikliui komunikatorius išsius pranešimą apie įvykį. Įėjimui priskiriamas Contact ID (SIA) kodas, kuris bus išsiustas į CSP ir Protegus2.
+Prie komunikatoriaus įėjimų galima prijungti papildomus jutiklius. Suveikus jutikliui komunikatorius išsius pranešimą apie įvykį. Įėjimui priskiriamas Contact ID (SIA) kodas, kuris bus išsiųstas į CSP ir Protegus2.
 
 === "Protegus app"
 
@@ -1236,9 +1237,9 @@ Prie komunikatoriaus įėjimų galima prijungti papildomus jutiklius. Suveikus j
 
     <img alt="TrikdisConfig GET_S170 langas IN/OUT. 1 gnybtas nustatytas kaip IN, tipas NO; 2 gnybtas – OUT. Įvykiams IN1_ALARM ir IN1_TAMPER įjungtas Contact ID kodų siuntimas; jų įvykių kodai atitinkamai 130 ir 144." src="./image56.webp" style="width:7.086614173228346in;height:2.456692913385827in" />
 
-- **Įgalinti** (**Įjungta**) – pažymėkite įvykių laukus, kuriu pranešimai bus siunčiami į CSP ir Protegus2.
+- **Įgalinti** (**Įjungta**) – pažymėkite įvykių laukus, kurių pranešimai bus siunčiami į CSP ir Protegus2.
 
-- **Į/A** (**Klasifikatorius**) – nurodykite komunikatoriaus vidinio įvykio siuntimo sąlyga (Įvykis arba Atsistatymas).
+- **Į/A** (**Klasifikatorius**) – nurodykite komunikatoriaus vidinio įvykio siuntimo sąlygą (Įvykis arba Atsistatymas).
 
 - **CID** (**CID kodas**) – įvykio kodas.
 
