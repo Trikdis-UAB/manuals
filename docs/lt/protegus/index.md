@@ -93,7 +93,7 @@ Telefonas įsimena visas paskyras, kuriomis jame prisijungta. Jos rodomos lange 
 
 ### „Face ID“ arba piršto atspaudas
 
-Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį prisijungimą: **Log in faster next time?** (kitą kartą prisijungti greičiau?). Jį įjungti arba išjungti galima ir lange **Profilis** (jungiklis **Face ID login** – prisijungimas veidu – arba atitinkamas piršto atspaudo jungiklis). Įjungus **Require biometric auth. on every app activation** (tapatybę patvirtinti kiekvieną kartą), veido arba piršto atspaudo prašoma kaskart, kai programėlę atveriate arba į ją grįžtate.
+Kai prisijungiate su slaptažodžiu, telefono programėlė pasiūlo greitesnį prisijungimą: **Log in faster next time?** (kitą kartą prisijungti greičiau?). Jį įjungti arba išjungti galima ir lange **Profilis** (jungiklis **Face ID login** – prisijungimas veidu – arba atitinkamas piršto atspaudo jungiklis). Įjungus **Require biometric auth. on every app activation** (tapatybę patvirtinti kiekvieną kartą), veido arba piršto atspaudo prašoma kaskart, kai programėlę atveriate, į ją grįžtate arba atrakinate telefoną, kuriame ji atverta.
 
 Šis prisijungimo būdas išsijungia, kai atsijungiate, pakeičiate arba iš naujo nustatote slaptažodį ir kai išjungiate dviejų lygių autorizaciją. Jei programėlė rašo „Biometric login is no longer valid. Please log in with your password.“ (prisijungimas veidu arba piršto atspaudu nebegalioja, prisijunkite su slaptažodžiu), vieną kartą prisijunkite su slaptažodžiu ir įjunkite jį iš naujo.
 
@@ -457,7 +457,7 @@ Paspauskite **Išsaugoti**. Išėjimus keisti gali tik vartotojai, kuriems leist
 
 ### Kas kuriuos išėjimus gali valdyti
 
-Sistemos savininkas gali valdyti visus išėjimus. Kitiems vartotojams išėjimus savininkas parenka jų nustatymuose: prie **Leisti valdyti išėjimus** (FLEXi centralėse – **Can control outputs**, t. y. gali valdyti išėjimus) kiekvienas išėjimas turi savo jungiklį. Žr. [Ką vartotojui galima leisti](#user-permissions).
+Sistemos savininkas gali valdyti visus išėjimus. Kitiems vartotojams išėjimus savininkas parenka jų nustatymuose: prie **Leisti valdyti išėjimus** kiekvienas išėjimas turi savo jungiklį. FLEXi centralėse prieš tai reikia įjungti **Can control outputs** (gali valdyti išėjimus). Žr. [Ką vartotojui galima leisti](#user-permissions).
 
 Jei GATOR naudojamas pažangusis vartų stebėjimas ir vartai valdomi, kai apeitas saugos įėjimas, programėlė parodo **Reikalingas saugumo patvirtinimas**: patvirtinkite, kad apžiūrėjote vartų zoną ir ji laisva: joje nėra nei žmonių, nei kliūčių.
 
@@ -730,7 +730,7 @@ Jei nesate savininkas, o sistemos puslapyje **Nustatymai** yra punktas **Pašali
 | Ši pozicija jau priskirta kitam vartotojui. | Vartotojo numeris užimtas. | Pasirinkite laisvą numerį. |
 | Netinkamas vartotojo kodas | Kodas sudarytas ne iš 4 arba 6 skaitmenų. | Įveskite 4 arba 6 skaitmenų kodą. |
 | Neįvestas valdymo kodas. Vartotojas negalės valdyti sričių, tol kol neturės valdymo kodo. Ar tikrai norite tęsti? | Vartotojas neturi klaviatūros kodo. | Paspauskite **Taip**, jei vis tiek norite jį pridėti, arba įveskite kodą. |
-| Vartotojo sąrašas yra pilnas arba Pasiektas prižiūrėtojų limitas 8 | Įrenginyje nebėra laisvos vietos. | Pirmiausia ištrinkite kurį nors vartotoją. |
+| Vartotojo sąrašas yra pilnas arba Pasiektas prižiūrėtojų limitas 8 | Įrenginyje nebėra laisvos vietos. | Pirmiausia ištrinkite nereikalingą vartotoją, o jei pranešime nurodytas prižiūrėtojų limitas – vieną iš prižiūrėtojų. |
 | Sistema turi būti išjungta prieš atliekant pakeitimus | Programėlė pakeitimą įrašo į centralę. | Išjunkite sistemos apsaugą ir tada išsaugokite. |
 | Access denied. You do not have permission to perform this operation. (prieiga uždrausta, neturite leidimo) | Bandėte suteikti teisę, sritį ar išėjimą, kurių patys neturite, arba pakeisti savo teises, sritis ar išėjimus. | Kreipkitės į sistemos savininką. |
 | Sistema yra nepasiekiama. Bandykite dar kartą arba patikrinkite ryšį | Įrenginys neprisijungęs, todėl vartotojo į jį įrašyti negalima. | Patikrinkite įrenginio maitinimą ir ryšį. |
