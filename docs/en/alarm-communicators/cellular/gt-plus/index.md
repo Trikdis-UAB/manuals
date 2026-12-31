@@ -208,7 +208,7 @@ This manual is for 4G communicators.
 
 2.  Open the casing of the GT+ with a flat-head screwdriver as shown below:
 
-    <img alt="Line drawing showing how to open the GT case with a flat-head screwdriver: insert it at the top seam near the antenna and pry outward, then insert it at the bottom seam and pry downward. A detail view shows the USB-C port location on the PCB edge." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+    <img alt="Line drawing showing how to open the GT+ case with a flat-head screwdriver: insert it at the top seam near the antenna and pry outward, then insert it at the bottom seam and pry downward. A detail view shows the USB-C port location on the PCB edge." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
 
 3.  Using a USB-C cable connect the GT+ to the computer.
 
@@ -251,7 +251,7 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 6.  Change the “**PROTEGUS Cloud access Code**” for logging in to Protegus2 if you want users to be asked to enter it when adding the system to Protegus2 app (default password – 123456). Important: If you change the code via TrikdisConfig, you also need to change it in the Protegus2 application.
 
-**In “SIM card” window:**
+**In “Network settings” window:**
 
 <img alt="TrikdisConfig 'Network settings' window, SIM1 tab: 'SIM card PIN' highlighted, set to 1111; 'APN' highlighted, set to internet; empty 'DNS 1' and 'DNS 2' fields highlighted." src="./image10.webp" style="width:7.086614173228346in;height:3.0393700787401574in" />
 
@@ -259,9 +259,9 @@ When a DSC panel is connected to both the keypad bus and the TIP/RING terminals,
 
 8.  Change **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-9.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+9.  **DNS1** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-10.  Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+10.  **DNS2** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click the button **Write [F5]** and disconnect the USB cable.
 
@@ -302,7 +302,7 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 10.  (Recommended) Configure “**Primary channel Backup**” settings.
 
-**In “SIM card” window:**
+**In “Network settings” window:**
 
 <img alt="TrikdisConfig 'Network settings' window, SIM1 tab: 'SIM card PIN' highlighted, set to 1111; 'APN' highlighted, set to internet; empty 'DNS 1' and 'DNS 2' fields highlighted." src="./image15.webp" style="width:7.086614173228346in;height:3.031496062992126in" />
 
@@ -310,9 +310,9 @@ After finishing configuration, click the button **Write [F5]** and disconnect th
 
 12. Change the **APN** name. **APN** can be found on the website of the SIM card operator (“internet” is universal and works in many operator networks).
 
-13. Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+13. **DNS1** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-14. Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
+14. **DNS2** - Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
 After finishing configuration, click **Write [F5]** and disconnect the USB cable.
 
@@ -565,7 +565,7 @@ Also, you can program with a keypad connected to the security control panel:
 
 2.  Press the [9] key immediately afterwards.
 
-3.  Press [7][6], and then [2]. Enter the 4-digit “**UDL** **passcode**” (“**UDL passcode**” must match the GT+ communicator’s “**PC login password**”**).**
+3.  Press [7][6], and then [2]. Enter the 4-digit “**UDL** **passcode**” (“**UDL passcode**” must match the GT+ communicator’s “**Security panel PC download password**”**).**
 
 4.  Press [Yes] and leave the programming mode by pressing [Menu].
 
@@ -872,7 +872,7 @@ When the communicator is connected to keypad bus or serial bus of the control pa
 
 - **Event coding protocol** - specify the data transfer protocol.
 
-- Select the **Security panel type** that will be connected to the communicator.
+- Select the **Security panel model** that will be connected to the communicator.
 
 - **Remote Arm/Disarm** - when the checkbox is selected, the GT+ will directly control the control panel remotely. This setting will be visible only for directly controlled panels. For direct control of the control panels you need to change the panel settings, as described in section 4 “Programming the control panel”.
 

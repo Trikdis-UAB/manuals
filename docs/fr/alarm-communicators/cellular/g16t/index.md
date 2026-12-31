@@ -211,7 +211,7 @@ Ce manuel concerne les modèles G16T suivants :
 
 2.  Ouvrez le boîtier du G16T avec un tournevis plat, comme indiqué ci-dessous :
 
-<img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16 avec un tournevis plat : faire levier sur la languette du capot avant, puis sur le verrou latéral, et un détail du connecteur USB Mini-B interne." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
+<img alt="Trois dessins au trait montrant comment ouvrir le boîtier du G16T avec un tournevis plat : faire levier sur la languette du capot avant, puis sur le verrou latéral, et un détail du connecteur USB Mini-B interne." src="./image6.webp" style="width:6.7204724409448815in;height:1.779527559055118in" />
 
 3.  Raccordez le G16T à l’ordinateur avec un câble USB Mini-B.
 
@@ -403,7 +403,7 @@ Si vous devez raccorder davantage d’entrées ou de sorties au transmetteur, ou
 
 ### Schéma de raccordement du module WiFi *W485* 
 
-Le module *W485* envoie les messages au centre de télésurveillance et à Protegus par un routeur Internet WiFi. Lorsque la connexion WiFi est disponible, le *G16T* envoie les messages d’événements par le module *W485*. Lorsque la connexion WiFi est interrompue, le *G16T* envoie les messages par GPRS. Lorsque la connexion WiFi est rétablie, le *G16T* reprend l’envoi par le *W485*. / La configuration du module WiFi *W485* pour fonctionner avec le *G16T* est décrite à la section 6.6 « Fenêtre RS485 modules ». / Insérez une carte SIM dans le transmetteur *G16T* pour que le *E485* fonctionne.
+Le module *W485* envoie les messages au centre de télésurveillance et à Protegus par un routeur Internet WiFi. Lorsque la connexion WiFi est disponible, le *G16T* envoie les messages d’événements par le module *W485*. Lorsque la connexion WiFi est interrompue, le *G16T* envoie les messages par GPRS. Lorsque la connexion WiFi est rétablie, le *G16T* reprend l’envoi par le *W485*. / La configuration du module WiFi *W485* pour fonctionner avec le *G16T* est décrite à la section 6.6 « Fenêtre RS485 modules ». / Insérez une carte SIM dans le transmetteur *G16T* pour que le *W485* fonctionne.
 
 <img alt="Schéma de raccordement : alimentation externe (12 V DC, 0,5 A) vers +DC et -DC du G16T, partagée par des points de jonction vers +DC et -DC du W485. Liaison RS485 (jusqu’à 100 m) : A 485 du G16T vers A 485 du W485, B 485 du G16T vers B 485 du W485." src="./image20.webp" style="width:2.9325054680664917in;height:2.1975043744531932in" />
 
@@ -585,7 +585,7 @@ Comme mot de passe, utilisez le **code administrateur** pour les commandes *INFO
 | CONNECT | APN=Internet | Définit le nom de l’APN. P. ex. : 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Définit l’utilisateur de l’APN. P. ex. : 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Définit le mot de passe de l’APN. P. ex. : 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Désactive l’interface de ligne téléphonique (1 : désactivée ; 2 : activée). / P. ex. : 123456 CONNECT CP=2 |
+| CONNECT | CP= | Active ou désactive l’interface de ligne téléphonique (1 : désactivée ; 2 : activée). / P. ex. : 123456 CONNECT CP=2 |
 
 Vous pouvez restreindre les numéros de téléphone dont le transmetteur accepte les commandes. Voir le chapitre **6.4 Fenêtre « User reporting »**, **onglet « Control by SMS »**.
 
@@ -763,7 +763,7 @@ Vous pouvez envoyer au transmetteur des commandes SMS qui commandent la sortie o
 
 - **Reply text** : texte du SMS que l’utilisateur reçoit après l’envoi d’une commande SMS. Ce texte peut être modifié.
 
-- **Tel numbers for remote control by SMS** : vous pouvez saisir les numéros de téléphone dont le transmetteur accepte les commandes.
+- **Tel numbers for control by SMS** : vous pouvez saisir les numéros de téléphone dont le transmetteur accepte les commandes.
 
 !!! note
     Si aucun numéro de téléphone n’est saisi, l’appareil accepte les commandes de n’importe quel

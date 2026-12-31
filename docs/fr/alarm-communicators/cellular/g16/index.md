@@ -512,7 +512,7 @@ Vous pouvez aussi programmer avec un clavier raccordé à la centrale d’alarme
 
 2.  Appuyez aussitôt sur la touche [9].
 
-3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL** **passcode** à 4 chiffres (le **UDL passcode** doit correspondre au **PC login password** du transmetteur G16).
+3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL** **passcode** à 4 chiffres (le **UDL passcode** doit correspondre au **Security panel PC download password** du transmetteur G16).
 
 4.  Appuyez sur [Yes] et quittez la programmation en appuyant sur [Menu].
 
@@ -709,7 +709,7 @@ Après un appui sur **Read [F4]**, le logiciel lit et affiche les paramètres en
 
 - **Object ID** : si les événements sont envoyés au centre de télésurveillance, saisissez le numéro de compte fourni par le centre de télésurveillance (nombre hexadécimal de 4 caractères, 0-9, A-F. **N’utilisez pas les Object ID FFFE et FFFF**).
 
-- Sélectionnez le **Security panel type** (type de centrale) qui sera raccordé au transmetteur.
+- Sélectionnez le **Security panel model** (type de centrale) qui sera raccordé au transmetteur.
 
 - **Remote Arm/Disarm** : si la case est cochée, le G16 commande directement la centrale à distance. Ce paramètre n’est visible que pour les centrales commandées directement. Pour la commande directe des centrales, vous devez modifier les paramètres de la centrale, comme décrit à la section 4 « Programmation de la centrale ».
 

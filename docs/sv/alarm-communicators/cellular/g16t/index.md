@@ -574,7 +574,7 @@ Som lösenord används **Administrator code** för kommandona *INFO, RESET, OUTP
 | CONNECT | APN=Internet | Ange APN-namn. T.ex.: 123456 CONNECT APN=INTERNET |
 | CONNECT | USER=user | Ange APN-användare. T.ex.: 123456 CONNECT USER=User |
 | CONNECT | PASS=password | Ange APN-lösenord. T.ex.: 123456 CONNECT PASS=Password |
-| CONNECT | CP= | Avaktivera gränssnittet för fast telefonlinje (1 – avaktiverat; 2 – aktiverat). / T.ex.: 123456 CONNECT CP=2 |
+| CONNECT | CP= | Aktivera eller avaktivera gränssnittet för fast telefonlinje (1 – avaktiverat; 2 – aktiverat). / T.ex.: 123456 CONNECT CP=2 |
 
 Du kan begränsa från vilka telefonnummer larmsändaren accepterar kommandon. Se avsnitt 6.4, fönstret ”User reporting”, fliken ”Control by SMS”.
 
@@ -756,7 +756,7 @@ Du kan skicka SMS-kommandon till larmsändaren som styr utgången eller ändrar 
 
 - **Reply text** - SMS-text som användaren får efter att ha skickat ett SMS-kommando. SMS-texten kan redigeras.
 
-- **Tel numbers for remote control by SMS** - du kan ange telefonnummer från vilka larmsändaren accepterar kommandon.
+- **Tel numbers for control by SMS** - du kan ange telefonnummer från vilka larmsändaren accepterar kommandon.
 
 !!! note "Obs!"
     Om inget telefonnummer är angivet accepterar enheten kommandon från vilket

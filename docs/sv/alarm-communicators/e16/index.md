@@ -416,7 +416,7 @@ Du kan också programmera med en knappsats ansluten till centralapparaten:
 
 2.  Tryck direkt därefter på tangenten [9].
 
-3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga **UDL** **passcode** (**UDL passcode** måste stämma överens med E16-larmsändarens **PC login password).**
+3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga **UDL** **passcode** (**UDL passcode** måste stämma överens med E16-larmsändarens **Security panel PC download password).**
 
 4.  Tryck på [Yes] och lämna programmeringsläget genom att trycka på [Menu].
 

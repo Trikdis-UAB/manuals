@@ -258,9 +258,9 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 8.  Ändra **APN**-namnet. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-9.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+9.  **DNS1** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-10.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+10.  **DNS2** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -309,9 +309,9 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 
 12. Ändra **APN**-namnet. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-13. Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+13. **DNS1** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-14. Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+14. **DNS2** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -564,7 +564,7 @@ Du kan också programmera med en knappsats ansluten till centralapparaten:
 
 2.  Tryck direkt därefter på tangenten [9].
 
-3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode**” (”**UDL passcode**” måste stämma överens med GT+-larmsändarens ”**PC login password**”**).**
+3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode**” (”**UDL passcode**” måste stämma överens med GT+-larmsändarens ”**Security panel PC download password**”**).**
 
 4.  Tryck på [Yes] och lämna programmeringsläget genom att trycka på [Menu].
 

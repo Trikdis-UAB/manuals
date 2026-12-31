@@ -517,7 +517,7 @@ Also, you can program with a keypad connected to the security control panel:
 
 2.  Press the [9] key immediately afterwards.
 
-3.  Press [7][6], and then [2]. Enter the 4-digit **UDL** **passcode** (**UDL passcode** must match the G16 communicator’s **PC login password).**
+3.  Press [7][6], and then [2]. Enter the 4-digit **UDL** **passcode** (**UDL passcode** must match the G16 communicator’s **Security panel PC download password).**
 
 4.  Press [Yes] and leave the programming mode by pressing [Menu].
 
@@ -716,7 +716,7 @@ After pressing **Read [F4]**, the program will read and show the settings which 
 
 - **Object ID** – if the events will be sent to the CMS (Central Monitoring Station), enter the account number provided by the CMS (4 characters hexadecimal number, 0-9, A-F. **Do not use FFFE, FFFF Object ID**).
 
-- Select the **Security panel type** that will be connected to the communicator.
+- Select the **Security panel model** that will be connected to the communicator.
 
 - **Remote Arm/Disarm** - when the checkbox is selected, the G16 will directly control the control panel remotely. This setting will be visible only for directly controlled panels. For direct control of the control panels you need to change the panel settings, as described in section 4 “Programming the control panel”.
 

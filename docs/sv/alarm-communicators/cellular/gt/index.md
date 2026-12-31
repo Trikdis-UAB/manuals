@@ -248,7 +248,7 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 6.  Ändra ”**PROTEGUS Cloud access Code**” för inloggning i Protegus2 om du vill att användarna ska behöva ange den när de lägger till systemet i appen Protegus2 (förvalt lösenord – 123456). Viktigt: Om du ändrar koden via TrikdisConfig måste du också ändra den i appen Protegus2.
 
-**I fönstret ”SIM card”:**
+**I fönstret ”Network settings”:**
 
 <img alt="Programmet TrikdisConfig, fliken Network settings, underfliken SIM1, gruppen SIM card: ”SIM card PIN” inställd på 1111 (markerad), ”APN” inställd på internet (markerad), fälten ”DNS 1” och ”DNS 2” tomma (båda markerade)." src="./image10.webp" style="width:7.086614173228346in;height:3.043307086614173in" />
 
@@ -256,9 +256,9 @@ När en DSC-centralapparat är ansluten både till knappsatsbussen och till TIP/
 
 8.  Ändra namnet i ”**APN”**. APN hittar du på SIM-kortsoperatörens webbplats (”internet” är universellt och fungerar i många operatörers nät).
 
-9.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+9.  **DNS1** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-10.  Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
+10.  **DNS2** - Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
 När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar bort USB-kabeln.
 
@@ -299,9 +299,9 @@ När konfigureringen är klar klickar du på knappen **Write [F5]** och kopplar 
 
 10. (Rekommenderas) Konfigurera inställningarna för ”**Primary channel Backup”**.
 
-**I fönstret ”SIM card”:**
+**I fönstret ”Network settings”:**
 
-<img alt="Programmet TrikdisConfig, fliken Network settings, underfliken SIM1: ”APN” inställd på internet (markerad), fältet ”Login” tomt (markerat), fältet ”DNS 2” tomt (markerat), fältet ”Preferred operator” tomt (markerat)." src="./image15.webp" style="width:7.086614173228346in;height:3.059055118110236in" />
+<img alt="TrikdisConfig, fönstret ”Network settings”, fliken SIM1: SIM card PIN markerad och inställd på 1111, APN markerad och inställd på ”internet”, tomma fält DNS 1 och DNS 2 markerade." src="./image15.webp" style="width:7.086614173228346in;height:3.059055118110236in" />
 
 11. Ange PIN-koden i ”**SIM card PIN”**.
 
@@ -434,7 +434,9 @@ Paradox-centralapparaten måste programmeras för att skicka händelser till lar
 Följ detta schema om centralapparaten ska tillkopplas/frånkopplas med en PGM-utgång på GT som slår på/av centralapparatens nyckelbrytarsektion.
 
 !!! note "Obs!"
-    GT-larmsändaren har 2 universella ingångs-/utgångsplintar som kan ställas in i driftläget OUT (PGM). Utgångarna (OUT) kan styra två områden i säkerhetssystemet. Om du vill styra systemet på detta sätt avmarkerar du ”**Remote Arm/Disarm**” i TrikdisConfig, i fönstret ”**Panel settings**”. Apparna Protegus2 måste konfigureras med de inställningar som beskrivs i avsnitt 5.2 ”Ytterligare inställningar för tillkoppling/frånkoppling av systemet med centralapparatens nyckelbrytarsektion”. Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. / Tillkoppling/frånkoppling av centralapparaten via nyckelbrytarsektion.
+    GT-larmsändaren har 2 universella ingångs-/utgångsplintar som kan ställas in i driftläget OUT (PGM). Utgångarna (OUT) kan styra två områden i säkerhetssystemet. Om du vill styra systemet på detta sätt avmarkerar du ”**Remote Arm/Disarm**” i TrikdisConfig, i fönstret ”**Panel settings**”. Apparna Protegus2 måste konfigureras med de inställningar som beskrivs i avsnitt 5.2 ”Ytterligare inställningar för tillkoppling/frånkoppling av systemet med centralapparatens nyckelbrytarsektion”.
+
+Larmsändaren är ansluten till centralapparatens knappsatsbuss eller seriella buss. / Tillkoppling/frånkoppling av centralapparaten via nyckelbrytarsektion.
 
 <img alt="Kopplingsschema: centralapparat till GT, tillkoppling via nyckelbrytarsektionerna. Knappsatsbuss eller seriell port: RED (+12V) till +DC, BLK till -DC, YEL till CLK, GRN till DATA. Sektioner (nyckelbrytare): 1-st Area till 1 I/O, 2-nd Area till 2 I/O. GT:s plintar TIP, RING, A RS485 och B RS485 är inte anslutna." src="./image24.webp" style="width:3.7100076552930883in;height:2.2700043744531935in" />
 
@@ -542,7 +544,7 @@ Du kan också programmera med en knappsats ansluten till centralapparaten:
 
 2.  Tryck direkt därefter på tangenten [9].
 
-3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode**” (”**UDL passcode**” måste stämma överens med GT-larmsändarens ”**PC login password**”).
+3.  Tryck på [7][6] och sedan [2]. Ange den 4-siffriga ”**UDL** **passcode**” (”**UDL passcode**” måste stämma överens med GT-larmsändarens ”**Security panel PC download password**”).
 
 4.  Tryck på [Yes] och lämna programmeringsläget genom att trycka på [Menu].
 
@@ -840,7 +842,7 @@ När larmsändaren är ansluten till centralapparatens knappsatsbuss eller serie
 
 - **Event coding protocol** - ange dataöverföringsprotokollet.
 
-- Välj den **Security panel type** som ska anslutas till larmsändaren.
+- Välj den **Security panel model** som ska anslutas till larmsändaren.
 
 - **Remote Arm/Disarm** - när kryssrutan är markerad styr GT centralapparaten direkt på distans. Inställningen visas bara för centralapparater som styrs direkt. För direktstyrning av centralapparaterna måste du ändra centralapparatens inställningar, enligt beskrivningen i avsnitt 4.1 ”Programmering av centralapparater när larmsändaren är ansluten till knappsatsbussen eller den seriella bussen”.
 

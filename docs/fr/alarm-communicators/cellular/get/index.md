@@ -664,7 +664,7 @@ Vous pouvez aussi programmer avec un clavier raccordé à la centrale d’alarme
 
 2.  Appuyez aussitôt sur la touche [9].
 
-3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL passcode** à 4 chiffres (il doit correspondre au **PC login password** du transmetteur GET).
+3.  Appuyez sur [7][6], puis sur [2]. Saisissez le **UDL passcode** à 4 chiffres (il doit correspondre au **Security panel PC download password** du transmetteur GET).
 
 4.  Appuyez sur [Yes] et quittez la programmation en appuyant sur [Menu].
 
