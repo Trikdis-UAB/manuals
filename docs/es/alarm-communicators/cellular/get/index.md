@@ -94,7 +94,7 @@ Este manual es para comunicadores LTE.
 |-----------|-------------|
 | Conexión de red | LTE /​ Ethernet |
 | Conexión al panel de control | Bus serie, bus de teclado o TIP RING |
-| Entradas /​Salidas universales | 2, se puede establecer ya sea como entrada IN con el tipo: NC, NO, NC con EOL, NO con EOL, NC con DEOL, NO con DEOL (EOL = 2,2 kΩ), o la salida OUT (colector abierto (OC) 150 mA) |
+| Entradas /​Salidas universales | 2, se puede establecer ya sea como entrada IN con el tipo: NC, NO, NC con EOL, NO con EOL, NC con DEOL, NO con DEOL (EOL = 2,2 kΩ), o la salida OUT (colector abierto (OC), hasta 0,15 A, 30 V DC máx.) |
 | Módem EG915U-EU /​ (Europa) | LTE FDD: B1/​B3/​B5/​B7/​B8/​B20/​B28 |
 | Módem EG915U-EU /​ (Europa) | GSM: B2/​B3/​B5/​B8 |
 | Módem EG915U-LA /​ (América Latina) | LTE FDD: B2/​B3/​B4/​B5/​B7/​B8/​B28/​B66 |
@@ -103,11 +103,11 @@ Este manual es para comunicadores LTE.
 | Módem BG95-M5 (Cat M1) | EGPRS: 850/​900/​1800/​1900 MHz |
 | Voltaje de la fuente de alimentación | 10-18 V DC |
 | Consumo de corriente | Hasta 100 mA (en modo espera) /​ Hasta 300 mA (durante el envío de datos) |
-| Protocolos de Transmisión | TRK, DC-09_2007, DC-09_2012, TL150 |
+| Protocolos de Transmisión | TRK8, DC-09_2007, DC-09_2012, TL150 |
 | Encriptación del mensaje | AES 128 |
 | Memoria de eventos no enviados | Hasta 60 eventos |
-| Modificación de los ajustes | Con el software de configuración TrikdisConfig de forma remota o local a través del puerto USB-С. |
-| Entorno de Operación | Temperatura de -10 °C a 50 °C, humedad relativa - desde 80% a +20 °C |
+| Modificación de los ajustes | Con el software de configuración TrikdisConfig de forma remota o local a través del puerto USB-C. |
+| Entorno de Operación | Temperatura de -10 °C a 50 °C, humedad relativa - hasta 80% a +20 °C |
 | Dimensiones del Comunicador | 113 x 70 x 25 mm |
 | Peso | 110 g |
 
@@ -127,7 +127,7 @@ Este manual es para comunicadores LTE.
 
 7.  Ranura Tarjeta SIM1.
 
-8.  Puerto USB-С para la programación del comunicador.
+8.  Puerto USB-C para la programación del comunicador.
 
 9.  Conexión Ethernet zócalo RJ45.
 
@@ -140,7 +140,7 @@ Este manual es para comunicadores LTE.
 | +12 VDC | +10 V/​+18 V fuente de alimentación |
 | -12 VDC | 0 V fuente de alimentación |
 | CLK | Terminal de bus serial para conexión directa al panel de control |
-| I/​O 1 | 1r terminal de entrada/​salida (configuración predeterminada – OUT) |
+| I/​O 1 | 1er terminal de entrada/​salida (configuración predeterminada – OUT) |
 | I/​O 2 | 2do terminal de entrada/​ salida (configuración predeterminada – OUT) |
 | COM | Común (negativo) |
 | A 485 | No utilizado |
@@ -190,9 +190,10 @@ Este manual es para comunicadores LTE.
     3.  Un cable CRP2.4 para conectarse con el puerto serial del panel de
         Paradox.
     
-    4.  Desatornillador de cabeza plana.
+    4.  Desatornillador de cabeza plana de 2,5 mm.
     
-    5.  Suficiente señal de antena GSM.
+    5.  Antena celular de ganancia suficiente, si la cobertura de la red en la
+        zona es deficiente.
     
     6.  Tarjeta SIM activada (la petición por el código PIN puede ser
         desactivada).
@@ -203,78 +204,131 @@ Este manual es para comunicadores LTE.
     local.
 ## ¿Cómo configurar el comunicador con el software de TrikdisConfig? 
 
-1.  Descargue el software de TrikdisConfig de [www.trikdis.com](http://www.trikdis.com) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
-
-2.  Abra la cubierta del GET con el desatornillador de cabeza plana como se muestra a continuación:
-
-    <img alt="Dibujo lineal que muestra cómo abrir la cubierta del comunicador con un desatornillador de cabeza plana: introducirlo en la unión superior cerca de la antena y hacer palanca hacia afuera; después, introducirlo en la unión inferior y hacer palanca hacia abajo. Un detalle muestra la ubicación del puerto USB-C en el borde de la placa PCB." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
-
-3.  Usando el cable USB-С conecte el GET a la computadora.
-
-4.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el comunicador conectado y abrirá una ventana para su configuración.
-
-5.  De clic en Read (F4) para leer la información sobre los parámetros del comunicador e ingrese el código del Administrador o del Instalador en la ventana saliente.
-
 A continuación, habrá una descripción de las opciones que necesitan ser configurados para el comunicador, para que este empiece a enviar notificaciones al CRA y para permitir que el control de seguridad sea controlado por la app de Protegus2.
+
+Puede hacer estos ajustes en la aplicación Protegus o en TrikdisConfig; cada sección siguiente indica los pasos para ambas.
+
+=== "Protegus app"
+
+    El comunicador debe estar en línea y agregado a su cuenta de Protegus (consulte [Agregar el comunicador a la aplicación Protegus2](#51-agregar-el-cominicador-a-la-aplicacion-protegus2)). Si todavía no puede conectarse, por ejemplo, porque la tarjeta SIM necesita un código PIN u otro APN, haga primero estos ajustes con TrikdisConfig.
+
+    1.  En la aplicación Protegus, abra el sistema y vaya a **Ajustes → Ajustes avanzados**.
+
+    2.  La primera vez, la aplicación muestra el aviso **Proceda con precaución**. Toque **Acepta el riesgo y continúa**. Marque **No vuelva a mostrar esto.** para que el aviso no aparezca la próxima vez.
+
+        ![Aplicación Protegus, «Ajustes avanzados»: aviso «Proceda con precaución» de que estos ajustes son solo para profesionales, casilla «No vuelva a mostrar esto.» y botón «Acepta el riesgo y continúa».](./protegus-app/get-advanced-intro-phone.webp){ .trik-mob-img }
+
+    3.  La aplicación lee los ajustes del comunicador. Si aparece el campo **Código de acceso al servicio**, ingrese el código de acceso a Protegus Cloud del comunicador (de fábrica, 123456).
+
+    4.  Cambie los ajustes que se describen a continuación y toque **Escribir** para guardarlos en el comunicador.
+
+    !!! note "Nota"
+        La aplicación Protegus es compatible con el GET a partir de la versión de firmware 1.08.
+
+=== "TrikdisConfig"
+
+    1.  Descargue el software de TrikdisConfig de [www.trikdis.com/es](http://www.trikdis.com/es) ([descarga directa](https://drive.google.com/uc?export=download&id=1yXhcBs9oGJ6_qNTElp77_pmi1miGmpQV)) e instálelo.
+
+    2.  Abra la cubierta del GET con el desatornillador de cabeza plana como se muestra a continuación:
+
+        <img alt="Dibujo lineal que muestra cómo abrir la cubierta del comunicador con un desatornillador de cabeza plana: introducirlo en la unión superior cerca de la antena y hacer palanca hacia afuera; después, introducirlo en la unión inferior y hacer palanca hacia abajo. Un detalle muestra la ubicación del puerto USB-C en el borde de la placa PCB." src="./image6.webp" style="width:6.543346456692913in;height:1.7866699475065617in" />
+
+    3.  Usando el cable USB-C conecte el GET a la computadora.
+
+    4.  Abra el programa de configuración de TrikdisConfig. El software reconocerá de forma automática el comunicador conectado y abrirá una ventana para su configuración.
+
+    5.  Haga clic en **Leer [F4]** para leer la información sobre los parámetros del comunicador. Si se solicita, ingrese el código de 6 dígitos del Administrador o del Instalador en la ventana emergente.
 
 ### Opciones de conexión para la app de Protegus2 
 
-**En la ventana de “Configuración del panel”:**
+=== "Protegus app"
 
-<img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. La llamada 1 destaca Communication protocol: 2. AUTO." src="./image7.webp" style="width:7.086614173228346in;height:1.6023622047244095in" />
+    En la aplicación Protegus, abra **Ajustes → Ajustes avanzados** y configure:
 
-1.  Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**AUTO**”.
+    1.  **Configuración del panel → TLF** (comunicador conectado a los terminales TIP/RING del panel de control): en **Modelo de panel de seguridad**, seleccione **AUTO**.
 
-<img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. Las llamadas destacan Tipo de panel: 6. PARADOX SP+/MG+; Control directo: marcado; y el campo Contraseña de descarga de PC." src="./image8.webp" style="width:7.086614173228346in;height:2.0354330708661417in" />
+    2.  **Configuración del panel → Bus de datos** (comunicador conectado al bus de teclado o al bus serie): en **Modelo de panel de control**, seleccione el modelo de su panel.
 
-2.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+    3.  En la misma pantalla, active **Armado/Desarmado remoto** si los usuarios deben poder controlar el panel en la aplicación Protegus con su código de teclado. Este ajuste solo se muestra para los paneles con control directo.
 
-3.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de seguridad) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
+    4.  Para el control directo de los paneles Paradox, ingrese la **Contraseña de descarga de PC**; para los paneles Texecom, la **Contraseña UDL del panel de seguridad**. Debe coincidir con la contraseña ingresada en el panel de control.
 
-4.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
+    5.  **Informes de usuarios → Nube**: active el interruptor **Activado** y cambie el **Código de acceso a la nube** si desea que se pida a los usuarios cuando agreguen el sistema a la aplicación Protegus (de fábrica, 123456).
 
-Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**AUTO**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
+    6.  **Configuración de la red → LAN** (comunicador conectado a una red LAN): active **Usar DHCP**.
 
-!!! note "Nota"
-    Para que funcione el control directo del panel, usted necesitará cambiar
-    las opciones del panel. El cómo hacer esto está descrito en el capítulo
-    4 "Programación del panel de control". En esta sección usted encontrará
-    información de cómo cambiar la "**Contraseña de descarga de PC**".
-**Ventana de “Informes para usuario”, pestaña de “Servicio Protegus”:**
+    7.  **Configuración de la red → SIM** y **SIM2** (para cada tarjeta SIM insertada): ingrese el **PIN de la tarjeta SIM** y el **APN**. Compruebe que **DNS1** y **DNS2** correspondan a los que admite su proveedor de Internet.
 
-<img alt="TrikdisConfig, ventana «Informes para usuario», pestaña «Servicio PROTEGUS»: dos controles resaltados, la casilla «Activar conexión» (5) marcada y el campo «Código de acceso a Protegus» (6)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
+    8.  **Reportando al CRA → Configuración de CRA → Modo de informe**: configure **Tipo principal**, **Backup type** y **Backup type 2**, es decir, el orden en que el comunicador usa **LAN**, **SIM** (SIM1) y **SIM2**.
 
-5. Habilitar la conexión a la “**Servicio *Protegus”***.
+    9.  Toque **Escribir**.
 
-6.  Cambie el “**Código de acceso a** **Protegus*” si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (сontraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2***.
+    Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, seleccione **AUTO** en **Configuración del panel → TLF → Modelo de panel de seguridad** y elija el modelo del panel DSC en **Configuración del panel → Bus de datos**. Active **Armado/Desarmado remoto** para controlar el panel desde la aplicación Protegus. Consulte la sección 3.2.1.2.
 
-**En la ventana de la “Configuración de la red”**
+    !!! note "Nota"
+        Para que funcione el control directo del panel, usted necesitará cambiar las opciones del panel. El cómo hacer esto está descrito en la sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclados o bus serie".
 
-<img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «LAN», sección «Ajustes de Ethernet»: la casilla «Usar DHCP», resaltada y señalada con el número 7, está marcada." src="./image10.webp" style="width:7.086614173228346in;height:1.7874015748031495in" />
+=== "TrikdisConfig"
 
-Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.
+    En TrikdisConfig, configure:
 
-7. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
+    **En la ventana de “Configuración del panel”:**
 
-<img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «SIM1»: cuatro campos resaltados. «PIN de la tarjeta SIM» (8), «APN» (9) con el valor «internet», «DNS 1» (10) vacío y «DNS 2» (11) vacío." src="./image11.webp" style="width:7.086614173228346in;height:2.8818897637795278in" />
+    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. La llamada 1 destaca Communication protocol: 2. AUTO." src="./image7.webp" style="width:7.086614173228346in;height:1.6023622047244095in" />
 
-Si tiene una tarjeta SIM (o dos tarjetas SIM) insertada en su dispositivo, debe realizar las siguientes configuraciones:
+    1.  Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**AUTO**”.
 
-8. Ingrese el código PIN para la tarjeta SIM.
+    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. Las llamadas destacan Tipo de panel: 6. PARADOX SP+/MG+; Control directo: marcado; y el campo Contraseña de descarga de PC." src="./image8.webp" style="width:7.086614173228346in;height:2.0354330708661417in" />
 
-9.  Cambie el nombre “**APN”**, el “**APN”** puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+    2.  Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
-10.  **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+    3.  Marque la casilla “**Control directo**” si desea que el usuario pueda controlar el panel de control con un código (código de usuario del panel de seguridad) y la aplicación Protegus2. Esta configuración se especifica para paneles de seguridad con control directo.
 
-11.  **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+    4.  Para controlar directamente los paneles de control de Paradox y Texecom, ingrese la “**Contraseña de descarga de PC**”. El código debe coincidir con el código ingresado en el panel de control.
 
-**En la ventana de la “CRA informes”**
+    Si un panel DSC está conectado al bus de teclado y a los terminales TIP/RING, configure “**Protocolo de comunicación**” en “**AUTO**” y seleccione el modelo del panel DSC en “**Tipo de panel**”. Marque “**Control directo**” para controlar el panel desde Protegus2. Consulte la sección 3.2.1.2.
 
-<img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana CRA informes, pestaña Ajustes. La llamada 12 destaca Modo de informe: Tipo principal LAN, Tipo de reserva SIM1 y Tipo de reserva 2 Desactivar." src="./image12.webp" style="width:7.086614173228346in;height:1.9803149606299213in" />
+    !!! note "Nota"
+        Para que funcione el control directo del panel, usted necesitará cambiar
+        las opciones del panel. El cómo hacer esto está descrito en el capítulo
+        4 "Programación del panel de control". En esta sección usted encontrará
+        información de cómo cambiar la "**Contraseña de descarga de PC**".
+    **Ventana de “Informes para usuario”, pestaña de “Servicio Protegus”:**
 
-12. Se establece el orden preferido para el envío de mensajes a través de los canales de comunicación a la CRA y a Protegus2. Los tipos de canales de comunicación se establecen en orden. Si no es posible establecer una conexión a través del canal de comunicación "**Primario**", se realiza una transición al canal de comunicación "**Respaldo**", etc. Si fue posible enviar un mensaje a través del canal de comunicación "**Respaldo**", luego de un intervalo de tiempo específico, se intentará volver al canal de comunicación "**Primario**".
+    <img alt="TrikdisConfig, ventana «Informes para usuario», pestaña «Servicio PROTEGUS»: dos controles resaltados, la casilla «Activar conexión» (5) marcada y el campo «Código de acceso a Protegus» (6)." src="./image9.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte el cable USB.
+    5. Habilitar la conexión a la “**Servicio *Protegus”***.
+
+    6.  Cambie el “**Código de acceso a Protegus**” si usted desea que los usuarios requieran ingresarlo cuando se agrega el sistema a la app de Protegus2 (contraseña por defecto – 123456). Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
+
+    **En la ventana de la “Configuración de la red”**
+
+    <img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «LAN», sección «Ajustes de Ethernet»: la casilla «Usar DHCP», resaltada y señalada con el número 7, está marcada." src="./image10.webp" style="width:7.086614173228346in;height:1.7874015748031495in" />
+
+    Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.
+
+    7. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
+
+    <img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «SIM1»: cuatro campos resaltados. «PIN de la tarjeta SIM» (8), «APN» (9) con el valor «internet», «DNS 1» (10) vacío y «DNS 2» (11) vacío." src="./image11.webp" style="width:7.086614173228346in;height:2.8818897637795278in" />
+
+    Si tiene una tarjeta SIM (o dos tarjetas SIM) insertada en su dispositivo, debe realizar las siguientes configuraciones:
+
+    8. Ingrese el código PIN para la tarjeta SIM.
+
+    9.  Cambie el nombre “**APN”**, el “**APN”** puede ser encontrado en el sitio del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
+
+    10.  **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+
+    11.  **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+
+    **En la ventana de la “CRA informes”**
+
+    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana CRA informes, pestaña Ajustes. La llamada 12 destaca Modo de informe: Tipo principal LAN, Tipo de reserva SIM1 y Tipo de reserva 2 Desactivar." src="./image12.webp" style="width:7.086614173228346in;height:1.9803149606299213in" />
+
+    12. Se establece el orden preferido para el envío de mensajes a través de los canales de comunicación a la CRA y a Protegus2. Los tipos de canales de comunicación se establecen en orden. Si no es posible establecer una conexión a través del canal de comunicación "**Primario**", se realiza una transición al canal de comunicación "**Respaldo**", etc. Si fue posible enviar un mensaje a través del canal de comunicación "**Respaldo**", luego de un intervalo de tiempo específico, se intentará volver al canal de comunicación "**Primario**".
+
+    Cuando termine con la configuración, haga clic en **Escribir [F5]** y desconecte el cable USB.
+
 
 !!! note "Nota"
     Para más información sobre otras opciones de comunicador GET en
@@ -282,65 +336,93 @@ Cuando termine con la configuración, de clic en **Escribir [F5]** y desconecte
     TrikdisConfig".
 ### Configuración para conectarse con el CRA 
 
-**En la ventana de “Ajustes del sistema”**
+=== "Protegus app"
 
-<img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Ajustes del sistema. La llamada 1 destaca Número de objeto: 561234." src="./image13.webp" style="width:7.086614173228346in;height:1.4173228346456692in" />
+    En la aplicación Protegus, abra **Ajustes → Ajustes avanzados** y configure:
 
-1.  Ingrese el número de ID del objeto (**No utilice números de objeto FFFE, FFFF**.).
+    1.  **Opciones del sistema → Sistema general**: ingrese el **Nº de cuenta** proporcionado por el Centro de Monitoreo (0-9, A-F; **no use FFFE, FFFF**). En la versión de hardware x1x1 con firmware 1.31 o posterior, el número se configura para cada canal: **Reportando al CRA → Configuración de CRA → Canal Principal → ID del objeto principal**. Puede verlo en la pantalla: si **Sistema general** solo muestra **Ajustes de Tiempo**, use el ajuste del canal.
 
-**En la ventana de “Configuración del panel”**
+    2.  **Configuración del panel → TLF** (conexión a TIP/RING): en **Modelo de panel de seguridad**, seleccione **AUTO**. O bien **Configuración del panel → Bus de datos** (conexión al bus de teclado o al bus serie): en **Modelo de panel de control**, seleccione el modelo de su panel.
 
-<img alt="TrikdisConfig, ventana «Configuración del panel», sección «TLF»: el desplegable «Communication protocol», resaltado y señalado con el número 2, está configurado en «2. AUTO»." src="./image14.webp" style="width:7.086614173228346in;height:1.594488188976378in" />
+    3.  **Reportando al CRA → Configuración de CRA → Canal Principal**: active el interruptor **Activado** y configure:
+        - **Tipo de comunicación**: **IP**.
+        - **Dominio o IP** y **Puerto** del receptor.
+        - **TCP o UDP**.
+        - **Protocolo**: **TRK8** (a receptores TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (a receptores SUR-GARD).
+        - La clave de cifrado configurada en el receptor: **Clave de cifrado TRK** para los protocolos TRK; para DC-09, active **Habilitar clave de cifrado** e ingrese la **Clave de cifrado DC-09**.
 
-2. Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**AUTO**”.
+    4.  (Recomendado) Configure del mismo modo el **Canal de Respaldo**.
 
-<img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. La llamada 3 destaca Tipo de panel: 6. PARADOX SP+/MG+." src="./image15.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
+    5.  **Reportando al CRA → Configuración de CRA → Modo de informe**: configure **Tipo principal**, **Backup type** y **Backup type 2**.
 
-3. Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
+    6.  **Configuración de la red → LAN** (conexión LAN): active **Usar DHCP**. **Configuración de la red → SIM** y **SIM2** (para cada tarjeta SIM): ingrese el **PIN de la tarjeta SIM** y el **APN**, y compruebe **DNS1** y **DNS2**.
 
-**En la ventana de “CRA informes”**
+    7.  Toque **Escribir**.
 
-<img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana CRA informes, pestaña CRA ajustes. En Canal de comunicación principal, las llamadas 4 a 9 señalan Modo: Desactivar; Protocolo: sin seleccionar; Clave de encriptación: activada; Dominio o IP y Puerto: vacíos; TCP o UDP: TCP. La llamada 10 agrupa los mismos campos del canal de reserva, cuyo modo está en Desactivar." src="./image16.webp" style="width:7.086614173228346in;height:3.358267716535433in" />
+=== "TrikdisConfig"
 
-4. **Modo** – seleccione el modo de conexión IP.
+    En TrikdisConfig, configure:
 
-2.  **Protocolo** – seleccione el tipo de protocolo para mensajes de evento: **TRK8** (para los receptores de TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
+    **En la ventana de “Ajustes del sistema”**
 
-3.  **Clave de encriptación** – Ingrese la llave de encriptación que está establecida en el receptor.
+    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Ajustes del sistema. La llamada 1 destaca Número de objeto: 561234." src="./image13.webp" style="width:7.086614173228346in;height:1.4173228346456692in" />
 
-4.  **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
+    1.  Ingrese el número de ID del objeto proporcionado por el Centro de Monitoreo (caracteres 0-9, A-F. **No utilice números de objeto FFFE, FFFF**).
 
-5.  **Puerto** – ingrese el número de puerto de la red del receptor.
+    **En la ventana de “Configuración del panel”**
 
-6.  **TCP o UDP** – elija un protocolo de transmisión de evento (TCP o UDP), en donde se transmitirán los eventos.
+    <img alt="TrikdisConfig, ventana «Configuración del panel», sección «TLF»: el desplegable «Communication protocol», resaltado y señalado con el número 2, está configurado en «2. AUTO»." src="./image14.webp" style="width:7.086614173228346in;height:1.594488188976378in" />
 
-7.  (Recomendado) Configure los ajustes para el “**Modo del canal de reserva**”.
+    2. Si el comunicador está conectado a los terminales TIP/RING del panel de control, entonces debe configurarse en “**AUTO**”.
 
-    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana CRA informes, pestaña Ajustes. La llamada 11 destaca Modo de informe: Tipo principal LAN, Tipo de reserva SIM1 y Tipo de reserva 2 Desactivar." src="./image17.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
+    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana Configuración del panel. La llamada 3 destaca Tipo de panel: 6. PARADOX SP+/MG+." src="./image15.webp" style="width:7.086614173228346in;height:1.984251968503937in" />
 
-8.  Se establece el orden preferido para enviar mensajes a través de los canales de comunicación a la CRA y a Protegus2. Los tipos de canales de comunicación se establecen en orden. Si no es posible establecer una conexión a través del canal de comunicación "**Principal**", se realiza una transición al canal de comunicación "**Reserva**", etc. Si fue posible enviar un mensaje a través del canal de comunicación "**Reserva**", luego de un intervalo de tiempo específico, se intentará volver al canal de comunicación "**Principal**".
+    3. Si el comunicador está conectado al bus del teclado o al bus serie del panel de control, seleccione el modelo de panel de control que se conectará al comunicador.
 
-**En la ventana de “Configuración de la red”**
+    **En la ventana de “CRA informes”**
 
-<img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «LAN», sección «Ajustes de Ethernet»: la casilla «Usar DHCP», resaltada y señalada con el número 12, está marcada." src="./image18.webp" style="width:7.086614173228346in;height:1.7992125984251968in" />
+    <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana CRA informes, pestaña CRA ajustes. En Canal de comunicación principal, las llamadas 4 a 9 señalan Modo: Desactivar; Protocolo: sin seleccionar; Clave de encriptación: activada; Dominio o IP y Puerto: vacíos; TCP o UDP: TCP. La llamada 10 agrupa los mismos campos del canal de reserva, cuyo modo está en Desactivar." src="./image16.webp" style="width:7.086614173228346in;height:3.358267716535433in" />
 
-Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.
+    4. **Modo** – seleccione el modo de conexión IP.
 
-12. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
+    2.  **Protocolo** – seleccione el tipo de protocolo para mensajes de evento: **TRK8** (para los receptores de TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
 
-<img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «SIM1»: cuatro campos resaltados. «PIN de la tarjeta SIM» (13), «APN» (14) con el valor «internet», «DNS 1» (15) vacío y «DNS 2» (16) vacío." src="./image19.webp" style="width:7.086614173228346in;height:2.877952755905512in" />
+    3.  **Clave de encriptación** – Ingrese la llave de encriptación que está establecida en el receptor.
 
-Si tiene una tarjeta SIM (o dos tarjetas SIM) insertada en su dispositivo, debe realizar las siguientes configuraciones.
+    4.  **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
 
-13. Ingrese el código PIN para la tarjeta SIM.
+    5.  **Puerto** – ingrese el número de puerto de la red del receptor.
 
-14. Cambie el nombre “**APN**”, el “**APN**” puede ser encontrado en el sitio del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores).
+    6.  **TCP o UDP** – elija un protocolo de transmisión de evento (TCP o UDP), en donde se transmitirán los eventos.
 
-15. **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+    7.  (Recomendado) Configure los ajustes para el “**Modo del canal de reserva**”.
 
-16. **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+        <img alt="TrikdisConfig 1.66.57, configuración del GET_S170, ventana CRA informes, pestaña Ajustes. La llamada 11 destaca Modo de informe: Tipo principal LAN, Tipo de reserva SIM1 y Tipo de reserva 2 Desactivar." src="./image17.webp" style="width:7.086614173228346in;height:1.9724409448818898in" />
 
-Cuando la configuración esté lista, de clic en **Escribir [F5]** y desconecte el cable USB.
+    8.  Se establece el orden preferido para enviar mensajes a través de los canales de comunicación a la CRA y a Protegus2. Los tipos de canales de comunicación se establecen en orden. Si no es posible establecer una conexión a través del canal de comunicación "**Principal**", se realiza una transición al canal de comunicación "**Reserva**", etc. Si fue posible enviar un mensaje a través del canal de comunicación "**Reserva**", luego de un intervalo de tiempo específico, se intentará volver al canal de comunicación "**Principal**".
+
+    **En la ventana de “Configuración de la red”**
+
+    <img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «LAN», sección «Ajustes de Ethernet»: la casilla «Usar DHCP», resaltada y señalada con el número 12, está marcada." src="./image18.webp" style="width:7.086614173228346in;height:1.7992125984251968in" />
+
+    Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.
+
+    12. Marque la casilla "**Usar DHCP**" para que el comunicador lea automáticamente la configuración de red de la computadora (máscara de subred, puerta de enlace) y asigne una dirección IP.
+
+    <img alt="TrikdisConfig, ventana «Configuración de la red», pestaña «SIM1»: cuatro campos resaltados. «PIN de la tarjeta SIM» (13), «APN» (14) con el valor «internet», «DNS 1» (15) vacío y «DNS 2» (16) vacío." src="./image19.webp" style="width:7.086614173228346in;height:2.877952755905512in" />
+
+    Si tiene una tarjeta SIM (o dos tarjetas SIM) insertada en su dispositivo, debe realizar las siguientes configuraciones.
+
+    13. Ingrese el código PIN para la tarjeta SIM.
+
+    14. Cambie el nombre “**APN**”, el “**APN**” puede ser encontrado en el sitio del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
+
+    15. **DNS1** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+
+    16. **DNS2** - dirección predeterminada del servidor DNS de Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP**.
+
+    Cuando la configuración esté lista, haga clic en **Escribir [F5]** y desconecte el cable USB.
+
 
 !!! note "Nota"
     Para más información sobre otras opciones de comunicador GET en
@@ -378,6 +460,13 @@ Cuando la configuración esté lista, de clic en **Escribir [F5]** y desconecte
     desea evitar ingresar el código PIN de la tarjeta SIM en
     TrikdisConfig, inserte la tarjeta SIM en el teléfono y desactive
     la función de solicitud de código PIN.
+
+**Instalación en la caja del panel de control**
+
+El comunicador GET debe instalarse dentro de la caja del panel de control, cuya tapa está protegida con un contacto antisabotaje (tamper). Se fija a la superficie interior trasera de la caja con la cinta acrílica de espuma de doble cara de calidad industrial suministrada. Aplique la cinta sobre una superficie limpia y seca y presione con firmeza.
+
+Si la caja del panel no permite una instalación segura como la descrita, el comunicador puede instalarse en una caja separada con contacto antisabotaje.
+
 ### Diagramas para conectar un comunicador a paneles de control 
 
 Siguiendo uno de estos diagramas provistos a continuación, conecte el comunicador con el panel de control.
@@ -420,7 +509,7 @@ El comunicador telefónico del panel DSC debe programarse para enviar los evento
 
 ##### Bus de teclado y TIP/RING (SP/SP+/MG/MG+)
 
-<img class="wiring-diagram" alt="Diagrama de conexión: panel PARADOX SP/SP+/MG/MG+ al GET. Alimentación: +AUX (+12B) a +DC, -AUX a -DC. Bus de Datos: GRN a DATA, YEL a CLK. Comunicador telefónico: TIP del panel a TIP del GET, RING del panel a RING del GET." src="./image26.webp" width="650" height="579" />
+<img class="wiring-diagram" alt="Diagrama de conexión: panel PARADOX SP/SP+/MG/MG+ al GET. Alimentación: +AUX (+12 V) a +DC, -AUX a -DC. Bus de Datos: GRN a DATA, YEL a CLK. Comunicador telefónico: TIP del panel a TIP del GET, RING del panel a RING del GET." src="./image26.webp" width="650" height="579" />
 
 Esta conexión utiliza el bus de teclado del panel en lugar de su puerto serie, por lo que no se necesita el desbloqueo de pago del puerto serie de Paradox.
 
@@ -439,7 +528,7 @@ Al conectar el comunicador al bus del teclado y a los terminales TIP/RING del pa
 
 <img alt="TrikdisConfig, ventana «Configuración del panel», con cuatro campos resaltados: «Communication protocol» (1) en «2. AUTO», «Tipo de panel» (2) en «7. PARADOX SP+/MG+», «Control directo» (3) marcado y «Contraseña de descarga de PC» (4)." src="./image27.webp" style="width:7.086614173228346in;height:2.0118110236220472in" />
 
-El panel de control Paradox debe programarse para transmitir eventos al CMS y para control remoto desde la aplicación Protegus2, como se describe en la sección 4.1.2 "PARADOX".
+El panel de control Paradox debe programarse para transmitir eventos a la CRA y para control remoto desde la aplicación Protegus2, como se describe en la sección 4.1.2 "PARADOX".
 
 #### CADDX
 
@@ -489,7 +578,7 @@ El comunicador está conectado a los terminales TIP/RING del panel de control. /
 
 ### Diagramas para la conexión de entrada 
 
-El comunicador tiene dos terminales de E/S universales que se pueden configurar en el modo de operación IN (entrada). El siguiente circuito se puede conectar al terminal de entrada: NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL. La configuración de un tipo diferente de entrada se realiza con el programa TrikdisConfig en la ventana "**IN/OUT**" **-> “Tipo”**.
+El comunicador tiene dos terminales de E/S universales que se pueden configurar en el modo de operación IN (entrada). El siguiente circuito se puede conectar al terminal de entrada: NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL. La configuración de un tipo diferente de entrada se realiza con el programa TrikdisConfig en la ventana "**IN/OUT**" **-> “Tipo”**, o en la aplicación Protegus en **Ajustes avanzados → IN/OUT**, terminal **1** o **2**, **Tipo**.
 
 Diagramas de tipo de circuito de entrada NC, NO, NO/EOL, NC/EOL, NO/DEOL, NC/DEOL:
 
@@ -509,14 +598,14 @@ Prenda la fuente de alimentación del panel de control. El indicador de luz LED 
 
 - El LED de “POWER” se iluminará de color verde cuando se encuentre prendido;
 
-- El LED de “NETWORK LTE” se iluminará de color verde y parpadeará de color amarilla cuando se registre a una red.
+- El LED de “NETWORK LTE” se iluminará de color verde y parpadeará de color amarillo cuando se registre en la red móvil.
 
 !!! note "Nota"
     Nivel de señal 4G suficiente - 3 (3 destellos amarillos del indicador
     "NETWORK LTE"). / Si cuenta menos destellos amarillos del indicador
     "NETWORK LTE", entonces la intensidad de la señal de la red móvil es
     insuficiente. Se recomienda buscar otro lugar para instalar el
-    comunicador o utilizar una antena externa. / La indicación luminosa de
+    comunicador o utilizar una antena celular más sensible. / La indicación luminosa de
     los indicadores del comunicador se describe en la sección 1.6 "LED
     indicador de operación". / Si los LED del comunicador GET no
     están encendidos, verifique la fuente de alimentación y las conexiones
@@ -577,19 +666,19 @@ Para establecer esta contraseña, con el teclado conectado al panel de control:
 
 Los paneles de control de Texecom necesitan ser programados para leer eventos y tener control remoto.
 
-Usted necesita establecer el código UDL del panel de Texecom. Esta contraseña debe ser igual a ala contraseña que fue establecida en la ventana de “**Configuración del panel**”, cuando la casilla a un lado de Armado/Desarmado remoto fue seleccionada.
+Usted necesita establecer el código UDL del panel de Texecom. Esta contraseña debe ser igual a la contraseña que fue establecida en la ventana de “**Configuración del panel**”, cuando la casilla a un lado de Armado/Desarmado remoto fue seleccionada.
 
-El panel de control puede ser programado con el software de Texecom – Wintex. Ingrese el código UDL (4-digitos) en la ventana de Opción de Comunicación, en la pestaña de Opciones.
+El panel de control puede ser programado con el software de Texecom – Wintex. Ingrese el código “**UDL passcode**” (4 dígitos) en la ventana “**Communication Options**”, pestaña “**Options**”.
 
 También, puede programar con el teclado conectado al panel de control:
 
-1.  Ingrese el código de 4-digitos del instalador y presione el botón de [Menu} para entrar al menú de programación.
+1.  Ingrese el código de 4 dígitos del instalador y presione el botón de [Menu] para entrar al menú de programación.
 
 2.  Presione el [9] inmediatamente después de esto.
 
-3.  Presione [7][6], y luego [2]. Ingrese el código UDL de 4-digitos (el código UDL debe ser igual a la contraseña de inicio de sesión de la computadora para el comunicador GET).
+3.  Presione [7][6], y luego [2]. Ingrese el código UDL de 4 dígitos (el código UDL debe ser igual a la “**Contraseña de descarga de PC**” configurada en el comunicador GET).
 
-4.  Presione [Yes] y salgase del modo de programación presionando [Menu].
+4.  Presione [Yes] y salga del modo de programación presionando [Menu].
 
 #### UTC INTERLOGIX (CADDX)
 
@@ -599,7 +688,7 @@ Con el teclado conectado al panel de control:
 
 2.  Ingrese el número del dispositivo asignado al comunicador conectado (por defecto – 0)
 
-3.  Establezca la configuración de abajo para cada fila. En secuencia, presione la posición, número del segmento e ingrese la configuración requerida. Si da clic [\*][asterisco] usted regresará al campo de entrada local.
+3.  Establezca la configuración de abajo para cada fila. En secuencia, presione la posición, número del segmento e ingrese la configuración requerida. Si presiona [\*] (asterisco), usted regresará al campo de entrada local.
 
 | Posición | Segmento | Configuración |
 |----------|----------|---------------|
@@ -622,7 +711,7 @@ La versión del panel de control de **Innerrange Inception** debe ser el **2.3.0
 
 El panel de control debe estar conectado al internet. Conéctese con **Innerrange Inception** al ingresar en: <https://skytunnel.com.au/inception/SERIALNUMBER>, donde el **SERIALNUMBER** es el número del controlador que podrá encontrar en la cubierta del panel.
 
-Abra la ventana de **Configuration>General>Alarm Reporting**. En el grupo "**3rd Party Device Reporting** ", debe instalar:
+Abra la ventana de **Configuration>General>Alarm Reporting**. En el grupo "**3rd Party Device Configuration**", debe configurar:
 
 <img alt="Inception, ventana Alarm Reporting, sección 3rd Party Device Configuration. Enable 3rd Party Device Reporting está marcada; 3rd Party Device Type tiene el valor Trikdis; Serial Port tiene el valor Serial Port 1 (Plugged In, In Use By 3rd Party Device)." src="./image33.webp" style="width:6.625984251968504in;height:3.2125984251968505in" />
 
@@ -632,13 +721,13 @@ Abra la ventana de **Configuration>General>Alarm Reporting**. En el grupo "**3rd
 
 3.  **Serial port** – establezca “Serial Port 1 (Plugged In, In Use By 3rd Party Device)”.
 
-4.  Guarde la configuración y salgase de la aplicación.
+4.  Guarde la configuración y salga de la aplicación.
 
 #### HONEYWELL ADEMCO VISTA
 
 Siga estos pasos para los paneles **Honeywell Ademco Vista-20 y Honeywell Ademco Vista-48**. La versión del firmware del panel debe ser V5.3 o superior.  Con un teclado que está conectado al panel:
 
-1.  Entrar en el modo de programación. Ingrese el código del instalador [4] [1] [1] [2] y luego [8] [0] [0]. Alternativamente, encienda la fuente de alimentación del panel. En 50 segundos después de encender la fuente de alimentación, presione los botones [\*] y [#] al mismo tiempo (este método puede usarse cuando se salió del modo de programación presionando el teclado [\*] [9] [8]).
+1.  Entrar en el modo de programación. Ingrese el código del instalador [4] [1] [1] [2] y luego [8] [0] [0]. Alternativamente, encienda el panel de control y, dentro de los 50 segundos posteriores a encenderlo, presione los botones [\*] y [#] al mismo tiempo (este método puede usarse cuando se salió del modo de programación presionando el teclado [\*] [9] [8]).
 
 2.  Active el envío de información de Contacto ID del evento a través de LRR. Presione [\*] [2] [9] [1] [#] en el teclado.
 
@@ -652,7 +741,7 @@ Para que el panel de control envíe eventos a través del comunicador telefónic
 
 1.  Active el comunicador telefónico del panel PSTN.
 
-2.  Introduzca el número de teléfono receptor de la Centro de Monitoreo (se puede utilizar cualquier número de más de 2 dígitos. El GET recogerá y responderá cuando la central llama a cualquier número de teléfono).
+2.  Introduzca el número de teléfono receptor del Centro de Monitoreo (se puede utilizar cualquier número de más de 4 dígitos. El GET recogerá y responderá cuando la central llama a cualquier número de teléfono).
 
 3.  Elegir el modo DTMF.
 
@@ -679,11 +768,13 @@ Usando el teclado del panel de control ingrese a estas secciones y configúrelas
 
 - \*47 - establezca el tono de marcación a [1] e introduzca el número de intentos de llamada;
 
-- \*48 – utilice la configuración predeterminada, \*48 debe ajustarse a 77;
+- \*48 – utilice la configuración predeterminada, \*48 debe ajustarse a 7;
 
-- \*49 - Spit/ doble mensaje. \*49 debe ajustarse a 5;
+- \*49 - Split/doble mensaje. \*49 debe ajustarse a 5;
 
 - \*50 – el retardo para el envío de eventos de alarma de robo (opcional). El valor por defecto es [2,0]. Con ella la transmisión de mensajes de evento se retrasa durante 30 segundos. Si desea que el mensaje se envíe de inmediato, ajuste [0,0].
+
+Cuando todos los ajustes necesarios están configurados, es necesario salir del modo de programación. Ingrese \*99 en el teclado.
 
 #### AJUSTES ESPECIALES PARA PANEL DE HONEYWELL VISTA 48
 
@@ -691,7 +782,7 @@ Si desea utilizar el comunicador GET con el panel Honeywell Vista 48, configure 
 
 | Sección | Datos                         | Sección | Datos | Sección | Datos |
 |:-------:|-------------------------------|:-------:|:-----:|:-------:|:-----:|
-|  \* 41  | 111 (# telefónico receptor)   |  \* 60  |   1   |  \* 69  |   1   |
+|  \* 41  | 1111 (# telefónico receptor)  |  \* 60  |   1   |  \* 69  |   1   |
 |  \* 42  | 1111                          |  \* 61  |   1   |  \* 70  |   1   |
 |  \* 43  | 1234 (número de cuenta panel) |  \* 62  |   1   |  \* 71  |   1   |
 |  \* 44  | 1234                          |  \* 63  |   1   |  \* 72  |   1   |
@@ -733,7 +824,7 @@ Programación del panel de control **Interlogix NX-4V2** (**NX-6V2**, **NX-8V2**
 
 ### Agregar el cominicador a la aplicación Protegus2
 
-Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema.
+Con Protegus2, los usuarios podrán controlar su sistema de alarmas de forma remota. Podrán ver el estado del sistema y recibir notificaciones sobre eventos del sistema.
 
 1.  Descargue y abra la aplicación Protegus2 o utilice la versión de navegador de internet: [<u>web.protegus.app</u>](https://web.protegus.app):
 
@@ -751,22 +842,24 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 
 2.  Inicie sesión con su nombre de usuario y contraseña o regístrese para crear una nueva cuenta.
 
-!!! note "Nota"
+!!! warning "Importante"
     Al agregar GET a Protegus2, revise si:
     
     1.  La tarjeta SIM insertada ha sido activada y el código PIN ha sido
         ingresado o deshabilitado;
     
-    2.  El servicio Protegus2 está habilitado. Ver párrafo 6.5
+    2.  O un cable LAN está conectado;
+    
+    3.  El servicio Protegus2 está habilitado. Ver párrafo 6.5
         "Ventana "Informes para usuario"";
     
-    3.  La fuente de alimentación está conectada (el LED de "POWER" debe
+    4.  La fuente de alimentación está conectada (el LED de "POWER" debe
         iluminarse de color verde);
     
-    4.  El comunicador GET está conectado a la red móvil (el LED de
-        "NETWORK LTE" de iluminarse de color verde y parpadear de color
+    5.  El comunicador GET está conectado a la red móvil (el LED de
+        "NETWORK LTE" debe iluminarse de color verde y parpadear de color
         amarillo).
-3. De clic en "**Añadir nuevo sistema**" e ingrese el número de GET “**IMEI/Unique ID**”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "**Siguiente**".
+3. Haga clic en "**Añadir nuevo sistema**" e ingrese el número de GET “**IMEI/Unique ID**”. Este número puede ser encontrado en el dispositivo y en la etiqueta del empaque. Haga clic en "**Siguiente**".
 
 ![Pantalla Escanear código QR de Protegus2 para añadir un sistema: campo ID único/IMEI vacío, «O», botón Escanear Código QR, el texto «Escanee el código QR o complete el campo de texto.» y un dibujo de la etiqueta del producto con el código QR resaltado. Botones Cancelar y Siguiente.](./protegus-app/get-add-system-qr-phone.webp){ .trik-mob-img }
 
@@ -776,10 +869,10 @@ Con Protegus2, los usuarios podrán controlar su sistema de alamas de forma remo
 
 ### Configuraciones adicionales para armar/desarmar el sistema con la zona keyswitch 
 
-!!! note "Nota"
+!!! warning "Importante"
     La zona de panel de control, donde la salida del comunicador GET
     se encuentra conectada, tiene que ser establecida a modo de keyswitch.
-Siga las instrucciones de abajo si el panel de control no será controlado de forma directa, pero con la salida del GET PGM, prendiendo/apagando el panel de control de la zona de keyswitch.
+Siga las instrucciones de abajo si el panel de control se controlará con la salida PGM del GET, que activa/desactiva la zona keyswitch del panel de control.
 
 1.  Haga clic en el botón "**Continuar**".
 
@@ -809,39 +902,68 @@ Siga las instrucciones de abajo si el panel de control no será controlado de fo
 
 ## Configuración con el programa TrikdisConfig 
 
+La mayoría de los ajustes del GET descritos a continuación se pueden cambiar en la aplicación Protegus o en TrikdisConfig; los ajustes y acciones disponibles en una sola herramienta están indicados. La función de cada ajuste se describe una sola vez, y cada sección muestra dónde encontrarlo en cada herramienta. Los nombres entre paréntesis son los de la aplicación Protegus cuando difieren de los de TrikdisConfig.
+
 ### Barra de Estado 
 
-Después de conectar el comunicador GET y haciendo clic en **Leer [F4]**, TrikdisConfig proporcionará información sobre el dispositivo conectado en la barra de estado.
+=== "Protegus app"
 
-<img alt="Barra de estado de TrikdisConfig después de leer el dispositivo: Estado: lectura finalizada, Dispositivo GET_S170, BL: 1.00, FW:1.15, HW: 0.00 y nivel de acceso Administrador. Los campos se explican en la tabla siguiente." src="./image45.webp" style="width:7.086614173228346in;height:0.6062992125984252in" />
+    Abra el sistema en la aplicación Protegus y vaya a **Ajustes → Ajustes avanzados** (consulte [Cómo configurar el comunicador](#2-como-configurar-el-comunicador-con-el-software-de-trikdisconfig)). En la parte superior de cada pantalla se muestra el dispositivo conectado: **ID Único** (IMEI), **Serie**, **Firmware** (versión de firmware) y **Boot** (versión del cargador de arranque).
 
-**Barra de Estado**
+    En el menú, los ajustes están agrupados en **Opciones del sistema**, **Configuración del panel**, **Reportando al CRA**, **Informes de usuarios**, **Configuración de la red**, **IN/OUT** y **Eventos del sistema**. Después de cambiar los ajustes, toque **Escribir** para guardarlos en el comunicador. **Leer** vuelve a cargar los ajustes actuales del comunicador.
 
-| Nombre | Descripción |
-|----|----|
-| IMEI/​Identificación única | Número IMEI del dispositivo |
-| Estado | Estado de acción |
-| Dispositivo | Tipo de dispositivo (GET) |
-| SN | Número de serie |
-| BL | Versión del cargador de arranque |
-| FW | Versión de firmware |
-| HW | Versión del hardware |
-| Estado | Estado de conexión |
-| Administrador | Nivel de acceso (aparece después de que sea confirmado el código de acceso) |
+    ![Aplicación Protegus, «Ajustes avanzados», GET: tarjeta del dispositivo con ID único, número de serie, Boot 1.03 y Firmware 1.35; botones «Leer» y «Escribir»; opciones de menú «Opciones del sistema», «Configuración del panel», «Reportando al CRA», «Informes de usuarios», «Configuración de la red», «IN/OUT» y «Eventos del sistema».](./protegus-app/get-menu-phone.webp){ .trik-mob-img }
 
-Al presionar el botón **Leer [F4]**, el programa TrikdisConfig leerá y mostrará la configuración del comunicador GET. Con TrikdisConfig haga los ajustes necesarios como se describe a continuación.
+=== "TrikdisConfig"
+
+    Después de conectar el comunicador GET y haciendo clic en **Leer [F4]**, TrikdisConfig proporcionará información sobre el dispositivo conectado en la barra de estado.
+
+    <img alt="Barra de estado de TrikdisConfig después de leer el dispositivo: Estado: lectura finalizada, Dispositivo GET_S170, BL: 1.00, FW:1.15, HW: 0.00 y nivel de acceso Administrador. Los campos se explican en la tabla siguiente." src="./image45.webp" style="width:7.086614173228346in;height:0.6062992125984252in" />
+
+    **Barra de Estado**
+
+    | Nombre | Descripción |
+    |----|----|
+    | IMEI/​Identificación única | Número IMEI del dispositivo |
+    | Estado | Estado de acción |
+    | Dispositivo | Tipo de dispositivo (GET) |
+    | SN | Número de serie |
+    | BL | Versión del cargador de arranque |
+    | FW | Versión de firmware |
+    | HW | Versión del hardware |
+    | Estado | Estado de conexión |
+    | Administrador | Nivel de acceso (aparece después de que sea confirmado el código de acceso) |
+
+    Al presionar el botón **Leer [F4]**, el programa TrikdisConfig leerá y mostrará la configuración del comunicador GET. Con TrikdisConfig haga los ajustes necesarios como se describe a continuación.
 
 ### Ventana de “Ajustes del sistema” 
 
-<img alt="Ventana Ajustes del sistema de TrikdisConfig. Grupo General: campos Número de objeto e ID del módulo y Tiempo establecido en Primer canal. Grupo Acceso: campos Código de administrador y Código de instalador; Sólo un administrador puede restaurar marcado. En Permitir que el instalador cambie, están marcados Número de cuenta, CRA informe, Informes para el usuario, Tarjeta SIM y Resumen del incidente." src="./image46.webp" style="width:7.086614173228346in;height:2.779527559055118in" />
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Opciones del sistema → Sistema general** (números de cuenta, ajustes de tiempo) y **Opciones del sistema → Acceso** (códigos y permisos del instalador).
+
+    La ubicación de **Nº de cuenta** y **Nº de cuenta del dispositivo** depende de las versiones de hardware y firmware. En la versión de hardware x1x1 con firmware 1.31 o posterior están en **Reportando al CRA → Configuración de CRA → Canal Principal** (**ID del objeto principal**; en el canal paralelo, **ID de objeto paralelo**) y en **Reportando al CRA → Ajustes** (**Nº de cuenta del dispositivo**), y **Sistema general** solo muestra **Ajustes de Tiempo**. En los demás casos están en **Sistema general**.
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Opciones del sistema → Sistema general» en un GET con hardware x1x1 y firmware 1.35: solo se muestra «Ajustes de Tiempo», con el valor «Primer canal»; los números de cuenta están en la configuración de CRA." src="./protegus-app/get-systemoptions-general-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x1</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Opciones del sistema → Sistema general» en un GET con hardware x1x0: Nº de cuenta 561234, Nº de cuenta del dispositivo 0123456789, Ajustes de Tiempo: Primer canal." src="./protegus-app/get-systemoptions-general-x1x0-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x0</span></span>
+    </span>
+
+    ![Aplicación Protegus, «Opciones del sistema → Acceso»: Código de administrador y Código de instalador (ocultos), «Solo Administrador puede restaurar» activado; en «Permitir que el Instalador cambie» está todo activado: Número de cuenta, Informes de CRA, Informes de usuarios, Tarjeta SIM y Resumen del evento.](./protegus-app/get-systemoptions-access-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **Ajustes del sistema**.
+
+    <img alt="Ventana Ajustes del sistema de TrikdisConfig. Grupo General: campos Número de objeto e ID del módulo y Tiempo establecido en Primer canal. Grupo Acceso: campos Código de administrador y Código de instalador; Sólo un administrador puede restaurar marcado. En Permitir que el instalador cambie, están marcados Número de cuenta, CRA informe, Informes para el usuario, Tarjeta SIM y Resumen del incidente." src="./image46.webp" style="width:7.086614173228346in;height:2.779527559055118in" />
 
 **Grupo de opciones “General”**
 
-- **Número de objeto** - si los mensajes se enviarán al CRA, debe especificar el número de objeto (número hexadecimal de 6 dígitos, 0-9, A-F. **No use números de objeto FFFE, FFFF**), que es proporcionado por el Centro de Monitoreo.
+- **Número de objeto** (**Nº de cuenta**) - si los mensajes se enviarán al CRA, debe especificar el número de objeto (número hexadecimal de 6 dígitos, 0-9, A-F. **No use números de objeto FFFE, FFFF**), que es proporcionado por el Centro de Monitoreo.
 
-- **ID del módulo** - ingrese el número de identificación del módulo.
+- **ID del módulo** (**Nº de cuenta del dispositivo**) - ingrese el número de identificación del módulo.
 
-- **Tiempo** **establecido** – elija qué servidor usar para la sincronización de hora.
+- **Tiempo establecido** (**Ajustes de Tiempo**) – elija qué servidor usar para la sincronización de hora.
 
 **Grupo de opciones de “Acceso”**
 
@@ -855,64 +977,96 @@ Al configurar el comunicador GET hay dos niveles de acceso para el administrador
 
 Nota: Si el campo " **Sólo un administrador puede restaurar** " está marcado y no conoce el código del administrador, entonces el fabricante UAB "Trikdis" puede restaurar la configuración de fábrica (este es un servicio pago).
 
-- **Permitir que el instalador cambie** – el administrador establece qué parámetros podrá cambiar el instalador.
+- **Permitir que el instalador cambie** – el administrador establece qué parámetros podrá cambiar el instalador: **Número de cuenta**, **CRA informe** (**Informes de CRA**), **Informes para el usuario** (**Informes de usuarios**), **Tarjeta SIM** y **Resumen del incidente** (**Resumen del evento**).
+
+!!! note "Acceso del instalador en la aplicación Protegus"
+    Cuando se accede a los ajustes del comunicador con el código de instalador, la aplicación Protegus oculta **Código de administrador** y **Solo Administrador puede restaurar**, y muestra en modo de solo lectura los ajustes que el administrador no permitió cambiar. En la aplicación, el permiso **Tarjeta SIM** también se aplica a los ajustes de **LAN**, y cuando los números de cuenta están en la configuración de CRA (véase más arriba), dependen del permiso **Informes de CRA**.
 
 !!! note "Nota"
     Los códigos de Administrador y de Instalador deben consistir de 6
     dígitos o caracteres en latín.
 ### Ventana de “Configuración del panel” 
 
-<img alt="Ventana «Configuración del panel» de TrikdisConfig. En «TLF»: «Communication protocol» está en «2. AUTO», Primer tono HSK en «Dual Tone» y Segundo tono HSK en «SIA FSK». Usar ID de cuenta del panel de control y Esperar confirmación de CRA están sin marcar; Frecuencia del tono de marcado está marcada con 425 Hz. En «Bus de Data»: Protocolo del panel muestra «CID» y Tipo de panel «1. DISABLED»; las casillas Control directo y Evento aparecen atenuadas y sin marcar." src="./image47.webp" style="width:7.086614173228346in;height:4.043307086614173in" />
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Configuración del panel → TLF** (conexión a TIP/RING) y **Configuración del panel → Bus de datos** (conexión al bus de teclado o al bus serie).
+
+    ![Aplicación Protegus, «Configuración del panel → TLF»: Modelo de panel de seguridad: 2. AUTO; Primer tono HSK: Dual Tone; Segundo tono HSK: SIA FSK; «Usar ID de cuenta del panel de seguridad» y «Espere el reconocimiento de CRA» desactivados; «Tono de marcación habilitado» activado; Frecuencia del tono de marcación: 425 Hz.](./protegus-app/get-panel-tlf-phone.webp){ .trik-mob-img }
+
+    ![Aplicación Protegus, «Configuración del panel → Bus de datos»: Protocolo: CID; Modelo de panel de control: 6. PARADOX SP+/MG+; «Armado/Desarmado remoto» activado; «Evento» activado, pero atenuado; Contraseña de descarga de PC (oculta).](./protegus-app/get-panel-serial-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **Configuración del panel**.
+
+    <img alt="Ventana «Configuración del panel» de TrikdisConfig. En «TLF»: «Communication protocol» está en «2. AUTO», Primer tono HSK en «Dual Tone» y Segundo tono HSK en «SIA FSK». Usar ID de cuenta del panel de control y Esperar confirmación de CRA están sin marcar; Frecuencia del tono de marcado está marcada con 425 Hz. En «Bus de Data»: Protocolo del panel muestra «CID» y Tipo de panel «1. DISABLED»; las casillas Control directo y Evento aparecen atenuadas y sin marcar." src="./image47.webp" style="width:7.086614173228346in;height:4.043307086614173in" />
+
+    <img alt="Ventana Configuración del panel de TrikdisConfig. Grupo TLF: Communication protocol en 1. DISABLED. Grupo Bus de Data: Protocolo del panel en CID, Tipo de panel en 6. PARADOX SP+/MG+, Control directo y Evento marcados, y campo Contraseña de descarga de PC." src="./image48.webp" style="width:7.086614173228346in;height:1.968503937007874in" />
 
 **Grupo de opciones “TLF”**
 
 El comunicador se conecta a los terminales TIP RING de la línea telefónica del panel de control.
 
-- **Protocolo de comunicación** – configurado en "**AUTO**".
+- **Protocolo de comunicación** (**Modelo de panel de seguridad**) – activa o desactiva la interfaz DTMF de línea telefónica del comunicador. Para activarla, seleccione "**AUTO**".
 
 - **Primer tono HSK/Segundo tono HSK** – tono de "handshake" del panel de control.
 
-- **Usar ID de cuenta del panel de control** – si el campo está marcado, el comunicador enviará mensajes con el número de objeto ingresado en el panel de сontrol.
+- **Usar ID de cuenta del panel de control** (**Usar ID de cuenta del panel de seguridad**) – si el campo está marcado, el comunicador enviará mensajes con el número de objeto ingresado en el panel de control.
 
-- **Esperar confirmación de CRA** – si este campo está marcado, luego de cada mensaje enviado, el comunicador esperará la confirmación del receptor IP de que el mensaje ha sido recibido. Si el comunicador no recibe un reconocimiento, no generará una señal de “kiss-off”. El comunicador telefónico de la central de alarma reenviará el mensaje si no recibe la señal de fin de comunicación.
+- **Esperar confirmación de CRA** (**Espere el reconocimiento de CRA**) – si este campo está marcado, luego de cada mensaje enviado, el comunicador esperará la confirmación del receptor IP de que el mensaje ha sido recibido. Si el comunicador no recibe un reconocimiento, no generará una señal de “kiss-off”. El comunicador telefónico de la central de alarma reenviará el mensaje si no recibe la señal de fin de comunicación.
 
-- **Frecuencia del tono de marcado** - la frecuencia con la que el comunicador GET se comunica con el comunicador telefónico del panel de control.
+- **Frecuencia del tono de marcado** (**Frecuencia del tono de marcación**) - la frecuencia con la que el comunicador GET se comunica con el comunicador telefónico del panel de control.
 
-<img alt="Ventana Configuración del panel de TrikdisConfig. Grupo TLF: Communication protocol en 1. DISABLED. Grupo Bus de Data: Protocolo del panel en CID, Tipo de panel en 6. PARADOX SP+/MG+, Control directo y Evento marcados, y campo Contraseña de descarga de PC." src="./image48.webp" style="width:7.086614173228346in;height:1.968503937007874in" />
+    En la aplicación Protegus, la pantalla **TLF** también tiene **Tono de marcación habilitado**, que activa o desactiva el tono de marcación; **Frecuencia del tono de marcación** solo se puede cambiar cuando está activado.
 
 **Grupo de opciones “Bus de Data”**
 
 El comunicador está conectado al bus del teclado o al bus serie del panel de control.
 
-- **Protocolo del panel** - seleccione el protocolo de notificación de eventos (CID o SIA).
+- **Protocolo del panel** (**Protocolo**) - seleccione el protocolo de notificación de eventos (CID o SIA).
 
-- Seleccione el „**Tipo de Panel”** al que está conectado el comunicador.
+- Seleccione el „**Tipo de Panel”** (**Modelo de panel de control**) al que está conectado el comunicador.
 
-- **Control directo** – marque la casilla y el comunicador GET controlará directamente el panel de control. Este parámetro se muestra para paneles de intrusión con control directo. La sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclados o bus serie " describe cómo configurar paneles de control con control directo.
+- **Control directo** (**Armado/Desarmado remoto**) – marque la casilla y el comunicador GET controlará directamente el panel de control. Este parámetro se muestra para paneles de intrusión con control directo. La sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclados o bus serie " describe cómo configurar paneles de control con control directo.
 
-- **Evento** - marque la casilla para que el comunicador envíe mensajes de eventos a la CRA ya Protegus2.
+- **Evento** - marque la casilla para que el comunicador envíe mensajes de eventos a la CRA y a Protegus2. En la aplicación Protegus, este interruptor se muestra, pero no se puede cambiar.
 
-- **Contraseña de descarga de PC** – para el control directo de los paneles de control de Paradox y Texecom, se debe ingresar un código de PC/UDL. El código debe coincidir con el código ingresado en el panel de control. La programación de paneles de control se describe en la sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclados o bus serie ".
+- **Contraseña de descarga de PC** (para Texecom, **Contraseña UDL del panel de seguridad**) – para el control directo de los paneles de control de Paradox y Texecom, se debe ingresar un código de PC/UDL. El código debe coincidir con el código ingresado en el panel de control. La programación de paneles de control se describe en la sección 4.1 "Programación de paneles de control cuando el comunicador está conectado al bus de teclados o bus serie ".
 
 ### Ventana de “CRA informes” 
 
 **Pestaña de parámetros “CRA ajustes”**
 
-<img alt="TrikdisConfig para GET_S170, ventana CRA informes, pestaña CRA ajustes. En Canal de comunicación principal, Modo está en Desactivar y TCP o UDP en TCP; en Segundo canal, Tipo de comunicación está en Desactivar; Modo del canal de reserva también está en Desactivar." src="./image49.webp" style="width:7.086614173228346in;height:3.37007874015748in" />
+Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. Se puede asignar un canal de respaldo tanto al canal primario como al paralelo, que se usará cuando se interrumpa la conexión por el canal primario o por el paralelo.
 
-Los eventos pueden ser enviados a través de varios canales de comunicación. Los primeros y segundos canales de comunicación pueden ser operados de forma simultánea y el comunicador puede enviar eventos a dos receptores al mismo tiempo. El canal de respaldo puede ser asignado para los primeros y segundos canales, los cuales serán usados cuando la conexión al canal primario es interrumpida.
+La comunicación está codificada y está protegida por una contraseña. Con los protocolos TRK, se requiere un receptor TRIKDIS para recibir la información de los eventos y enviarla al software de monitoreo (DC-09 y TL150 son para receptores universales y SUR-GARD, consulte **Protocolo** más abajo).
 
-La comunicación está codificada y está protegida por una contraseña. El receptor TRIKDIS es requerido para recibir y enviar información de evento al software de monitoreo.
+- **Para conectarse a través de IP** – software receptor IPcom Windows/Linux, receptor de hardware IP/SMS RL14 o receptor multicanal RM14.
 
-- **Para conectarse a través de IP** – software receptor IPcom Windows/Linux, hardware IP/SMS receptor RL14.
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Configuración de CRA** y, a continuación, **Canal Principal**, **Canal de Respaldo** o **Canal Paralelo** (**Canal Primario Paralelo**, **Canal de Respaldo Paralelo**). Active el interruptor **Activado** para que se muestren los ajustes del canal.
+
+    ![Aplicación Protegus, «Reportando al CRA → Configuración de CRA»: Modo de informe, Canal Principal, Canal de Respaldo y Canal Paralelo.](./protegus-app/get-reporting-cms-phone.webp){ .trik-mob-img }
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Canal Principal» en un GET con hardware x1x1: «Activado» activado, ID del objeto principal 561234, Tipo de comunicación IP, Dominio o IP receiver.example.com, Puerto 55555, TCP o UDP: TCP/IP; Protocolo TRK8, Clave de cifrado TRK (oculta)." src="./protegus-app/get-reporting-cms-primary-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x1</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Canal Principal» en un GET con hardware x1x0: «Activado» activado, Tipo de comunicación IP, Dominio o IP receiver.example.com, Puerto 55555, TCP o UDP: TCP/IP; Protocolo TRK8, Clave de cifrado TRK (oculta)." src="./protegus-app/get-reporting-cms-primary-x1x0-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x0</span></span>
+    </span>
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **CRA informes**, pestaña **CRA ajustes**.
+
+    <img alt="TrikdisConfig para GET_S170, ventana CRA informes, pestaña CRA ajustes. En Canal de comunicación principal, Modo está en Desactivar y TCP o UDP en TCP; en Segundo canal, Tipo de comunicación está en Desactivar; Modo del canal de reserva también está en Desactivar." src="./image49.webp" style="width:7.086614173228346in;height:3.37007874015748in" />
 
 **Grupo de opciones del “Canal de comunicación principal”**
 
-- **Modo** – seleccione el método de comunicación (IP) con el receptor CRA.
+- **Modo** (**Tipo de comunicación**) – seleccione el método de comunicación (IP) con el receptor CRA.
 
 - **Protocolo** – seleccione en que tipo de código serán enviados los eventos: **TRK8** (a receptor TRIKDIS), **DC-09_2007** o **DC-09_2012** (a receptores universales), **TL150** (para los receptores de SUR-GARD).
 
-- **Clave de encriptación** – clave de cifrado de mensajes de 6 dígitos. La clave de cifrado ingresada en el comunicador debe coincidir con la clave de cifrado almacenada en el receptor CRA.
+- **Clave de encriptación** (**Clave de cifrado TRK**; para los protocolos DC-09, **Habilitar clave de cifrado** y **Clave de cifrado DC-09**, con **HEX** para una clave en formato hexadecimal) – clave de cifrado de mensajes. La clave de cifrado ingresada en el comunicador debe coincidir con la clave de cifrado almacenada en el receptor CRA. En la aplicación Protegus, la clave de cifrado TRK admite hasta 6 caracteres, y la clave de cifrado DC-09, hasta 16 (32 en HEX).
 
 - **Dominio o IP** – ingrese la dirección del dominio o IP del receptor.
 
@@ -926,28 +1080,45 @@ Habilite el modo de enlace de respaldo para que el enlace de respaldo envíe los
 
 **Grupo de opciones de “Segundo canal”**
 
-Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuando el segundo canal es habilitado, los eventos pueden ser enviados de forma simultanea por dos receptores (por ejemplo, CRA local y centralizado) Las opciones del canal paralelo son las mismas que las descritas anteriormente.
+Los eventos de este canal son transmitidos en paralelo con el primer canal. Cuando el segundo canal es habilitado, los eventos pueden ser enviados de forma simultánea a dos receptores (por ejemplo, CRA local y centralizado). Las opciones del canal paralelo son las mismas que las descritas anteriormente.
 
 **Pestaña de “Ajustes”**
 
-<img alt="TrikdisConfig para GET_S170, ventana CRA informes, pestaña Ajustes. Periodo de prueba: 24 h y 0 min; Periodo de ping IP: 0 min y 30 s; Ir al canal de reserva después de: 2 intentos; Volver a principal después: 1 min y 30 s; Línea Núm. y Receptor Núm.: 1. En Modo de informe, Tipo principal: LAN; Tipo de reserva: SIM1; Tipo de reserva 2: Desactivar." src="./image50.webp" style="width:7.086614173228346in;height:2.543307086614173in" />
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Reportando al CRA → Ajustes** (prueba, ping, número de intentos fallidos antes de pasar al canal de respaldo y tiempo para volver de él, números de receptor y de línea) y **Reportando al CRA → Configuración de CRA → Modo de informe** (orden de las conexiones).
+
+    <span class="trik-mob-pair">
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Reportando al CRA → Ajustes» en un GET con hardware x1x1: «Habilitar Test» activado, Período de Test 24 h 0 min, «Habilitar Ping» activado, Período de IP ping 3 min 0 s, Informes de copia de seguridad después: 3 intentos, Regresar de copia de seguridad después: 1 min 0 s, Nº de cuenta del dispositivo 0123456789, Nº de receptor 01, Nº de línea 1." src="./protegus-app/get-reporting-settings-x1x1-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x1</span></span>
+    <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Aplicación Protegus, «Reportando al CRA → Ajustes» en un GET con hardware x1x0: «Habilitar Test» activado, Período de Test 24 h 0 min, «Habilitar Ping» activado, Período de IP ping 3 min 0 s, Informes de copia de seguridad después: 3 intentos, Regresar de copia de seguridad después: 1 min 0 s, Nº de receptor 01, Nº de línea 1." src="./protegus-app/get-reporting-settings-x1x0-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x0</span></span>
+    </span>
+
+    ![Aplicación Protegus, «Configuración de CRA → Modo de informe»: Tipo principal: LAN, Backup type: SIM, Backup type 2: Desactivado, Prueba de ruta de comunicación: 1 día 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
+
+    En la aplicación hay un interruptor junto a cada período: **Habilitar Test** para **Período de Test** y **Habilitar Ping** para **Período de IP ping**. **Prueba de ruta de comunicación** se activa con el interruptor **Activado**, que aparece al tocar este ajuste. En **Modo de informe**, los tipos de conexión se llaman **LAN**, **SIM** (SIM1) y **SIM2**.
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **CRA informes**, pestaña **Ajustes**.
+
+    <img alt="TrikdisConfig para GET_S170, ventana CRA informes, pestaña Ajustes. Periodo de prueba: 24 h y 0 min; Periodo de ping IP: 0 min y 30 s; Ir al canal de reserva después de: 2 intentos; Volver a principal después: 1 min y 30 s; Línea Núm. y Receptor Núm.: 1. En Modo de informe, Tipo principal: LAN; Tipo de reserva: SIM1; Tipo de reserva 2: Desactivar." src="./image50.webp" style="width:7.086614173228346in;height:2.543307086614173in" />
 
 **Grupo de opciones “Ajustes”**
 
-- **Periodo de prueba** – el período de envío de mensajes de prueba para verificar el canal de comunicación. Los mensajes de prueba se envían mediante códigos Contact ID y se transfieren al software de monitoreo.
+- **Periodo de prueba** (**Período de Test**) – el período de envío de mensajes de prueba para verificar el canal de comunicación. Los mensajes de prueba se envían mediante códigos Contact ID y se transfieren al software de monitoreo.
 
-- **Periodo de ping IP** – período para enviar señales de ping PING internas. Estos mensajes se envían únicamente por el canal IP. El receptor no envía mensajes PING al software de monitoreo sin sobrecargarlo. El software de monitoreo recibe información solo cuando el receptor no recibe mensajes PING del comunicador dentro de un período de tiempo establecido.
+- **Periodo de ping IP** (**Período de IP ping**) – período para enviar señales de ping PING internas. Estos mensajes se envían únicamente por el canal IP. El receptor no envía mensajes PING al software de monitoreo sin sobrecargarlo. El software de monitoreo recibe información solo cuando el receptor no recibe mensajes PING del comunicador dentro de un período de tiempo establecido.
 
 > De manera predeterminada, el receptor enviará un mensaje de "Conexión perdida" al software de monitoreo después de que haya transcurrido tres veces el período de tiempo establecido para el mensaje PING del comunicador. Por ejemplo: si el período PING se establece en 3 minutos. El receptor transmitirá un mensaje de pérdida de comunicación después de 9 minutos.
 >
 > Juntos, los mensajes PING mantienen una sesión de comunicación activa entre el dispositivo y el receptor. Se requiere una sesión de comunicación activa para la configuración y el control remotos del comunicador. Se recomienda establecer la duración del período PING en no más de 5 minutos.
 
-- **Ir al canal de reserva después de... intentos** – ingrese el número de intentos fallidos de enviar un mensaje a través del canal de comunicación principal. Después de un intento fallido de transmitir un mensaje la cantidad de veces establecida, el comunicador cambiará para transmitir mensajes a través del enlace de respaldo.
+- **Ir al canal de reserva después de... intentos** (**Informes de copia de seguridad después**) – ingrese el número de intentos fallidos de enviar un mensaje a través del canal de comunicación principal. Después de un intento fallido de transmitir un mensaje la cantidad de veces establecida, el comunicador cambiará para transmitir mensajes a través del enlace de respaldo.
 
-- **Volver a principal después** – ingrese el período de tiempo después del cual el comunicador GET intentará restablecer la comunicación y enviar mensajes a través del canal “**Principal**”.
-- **Línea Núm.** – ingrese el número de línea en el receptor.
+- **Volver a principal después** (**Regresar de copia de seguridad después**) – ingrese el período de tiempo después del cual el comunicador GET intentará restablecer la comunicación y enviar mensajes a través del canal “**Principal**”.
+- **Línea Núm.** (**Nº de línea**) – ingrese el número de línea en el receptor.
 
-- **Receptor Núm.** - ingrese el número del receptor.
+- **Receptor Núm.** (**Nº de receptor**) - ingrese el número del receptor.
 
 **Grupo de opciones “Modo de informe”**
 
@@ -955,33 +1126,53 @@ Se establece el orden preferido de envío de mensajes a través de los canales C
 
 > • **Tipo principal** – selecciona un tipo de conexión (LAN, SIM1, SIM2) con el receptor CRA y Protegus2.
 >
-> • **Tipo de reserva** – selecciona un tipo de conexión (LAN, SIM1, SIM2) con el receptor CRA y Protegus2.
+> • **Tipo de reserva** (**Backup type**) – selecciona un tipo de conexión (LAN, SIM1, SIM2) con el receptor CRA y Protegus2.
 >
-> • **Tipo de reserva 2** – seleccione un tipo de conexión (LAN, SIM1, SIM2) con el receptor CRA y Protegus2.
+> • **Tipo de reserva 2** (**Backup type 2**) – seleccione un tipo de conexión (LAN, SIM1, SIM2) con el receptor CRA y Protegus2.
 
-- **Prueba de conexión** - especifique el período de tiempo durante el cual se deben probar los tipos de conexión seleccionados (LAN, SIM1, SIM2).
+- **Prueba de conexión** (**Prueba de ruta de comunicación**) - especifique el período de tiempo durante el cual se deben probar los tipos de conexión seleccionados (LAN, SIM1, SIM2).
 
 ### Ventana de “Informes para usuario” 
 
 **Pestaña de la “Servicio Protegus”**
 
-<img alt="Ventana Informes para usuario de TrikdisConfig, pestaña Servicio PROTEGUS: Activar conexión marcado, campo Código de acceso a Protegus y Parallel reporting sin marcar." src="./image51.webp" style="width:7.086614173228346in;height:1.952755905511811in" />
-
 El servicio Protegus2 permite a los usuarios monitorear y controlar remotamente el comunicador. Puede encontrar más información sobre el servicio de Protegus2 en [web.protegus.app](https://web.protegus.app).
 
-- **Activar conexión** – marque la casilla para habilitar el servicio Protegus2. El comunicador GET podrá comunicarse con la aplicación Protegus2. Con el programa TrikdisConfig, puede configurar de forma remota su comunicador.
+=== "Protegus app"
 
-- **Código de accesso a Protegus** – código de conexión de 6 dígitos para Protegus2 (código de fábrica - 123456). Si la contraseña ha sido cambiada usted tendrá que reingresarla cuando agregue el sistema en la app de Protegus2. Esta es una medida de seguridad adicional. Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
+    En la aplicación Protegus: **Ajustes avanzados → Informes de usuarios → Nube**.
 
-- **Informes paralelos** – permite el envío de informes paralelos utilizando el *canal primario* y a Protegus2. Los mensajes a Protegus2 sólo se enviarán después de que los mensajes hayan sido enviados a CRA.
+    ![Aplicación Protegus, «Informes de usuarios → Nube»: «Activado» activado, «Informes paralelos» desactivado, Código de acceso a la nube (oculto).](./protegus-app/get-userreporting-cloud-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **Informes para usuario**, pestaña **Servicio PROTEGUS**.
+
+    <img alt="Ventana Informes para usuario de TrikdisConfig, pestaña Servicio PROTEGUS: Activar conexión marcado, campo Código de acceso a Protegus y Parallel reporting sin marcar." src="./image51.webp" style="width:7.086614173228346in;height:1.952755905511811in" />
+
+- **Activar conexión** (**Activado**) – marque la casilla para habilitar el servicio Protegus2. El comunicador GET podrá comunicarse con la aplicación Protegus2. Con el programa TrikdisConfig, puede configurar de forma remota su comunicador.
+
+- **Código de acceso a Protegus** (**Código de acceso a la nube**) – código de conexión de 6 dígitos para Protegus2 (código de fábrica - 123456). Si la contraseña ha sido cambiada usted tendrá que reingresarla cuando agregue el sistema en la app de Protegus2. Esta es una medida de seguridad adicional. Importante: si cambias el código vía TrikdisConfig, también debes cambiarlo en la aplicación Protegus2.
+
+- **Informes paralelos** (se muestra en la aplicación si el firmware lo admite) – permite el envío de informes paralelos utilizando el *canal primario* y a Protegus2. Los mensajes a Protegus2 sólo se enviarán después de que los mensajes hayan sido enviados a CRA.
 
 ### Ventana de “Configuración de la red” 
 
 **Pestaña de la “LAN”**
 
-<img alt="Ventana Configuración de la red de TrikdisConfig, pestaña LAN, grupo Ajustes de Ethernet: Usar DHCP marcado, IP estática 0.0.0.0, Máscara de subred 255.255.255.0, Por defecto gateway 0.0.0.0, DNS 1 8.8.8.8 y DNS 2 8.8.4.4." src="./image52.webp" style="width:7.086614173228346in;height:2.322834645669291in" />
-
 **Estos ajustes deben realizarse si el comunicador está conectado a una red LAN.**
+
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Configuración de la red → LAN**. **IP estática**, **Máscara de subred**, **Gateway predeterminado**, **DNS1** y **DNS2** solo se pueden cambiar cuando **Usar DHCP** está desactivado.
+
+    ![Aplicación Protegus, «Configuración de la red → LAN» (pantalla «Ethernet»): «Usar DHCP» activado; atenuados: IP estática 192.168.1.100, Máscara de subred 255.255.255.0, Gateway predeterminado 192.168.1.1, DNS1 8.8.8.8 y DNS2 8.8.4.4.](./protegus-app/get-network-lan-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **Configuración de la red**, pestaña **LAN**.
+
+    <img alt="Ventana Configuración de la red de TrikdisConfig, pestaña LAN, grupo Ajustes de Ethernet: Usar DHCP marcado, IP estática 0.0.0.0, Máscara de subred 255.255.255.0, Por defecto gateway 0.0.0.0, DNS 1 8.8.8.8 y DNS 2 8.8.4.4." src="./image52.webp" style="width:7.086614173228346in;height:2.322834645669291in" />
 
 **Grupo de opciones de la “Ajustes de Ethernet”**
 
@@ -990,86 +1181,119 @@ El servicio Protegus2 permite a los usuarios monitorear y controlar remotamente 
 
 - **Máscara de subred** – máscara de subred.
 
-- **Por defecto gateway** – para conectarse a internet.
+- **Por defecto gateway** (**Gateway predeterminado**) – para conectarse a internet.
 - **DNS1, DNS2** – (Sistema de Nombre de Dominio) identifica el servidor que especifica la dirección IP del dominio. Usada cuando el dominio está establecido en el campo de canal de comunicación de Dominio o IP (no dirección IP). Las opciones por defecto son direcciones de servidores DNS establecidas por Google. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
 
 **Pestaña de la “SIM1”**
 
-!!! note "Nota"
+!!! warning "Importante"
     1.  Asegúrese de que la tarjeta SIM ha sido activada y funciona, antes
         de usarla.
     
     2.  Asegúrese de que el servicio de Internet móvil de la tarjeta SIM
         esté activado.
-<img alt="Ventana Configuración de la red de TrikdisConfig, pestaña SIM1, grupo Tarjeta SIM: campo PIN de la tarjeta SIM, APN en internet; Usuario, Contraseña, SIM ICCID, DNS 1, DNS 2 y Preferred operator en blanco." src="./image53.webp" style="width:7.086614173228346in;height:2.877952755905512in" />
 
 Estos ajustes deben realizarse si se inserta una tarjeta SIM en la ranura SIM1 del comunicador.
 
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Configuración de la red → SIM** (SIM1) o **SIM2**.
+
+    ![Aplicación Protegus, «Configuración de la red → SIM» (pantalla «Tarjeta SIM»): PIN de la tarjeta SIM, APN: internet, Acceso, Contraseña, SIM ICCID, DNS1, DNS2 y «Prohibir la conexión cuando se detecte Roaming» desactivado.](./protegus-app/get-network-sim-phone.webp){ .trik-mob-img }
+
+    La aplicación Protegus no muestra **Preferred operator** para el GET; en su lugar, esta pantalla tiene el interruptor **Prohibir la conexión cuando se detecte Roaming**. En la revisión de hardware M15 con firmware 1.17 o posterior, la pantalla **SIM** también tiene **Generación** y **Bandas**, que limitan la tecnología de red móvil y las bandas de frecuencia que usa el comunicador.
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **Configuración de la red**, pestaña **SIM1** o **SIM2**.
+
+    <img alt="Ventana Configuración de la red de TrikdisConfig, pestaña SIM1, grupo Tarjeta SIM: campo PIN de la tarjeta SIM, APN en internet; Usuario, Contraseña, SIM ICCID, DNS 1, DNS 2 y Preferred operator en blanco." src="./image53.webp" style="width:7.086614173228346in;height:2.877952755905512in" />
+
+    <img alt="Ventana Configuración de la red de TrikdisConfig, pestaña SIM2, grupo Tarjeta SIM: campo PIN de la tarjeta SIM, APN en internet; Usuario, Contraseña, SIM ICCID, DNS 1, DNS 2 y Preferred operator en blanco." src="./image54.webp" style="width:7.086614173228346in;height:2.8818897637795278in" />
+
 **Grupo de opciones de la “Tarjeta SIM”**
 
-- **Pin de la tarjeta SIM** – ingrese el código PIN de la tarjeta SIM. Este código puede ser deshabilitado al insertar la tarjeta SIM en el celular.
+- **Pin de la tarjeta SIM** – ingrese el código PIN de la tarjeta SIM. Este código puede ser deshabilitado al insertar la tarjeta SIM en un teléfono móvil y desactivar la solicitud del código PIN. Si la desactivó, deje el valor predeterminado en este campo.
 
-- **APN** – ingrese el APN (Nombre de Punto de Acceso). Se requiere APN para conectar el comunicador a Internet. El APN puede ser encontrado en el sitio web del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores.
+- **APN** – ingrese el APN (Nombre de Punto de Acceso). Se requiere APN para conectar el comunicador a Internet. El APN puede ser encontrado en el sitio web del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
 
-- **Usuario, Contraseña** - contraseña: ingrese el nombre de usuario y la contraseña para APN si es necesario.
+- **Usuario, Contraseña** (**Acceso**, **Contraseña**) - ingrese el nombre de usuario y la contraseña para APN si es necesario.
 
 - **SIM ICCID** – ingrese el número ICCID de la tarjeta SIM si desea que el comunicador funcione solo con esta tarjeta SIM.
 
-- **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor de dominio. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
+- **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor DNS. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
 
-- **Preferred operator** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNS.
+- **Preferred operator** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNC. *Solo en TrikdisConfig.*
 
 **Pestaña de la “SIM2”**
-
-<img alt="Ventana Configuración de la red de TrikdisConfig, pestaña SIM2, grupo Tarjeta SIM: campo PIN de la tarjeta SIM, APN en internet; Usuario, Contraseña, SIM ICCID, DNS 1, DNS 2 y Preferred operator en blanco." src="./image54.webp" style="width:7.086614173228346in;height:2.8818897637795278in" />
 
 Estos ajustes deben realizarse si se inserta una tarjeta SIM en la ranura SIM2 del comunicador.
 
 **Grupo de opciones de la “Tarjeta SIM”**
 
-- **Pin de la tarjeta SIM** – ingrese el código PIN de la tarjeta SIM. Este código puede ser deshabilitado al insertar la tarjeta SIM en el celular.
+- **Pin de la tarjeta SIM** – ingrese el código PIN de la tarjeta SIM. Este código puede ser deshabilitado al insertar la tarjeta SIM en un teléfono móvil y desactivar la solicitud del código PIN. Si la desactivó, deje el valor predeterminado en este campo.
 
-- **APN** – ingrese el APN (Nombre de Punto de Acceso). Se requiere APN para conectar el comunicador a Internet. El APN puede ser encontrado en el sitio web del operador de la tarjeta SIM (el “Internet” es universal y funciona en muchas redes de los operadores.
+- **APN** – ingrese el APN (Nombre de Punto de Acceso). Se requiere APN para conectar el comunicador a Internet. El APN puede ser encontrado en el sitio web del operador de la tarjeta SIM (“internet” es universal y funciona en muchas redes de los operadores).
 
-- **Usuario, Contraseña** - contraseña: ingrese el nombre de usuario y la contraseña para APN si es necesario.
+- **Usuario, Contraseña** (**Acceso**, **Contraseña**) - ingrese el nombre de usuario y la contraseña para APN si es necesario.
 
 - **SIM ICCID** – ingrese el número ICCID de la tarjeta SIM si desea que el comunicador funcione solo con esta tarjeta SIM.
 
-- **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor de dominio. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
+- **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor DNS. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
 
-- **Preferred operator** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNS.
+- **Preferred operator** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNC. *Solo en TrikdisConfig.*
 
 ### Ventana de “IN/OUT“ 
-
-<img alt="TrikdisConfig para GET_S170, ventana IN/OUT. La tabla muestra el terminal 1 como IN de tipo NO y el terminal 2 como OUT. Para IN1_ALARM e IN1_TAMPER están marcados el incidente y la restauración; sus códigos CID son 130 y 144, y los códigos SIA son BA/BH y TA/TR, respectivamente, con Part. 99 y Zona 001." src="./image55.webp" style="width:7.086614173228346in;height:2.47244094488189in" />
 
 El comunicador tiene 2 terminales universales (entrada/salida). La tabla puede configurar el modo de funcionamiento del terminal (Apagado, IN, OUT). La entrada debe especificar el tipo de circuito a conectar NC, NO, NO / EOL, NC / EOL, NO / DEOL, NC / DEOL.
 
 Se pueden conectar sensores adicionales a las entradas del comunicador. Cuando se activa el sensor, el comunicador enviará un mensaje de evento. A la entrada se le asigna un código de Contact ID (SIA), que se enviará a CRA y Protegus2.
 
-- **Activar** – verifique los campos del evento donde se enviarán los mensajes a CRA y Protegus2.
+=== "Protegus app"
 
-- **E/R** – especifique la condición de envío del evento interno del comunicador (**Evento** o **Restaurar**).
+    En la aplicación Protegus: **Ajustes avanzados → IN/OUT** y, a continuación, seleccione el terminal **1** o **2**. Configure **Función** (**Desactivado**, **IN**, **OUT**) y, para una entrada, **Tipo**. Las secciones **Alarma** y **Antisabotaje** contienen los mensajes de evento y de restauración que se envían cuando se activa la entrada.
 
-- **CID** – código de evento.
+    ![Aplicación Protegus, «IN/OUT», terminal 1: Función: IN, Tipo: NO; evento de alarma: «Activado» activado, Clasificador: Evento, CID código 130, Código SIA BA, Número de Partición 99, Número de Zona 001.](./protegus-app/get-inout-terminal-phone.webp){ .trik-mob-img }
 
-- **SIA** - código de evento.
+=== "TrikdisConfig"
 
-- **Part**. – ingrese el número de área que se enviará cuando ocurra el evento interno y se reinicie el sistema.
+    En TrikdisConfig, abra la ventana **IN/OUT**.
 
-- **Zona** - ingrese el número de zona que se enviará cuando ocurra el evento interno y el sistema se reinicie.
+    <img alt="TrikdisConfig para GET_S170, ventana IN/OUT. La tabla muestra el terminal 1 como IN de tipo NO y el terminal 2 como OUT. Para IN1_ALARM e IN1_TAMPER están marcados el incidente y la restauración; sus códigos CID son 130 y 144, y los códigos SIA son BA/BH y TA/TR, respectivamente, con Part. 99 y Zona 001." src="./image55.webp" style="width:7.086614173228346in;height:2.47244094488189in" />
+
+- **Activar** (**Activado**) – marque los eventos cuyos mensajes se enviarán a la CRA y a Protegus2.
+
+- **E/R** (**Clasificador**) – especifique la condición de envío del evento interno del comunicador (**Evento** o **Restaurar**).
+
+- **CID** (**CID código**) – ingrese el código de evento o deje el valor predeterminado. Este código se envía a la CRA y a Protegus2.
+
+- **SIA** (**Código SIA**) – ingrese el código de evento o deje el valor predeterminado. Este código se envía a la CRA y a Protegus2.
+
+- **Part**. (**Número de Partición**) – ingrese el número de área que se enviará cuando ocurra el evento interno y cuando se restablezca.
+
+- **Zona** (**Número de Zona**) - ingrese el número de zona que se enviará cuando ocurra el evento interno y cuando se restablezca.
 
 ### Ventana de “Resumen del incidente” 
 
 Esta ventana le permitirá prender, apagar y modificar los mensajes internos enviados por su dispositivo. Deshabilitar el mensaje interno en esta ventana prevendrá que sea enviado a pesar de otras opciones.
 
-<img alt="Ventana Resumen del incidente de TrikdisConfig con códigos de incidente y restauración CID/SIA predeterminados, todos con partición 99: COMMUNICATION, incidente 350 YC y restauración 350 YK, zona 999; LAN_FAILURE, incidente 358 YC y restauración 358 YK, zona 903; POWER, incidente 302 YT y restauración 302 YR, zona 999; REMOTE_FINISHED, incidente 412 RS, zona 999, sin restauración; REMOTE_STARTED, incidente 411 RB, zona 999, sin restauración; SIM1_FAILURE, incidente 358 YC y restauración 358 YK, zona 901; SIM2_FAILURE, incidente 358 YC y restauración 358 YK, zona 905; TEST, incidente 602 RP, zona 999, sin restauración." src="./image56.webp" style="width:7.086614173228346in;height:2.15748031496063in" />
+=== "Protegus app"
+
+    En la aplicación Protegus: **Ajustes avanzados → Eventos del sistema**. Los eventos aparecen en las listas **Evento** y **Restaurar**; seleccione uno para cambiarlo.
+
+    ![Aplicación Protegus, «Eventos del sistema». Lista «Evento», todo activado: COMMUNICATION E350, LAN_FAILURE E358, POWER E302, REMOTE_FINISHED E412, REMOTE_STARTED E411, SIM1_FAILURE E358, SIM2_FAILURE E358, TEST E602. Lista «Restaurar»: COMMUNICATION R350, LAN_FAILURE R358, POWER R302, SIM1_FAILURE R358, SIM2_FAILURE R358.](./protegus-app/get-events-phone.webp){ .trik-mob-img }
+
+=== "TrikdisConfig"
+
+    En TrikdisConfig, abra la ventana **Resumen del incidente**.
+
+    <img alt="Ventana Resumen del incidente de TrikdisConfig con códigos de incidente y restauración CID/SIA predeterminados, todos con partición 99: COMMUNICATION, incidente 350 YC y restauración 350 YK, zona 999; LAN_FAILURE, incidente 358 YC y restauración 358 YK, zona 903; POWER, incidente 302 YT y restauración 302 YR, zona 999; REMOTE_FINISHED, incidente 412 RS, zona 999, sin restauración; REMOTE_STARTED, incidente 411 RB, zona 999, sin restauración; SIM1_FAILURE, incidente 358 YC y restauración 358 YK, zona 901; SIM2_FAILURE, incidente 358 YC y restauración 358 YK, zona 905; TEST, incidente 602 RP, zona 999, sin restauración." src="./image56.webp" style="width:7.086614173228346in;height:2.15748031496063in" />
 
 - **COMMUNICATION** – mensaje de falla de comunicación entre el panel de control y comunicador GET.
 
 - **LAN_FAILURE** - mensaje de error de comunicación LAN.
 
-- **POWER** – aviso de baja tensión de red.
+- **POWER** – aviso de baja tensión de alimentación.
 
 - **REMOTE_FINISHED** – mensaje sobre desconexión de configuración remota con TrikdisConfig.
 
@@ -1083,12 +1307,14 @@ Esta ventana le permitirá prender, apagar y modificar los mensajes internos env
 
 !!! note "Nota"
     Los mensajes de prueba periódicos se configuran en la ventana del
-    programa "**CRA informes**" **→ Ajustes → Período de prueba.**
-- **Activar** – marque la casilla para habilitar el envío de mensajes.
+    programa "**CRA informes**" **→ Ajustes → Período de prueba.** En la aplicación Protegus, use **Habilitar Test** y **Período de Test** en **Reportando al CRA → Ajustes**.
+- **Activar** (**Activado**) – marque la casilla para habilitar el envío de mensajes.
 
 Puede cambiar el código Contact ID (SIA) de cualquier evento, cambiar el número de “**Partición**” y el número de “**Zona**”, que se indican en el mensaje.
 
 ### Restablecer la configuración de fábrica 
+
+La aplicación Protegus no puede restablecer la configuración de fábrica. Use TrikdisConfig o el botón “REINICIO” (RESET).
 
 Para restablecer el comunicador a la configuración de fábrica, presione el botón „**Restaurar”** en ***TrikdisConfig*.**
 
@@ -1100,8 +1326,8 @@ La fuente de alimentación está conectada al comunicador. Mantenga presionado e
 
 ## Configuración Remota 
 
-!!! note "Nota"
-    La configuración remota sólo funcionará sí:
+!!! warning "Importante"
+    La configuración remota sólo funcionará si:
     
     1.  La tarjeta SIM insertada ha sido activada y el código PIN ha sido
         ingresado o deshabilitado;
@@ -1115,7 +1341,7 @@ La fuente de alimentación está conectada al comunicador. Mantenga presionado e
         iluminarse de color verde);
     
     5.  El comunicador GET está registrado en la red móvil (el LED de
-        "**NETWORK LTE**" de iluminarse de color verde y parpadear de color
+        "**NETWORK LTE**" debe iluminarse de color verde y parpadear de color
         amarillo).
 1.  En su PC abra el software de configuración de TrikdisConfig.
 
@@ -1123,19 +1349,17 @@ La fuente de alimentación está conectada al comunicador. Mantenga presionado e
 
 <img alt="Ventana principal de TrikdisConfig con «Abrir (F8)» activo. En «Configuración USB» aparecen la lista «El programa de configuración» y el botón «OK». Debajo, en «Acceso remoto», están resaltados el campo «ID único» y el botón «Configuración», junto al campo «Nombre del sistema» y el botón «Control»." src="./image58.webp" style="width:7.086614173228346in;height:2.8346456692913384in" />
 
-3. En el campo "**Nombre del sistema**", escriba el nombre del comunicador.
+3. (Opcional) En el campo "**Nombre del sistema**", escriba el nombre del comunicador.
 
 2.  Presione “**Configuración”**.
 
-3.  Se abrirá la ventana de configuración del comunicador GET. Presione el botón **Leer [F4]** para leer la configuración del comunicador. Si aparece una ventana pidiéndole que ingrese el código de administrador o instalador, ingrese el código de administrador o instalador de 6 dígitos. Marque la casilla junto a Recordar contraseña y presione el botón **Escribir [F5].**
+3.  Se abrirá la ventana de configuración del comunicador GET. Presione el botón **Leer [F4]** para leer la configuración del comunicador. Si aparece una ventana pidiéndole que ingrese el código de administrador o instalador, ingrese el código de administrador o instalador de 6 dígitos. Para guardar la contraseña, marque **Recordar contraseña**.
 
 4.  Realice los ajustes necesarios para el comunicador. Escriba estos cambios en GET presionando el botón **Escribir [F5]**. Haga clic en el botón “**Desconectar**” y salga del programa TrikdisConfig.
 
 ## Desempeño de la Prueba del Comunicador 
 
 Después de que la configuración y la instalación hayan sido completadas, lleve a cabo una prueba de sistema:
-
-Genere un evento:
 
 1.  Generar un evento:
 
@@ -1145,7 +1369,7 @@ Genere un evento:
 
 2.  Asegúrese de que el evento llegue al CRA y/o sea recibido en la aplicación de Protegus2.
 
-3.  Active la entrada del comunicador y verifique que los usuarios reciban mensajes de eventos.
+3.  Active la entrada del comunicador y verifique que se reciba el evento correcto.
 
 4.  Active las salidas del comunicador de forma remota y asegúrese de que las salidas se activen y que los usuarios reciban mensajes de eventos.
 
@@ -1159,9 +1383,9 @@ Genere un evento:
     Cuando el comunicador esté conectado a TrikdisConfig, el programa
     ofrecerá actualizar el firmware del dispositivo si es que hay alguna
     actualización disponible. Las actualizaciones requieren una conexión al
-    internet. / Si hay un antivirus instalado en su computadora, puede que
-    este bloquee la opción de actualización de firmware. En este caso usted
-    debe reconfigurar su software de antivirus.
+    internet. / El antivirus, el cortafuegos o una configuración
+    estricta del acceso a Internet pueden bloquear la actualización
+    automática del firmware. En este caso usted debe reconfigurar su software de antivirus.
 El firmware del comunicador puede ser actualizado o cambiado de forma manual. Después de una actualización, el comunicador mantendrá cualquier opción establecida. Cuando escriba el firmware de forma manual, este puede ser cambiado a una versión más reciente o antigua. Para actualizar:
 
 1.  Abra ***TrikdisConfig**.*
@@ -1186,13 +1410,13 @@ Antes de la instalación, por favor lea con cuidado este manual, para poder evit
 
 Desconecte la fuente de alimentación antes de hacer cualquier conexión eléctrica.
 
-<img alt="Símbolo de un contenedor de basura con ruedas tachado (WEEE), que indica que el dispositivo debe desecharse por separado de los residuos domésticos." src="./image2.webp" style="width:0.34375in;height:0.38819444444444445in" />Los cambios, modificaciones o reparaciones no están autorizadas por el fabricante, y esto eliminará sus derechos a una garantía.
+<img alt="Símbolo de un contenedor de basura con ruedas tachado (WEEE), que indica que el dispositivo debe desecharse por separado de los residuos domésticos." src="./image2.webp" style="width:0.34375in;height:0.38819444444444445in" />Los cambios, modificaciones o reparaciones no autorizados por el fabricante anulan sus derechos de garantía.
 
 Por favor actúe de acuerdo a sus reglas locales y no se deshaga de su sistema de alarma sin uso o sus componentes con otro desecho normal de su casa.
 
 ## Anexo 
 
-El comunicador recibidos desde panel de control los códigos de Contacto ID convierte a códigos SIA.
+El comunicador convierte los códigos Contact ID que recibe del panel de control en códigos SIA.
 
 **Tabla de conversión de los códigos Contacto ID a código SIA**
 
@@ -1205,7 +1429,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Alarma de la estación manual en la zona: <z> | E115 | "FA" |
 | Pánico en la zona: <z> | E120 | "PA" |
 | Alarma de pánico por el usuario: <v> | E121 | "HA" |
-| Alarma de pánico en la zona: <z> | E122 | "HA" |
+| Alarma de pánico en la zona: <z> | E122 | "PA" |
 | Alarma de pánico en la zona: <z> | E123 | "PA" |
 | Alarma de pánico en la zona: <z> | E124 | "HA" |
 | Alarma de pánico en la zona: <z> | E125 | "HA" |
@@ -1218,14 +1442,14 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Tamper activo en la zona: <z> | E137 | "TA" |
 | Intrusión verificada en la zona: <z> | E139 | "BV" |
 | Alarma activa en la zona: <z> | E140 | "UA" |
-| Fallo del sistema (143) | E143 | "UA" |
+| Fallo del sistema (143) | E143 | "ET" |
 | Tamper activo en la zona: <z> | E144 | "TA" |
 | Tamper activo en la zona: <z> | E145 | "TA" |
 | Alarma activa en la zona: <z> | E146 | "BA" |
 | Alarma activa en la zona: <z> | E150 | "UA" |
 | Gas detectado en la zona: <z> | E151 | "GA" |
 | Pérdida de agua detectada en la zona: <z> | E154 | "WA" |
-| Foil Rotura detectado en la zona: <z> | E155 | "BA" |
+| Rotura de lámina detectada en la zona: <z> | E155 | "BA" |
 | Alta temperatura en el sensor: <n> | E158 | "KA" |
 | Baja temperatura en el sensor: <n> | E159 | "ZA" |
 | CO detectado en la zona: <z> | E162 | "GA" |
@@ -1277,7 +1501,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Desarmado diferido <v> usuario | E405 | "OR" |
 | Alarma cancelada por el usuario: <v> | E406 | "BC" |
 | Usuario <v> desarmó de forma remota | E407 | "OP" |
-| Usuario <v> armó rápido | E408 | "OP" |
+| Desarmado rápido | E408 | "OP" |
 | Desarmado remoto | E409 | "OS" |
 | Solicitud de devolución de llamada realizada por CRA | E411 | "RB" |
 | Descarga de datos realizada con éxito | E412 | "RS" |
@@ -1293,8 +1517,8 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Auto armado fallido | E455 | "CI" |
 | Armado parcial por el usuario: <v> | E456 | "CG" |
 | Violación de salida por usuario: <v> | E457 | "EE" |
-| Armado parcial por el usuario: <v> | E458 | "OR" |
-| Recent arm <v> user | E459 | "CR" |
+| El usuario <v> desarmó el sistema después de una alarma | E458 | "OR" |
+| Armado reciente, usuario: <v> | E459 | "CR" |
 | Introducido código incorrecto | E461 | "JA" |
 | Tiempo de auto-armado ampliado por usuario: <v> | E464 | "CE" |
 | Dispositivo deshabilitado (501) | E501 | "RL" |
@@ -1348,7 +1572,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | No más alarma en la zona: <z> | R150 | "UH" |
 | No más alarma de gas en la zona: <z> | R151 | "GH" |
 | No más alarma de pérdida de agua en la zona: <z> | R154 | "WH" |
-| Foil Rotura restaurado en la zona: <z> | R155 | "BH" |
+| Rotura de lámina restaurada en la zona: <z> | R155 | "BH" |
 | La temperatura se ha normalizado en el sensor: <n> | R158 | "KH" |
 | La temperatura se ha normalizado en el sensor: <n> | R159 | "ZH" |
 | No más alarma de CO en la zona: <z> | R162 | "GH" |
@@ -1362,7 +1586,7 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | No más fallo en batería (309) | R309 | "YR" |
 | Falla de tierra restablecido | R310 | "UR" |
 | No más fallo en batería (311) | R311 | "YR" |
-| Restaurar la sobrecarga de corriente de la fuente de alimentación (312) | R312 | "YQ" |
+| No más sobrecarga en fuente de alimentación (312) | R312 | "YQ" |
 | No más fallo en Sirena/Relé | R320 | "RO" |
 | No más fallo del sistema (321) | R321 | "YH" |
 | No más fallo del sistema (330) | R330 | "ER" |
@@ -1392,14 +1616,14 @@ El comunicador recibidos desde panel de control los códigos de Contacto ID conv
 | Usuario <v> armó el sistema | R401 | "CL" |
 | Armado automático | R403 | "CA" |
 | Usuario <v> armó de forma remota | R407 | "CL" |
-| Desarmado rápido | R408 | "CL" |
+| Armado rápido | R408 | "CL" |
 | Armado remoto | R409 | “CS” |
 | Usuario <v> armó el modo Stay | R441 | "CG" |
 | Usuario <v> armó demasiado pronto | R451 | “CK” |
 | Usuario <v> desarmó el sistema demasiado tarde | R452 | “CJ” |
-| Usuario <v> Falló al cerrar | R454 | “CI” |
+| Usuario <v> Falló al abrir | R454 | “CI” |
 | Armado parcial por el usuario: <v> | R456 | "CG" |
-| Recent disarm <v> user | R459 | “CR” |
+| Desarmado reciente, usuario: <v> | R459 | “CR” |
 | Dispositivo habilitado (501) | R501 | "RG" |
 | Dispositivo habilitado (520) | R520 | "RC" |
 | Sensor inalámbrico habilitado en la zona: <z> (552) | R552 | "YK" |
