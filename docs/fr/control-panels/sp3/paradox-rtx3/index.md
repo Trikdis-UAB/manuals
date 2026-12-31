@@ -163,6 +163,8 @@ Une fois le module RTX3 raccordé, la centrale **« *FLEXi » SP3*** peut fonc
 
 20. La télécommande sans fil est maintenant associée au système.
 
+Pour savoir si le système est armé, appuyez sur le bouton **i** de la télécommande REM25 : le voyant s’allume en rouge si le système est armé et en vert s’il est désarmé.
+
 !!! note
     Pour supprimer une télécommande sans fil de la mémoire de la « FLEXi » SP3 :
 

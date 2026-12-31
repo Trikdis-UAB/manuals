@@ -163,6 +163,8 @@ Después de conectar el módulo RTX3, el panel de control “FLEXi” SP3 puede 
 
 20. El llavero inalámbrico ahora está vinculado al sistema.
 
+Para saber si el sistema está armado, presione el botón **i** del control remoto REM25: el LED se ilumina en rojo cuando el sistema está armado y en verde cuando está desarmado.
+
 !!! note
     Para eliminar el llavero inalámbrico de la memoria del ***"FLEXi"
     SP3***:
