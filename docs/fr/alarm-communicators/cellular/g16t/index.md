@@ -184,6 +184,9 @@ Ce manuel concerne les modèles G16T suivants :
 | Rouge clignotant | *(Mode configuration)* Défaut de mémoire. |
 | Rouge fixe | *(Mode configuration)* Le firmware est corrompu. |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » décrivent les voyants lorsque le transmetteur est en mode configuration. Pour vérifier le fonctionnement normal, débranchez d’abord le câble USB.
+
 ### Schéma fonctionnel d’utilisation du transmetteur G16T 
 
 <img alt="Schéma fonctionnel d’utilisation du G16T : de la centrale d’alarme au transmetteur 2G/3G/LTE. Le transmetteur envoie, par GSM, des appels et des SMS vers un téléphone équipé du logiciel Protegus ; par GPRS, vers Internet, d’où le serveur Protegus joint ce même téléphone et une liaison bidirectionnelle mène au récepteur ; et par GSM directement vers le récepteur. Le récepteur, au centre de télésurveillance de la société de télésurveillance, alimente le logiciel de télésurveillance Monas MS." src="./image5.webp" style="width:7.0875in;height:2.970138888888889in" />

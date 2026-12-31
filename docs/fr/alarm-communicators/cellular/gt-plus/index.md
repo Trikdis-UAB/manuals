@@ -177,6 +177,9 @@ Ce manuel concerne les transmetteurs 4G.
 | BAND | 5 clignotements verts | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 clignotements verts | LTE TDD, LTE FDD |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » décrivent les voyants lorsque le transmetteur est en mode configuration. Pour vérifier le fonctionnement normal, débranchez d’abord le câble USB.
+
 ### Schéma fonctionnel d’utilisation du transmetteur *GT+*
 
 <img alt="Schéma fonctionnel d’utilisation du GT+ : de la centrale d’alarme au transmetteur LTE. Le transmetteur envoie par GSM des appels et des SMS vers un téléphone équipé de l’application Protegus, et par LTE vers Internet. D’Internet, le serveur Protegus joint le même téléphone, et une liaison bidirectionnelle mène au récepteur du centre de télésurveillance de la société de télésurveillance, qui alimente le logiciel de télésurveillance Monas MS." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />
@@ -610,7 +613,7 @@ Ouvrez **Configuration > General > Alarm Reporting**. Dans le groupe de paramèt
 
 Suivez ces étapes pour les centrales **Honeywell Ademco Vista-20** et **Honeywell Ademco Vista-48**. **Le firmware de la centrale doit être en version V5.3 ou supérieure.** Avec un clavier raccordé à la centrale :
 
-1.  Entrez en programmation. Saisissez le code installateur [4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. 50 secondes après la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
+1.  Entrez en programmation. Saisissez le code installateur [4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. Dans les 50 secondes qui suivent la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
 
 2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][\*] sur le clavier.
 

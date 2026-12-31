@@ -174,6 +174,9 @@ Este manual se aplica a estos modelos G16T:
 | Parpadeo rojo | *(Modo de configuración)* fallo de memoria. |
 | Rojo sólido | *(Modo de configuración)* el firmware está dañado. |
 
+!!! note "Nota"
+    Las filas marcadas “(Modo de configuración)” describen los LED cuando el comunicador está en modo de configuración. Para comprobar el funcionamiento normal, desconecte primero el cable USB.
+
 ### Esquema estructural del uso del dispositivo G16T 
 
 <img alt="Diagrama de bloques del uso del G16T: el panel de control se conecta al comunicador 2G/3G/LTE. El comunicador envía llamadas y SMS por GSM a un teléfono con la app Protegus; por GPRS, se conecta a Internet, desde donde el servidor Protegus llega al mismo teléfono y hay una conexión bidireccional con el receptor; también se conecta directamente al receptor por GSM. En la central receptora de alarmas, el receptor envía los datos al software de monitoreo monas ms." src="./image5.webp" style="width:7.0875in;height:2.995138888888889in" />

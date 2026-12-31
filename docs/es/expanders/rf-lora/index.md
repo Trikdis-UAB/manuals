@@ -10,7 +10,7 @@ Transceptor RF-LORA con expansores inalámbricos iO-LORA e iO-8-LORA aumenta el 
 
 
 Compatible con el panel de control de seguridad [SP3](../../control-panels/sp3/index.md), [GATOR Cellular](../../gate-controllers/gator/index.md) y [GATOR WiFi](../../gate-controllers/gator-wifi/index.md).
-Se pueden conectar hasta 8 módulos LORA (iO-LORA, iO-8-LORA, PB-LORA) al panel de control "FLEXi" SP3 mediante el transceptor RF-LORA.
+Se pueden conectar hasta 8 módulos LORA (iO-LORA, iO-8-LORA, PB-LORA) al panel de control "FLEXi" SP3 mediante el transceptor RF-LORA. La lista “Módulos RS485” del panel tiene 8 posiciones, compartidas por todos los módulos añadidos a ella (también, por ejemplo, iO-8 o E485). Si el propio RF-LORA está en la lista, ocupa una posición y quedan 7 para otros módulos.
 
 **Características**
 

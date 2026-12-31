@@ -184,6 +184,9 @@ Denna manual gäller 2G/3G/4G-larmsändare.
 | BAND / (endast för 3G/4G-larmsändare) | 5 gröna blinkningar | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (endast för 3G/4G-larmsändare) | 6 gröna blinkningar | LTE TDD, LTE FDD |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” beskriver lysdioderna när larmsändaren är i konfigurationsläge. Koppla bort USB-kabeln innan du kontrollerar normal drift.
+
 ### Principschema för användning av *G16* 
 
 <img alt="Blockschema över användningen av G16: centralapparat till larmsändaren 2G/3G/LTE. Larmsändaren skickar över GSM som samtal och SMS till en telefon med Protegus, över GPRS till internet, varifrån Protegus-servern når samma telefon och en dubbelriktad förbindelse går till mottagaren, och över GSM direkt till mottagaren. Mottagaren hos larmbolaget matar larmcentralens övervakningsprogram Monas MS." src="./image7.webp" style="width:7.0875in;height:2.970138888888889in" />
@@ -550,7 +553,7 @@ Centralapparaten måste vara ansluten till internet. Anslut till **Innerrange In
 
 Följ dessa steg för centralapparaterna **Honeywell Ademco Vista-20** och **Honeywell Ademco Vista-48**. **Centralapparatens firmwareversion måste vara V5.3 eller senare.** Med en knappsats som är ansluten till centralapparaten:
 
-1.  Gå in i programmeringsläget. Ange installatörskoden 4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
+1.  Gå in i programmeringsläget. Ange installatörskoden [4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
 
 2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][#] på knappsatsen.
 

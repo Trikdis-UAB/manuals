@@ -154,6 +154,9 @@ Skickar händelser till larmcentralens mottagare:
 | TROUBLE | Blinkar rött | (Konfigurationsläge) Minnesfel |
 | TROUBLE | Fast rött sken | (Konfigurationsläge) Firmware är skadad |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” beskriver lysdioderna när larmsändaren är i konfigurationsläge. Koppla bort USB-kabeln innan du kontrollerar normal drift.
+
 ### Principschema för användning av larmsändaren *E16*
 
 <img alt="Blockschema: centralapparat till Ethernet-larmsändaren E16 till router till internet. Från internet går en väg till Protegus-servern och vidare till en telefon med Protegus; en annan går till en mottagare och vidare till övervakningsprogrammet på larmbolagets larmcentral." src="./image5.webp" style="width:7.0875in;height:2.975in" />
@@ -471,7 +474,7 @@ Ange kommunikationsprotokollet Trikdis i centralapparatens konfigurationsprogram
 
 Följ dessa steg för centralapparaterna **Honeywell Ademco Vista-20** och **Honeywell Ademco Vista-48**. **Centralapparatens firmwareversion måste vara V5.3 eller senare.** Med en knappsats som är ansluten till centralapparaten:
 
-1.  Gå in i programmeringsläget. Ange installatörskoden 4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
+1.  Gå in i programmeringsläget. Ange installatörskoden [4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
 
 2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][#] på knappsatsen.
 

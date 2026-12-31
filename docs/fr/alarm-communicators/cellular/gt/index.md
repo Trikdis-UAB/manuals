@@ -180,6 +180,9 @@ Ce manuel concerne les transmetteurs 4G.
 | BAND | 5 clignotements verts | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 clignotements verts | LTE TDD, LTE FDD |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » décrivent les voyants lorsque le transmetteur est en mode configuration. Pour vérifier le fonctionnement normal, débranchez d’abord le câble USB.
+
 ### Schéma fonctionnel d’utilisation du transmetteur *GT*
 
 <img alt="Schéma fonctionnel d'utilisation du GT : de la centrale d'alarme au transmetteur LTE (GT). Le transmetteur envoie des appels et des SMS par GSM vers un téléphone équipé de l'application Protegus, et accède à Internet par LTE. D'Internet, le serveur Protegus joint le même téléphone, et une liaison bidirectionnelle mène au récepteur du centre de télésurveillance de la société de télésurveillance, qui alimente le logiciel de télésurveillance Monas MS." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />
@@ -967,7 +970,7 @@ Vous pouvez envoyer au transmetteur GT une commande SMS qui active la sortie ou 
 
 - **DNS1, DNS2** : (Domain Name System) désigne le serveur qui fournit l’adresse IP d’un domaine. Utilisé lorsqu’un domaine (et non une adresse IP) est saisi dans le champ **Domain or IP** du canal de communication. Le serveur DNS de Google est défini par défaut. **Quels que soient les réglages IP, vérifiez que les adresses DNS correspondent à celles prises en charge par votre fournisseur d’accès.**
 
-- **Preferred operator** : après la saisie du code de l’opérateur de réseau mobile, le transmetteur ne se connecte qu’au réseau de l’opérateur sélectionné. Le code de l’opérateur mobile se compose des codes MCC et MNS.
+- **Preferred operator** : après la saisie du code de l’opérateur de réseau mobile, le transmetteur ne se connecte qu’au réseau de l’opérateur sélectionné. Le code de l’opérateur mobile se compose des codes MCC et MNC.
 
 - **Hard ICCID lock** : en cochant la case et en redémarrant le transmetteur, celui-ci est strictement lié au code ICCID indiqué de la carte SIM.
 

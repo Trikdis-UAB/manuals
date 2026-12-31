@@ -955,7 +955,7 @@ When the **Read [F4]** button is clicked, the program will read and show setting
 
 - **Locked ICCID** - enter the ICCID number of the SIM card if you want the communicator to work only with this SIM card.
 
-- **Preferred operator** - after entering the mobile network operator code, the communicator will connect only to the network of the selected operator. The mobile operator code consists of MCC and MNS codes.
+- **Preferred operator** - after entering the mobile network operator code, the communicator will connect only to the network of the selected operator. The mobile operator code consists of MCC and MNC codes.
 
 **“Time settings” settings group**
 

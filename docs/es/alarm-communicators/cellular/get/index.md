@@ -175,6 +175,8 @@ Este manual es para comunicadores LTE.
 !!! note "Nota"
     El indicador TROUBLE es naranja en las unidades GET anteriores y rojo en las de producción más reciente. El número de parpadeos significa lo mismo en ambos casos.
 
+    Las filas marcadas “(Modo de configuración)” describen los LED cuando el comunicador está en modo de configuración. Para comprobar el funcionamiento normal, desconecte primero el cable USB.
+
 ### Esquema estructural del uso del dispositivo GET 
 
 <img alt="Esquema estructural: el panel de control se conecta al comunicador LTE GET. El comunicador llega a INTERNET por LTE o mediante un ROUTER. Desde INTERNET, el SERVIDOR PROTEGUS se conecta a un teléfono con la app Protegus; un enlace bidireccional conecta INTERNET con el RECEPTOR de la CENTRAL RECEPTORA DE ALARMAS, que alimenta el software de monitoreo Monas MS." src="./image5.webp" style="width:7.0875in;height:2.9in" />

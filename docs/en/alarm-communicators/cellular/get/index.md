@@ -176,6 +176,8 @@ This manual is for LTE communicators.
 !!! note
     The TROUBLE indicator is orange on earlier GET units and red on units from newer production. The number of blinks means the same in both cases.
 
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
+
 ### Structural schematic of using the GET communicator 
 
 <img alt="Block diagram of GET use: alarm panel to the LTE communicator (GET). The communicator reaches the Internet two ways: over LTE, or through a router. From the Internet, the Protegus server reaches a phone with Protegus software, and a two-way link connects to the receiver at the monitoring station in the security company, which feeds the Monas MS monitoring software." src="./image5.webp" style="width:7.0875in;height:2.9in" />
@@ -716,7 +718,7 @@ Open **Configuration > General > Alarm Reporting**. In the **3rd Party Device Co
 
 Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vista-48** panels. **The panel’s firmware version must be V5.3 or higher.** With a keypad that is connected to the panel:
 
-1.  Enter the programming mode. Enter the installer code 4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
+1.  Enter the programming mode. Enter the installer code [4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. Within 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 
@@ -1070,9 +1072,9 @@ Events are transmitted in parallel with the primary channel through this channel
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus app, Reporting to CMS, Settings on GET hardware x1x0: Enable test on, Test period 24 h 0 min, Enable ping on, IP ping period 3 min 0 s, Backup reporting after 3 attempts, Return from Backup after 1 min 0 s, Receiver No. 01, Line No. 1." src="./protegus-app/get-reporting-settings-x1x0-phone.webp" /><span class="trik-mob-pair__caption">Hardware x1x0</span></span>
     </span>
 
-    ![Protegus app, CMS settings, Reporting mode: Main type LAN, Backup type SIM, Backup type 2 Disabled, Test enabled on, Communication path test 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
+    ![Protegus app, CMS settings, Reporting mode: Main type LAN, Backup type SIM, Backup type 2 Disabled, Communication path test 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
 
-    The app has an on/off switch next to each period: **Enable test** for **Test period**, **Enable ping** for **IP ping period**, and **Test enabled** for **Communication path test**. In **Reporting mode**, the connection types are named **LAN**, **SIM** (SIM1) and **SIM2**.
+    The app has an on/off switch for each period: **Enable test** for **Test period** and **Enable ping** for **IP ping period**. To turn on **Communication path test**, tap it and switch on **Enabled**. In **Reporting mode**, the connection types are named **LAN**, **SIM** (SIM1) and **SIM2**.
 
 === "TrikdisConfig"
 
@@ -1199,7 +1201,7 @@ Protegus2 service allows users to remotely monitor and control the communicator.
 - **SIM ICCID** - enter the ICCID number of the SIM card if you want the communicator to work only with this SIM card.
 
 - **DNS1, DNS2** - (Domain Name System) identifies the server that specifies the IP address of the domain. Used when domain is set in the communication channel Domain or IP field (not IP address). Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP.**
-- **Preferred operator** – after entering the mobile network operator code, the communicator will connect only to the network of the selected operator. The mobile operator code consists of MCC and MNS codes. *Only in TrikdisConfig.*
+- **Preferred operator** – after entering the mobile network operator code, the communicator will connect only to the network of the selected operator. The mobile operator code consists of MCC and MNC codes. *Only in TrikdisConfig.*
 
 ### IN/OUT
 

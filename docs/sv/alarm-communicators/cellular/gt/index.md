@@ -180,6 +180,9 @@ Denna manual gäller 4G-larmsändare.
 | BAND | 5 gröna blinkningar | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 gröna blinkningar | LTE TDD, LTE FDD |
 
+!!! note "Obs!"
+    Raderna märkta ”(Konfigurationsläge)” beskriver lysdioderna när larmsändaren är i konfigurationsläge. Koppla bort USB-kabeln innan du kontrollerar normal drift.
+
 ### Principschema för användning av GT-larmsändaren
 
 <img alt="Blockschema över användningen av GT: centralapparat till LTE-larmsändaren (GT). Larmsändaren skickar över GSM som samtal och SMS till en telefon med Protegus och över LTE till internet. Från internet når Protegus-servern samma telefon, och en dubbelriktad förbindelse går till mottagaren hos larmbolaget i larmcentralen, som matar övervakningsprogrammet Monas MS." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />
@@ -968,7 +971,7 @@ Du kan skicka ett SMS-kommando till GT-larmsändaren, som aktiverar utgången el
 
 - **DNS1, DNS2** - (Domain Name System) server som anger IP-adressen för en domän. Används när en domän är angiven i kommunikationskanalens fält **Domain or IP** (inte en IP-adress). Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder**.
 
-- **Preferred operator** – när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNS-koder.
+- **Preferred operator** – när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNC-koder.
 
 - **Hard ICCID lock** - om du markerar fältet och startar om larmsändaren binds den strikt till den angivna ICCID-koden för SIM-kortet.
 

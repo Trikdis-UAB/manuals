@@ -163,6 +163,8 @@ After connecting the RTX3 module, the **“*FLEXi” SP3*** control panel can wo
 
 20. The wireless controller is now successfully linked to the system.
 
+To see whether the system is armed, press the **i** button on the REM25 remote control: the LED lights up red when the system is armed and green when it is disarmed.
+
 !!! note
     To delete wireless keyfob from the “FLEXi” SP3's memory:
 

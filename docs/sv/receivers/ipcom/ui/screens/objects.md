@@ -25,7 +25,7 @@
 
 Viktiga kolumner är bland annat:
 
-- Identifiering: `OID`, `UID` och `ICCID` identifierar enheten och SIM-kortet.
+- Identifiering: `OID`, `UID` och `ICCID` identifierar enheten och SIM-kortet. Varken webbgränssnittet eller API:et har något fält för ett objekts namn.
 - Status: `Status` och `Last Activity` visar tillgänglighet och senast rapporterad tid.
 - Anslutning: `Ping`, `IP`, `Lvl` (signalnivå), `Com Type` (GSM/WiFi/LAN) och `Con` (TCP/UDP) visar transportens tillstånd.
 - Enhetsversion: `HW` och `FW` hjälper dig att koppla beteende till firmwarenivåer.

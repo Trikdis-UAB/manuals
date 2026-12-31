@@ -32,7 +32,7 @@ Using the control panel‘s keypad enter these sections and set them as describe
 
 | **Keypad Entry** | **Action Description**                    |
 | ---------------- | ----------------------------------------- |
-| *4112800 *       | Enter programming mode                    |
+| 4112800          | Enter programming mode                    |
 | *591 *           | Enable “Exit Error Report Code”.          |
 | *601 *           | Enable “Trouble Report Code”.             |
 | *611 *           | Enable “Bypass reporting Code”.           |

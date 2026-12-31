@@ -154,6 +154,9 @@ Envoie les événements au récepteur du centre de télésurveillance :
 | TROUBLE | Rouge clignotant | (Mode configuration) Défaut de mémoire |
 | TROUBLE | Rouge fixe | (Mode configuration) Le firmware est corrompu |
 
+!!! note
+    Les lignes marquées « (Mode configuration) » décrivent les voyants lorsque le transmetteur est en mode configuration. Pour vérifier le fonctionnement normal, débranchez d’abord le câble USB.
+
 ### Schéma fonctionnel d’utilisation du transmetteur E16
 
 <img alt="Schéma fonctionnel : de la centrale d'alarme au transmetteur Ethernet E16, puis au routeur et à Internet. D'Internet, un chemin mène au serveur Protegus puis à un téléphone équipé de l'application Protegus ; un autre mène à un récepteur puis au logiciel de télésurveillance du centre de télésurveillance de la société de télésurveillance." src="./image5.webp" style="width:7.0875in;height:2.975in" />
@@ -476,7 +479,7 @@ Dans le programme de configuration de la centrale, indiquez le protocole de comm
 
 Suivez ces étapes pour les centrales **Honeywell Ademco Vista-20** et **Honeywell Ademco Vista-48**. **Le firmware de la centrale doit être en version V5.3 ou supérieure.** Avec un clavier raccordé à la centrale :
 
-1.  Entrez en programmation. Saisissez le code installateur 4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. 50 secondes après la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
+1.  Entrez en programmation. Saisissez le code installateur [4][1][1][2] puis [8][0][0] . Autre méthode : mettez la centrale sous tension. Dans les 50 secondes qui suivent la mise sous tension, appuyez en même temps sur les touches [\*] et [#] (cette méthode s’utilise lorsque la programmation a été quittée par [\*][9][8] sur le clavier).
 
 2.  Activez l’envoi des événements Contact ID par LRR. Appuyez sur [\*][2][9][1][#] sur le clavier.
 

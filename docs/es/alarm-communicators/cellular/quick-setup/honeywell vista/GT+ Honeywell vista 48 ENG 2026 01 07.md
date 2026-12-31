@@ -32,7 +32,7 @@ Usando el teclado del panel, entre en estas secciones y configúrelas como se in
 
 | **Entrada de teclado** | **Descripción de la acción**                     |
 | ---------------------- | ----------------------------------------------- |
-| *4112800 *             | Entrar en modo de programación                  |
+| 4112800                | Entrar en modo de programación                  |
 | *591 *                 | Habilitar “Exit Error Report Code”.             |
 | *601 *                 | Habilitar “Trouble Report Code”.                |
 | *611 *                 | Habilitar “Bypass reporting Code”.              |

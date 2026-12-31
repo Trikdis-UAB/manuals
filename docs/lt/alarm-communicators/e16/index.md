@@ -153,6 +153,9 @@ Veikia su Protegus2 programėle:
 | TROUBLE | Mirksi raudonai | (konfigūravimo režimas) atminties klaida. |
 | TROUBLE | Šviečia raudonai | (konfigūravimo režimas) programinės įrangos klaida. |
 
+!!! note "Pastaba"
+    Eilutėse su žyma „(konfigūravimo režimas)“ aprašyta, ką šviesos diodai rodo komunikatoriui veikiant konfigūravimo režimu. Prieš tikrindami įprastą veikimą, atjunkite USB kabelį.
+
 ### „Ethernet“ komunikatoriaus E16 panaudojimo struktūrinė schema
 
 <img alt="Struktūrinė schema: apsaugos centralė → Ethernet komunikatorius E16 → maršrutizatorius → internetas. Iš interneto viena šaka veda į Protegus serverį ir telefoną su Protegus programėle; kita – į imtuvą ir stebėjimo programinę įrangą saugos tarnybos stebėjimo pulte." src="./image5.webp" style="width:7.0875in;height:2.9138888888888888in" />

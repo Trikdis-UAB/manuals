@@ -10,7 +10,7 @@ Produkten PB-LORA är avsedd för trådlös överföring av ett nödmeddelande. 
 
 Kompatibel med centralapparaten [SP3](../../control-panels/sp3/index.md) för inbrottslarm.
 
-8 överfallsknappar PB-LORA kan läras in i centralapparaten om firmwareversion 1.17 eller högre används (t.ex. SP3_xxxx_0117.fw). När centralapparaten har firmware av utgåva 2 med version 1.16 eller högre (t.ex. SP3_xxx2_0116.fw) kan 250 överfallsknappar PB-LORA läras in i centralapparaten.
+8 överfallsknappar PB-LORA kan läras in i centralapparaten om firmwareversion 1.17 eller högre används (t.ex. SP3_xxxx_0117.fw). När centralapparaten har firmware av utgåva 2 med version 1.16 eller högre (t.ex. SP3_xxx2_0116.fw) kan 250 överfallsknappar PB-LORA läras in i centralapparaten. Knappar som registreras som moduler (upp till 8) tar platser i centralapparatens lista ”RS485 modules”, vars 8 platser delas med övriga moduler i listan, även RF-LORA om den finns där. De 250 knapparna registreras som trådlösa enheter och tar inga platser i listan.
 
 ### Funktioner
 

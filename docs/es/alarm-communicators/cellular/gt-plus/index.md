@@ -178,6 +178,9 @@ Este manual es para comunicadores 4G.
 | BAND | 5 parpadeos verdes | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 parpadeos verdes | LTE TDD, LTE FDD |
 
+!!! note "Nota"
+    Las filas marcadas “(Modo de configuración)” describen los LED cuando el comunicador está en modo de configuración. Para comprobar el funcionamiento normal, desconecte primero el cable USB.
+
 ### Esquema estructural del uso del dispositivo GT+ 
 
 <img alt="Diagrama de bloques del uso de GT+: el panel de control se conecta al comunicador LTE. El comunicador envía llamadas y SMS por GSM a un teléfono con la app Protegus, y se conecta por LTE a Internet. Desde Internet, el servidor Protegus llega al mismo teléfono; un enlace bidireccional conecta Internet con el receptor de la central receptora de alarmas, que envía los datos al software de monitoreo Monas MS." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />
@@ -1011,7 +1014,7 @@ Puede enviar comando SMS al comunicador que controlará las funciones básicas d
 
 - **DNS1/DNS2** - (Domain Name System en inglés) ingrese la dirección IP del servidor de dominio. Se usa cuando el campo Dominio o IP especifica un dominio. De forma predeterminada, las direcciones del servidor DNS de Google están configuradas. **Independientemente de su configuración de IP, asegúrese de que sus direcciones DNS coincidan con las admitidas por su ISP.**
 
-- **Preferred operator (Operador preferido)** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNS.
+- **Preferred operator (Operador preferido)** – después de ingresar el código del operador de la red móvil, el comunicador se conectará solo a la red del operador seleccionado. El código del operador de telefonía móvil consta de códigos MCC y MNC.
 
 - **Hard ICCID lock**! **(Bloqueo del ICCID)** - al marcar el campo y reiniciar el comunicador, estará estrictamente vinculado al código ICCID especificado de la tarjeta SIM.
 

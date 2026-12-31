@@ -18,7 +18,7 @@ Ryšys:
 
 - Belaidžio ryšio veikimo atstumas tiesioginio matomumo zonoje iki 5000 m.
 
-- Prie apsaugos centralės "*FLEXi*" *SP3* galima prijungti iki 8vnt. belaidžių plėtiklių *iO-LORA*.
+- Prie apsaugos centralės "*FLEXi*" *SP3* galima prijungti iki 8 belaidžių plėtiklių *iO-LORA*. Centralės sąraše „RS485 moduliai“ yra 8 vietos, bendros visiems į jį įtrauktiems moduliams, taip pat ir RF-LORA, jei jis yra sąraše.
 
 - Gaminiai nuo HW iO-LO_x30x_7_230418 versijos komplektuojami su standartine antena, tinkančia daugumoje atvejų. <u>Tais atvejais kai reikia užtikrinti kokybišką ryšį kuo didesniu atstumu, reikia naudoti anteną (AX-ANT-KIT – 433 MHz, AX-ANT01S_SF – 868 MHz) su didesniu radijo signalo stiprinimu</u>.
 

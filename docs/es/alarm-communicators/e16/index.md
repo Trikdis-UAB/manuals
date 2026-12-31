@@ -150,6 +150,9 @@ Funciona con la aplicación Protegus2:
 | TROUBLE | Parpadeo rojo | (Modo de configuración) Fallo de memoria |
 | TROUBLE | Rojo sólido | (Modo de configuración) El firmware está dañado |
 
+!!! note "Nota"
+    Las filas marcadas “(Modo de configuración)” describen los LED cuando el comunicador está en modo de configuración. Para comprobar el funcionamiento normal, desconecte primero el cable USB.
+
 ### Esquema estructural del uso del dispositivo E16
 
 <img alt="Diagrama de bloques: panel de control → comunicador Ethernet E16 → router → internet. Desde internet, una ruta va al servidor Protegus y después a un teléfono con la app Protegus; otra va a un receptor y después al software de monitoreo de una central receptora de alarmas." src="./image5.webp" style="width:7.0875in;height:2.923611111111111in" />

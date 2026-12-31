@@ -25,7 +25,7 @@
 
 Las columnas principales incluyen:
 
-- Identificación: `OID`, `UID` e `ICCID` identifican el dispositivo y la SIM.
+- Identificación: `OID`, `UID` e `ICCID` identifican el dispositivo y la SIM. Ni la interfaz web ni la API tienen un campo para el nombre del objeto.
 - Estado: `Status` y `Last Activity` muestran disponibilidad y la última hora informada.
 - Conectividad: `Ping`, `IP`, `Lvl` (nivel de señal), `Com Type` (GSM/WiFi/LAN) y `Con` (TCP/UDP) muestran el estado del transporte.
 - Versión del dispositivo: `HW` y `FW` ayudan a relacionar el comportamiento con niveles de firmware.

@@ -10,7 +10,7 @@ The **RF-LORA** transceiver with iO-LORA and iO-8-LORA wireless expanders increa
 
 
 Compatible with the [SP3](../../control-panels/sp3/index.md) security control panel, [GATOR Cellular](../../gate-controllers/gator/index.md) and [GATOR WiFi](../../gate-controllers/gator-wifi/index.md) gate & door access controllers.
-Up to 8 LORA modules (iO-LORA, iO-8-LORA, PB-LORA) can be connected to the "FLEXi" SP3 control panel using the RF-LORA transceiver.
+Up to 8 LORA modules (iO-LORA, iO-8-LORA, PB-LORA) can be connected to the "FLEXi" SP3 control panel using the RF-LORA transceiver. The control panel’s “RS485 modules” list has 8 slots, shared by all the modules added to it (for example, iO-8 or E485 as well). If the RF-LORA itself is in the list, it takes one slot, and 7 remain for other modules.
 
 ### Features
 

@@ -180,6 +180,9 @@ This manual is for 4G communicators.
 | BAND | 5 green blinks | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND | 6 green blinks | LTE TDD, LTE FDD |
 
+!!! note
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
+
 ### Structural schematic with *GT* usage
 
 <img alt="Block diagram of GT use: alarm panel to the LTE communicator (GT). The communicator sends over GSM as calls and SMS to a phone with Protegus software, and over LTE to the Internet. From the Internet, the Protegus server reaches the same phone, and a two-way link connects to the receiver at the monitoring station in the security company, which feeds the Monas MS monitoring software." src="./image5.webp" style="width:7.0875in;height:3.0104166666666665in" />
@@ -594,7 +597,7 @@ Open **Configuration \> General \> Alarm Reporting**. In the **3rd Party Device 
 
 Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vista-48** panels. **The panel’s firmware version must be V5.3 or higher.** With a keypad that is connected to the panel:
 
-1.  Enter the programming mode. Enter the installer code \[4\]\[1\]\[1\]\[2\] and after that \[8\]\[0\]\[0\] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons \[\*\] and \[#\] at the same time (this method can be used when programming mode was exited by pressing in keypad \[\*\]\[9\]\[8\] ).
+1.  Enter the programming mode. Enter the installer code \[4\]\[1\]\[1\]\[2\] and after that \[8\]\[0\]\[0\] . Alternatively, turn on the panel‘s power supply. Within 50 seconds after the power supply is turned on, press the buttons \[\*\] and \[#\] at the same time (this method can be used when programming mode was exited by pressing in keypad \[\*\]\[9\]\[8\] ).
 
 2.  Turn on the sending of Contact ID events via LRR. Press \[\*\]\[2\]\[9\]\[1\]\[\*\] in keypad.
 
@@ -970,7 +973,7 @@ You can send an SMS command to the GT communicator, which will activate the outp
 
 - **DNS1, DNS2** - (Domain Name System) server that specifies the IP address of the domain. Used when domain is set in the communication channel **Domain or IP** field (not IP address). Google DNS server is set by default. **Regardless of IP settings, make sure the DNS addresses match those supported by your ISP**.
 
-- **Preferred operator** – after entering the mobile network operator code, the communicator will connect only to the network of the selected operator. The mobile operator code consists of MCC and MNS codes.
+- **Preferred operator** – after entering the mobile network operator code, the communicator will connect only to the network of the selected operator. The mobile operator code consists of MCC and MNC codes.
 
 - **Hard ICCID lock** - by checking the field and restarting the communicator, it will be strictly tied to the specified ICCID code of the SIM card.
 

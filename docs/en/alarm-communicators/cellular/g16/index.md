@@ -184,6 +184,9 @@ This manual is for 2G/3G/4G communicators.
 | BAND / (only for 3G/4G communicators) | 5 green blinks | HSDPA, HSUPA, HSPA+, WCDMA |
 | BAND / (only for 3G/4G communicators) | 6 green blinks | LTE TDD, LTE FDD |
 
+!!! note
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
+
 ### Structural schematic with *G16* usage 
 
 <img alt="Block diagram of G16 use: alarm panel to the 2G/3G/LTE communicator. The communicator sends over GSM as calls and SMS to a phone with Protegus software; over GPRS to the Internet, from where the Protegus server reaches the same phone and a two-way link connects to the receiver; and over GSM directly to the receiver. The receiver, at the monitoring station in the security company, feeds the Monas MS monitoring software." src="./image7.webp" style="width:7.0875in;height:2.970138888888889in" />
@@ -568,7 +571,7 @@ Open **Configuration > General > Alarm Reporting**. In the **3rd Party Device Co
 
 Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vista-48** panels. **The panel’s firmware version must be V5.3 or higher.** With a keypad that is connected to the panel:
 
-1.  Enter the programming mode. Enter the installer code 4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
+1.  Enter the programming mode. Enter the installer code [4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. Within 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 

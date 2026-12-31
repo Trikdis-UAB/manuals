@@ -16,7 +16,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 ## Description
 
-**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. It comes with a built-in WiFi module and 2G/4G cellular modem. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi and (or) via cellular network if a SIM card is inserted.
+**The *“FLEXi” SP3* control panel** is a processor part of intrusion and fire alarm system. Depending on the hardware revision, it comes with a built-in WiFi module, a 2G/4G cellular modem and (or) a wired LAN connection. The “FLEXi” SP3 allows grouping of 64 wired and wireless zones into an 8 partition system. Users can switch protection modes of different areas of the premises remotely and with ease (with mobile app Protegus2, SMS or phone call) or with devices that support personal identification (wired and wireless keypads, electronic keys, RFID cards, etc.). Any triggered system event is reported to the central monitoring station (CMS) and to Protegus cloud via WiFi, wired LAN and (or) the cellular network (if a SIM card is inserted), depending on the hardware revision.
 
 **When it’s recommended to choose the *“FLEXi” SP3* control panel?**
 
@@ -30,7 +30,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 **Reporting to the security company‘s central monitoring station (CMS):**
 
-- Event reporting either via the built-in WiFi module or cellular 2G/4G modem.
+- Event reporting via the built-in WiFi module, cellular 2G/4G modem or wired LAN connection, depending on the hardware revision.
 
 - Additional modules to send reports via Ethernet or VHF/UHF radio waves or Sigfox with chosen priority.
 
@@ -50,7 +50,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 
 - Event reporting via SMS messages to 8 cellular numbers.
 
-- Reporting about events using pre-recorded voice notifications (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive.).
+- Reporting about events using pre-recorded voice notifications (up to 8 cellular numbers. For control panel SP3_12xx with firmware version up to 1.13 inclusive.).
 
 - Remote control of selected premises’ protection mode (Arm/Disarm/Stay/Sleep).
 
@@ -106,7 +106,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | Siren output [BELL] | 1 A |
 | Output [LED] | 0,1 A |
 | PGM output | 0,1 A |
-| WiFi module | Yes, built-in |
+| WiFi module | Built in on hardware revisions starting with 1, 2, 3E, 5 or 8 (for example, SP3_1xxx, SP3_8xxx). Revisions starting with 3L, 4 or 6 have no WiFi. Revisions starting with 3E, 3L, 4 or 6 have a wired LAN connection |
 | WiFi frequency, protocol, encryption type | 2,4 GHz, 802.11 b/​g/​n, WPA, WPA2, WPA mixed |
 | WiFi network configuration type | DHCP or manual |
 | SIM card | 1, NANO size |
@@ -114,8 +114,8 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | 4G modem frequencies “FLEXi” SP3_14E /​ “FLEXi” SP3_24E /​ EMEA/​Thailand | B1/​B3/​B7/​B8/​B20/​B28 |
 | 4G modem frequencies “FLEXi” SP3_24S /​ Latin America/​Australia/​New Zealand | B1/​B3/​B4/​B5/​B7/​B8/​B28 |
 | 4G modem frequencies “FLEXi” SP3_24A /​ North America | B2/​B4/​B12 |
-| Report transmission directions | To main and backup receivers of 2 different security companies;​ To Protegus cloud, to iOS/​Android Protegus2 mobile apps;​ To 8 mobile phones via SMS messages. Calls 8 mobile phones. If a user answers the call, announces what happened using voice (For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive). |
-| Event reporting transmission channels | GPRS or 4G, WiFi, LAN (with module E485), SMS, Voice call (up to 8 cellular numbers. For сontrol panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
+| Report transmission directions | To main and backup receivers of 2 different security companies;​ To Protegus cloud, to iOS/​Android Protegus2 mobile apps;​ To 8 mobile phones via SMS messages. Calls 8 mobile phones. If a user answers the call, announces what happened using voice (For control panel SP3_12xx with firmware version up to 1.13 inclusive). |
+| Event reporting transmission channels | GPRS or 4G, WiFi, LAN (built in on hardware revisions starting with 3E, 3L, 4 or 6, or with module E485), SMS, Voice call (up to 8 cellular numbers. For control panel SP3_12xx with firmware version up to 1.13 inclusive), VHF/​UHF radio waves (with transmitter T16) |
 | Protocols for connection to CMS | TCP /​ IP or UDP /​ IP, or SMS |
 | Event encoding | Contact ID codes |
 | Report encryption | TRK AES 128, SIA IP AES 128 |
@@ -227,7 +227,7 @@ Don't see your question? Contact [support@trikdis.lt](mailto:support@trikdis.lt)
 | MOD | Green solid | Connected to WiFi network. |
 | PWR | Green blinking | No operational problems. |
 | PWR | 1 red flash | No SIM card detected |
-| PWR | 2 red flashes | The PIN card of the SIM card is incorrect |
+| PWR | 2 red flashes | The PIN code of the SIM card is incorrect |
 | PWR | 3 red flashes | Unable to connect to Cellular network |
 | PWR | 4 red flashes | Unable to connect to CMS receiver using channel 1 |
 | PWR | 5 red flashes | Unable to connect to CMS receiver using channel 2 |
@@ -624,7 +624,7 @@ To turn on the control panel, first you need to turn on its power supply. The co
 
 - The PWR diode must blink in green – this indicates that the power supply voltage is sufficient;
 
-- The NET diode must be green solid and periodically blink in yellow no less than 3 times – the green color indicates that the SIM card is successfully registered on the mobile network, while the number of green flashes indicate the mobile signal strength.
+- The NET diode must be green solid and periodically blink in yellow no less than 3 times – the green color indicates that the SIM card is successfully registered on the mobile network, while the number of yellow flashes indicates the mobile signal strength.
 
 !!! note
     Sufficient mobile network strength is 3 (three yellow flashes of the NET
@@ -755,7 +755,7 @@ Controlling outputs OUT and alarm system partitions using phone calls:
 |----|----|----|
 | *[1][area no][#]* | Arm selected alarm system area | E.g. (arm area 2): 12# |
 | *[2][ area no][#]* | Disarm selected alarm system area | E.g. (disarm area 2): 22# |
-| *[3][output no][#][stay no]* | Control selected output OUT | Controls a specified output OUT. / State: / *[0]* – output turned off; / *[1]* – output turned on; / *[2]* – turned off for pulse time; / *[3]* – turned on for pulse time; / (pulse time is specified using TrikdisConfig software, in the “PGM” window) / E.g. (set output 1OUT to “on” state): 31#1 / E.g. (set output 2OUT to “on” state for **Pulse time** specified in the TrikdisConfig “PGM” table): 32#3 |
+| *[3][output no][#][state no]* | Control selected output OUT | Controls a specified output OUT. / State: / *[0]* – output turned off; / *[1]* – output turned on; / *[2]* – turned off for pulse time; / *[3]* – turned on for pulse time; / (pulse time is specified using TrikdisConfig software, in the “PGM” window) / E.g. (set output 1OUT to “on” state): 31#1 / E.g. (set output 2OUT to “on” state for **Pulse time** specified in the TrikdisConfig “PGM” table): 32#3 |
 | *[4][#][recording number][#]* | Start recording of selected sound file | E.g. (start voice recording 1): 4#1# |
 | *[5]* | Listen (1-5) to the voice recording just made | E.g.: ***5*** |
 | *[6]* | Save the voice recording | E.g.: ***6*** |
@@ -865,7 +865,7 @@ When the **Read [F4]** button is clicked, the program will read and display the 
 
 **Settings group “SIM”**
 
-- Enter the **SIM card PIN.** If the PIN code is disabled for the specific SIM card, do not change the the default code.
+- Enter the **SIM card PIN.** If the PIN code is disabled for the specific SIM card, do not change the default code.
 
   - **APN** – network service provider’s mobile internet access point name. You must enter the APN if event messages will have to be sent to Protegus cloud or to the CMS using mobile internet.
 - If required by the GPRS network service provider, enter the APN username and password in the fields **Login** and **Password**.
@@ -1373,7 +1373,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 - **Medical alarm type** – specify what the alarm will sound (**Audible** / **Silent** / **Disabled**) if the **Medical alarm** function keys on the keypad are pressed. When the **Audible** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will sound an audible alarm on the keypad and turn on the siren. When the **Silent** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will turn off the audible alarms. If set to **Disabled** alarm messages are not sent to Protegus2 and CMS.
 
-- **Fire alarm type** - specify what the alarm will sound (**Audible** / **Silent** / **Disabled**) if the **Fire alarm** function keys on the keypad are pressed. When the **Audible** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will sound an audible alarm on the keypad and turn on the siren. When the **Silent** alarm is set, alarm messages are sent to the Protegu2s and the CMS, and the control panel will turn off the audible alarms. If set to **Disabled** alarm messages are not sent to Protegus2 and CMS.
+- **Fire alarm type** - specify what the alarm will sound (**Audible** / **Silent** / **Disabled**) if the **Fire alarm** function keys on the keypad are pressed. When the **Audible** alarm is set, alarm messages are sent to the Protegus2 and the CMS, and the control panel will sound an audible alarm on the keypad and turn on the siren. When the **Silent** alarm is set, alarm messages are sent to Protegus2 and the CMS, and the control panel will turn off the audible alarms. If set to **Disabled** alarm messages are not sent to Protegus2 and CMS.
 
 - **Low voltage reader (1IO/2IO)** – turn it on to change the communication protocol between the control panel and the reader if the connected RFID reader is not working.
 
@@ -1407,7 +1407,7 @@ Linking electronic keys using the CZ-Dallas reader.
 
 - **ID** – module’s number on the list.
 
-- **Module** – choose the module being used (modules iO, iO-WL, TM17, iO-8, RF-SH, E485 T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) from the module list.
+- **Module** – choose the module being used (modules iO, iO-WL, TM17, iO-8, RF-SH, E485, T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) from the module list.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Serial number</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Serial No.</strong><span class="trik-term-note">)</span></span></span> – mandatory serial number in hexadecimal (0–9, A–F), given on stickers on the module’s casing and packaging.
 
@@ -1872,7 +1872,7 @@ This tab will only be shown if there is at least one user phone number in the *[
 
 - <span class="trik-term"><span class="trik-term-app"><strong>If</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Factor/Factor No.</strong><span class="trik-term-note">)</span></span></span> – choose what event (Zone, Sensor, Jamming, Sensor lost, iButton, Arm, Disarm, SMS received, Zone(follow), Stay, Sleep, AC lost, Low battery, Zone tamper) will turn on the output OUT.
 
-  - Schedules can be assign to an output OUT. The schedule shows when the output should be turned on. Up to 10 different schedules can be prepared in <span class="trik-term"><span class="trik-term-app"><strong>Schedulers</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Scheduler tab</strong><span class="trik-term-note">)</span></span></span>.
+  - Schedules can be assigned to an output OUT. The schedule shows when the output should be turned on. Up to 10 different schedules can be prepared in <span class="trik-term"><span class="trik-term-app"><strong>Schedulers</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Scheduler tab</strong><span class="trik-term-note">)</span></span></span>.
 
 - **Start when** – an additional condition for turning on the output OUT, depending on the event.
 
@@ -2012,7 +2012,7 @@ The SMS message text is case-sensitive.
 
 - **Module type** – choose a temperature sensor to assign to the ID.
 
-- **Serial No.** - serial number of the temperature sensor that is connected to the сontrol panel.
+- **Serial No.** - serial number of the temperature sensor that is connected to the control panel.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Name</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sensor name</strong><span class="trik-term-note">)</span></span></span> – give the temperature sensor a name.
 

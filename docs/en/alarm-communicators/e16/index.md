@@ -154,6 +154,9 @@ Sends events to monitoring station receiver:
 | TROUBLE | Red blinking | (Configuration mode) Memory fault |
 | TROUBLE | Red solid | (Configuration mode) Firmware is corrupted |
 
+!!! note
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
+
 ### Structural schematic with *E16* usage
 
 <img alt="Block diagram: alarm panel to Ethernet communicator E16 to router to internet. From the internet, one path goes to the Protegus server and then to a phone with Protegus software; another goes to a receiver and then to monitoring software at a security company monitoring station." src="./image5.webp" style="width:7.0875in;height:2.975in" />
@@ -474,7 +477,7 @@ Specify the Trikdis communication protocol in the control panel configuration pr
 
 Follow these steps for **Honeywell Ademco Vista-20** and **Honeywell Ademco Vista-48** panels. **The panel’s firmware version must be V5.3 or higher.** With a keypad that is connected to the panel:
 
-1.  Enter the programming mode. Enter the installer code 4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. In 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
+1.  Enter the programming mode. Enter the installer code [4][1][1][2] and after that [8][0][0] . Alternatively, turn on the panel‘s power supply. Within 50 seconds after the power supply is turned on, press the buttons [\*] and [#] at the same time (this method can be used when programming mode was exited by pressing in keypad [\*][9][8] ).
 
 2.  Turn on the sending of Contact ID events via LRR. Press [\*][2][9][1][#] in keypad.
 

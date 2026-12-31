@@ -184,6 +184,9 @@ This manual applies to these G16T models:
 | Red blinking | *(Configuration mode)* Memory fault. |
 | Red solid | *(Configuration mode)* Firmware is corrupted. |
 
+!!! note
+    The rows marked “(Configuration mode)” describe the LEDs while the communicator is in configuration mode. To check normal operation, disconnect the USB cable first.
+
 ### Structural schematic with G16T usage 
 
 <img alt="Block diagram of G16T use: alarm panel to the 2G/3G/LTE communicator. The communicator sends over GSM as calls and SMS to a phone with Protegus software; over GPRS to the Internet, from where the Protegus server reaches the same phone and a two-way link connects to the receiver; and over GSM directly to the receiver. The receiver, at the monitoring station in the security company, feeds the Monas MS monitoring software." src="./image5.webp" style="width:7.0875in;height:2.970138888888889in" />

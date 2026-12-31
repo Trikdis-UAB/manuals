@@ -163,6 +163,8 @@ När modulen RTX3 är ansluten kan centralapparaten ”FLEXi” SP3 arbeta med t
 
 20. Den trådlösa fjärrkontrollen är nu inlärd i systemet.
 
+Tryck på knappen **i** på fjärrkontrollen REM25 för att se om systemet är tillkopplat: lysdioden lyser rött när systemet är tillkopplat och grönt när det är frånkopplat.
+
 !!! note "Obs!"
     Så här tar du bort en trådlös fjärrkontroll ur minnet i ”FLEXi” SP3:
 

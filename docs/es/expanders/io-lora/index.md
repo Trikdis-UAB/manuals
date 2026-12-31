@@ -18,7 +18,7 @@ Comunicación:
 
 - Alcance inalámbrico de línea de visión de hasta 5000 m.
 
-- Hasta 8 und. se puede conectar al panel de control *"FLEXi" SP3* expansores inalámbricos *iO-LORA*.
+- Se pueden conectar hasta 8 expansores inalámbricos *iO-LORA* al panel de control *"FLEXi" SP3*. La lista “Módulos RS485” del panel tiene 8 posiciones, compartidas por todos los módulos que contiene, incluido el RF-LORA si está en la lista.
 
 - Los productos de la versión HW iO-LO_x30x_7_230418 vienen con una antena estándar adecuada para la mayoría de los casos. <u>En los casos en que sea necesario proporcionar una comunicación de alta calidad a la máxima distancia posible, se debe utilizar una antena (AX-ANT-KIT – 433 MHz, AX-ANT01S_SF – 868 MHz) con una mayor ganancia de señal de radio</u>.
 

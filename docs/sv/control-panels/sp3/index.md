@@ -16,7 +16,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 
 ## Beskrivning
 
-**Centralapparaten *FLEXi SP3*** är processordelen i ett inbrotts- och brandlarmsystem. Den har en inbyggd WiFi-modul och ett 2G/4G-mobilmodem. Med FLEXi SP3 kan 64 trådbundna och trådlösa sektioner grupperas i ett system med 8 områden. Användarna kan enkelt och på distans (med mobilappen Protegus2, SMS eller telefonsamtal) ändra skyddsläget i olika delar av lokalen, eller med enheter som stöder personlig identifiering (trådbundna och trådlösa knappsatser, elektroniska nycklar, RFID-kort m.m.). Alla händelser i systemet rapporteras till larmcentralen (CMS, Central Monitoring Station) och till molntjänsten Protegus Cloud via WiFi och/eller via mobilnätet om ett SIM-kort är isatt.
+**Centralapparaten *FLEXi SP3*** är processordelen i ett inbrotts- och brandlarmsystem. Beroende på hårdvarurevision har den en inbyggd WiFi-modul, ett 2G/4G-mobilmodem och/eller en trådbunden LAN-anslutning. Med FLEXi SP3 kan 64 trådbundna och trådlösa sektioner grupperas i ett system med 8 områden. Användarna kan enkelt och på distans (med mobilappen Protegus2, SMS eller telefonsamtal) ändra skyddsläget i olika delar av lokalen, eller med enheter som stöder personlig identifiering (trådbundna och trådlösa knappsatser, elektroniska nycklar, RFID-kort m.m.). Alla händelser i systemet rapporteras till larmcentralen (CMS, Central Monitoring Station) och till molntjänsten Protegus Cloud via WiFi, trådbundet LAN och/eller mobilnätet (om ett SIM-kort är isatt), beroende på hårdvarurevision.
 
 **När rekommenderas centralapparaten *FLEXi SP3*?**
 
@@ -30,7 +30,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 
 **Rapportering till larmbolagets larmcentral (CMS):**
 
-- Händelserapportering antingen via den inbyggda WiFi-modulen eller via 2G/4G-mobilmodemet.
+- Händelserapportering via den inbyggda WiFi-modulen, 2G/4G-mobilmodemet eller den trådbundna LAN-anslutningen, beroende på hårdvarurevision.
 
 - Extra moduler som skickar rapporter via Ethernet, VHF/UHF-radio eller Sigfox, med valfri prioritet.
 
@@ -108,7 +108,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 | Sirenutgång [BELL] | 1 A |
 | Utgång [LED] | 0,1 A |
 | PGM-utgång | 0,1 A |
-| WiFi-modul | Ja, inbyggd |
+| WiFi-modul | Inbyggd i hårdvarurevisioner som börjar på 1, 2, 3E, 5 eller 8 (t.ex. SP3_1xxx, SP3_8xxx). Revisioner som börjar på 3L, 4 eller 6 har inget WiFi. Revisioner som börjar på 3E, 3L, 4 eller 6 har en trådbunden LAN-anslutning |
 | WiFi: frekvens, protokoll, krypteringstyp | 2,4 GHz, 802.11 b/g/n, WPA, WPA2, WPA mixed |
 | WiFi: typ av nätverkskonfiguration | DHCP eller manuell |
 | SIM-kort | 1, storlek NANO |
@@ -117,7 +117,7 @@ Hittar du inte din fråga? Kontakta [support@trikdis.lt](mailto:support@trikdis.
 | Frekvenser för 4G-modem FLEXi SP3_24S / Latinamerika/Australien/Nya Zeeland | B1/B3/B4/B5/B7/B8/B28 |
 | Frekvenser för 4G-modem FLEXi SP3_24A / Nordamerika | B2/B4/B12 |
 | Mottagare av rapporter | Till primär mottagare och backupmottagare hos 2 olika larmbolag; till molntjänsten Protegus Cloud och till mobilapparna Protegus2 för iOS/Android; till 8 mobiltelefoner via SMS. Ringer upp 8 mobiltelefoner. Om en användare svarar meddelar centralapparaten med röst vad som har hänt (för centralapparat SP3_12xx med firmware upp till och med 1.13). |
-| Kommunikationskanaler för händelserapportering | GPRS eller 4G, WiFi, LAN (med modulen E485), SMS, röstsamtal (upp till 8 mobilnummer; för centralapparat SP3_12xx med firmware upp till och med 1.13), VHF/UHF-radio (med sändaren T16) |
+| Kommunikationskanaler för händelserapportering | GPRS eller 4G, WiFi, LAN (inbyggt i hårdvarurevisioner som börjar på 3E, 3L, 4 eller 6, eller med modulen E485), SMS, röstsamtal (upp till 8 mobilnummer; för centralapparat SP3_12xx med firmware upp till och med 1.13), VHF/UHF-radio (med sändaren T16) |
 | Protokoll för anslutning till larmcentralen | TCP/IP eller UDP/IP, eller SMS |
 | Kodning av händelser | Contact ID-koder |
 | Kryptering av rapporter | TRK AES 128, SIA IP AES 128 |
@@ -1389,7 +1389,7 @@ Länka elektroniska nycklar med läsaren CZ-Dallas.
 
 - **ID** – modulens nummer i listan.
 
-- **Module** – välj den modul som används (modulerna iO, iO-WL, TM17, iO-8, RF-SH, E485 T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) i modullistan.
+- **Module** – välj den modul som används (modulerna iO, iO-WL, TM17, iO-8, RF-SH, E485, T16, SF485, iO-MO, iO-LORA, iO8-LORA, PB-LORA, REL-LORA, RF-LORA, RF-HW, RF-S8) i modullistan.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Serial number</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (i TrikdisConfig: </span><strong>Serial No.</strong><span class="trik-term-note">)</span></span></span> – obligatoriskt serienummer i hexadecimal form (0–9, A–F), som anges på etiketterna på modulens kapsling och förpackning.
 

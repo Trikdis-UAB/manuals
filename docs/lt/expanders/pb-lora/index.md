@@ -10,7 +10,7 @@ Gaminys PB-LORA skirtas perduoti pagalbos kvietimo pranešimą bevielių būdu. 
 
 Suderinamas su [SP3](../../control-panels/sp3/index.md) apsaugos centralize.
 
-Centralei galima priskirti 8 vnt. PB-LORA panikos mygtukų jei naudojama centralės veikimo programos versija 1.17 arba aukštesnė (pvz.: SP3_xxxx_0117.fw). Kai centralėje yra įrašyta 2 laidos veikimo programos versija 1.16 arba aukštesnė (pvz.: SP3_xxx2_0116.fw), tai centralei galima priskirti 250 vnt. PB-LORA panikos mygtukų.
+Centralei galima priskirti 8 vnt. PB-LORA panikos mygtukų jei naudojama centralės veikimo programos versija 1.17 arba aukštesnė (pvz.: SP3_xxxx_0117.fw). Kai centralėje yra įrašyta 2 laidos veikimo programos versija 1.16 arba aukštesnė (pvz.: SP3_xxx2_0116.fw), tai centralei galima priskirti 250 vnt. PB-LORA panikos mygtukų. Kaip moduliai registruojami mygtukai (iki 8) užima vietas centralės sąraše „RS485 moduliai“, kurio 8 vietos yra bendros su kitais jo moduliais, taip pat ir RF-LORA, jei jis įtrauktas į sąrašą. 250 mygtukų registruojami kaip bevieliai įrenginiai ir vietų šiame sąraše neužima.
 
 **Savybės**
 

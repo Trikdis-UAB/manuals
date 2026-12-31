@@ -176,6 +176,8 @@ Denna manual gäller LTE-larmsändare.
 !!! note "Obs!"
     Indikeringen TROUBLE är orange på äldre GET-enheter och röd på enheter från nyare produktion. Antalet blinkningar betyder detsamma i båda fallen.
 
+    Raderna märkta ”(Konfigurationsläge)” beskriver lysdioderna när larmsändaren är i konfigurationsläge. Koppla bort USB-kabeln innan du kontrollerar normal drift.
+
 ### Principschema för användning av GET-larmsändaren 
 
 <img alt="Blockschema över användningen av GET: larmcentralen i kedjan centralapparat till LTE-larmsändaren (GET). Larmsändaren når internet på två sätt: över LTE eller via en router. Från internet når Protegus-servern en telefon med Protegus och en dubbelriktad förbindelse går till mottagaren hos larmbolaget, som matar larmcentralens övervakningsprogram Monas MS." src="./image5.webp" style="width:7.0875in;height:2.9in" />
@@ -715,7 +717,7 @@ Centralapparaten måste vara ansluten till internet. Anslut till **Innerrange In
 
 Följ dessa steg för centralapparaterna **Honeywell Ademco Vista-20** och **Honeywell Ademco Vista-48**. **Centralapparatens firmwareversion måste vara V5.3 eller senare.** Med en knappsats som är ansluten till centralapparaten:
 
-1.  Gå in i programmeringsläget. Ange installatörskoden 4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
+1.  Gå in i programmeringsläget. Ange installatörskoden [4][1][1][2] och därefter [8][0][0] . Alternativt kan du slå på centralapparatens matning. Tryck på knapparna [\*] och [#] samtidigt inom 50 sekunder efter att matningen slagits på (den här metoden kan användas när programmeringsläget lämnades genom att trycka [\*][9][8] på knappsatsen).
 
 2.  Aktivera sändning av Contact ID-händelser via LRR. Tryck [\*][2][9][1][#] på knappsatsen.
 
@@ -1069,9 +1071,9 @@ Händelser överförs parallellt med primärkanalen via denna kanal. När den an
     <span class="trik-mob-pair__item"><img class="trik-mob-img" alt="Protegus-appen, Reporting to CMS, Settings på GET maskinvara x1x0: Enable test på, Test period 24 h 0 min, Enable ping på, IP ping period 3 min 0 s, Backup reporting after 3 attempts, Return from Backup after 1 min 0 s, Receiver No. 01, Line No. 1." src="./protegus-app/get-reporting-settings-x1x0-phone.webp" /><span class="trik-mob-pair__caption">Maskinvara x1x0</span></span>
     </span>
 
-    ![Protegus-appen, CMS settings, Reporting mode: Main type LAN, Backup type SIM, Backup type 2 Disabled, Test enabled på, Communication path test 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
+    ![Protegus-appen, CMS settings, Reporting mode: Main type LAN, Backup type SIM, Backup type 2 Disabled, Communication path test 1 day(s) 0 h.](./protegus-app/get-reporting-cms-reportingmode-phone.webp){ .trik-mob-img }
 
-    Appen har ett på/av-reglage bredvid varje period: **Enable test** för **Test period**, **Enable ping** för **IP ping period** och **Test enabled** för **Communication path test**. I **Reporting mode** heter anslutningstyperna **LAN**, **SIM** (SIM1) och **SIM2**.
+    Appen har ett på/av-reglage för varje period: **Enable test** för **Test period** och **Enable ping** för **IP ping period**. Tryck på **Communication path test** och slå på **Enabled** för att aktivera testet. I **Reporting mode** heter anslutningstyperna **LAN**, **SIM** (SIM1) och **SIM2**.
 
 === "TrikdisConfig"
 
@@ -1197,7 +1199,7 @@ Tjänsten Protegus2 gör det möjligt för användarna att övervaka och styra l
 
 - **SIM ICCID** - ange SIM-kortets ICCID-nummer om du vill att larmsändaren bara ska fungera med just det SIM-kortet.
 - **DNS1, DNS2** - (Domain Name System) anger den server som tar fram IP-adressen för en domän. Används när en domän är angiven i kommunikationskanalens fält **Domain or IP** (inte en IP-adress). Googles DNS-server är förinställd. **Oavsett IP-inställningar, se till att DNS-adresserna stämmer med de som din internetleverantör stöder.**
-- **Preferred operator** – när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNS-koder. *Bara i TrikdisConfig.*
+- **Preferred operator** – när du har angett mobiloperatörens kod ansluter larmsändaren bara till den valda operatörens nät. Mobiloperatörens kod består av MCC- och MNC-koder. *Bara i TrikdisConfig.*
 
 ### IN/OUT
 

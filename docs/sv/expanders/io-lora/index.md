@@ -18,7 +18,7 @@ Till utbyggnadsmodulen iO-LORA kan en temperaturgivare (1 st.) och läsare för 
 
 - Trådlös räckvidd i fri sikt upp till 5000 m.
 
-- Upp till 8 trådlösa utbyggnadsmoduler *iO-LORA* kan anslutas till centralapparaten *”FLEXi” SP3*.
+- Upp till 8 trådlösa utbyggnadsmoduler *iO-LORA* kan anslutas till centralapparaten *”FLEXi” SP3*. De 8 platserna delas med övriga moduler i centralapparatens lista ”RS485 modules”, även RF-LORA om den finns i listan.
 
 - Produkter från HW-versionen iO-LO_x30x_7_230418 levereras med en standardantenn som passar de flesta tillämpningar. <u>Om kommunikationen måste vara av hög kvalitet på största möjliga avstånd ska en antenn med högre förstärkning av radiosignalen användas (AX-ANT-KIT – 433 MHz, AX-ANT01S SF – 868 MHz)</u>.
 
