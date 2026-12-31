@@ -127,7 +127,7 @@ Pranešimų perdavimas į saugos tarnybos centralizuoto stebėjimo pultą (CSP):
 | Įvykių žurnalo atmintis | Iki 1000 įvykių. Seniausi įrašai trinami automatiškai. |
 | Vartotojo kodai | 40 (4 skaitmenų arba 6 skaitmenų kodas) |
 | Specialus apsaugos išjungimo kodas, reiškiantis, kad apsauga išjungta panaudojus prievartą (angl. Duress code) | Programuojant galima parinkti du vartotojo kodo surinkimo būdus |
-| Dvigubos paskirties kontaktai \[I/​O\] | 10 Programuojant nustatoma IN arba OUT funkcija. Kai nustatyta IN, galima priskirti tipą: NC, NO, EOL, EOL_T, 3EOL, ATZ, ATZ_T. Kai nustatyta OUT, kontaktas tampa atvirojo kolektoriaus (OC) tipo išvadu, komutuojančiu iki 100 mA srovę |
+| Dvigubos paskirties kontaktai \[I/​O\] | 10; programuojant nustatoma IN arba OUT funkcija. Kai nustatyta IN, galima priskirti tipą: NC, NO, EOL, EOL_T, 3EOL, ATZ, ATZ_T. Kai nustatyta OUT, kontaktas tampa atvirojo kolektoriaus (OC) tipo išvadu, komutuojančiu iki 100 mA srovę |
 | Sričių skaičius | 8 |
 | Zonų skaičius | 10 (20 zonų, naudojant ATZ), (su plėtikliais plečiamas iki 64 zonų) |
 | PGM išėjimų skaičius | 2 (priskyrus IO gnybtams išėjimo darbo režimą galima gauti 12 PGM išėjimų. Su plėtikliais plečiamas iki 16 išėjimų) |
@@ -253,7 +253,7 @@ Pranešimų perdavimas į saugos tarnybos centralizuoto stebėjimo pultą (CSP):
 
 ### Pagrindinis maitinimas
 
-Centralė ir visa apsaugos sistema gali būti maitinamos arba iš kintamos, arba iš nuolatinės srovės šaltinio. Abiem atvejais, nenutrūkstamam sistemos maitinimui užtikrinti, prie centralės dar turi būti prijungtas rezervinio maitinimo šaltinis – 12 V akumuliatorius. Kad būtų tenkinami standarto EN50131 reikalavimai, rezervinio maitinimo akumuliatorius turi būti toks, kad sistemai praradus maitinimą iš pagrindinio šaltinio, ji galėtų veikti 12 val. pagal II-ą apsaugos klasę arba 60 val. pagal III-ą apsaugos klasę. Įvertinkite papildomų įrenginių naudojamą srovę, ji nurodyta skyriuje 1.2 „Suderinamų modulių sąrašas“.
+Centralė ir visa apsaugos sistema gali būti maitinamos arba iš kintamos, arba iš nuolatinės srovės šaltinio. Abiem atvejais, nenutrūkstamam sistemos maitinimui užtikrinti, prie centralės dar turi būti prijungtas rezervinio maitinimo šaltinis – 12 V akumuliatorius. Kad būtų tenkinami standarto EN50131 reikalavimai, rezervinio maitinimo akumuliatorius turi būti toks, kad sistemai praradus maitinimą iš pagrindinio šaltinio, ji galėtų veikti 12 val. pagal II apsaugos laipsnį arba 60 val. pagal III apsaugos laipsnį. Įvertinkite papildomų įrenginių naudojamą srovę, ji nurodyta skyriuje 1.2 „Suderinamų modulių sąrašas“.
 
 ### Rezervinis maitinimas
 
@@ -319,7 +319,7 @@ Centralės plokštę galima montuoti į montažinį korpusą, kuriame sumontuota
 
 **„FLEXi” SP3 plokštės matmenys**
 
-Paveikslėlyje pateiktos centralės plokštės ir jos tvirtinimo kiaurymių matmenys milimetrais ir kiaurymių išdėstymas.
+Paveikslėlyje pateikti centralės plokštės ir jos tvirtinimo kiaurymių matmenys milimetrais ir kiaurymių išdėstymas.
 
 <img alt="FLEXi SP3 plokštės matmenys milimetrais: plotis 116,5, aukštis 78,5. Pažymėtos keturios Ø4 mm tvirtinimo kiaurymės; jų centrai horizontaliai nutolę 93 mm, vertikaliai – 61 mm. Kairiųjų kiaurymių centrai yra 5 mm nuo kairiojo krašto, apatinių – 10 mm nuo apatinio krašto." src="./image6.webp" style="width:5.223344269466317in;height:3.9800076552930883in" />
 
@@ -338,7 +338,7 @@ Paveikslėlyje pateiktos centralės plokštės ir jos tvirtinimo kiaurymių matm
 5.  Į montažinį korpusą įstatykite rezervinio maitinimo akumuliatorių. Jo gnybtus prijunkite prie centralės rezervinio maitinimo šaltinio jungties BAT+ / BAT–.
 
 !!! note
-    Akumuliatorius turi būti įkraunamas ne ilgiau nei per 72 val., kad apsaugos sistema atitiktų II-ą apsaugos klasę arba 24 val., kad atitiktų III-ą apsaugos klasę.
+    Akumuliatorius turi būti įkraunamas ne ilgiau nei per 72 val., kad apsaugos sistema atitiktų II apsaugos laipsnį, arba 24 val., kad atitiktų III apsaugos laipsnį.
 
 #### Rekomendacijos centralės veikimo parametrams nustatyti
 
@@ -602,7 +602,7 @@ Radijo siųstuvas *T16* naudojamas apsaugos centralių įvykių pranešimams per
 
 ### SF485 modulio prijungimo schema
 
-*SF485* veikia kaip rezervinis ryšio kanalas, skirtas apsaugos centralės įvykiams perduoti į CSP (centralizuoto stebėjimo pultą) arba į *Protegus2* mobiliąją programėlę per SigFox tinklą, kai nepavyksta įvykius perduoti pagrindiniu ryšio kanalu. Pranešimai perduodami „Contact ID“ formatu.
+*SF485* veikia kaip rezervinis ryšio kanalas, skirtas apsaugos centralės įvykiams perduoti į CSP (centralizuoto stebėjimo pultą) arba į *Protegus2* mobiliąją programėlę per SigFox tinklą, kai nepavyksta įvykių perduoti pagrindiniu ryšio kanalu. Pranešimai perduodami „Contact ID“ formatu.
 
 <img alt="Prijungimo schema: SP3 centralė prie SF485 modulio. Maitinimas (+12 V): AUX+ prie +DC, AUX- prie -DC. RS485: 485 A prie A 485, 485 B prie B 485." src="./image44.webp" style="width:2.2100043744531934in;height:1.24333552055993in" />
 
@@ -620,7 +620,7 @@ Prijunkite „FLEXI” SP3 prie kompiuterio su USB Mini-B kabeliu (SP3_8xx plok�
 
 <img alt="TrikdisConfig langas „Jutikliai“. Pažymėtoje 1 eilutėje „Įrenginys“ yra „IN1 įtampa“, „Jutiklio pavadinimas“ – „Sensor 1“, „Maks.“ – 15, „Min.“ – 6, abu „Maks.“ ir „Min.“ žymimieji langeliai pažymėti, „Uždelsimas“ – 0." src="./image46.webp" style="width:7.086614173228346in;height:2.094488188976378in" />
 
-PGM išėjimas gali būti valdomas, kai matuojama įtampa viršija nustatytą reikšmę arba yra žemesnė nustatytos reikšmės. TrikdisConfig programoje reikia pasirinkti „**PGM**“ išėjimą ir nustatyti jam „**Nuotolinis valdymas**“ veikimo režimą.
+PGM išėjimas gali būti valdomas, kai matuojama įtampa viršija nustatytą reikšmę arba yra žemesnė už nustatytą reikšmę. TrikdisConfig programoje reikia pasirinkti „**PGM**“ išėjimą ir nustatyti jam „**Nuotolinis valdymas**“ veikimo režimą.
 
 <img alt="TrikdisConfig langas „PGM išėjimai“, skirtukas „Išėjimai“. Pažymėto PGM Nr. 3 pavadinimas „PGM 3“, išėjimas „SP3 10 I/O“, išėjimo aprašymas „Nuotolinis valdymas“, impulso trukmė – 20 s." src="./image47.webp" style="width:7.086614173228346in;height:1.9173228346456692in" />
 
@@ -679,7 +679,7 @@ Su Protegus2 vartotojai galės valdyti apsaugos sistemą nuotoliniu būdu. Jie t
 
 2.  Spustelkite elektroniniu paštu gautą nuorodą, kad patvirtintumėte paskyros sukūrimą. Telefone paleiskite Protegus2 aplikaciją ir savo vartotojo vardu ir slaptažodžiu prie jos prisijunkite.
 
-!!! note
+!!! warning "Svarbu"
     Pridėjimo prie Protegus2 metu „FLEXi” SP3 turi būti:
 
     1.  Įstatyta aktyvuota SIM kortelė su įvestu PIN arba išjungtu PIN kodo
@@ -690,8 +690,8 @@ Su Protegus2 vartotojai galės valdyti apsaugos sistemą nuotoliniu būdu. Jie t
 
     3.  Įjungtas maitinimas („**PWR**" LED mirksi žaliai);
 
-    4.  Prisiregistravęs prie tinklo („**NET**" LED šviečia žaliai, kai
-        prisiregistravęs prie mobiliojo ryšio tinklo; ir/arba „**MOD**" LED šviečia
+    4.  Prisiregistravęs prie tinklo („**NET**" LED nuolat šviečia žaliai, kai
+        prisiregistravęs prie mobiliojo ryšio tinklo; ir/arba „**MOD**" LED nuolat šviečia
         žaliai, kai prisijungęs prie WiFi tinklo ).
 
 3.  Paspauskite „Pridėti sistemą“ ir įveskite *„FLEXi” SP3* „Unikalus ID“ numerį. Jį rasite ant gaminio ir pakuotės lipduko. Įvedę, paspauskite „Toliau“.
@@ -852,7 +852,7 @@ Paspaudus mygtuką **Skaityti \[F4\]**, programa nuskaitys ir parodys nustatymus
 
 - Jei pranešimai bus siunčiami į CSP, įrašykite CSP suteiktą numerį į lauką <span class="trik-term"><span class="trik-term-app"><strong>Objekto ID nr.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Objekto numeris</strong><span class="trik-term-note">)</span></span></span> (4 simbolių šešioliktainis skaičius, 0-9, A-F. **Nenaudokite FFFE, FFFF objekto numerių.**).
 
-- **Objekto pavadinimas** - bus įrašytas į įvykių SMS pranešimus (iki 20 simbolių, galima naudoti raides ir skaičius).
+- **Objekto pavadinimas** - bus įrašytas į įvykių SMS pranešimus (iki 20 simbolių programoje TrikdisConfig, iki 19 – programėlėje; galima naudoti raides ir skaičius).
 
 - **Testo periodas** - kai pažymėsite parinktį, bus įjungtas periodinių „Test“ pranešimų siuntimas kas nustatytą periodą, jei **Pradėti testą** lauke nėra pažymėtas ir nurodytas laikas.
 
@@ -860,7 +860,7 @@ Paspaudus mygtuką **Skaityti \[F4\]**, programa nuskaitys ir parodys nustatymus
 
 - **Sritys testiniame SMS** – nurodykite numerius sričių, kurių esami įjungti saugojimo režimai būtų įrašyti į periodinį test SMS pranešimą. *Tik programoje TrikdisConfig.*
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Po nustatymo iš naujo ištrinti įvykius</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Išvalyti atmintį po paleidimo iš naujo</strong><span class="trik-term-note">)</span></span></span> – centralę paleidus veikti iš naujo, bus ištrinti visi buferinėje atmintyje užsilikę neišsiųsti įvykių pranešimai.
+- <span class="trik-term"><span class="trik-term-app"><strong>Po nustatymo iš naujo ištrinti įvykius</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Išvalyti atmintį po paleidimo iš naujo</strong><span class="trik-term-note">)</span></span></span> – jei parinktis įjungta, centralę paleidus veikti iš naujo bus ištrinti visi buferinėje atmintyje užsilikę neišsiųsti įvykių pranešimai.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Teksto kalba</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Pavadinimų kalba</strong><span class="trik-term-note">)</span></span></span> – nustatykite pageidaujamą kalbą ir SMS pranešimuose bus naudojami specifiniai tos kalbos simboliai.
 
@@ -872,7 +872,7 @@ Paspaudus mygtuką **Skaityti \[F4\]**, programa nuskaitys ir parodys nustatymus
 
 - <span class="trik-term"><span class="trik-term-app"><strong>EOL tipas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Varžos nominalas</strong><span class="trik-term-note">)</span></span></span> – nurodykite prie jutiklių prijungiamų rezistorių varžų nominalus (angl. EOL – End Of Line resistors. RT+R1+R2. Resistorius RT – tamper; rezistorius R1 – jutiklis Nr.1; rezistorius R2 – jutiklis Nr.2). Galima pasirinkti 2k2+2k2+4k7, 1k+1k+2k2, 5k6+5k6+3k3, 5k6+3k3+5k6, 3k3+6k8+3k3 ir 2k2+4k7+8k2, o nuo programinės įrangos versijos 1.19 – ir 4k7+4k7+2k2.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Ryšio kanalo testas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Komunikacijos tikrinimas</strong><span class="trik-term-note">)</span></span></span> – nurodykite laiko intervalą, po kurio centralė patikrins atsarginius ryšio kanalus, siunčiant pranešimus į CSP. Išsiuntus pranešimus rezerviniais ryšio kanalais centralė vėl persijungs į pagrindinį ryšio kanalą.
+- <span class="trik-term"><span class="trik-term-app"><strong>Ryšio kanalo testas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Komunikacijos tikrinimas</strong><span class="trik-term-note">)</span></span></span> – nurodykite laiko intervalą, po kurio centralė patikrins atsarginius ryšio kanalus, siųsdama pranešimus į CSP. Išsiuntusi pranešimus rezerviniais ryšio kanalais, centralė vėl persijungs į pagrindinį ryšio kanalą.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>LED išėjimas skirtas "2Wire" (2 laidų) gaisro jutikliui</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>LED naudojamas priešgaisriniams jutikliams</strong><span class="trik-term-note">)</span></span></span> - pažymėkite lauką varnele, kai gaisro dvilaidžius jutiklius jungsite į LED išėjimą.
 
@@ -937,7 +937,7 @@ Nustatyti laiką galima paspaudus mygtuką <span class="trik-term"><span class="
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Jungiklio režimas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Jungiklis</strong><span class="trik-term-note">)</span></span></span> – nustato, kokiu būdu - *Impulsu* arba *Lygiu* – turi būti aktyvuota zona „*Jungiklis*“, kad sistema įsijungtų arba išsijungtų saugoti patalpas*.*
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Tamperio suveikimas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sabotažo tipas</strong><span class="trik-term-note">)</span></span></span> – nurodykite reakcijos būdą (<span class="trik-term"><span class="trik-term-app"><strong>Tylus / Aliarmas, kai saugoma / Visada aliarmas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tylus / Garsinis kai įjungta / Garsinis visada</strong><span class="trik-term-note">)</span></span></span>), kai sistema aptiks jutiklio sabotažo įvykį. „*Tylus*“ – bus siunčiami įvykio pranešimai bet sirena neįsijungs; <span class="trik-term"><span class="trik-term-app"><strong>Aliarmas, kai saugoma</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Garsinis kai įjungta</strong><span class="trik-term-note">)</span></span></span> - bus siunčiami įvykio pranešimai bet sirena įsijungs tik tada jei sabotažo įvykis įvyks kai patalpos saugomos; <span class="trik-term"><span class="trik-term-app"><strong>Visada aliarmas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Garsinis visada</strong><span class="trik-term-note">)</span></span></span> - bus išsiųsti įvykio pranešimai ir sirena įsijungs net ir nesant saugojimo režime.
+- <span class="trik-term"><span class="trik-term-app"><strong>Tamperio suveikimas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Sabotažo tipas</strong><span class="trik-term-note">)</span></span></span> – nurodykite reakcijos būdą (<span class="trik-term"><span class="trik-term-app"><strong>Tylus / Aliarmas, kai saugoma / Visada aliarmas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tylus / Garsinis kai įjungta / Garsinis visada</strong><span class="trik-term-note">)</span></span></span>), kai sistema aptiks jutiklio sabotažo įvykį. „*Tylus*“ – bus siunčiami įvykio pranešimai, bet sirena neįsijungs; <span class="trik-term"><span class="trik-term-app"><strong>Aliarmas, kai saugoma</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Garsinis kai įjungta</strong><span class="trik-term-note">)</span></span></span> - bus siunčiami įvykio pranešimai, bet sirena įsijungs tik tada, jei sabotažo įvykis įvyks, kai patalpos saugomos; <span class="trik-term"><span class="trik-term-app"><strong>Visada aliarmas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Garsinis visada</strong><span class="trik-term-note">)</span></span></span> - bus išsiųsti įvykio pranešimai ir sirena įsijungs net tada, kai apsauga išjungta.
 
 **Grafikai**
 
@@ -954,7 +954,7 @@ Nustatyti laiką galima paspaudus mygtuką <span class="trik-term"><span class="
 
     <img alt="TrikdisConfig langas Sistemos parinktys, skirtukas Grafikas. Matomų grafikų eilutės neįgalintos; jose nurodyta Sritis 1, Laikas 00:00, Veiksmas Išjungti, savaitės dienos nepažymėtos, o Šventės nustatyta Nenaudoti." src="./image55.webp" style="width:7.086614173228346in;height:1.736220472440945in" />
 
-Lentelėje galite nustatyti automatinius apsaugos sistemos įjungimo ir išjungimo scenarijus, pasirenkant skirtingas savaitės dienas ir įtraukiant šventines dienas.
+Lentelėje galite nustatyti automatinius apsaugos sistemos įjungimo ir išjungimo scenarijus, pasirinkdami skirtingas savaitės dienas ir įtraukdami šventines dienas.
 
 - **Įgalinta** – įjungti grafiką, kada sistema automatiškai įsijungtų ir išsijungtų saugoti patalpas.
 
@@ -964,7 +964,7 @@ Lentelėje galite nustatyti automatinius apsaugos sistemos įjungimo ir išjungi
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Įgalinta kol išjungta</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Neįjungta</strong><span class="trik-term-note">)</span></span></span> – pažymėkite lauką ir veiksmas bus įvykdytas tik jei sistema nėra įjungta pilnam saugojimui. Veikia nuo programinės įrangos versijos 1.15.
 
-- **Veiksmas** – nustatykite saugojimo režimą (<span class="trik-term"><span class="trik-term-app"><strong>Išjungti / Įjungti / Nakties / Dienos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Disarm/Arm/Sleep/Stay</strong><span class="trik-term-note">)</span></span></span>), kuriuo sistema nurodytu laiku turės įsijungti saugoti patalpas.
+- **Veiksmas** – nustatykite saugojimo režimą (<span class="trik-term"><span class="trik-term-app"><strong>Išjungti / Įjungti / Nakties / Dienos</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Disarm/Arm/Sleep/Stay</strong><span class="trik-term-note">)</span></span></span>), į kurį sistema turi persijungti nurodytu laiku.
 
 - **Pirmadienis, … Sekmadienis** – pažymėkite savaitės dienas, kurioms norite, kad galiotų nustatytas saugojimo režimo įsijungimo paros laikas.
 
@@ -1010,7 +1010,7 @@ Lentelėje galite nustatyti automatinius apsaugos sistemos įjungimo ir išjungi
 
     <img alt="TrikdisConfig langas Sistemos parinktys, skirtukas Gedimai. Lentelėje pateikti gedimai, įskaitant maitinimo, baterijos, maitinimo linijos, sirenos, CSP komunikacijos, RS485 modulio, bevielio jutiklio ir sabotažo gedimus; matomi stulpelio Apriboti įjungimą langeliai nepažymėti." src="./image57.webp" style="width:7.086614173228346in;height:2.956692913385827in" />
 
-Jei yra pažymėtas bent vienas apsaugos centralės vidinio gedimo laukas, tai apsaugos centralę negalėsite įjungti, jei yra ši klaida.
+Jei yra pažymėtas bent vienas apsaugos centralės vidinio gedimo laukas, tai apsaugos įjungti negalėsite, kol yra šis gedimas.
 
 **Prieiga**
 
@@ -1081,11 +1081,11 @@ Naudojant **TRK** protokolą, pranešimai į stebėjimo pultą perduodami šifru
 
 - SMS pranešimams – aparatinis IP/SMS imtuvas RL14, daugiakanalis imtuvas RM14 arba SMS imtuvas GM14.
 
-Ryšys su SMS pranešimais yra ypatingai naudingas kaip atsarginis kanalas, nes veikia, kai sutrinka mobiliojo interneto ryšys operatoriaus tinkle. Nerekomenduojame naudoti SMS kaip pagrindinio kanalo.
+Ryšys SMS pranešimais yra ypač naudingas kaip atsarginis kanalas, nes veikia, kai sutrinka mobiliojo interneto ryšys operatoriaus tinkle. Nerekomenduojame naudoti SMS kaip pagrindinio kanalo.
 
-**Parinkčių grupė „Pagrindinis kanalas“ ir „Atsarginis kanalas“**
+**Parinkčių grupės „Pagrindinis kanalas“ ir „Atsarginis kanalas“**
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Komunikacijos tipas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Ryšio tipas</strong><span class="trik-term-note">)</span></span></span> – pasirinkite ryšio su imtuvu protokolą (TCP/IP, UDP/IP, SMS).
+- <span class="trik-term"><span class="trik-term-app"><strong>Komunikacijos tipas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Ryšio tipas</strong><span class="trik-term-note">)</span></span></span> – pasirinkite ryšio su imtuvu protokolą (TCP/IP, UDP/IP; SMS – tik programoje TrikdisConfig).
 
 - **Domenas arba IP** – įrašykite imtuvo domeno arba IP adresą.
 
@@ -1097,11 +1097,11 @@ Ryšys su SMS pranešimais yra ypatingai naudingas kaip atsarginis kanalas, nes 
 
 - **Šifravimo raktas** – naudojant **TRK**, 6 skaitmenų pranešimų šifravimo raktas, turintis atitikti CSP pranešimų imtuvo šifravimo raktą.
 
-Nustačius lygiagretaus pulto kanalo parametrus, pranešimai vienu metu bus siunčiami abiem pulto kanalais. Abiejuose kanaluose negali būti to pačio imtuvo nustatymai.
+Nustačius lygiagretaus pulto kanalo parametrus, pranešimai vienu metu bus siunčiami abiem pulto kanalais. Abiejuose kanaluose negali būti to paties imtuvo nustatymų.
 
 **Parinkčių grupės „Atsarginis kanalas 2“ ir „Lygiagretaus kanalo atsarginis 2“** *Tik programoje TrikdisConfig.*
 
-Atsarginiu SMS kanalu pranešimai siunčiami tada, kai jų nepavyksta perduoti pagrindiniu, lygiagrečiu ir atsarginiais kanalais. Jis ypatingai naudingas, nes veikia net ir tada, kai sutrinka IP ryšys mobiliojo ryšio operatoriaus tinkle.
+Atsarginiu SMS kanalu pranešimai siunčiami tada, kai jų nepavyksta perduoti pagrindiniu, lygiagrečiu ir atsarginiais kanalais. Jis ypač naudingas, nes veikia net ir tada, kai sutrinka IP ryšys mobiliojo ryšio operatoriaus tinkle.
 
 Šis kanalas veikia tik tada, kai yra nustatytas IP režimas pagrindiniame kanale ir jo atsarginiame kanale.
 
@@ -1137,7 +1137,7 @@ SMS pranešimai bus siunčiami į stebėjimo pulto SMS imtuvą: 1) iš karto, pr
 
 <strong>Parinkčių grupė „</strong><span class="trik-term"><span class="trik-term-app"><strong>Nustatymai</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Parametrai</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Grįžti į pagrindinį po</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Grįžti prie pagrindinio po</strong><span class="trik-term-note">)</span></span></span> – laikas, kuriam pasibaigus, „FLEXi” SP3 bandys atstatyti ryšį *pagrindiniu* kanalu, jei veikia *atsarginiu* CSP imtuvo adresu, min.
+- <span class="trik-term"><span class="trik-term-app"><strong>Grįžti į pagrindinį po</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Grįžti prie pagrindinio po</strong><span class="trik-term-note">)</span></span></span> – laikas, kuriam pasibaigus, „FLEXi” SP3 bandys atstatyti ryšį *pagrindiniu* kanalu, kai pranešimai siunčiami *atsarginiu* kanalu, min.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>IP Ping laikotarpis</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>IP PING periodas</strong><span class="trik-term-note">)</span></span></span> – kas kiek sekundžių siunčiami PING signalai IP ryšiui (mobiliesiems duomenims, WiFi arba Ethernet) tikrinti. Kad įjungtumėte signalų siuntimo funkciją, varnele pažymėkite langelį.
 
@@ -1155,7 +1155,7 @@ SMS pranešimai bus siunčiami į stebėjimo pulto SMS imtuvą: 1) iš karto, pr
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Centralės laikas SIA pranešime</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Esamas laikas SIA</strong><span class="trik-term-note">)</span></span></span> - pažymėkite langelį, kad stebėjimo pultui siunčiamuose pranešimuose būtų nurodytas modulyje nustatytas laikas.
 
-!!! note
+!!! warning "Svarbu"
     Nepriklausomai nuo jūsų IP nustatymų, įsitikinkite, kad jūsų DNS adresai atitinka tuos, kuriuos palaiko jūsų IPT.
 
 <strong>Parinkčių grupė „</strong><span class="trik-term"><span class="trik-term-app"><strong>Pranešimų režimas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Siuntimo tvarka</strong><span class="trik-term-note">)</span></span></span><strong>“</strong>
@@ -1174,7 +1174,7 @@ Nustatomi parametrai, kaip centralė siųs pranešimus į CSP kanalus ir į Prot
 
 **Parinkčių grupė „Komunikatoriaus tinklo nustatymai“**
 
-- **DHCP režimas** – registracijos prie WiFi tinklo režimas (rankinis arba automatinis). Pažymėkite langelį (automatinis registracijos režimas) centralė „FLEXi” SP3 automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jai bus priskirtas IP adresas.
+- **DHCP režimas** – registracijos prie WiFi tinklo režimas (rankinis arba automatinis). Pažymėjus langelį (automatinis registracijos režimas), centralė „FLEXi” SP3 automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jai bus priskirtas IP adresas.
 
 - **Statinis IP** – statinis IP adresas įrašomas pasirinkus rankinį registracijos režimą.
 
@@ -1240,7 +1240,7 @@ Nustatomi parametrai, kaip centralė siųs pranešimus į CSP kanalus ir į Prot
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Gauti atsakymus iš gaminio</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>ACK</strong><span class="trik-term-note">)</span></span></span> – kai parinktis pažymėta, „FLEXi” SP3 vartotojui siųs SMS žinutes su **atsakymo SMS tekstu** apie siųstos komandos įvykdymą.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Peradresuoti SMS iš nežinomų numerių</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>FWD</strong><span class="trik-term-note">)</span></span></span> – pažymėkite parinktį, jei norite vartotojui persiųsti ne iš sistemos gautas SMS žinutes (pvz., SIM kortelės sąskaitos likutis, atsitiktiniai reklaminiai pranešimai ir t. t. ).
+- <span class="trik-term"><span class="trik-term-app"><strong>Peradresuoti SMS iš nežinomų numerių</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>FWD</strong><span class="trik-term-note">)</span></span></span> – pažymėkite parinktį, jei norite vartotojui persiųsti SMS žinutes, gautas ne iš sistemos vartotojų (pvz., SIM kortelės sąskaitos likutį, atsitiktinius reklaminius pranešimus ir t. t.).
 
 #### RFID pakabukų (kortelių) registravimas
 
@@ -1260,29 +1260,29 @@ Nustatomi parametrai, kaip centralė siųs pranešimus į CSP kanalus ir į Prot
 
 Kontaktinių raktų registravimas skaitytuvu TM17.
 
-1.  Jei **Pakabuko kodas** sąrašas tuščias, pirmas priregistruotas raktas įrašomas į pirmąją sąrašo eilutę ir jam priskiriama „**Pagrindinio rakto“** funkcija.
+1.  Jei sąrašas **Pakabuko kodas** tuščias, pirmas priregistruotas raktas įrašomas į pirmąją sąrašo eilutę ir jam priskiriama „**Pagrindinio rakto“** funkcija.
 
-2.  Norint įjungti kontaktinių raktų registravimo režimą, reikia „**Pagrindinį raktą**“ priglausti prie raktų skaitytuvo „akies“ ir palaikyti jį ne trumpiau 10 sekundžių. Kai įsijungs registravimo režimas, skaitytuvo TM17 LED indikatorius „*State“* (liet. būsena) pradės mirksėti žaliai.
+2.  Norint įjungti kontaktinių raktų registravimo režimą, reikia „**Pagrindinį raktą**“ priglausti prie raktų skaitytuvo „akies“ ir palaikyti jį ne trumpiau kaip 10 sekundžių. Kai įsijungs registravimo režimas, skaitytuvo TM17 LED indikatorius „*State“* (liet. būsena) pradės mirksėti žaliai.
 
 3.  Kad priregistruotumėte vartotojų raktus, vieną po kito raktus priglauskite ir palaikykite prie skaitytuvo „akies“. Rakto priregistravimą žymės 3 garsiniai skaitytuvo signalai.
 
 4.  Baigus registruoti kontaktinius (*iButton*) vartotojų raktus, vėl „**Pagrindinį raktą“** priglauskite prie skaitytuvo „akies“, kad išjungtumėte registravimo režimą. Kai registravimo režimas išsijungs, nustos mirksėti skaitytuvo TM17 LED indikatorius „*State“.*
 
-5.  Norint ištrinti visus raktus (ir pagrindinį), reikia palaikyti **„Pagrindinį raktą“** priglaudus prie skaitytuvo ne trumpiau 20 s.
+5.  Norint ištrinti visus raktus (ir pagrindinį), reikia palaikyti **„Pagrindinį raktą“** priglaudus prie skaitytuvo ne trumpiau kaip 20 s.
 
 Kontaktinių raktų registravimas su skaitytuvu CZ-Dallas.
 
-1.  Jei **Pakabuko kodas** sąrašas tuščias, pirmas priregistruotas raktas įrašomas į pirmąją sąrašo eilutę ir jam priskiriama „**Pagrindinio rakto“** funkcija.
+1.  Jei sąrašas **Pakabuko kodas** tuščias, pirmas priregistruotas raktas įrašomas į pirmąją sąrašo eilutę ir jam priskiriama „**Pagrindinio rakto“** funkcija.
 
-2.  Norint įjungti kontaktinių raktų registravimo režimą, reikia „**Pagrindinį raktą**“ priglausti prie raktų skaitytuvo „akies“ ir palaikyti jį ne trumpiau 10 sekundžių.
+2.  Norint įjungti kontaktinių raktų registravimo režimą, reikia „**Pagrindinį raktą**“ priglausti prie raktų skaitytuvo „akies“ ir palaikyti jį ne trumpiau kaip 10 sekundžių.
 
 3.  Kad priregistruotumėte vartotojų raktus, vieną po kito raktus priglauskite ir palaikykite prie skaitytuvo „akies“.
 
 4.  Baigus registruoti kontaktinius (*iButton*) vartotojų raktus, vėl „**Pagrindinį raktą“** priglauskite prie skaitytuvo „akies“, kad išjungtumėte registravimo režimą.
 
-5.  Norint ištrinti visus raktus (ir pagrindinį), reikia palaikyti **„Pagrindinį raktą“** priglaudus prie skaitytuvo ne trumpiau 20 s.
+5.  Norint ištrinti visus raktus (ir pagrindinį), reikia palaikyti **„Pagrindinį raktą“** priglaudus prie skaitytuvo ne trumpiau kaip 20 s.
 
-!!! note
+!!! warning "Svarbu"
     „Pagrindinio rakto” paskirtis – kitiems kontaktiniams raktams registruoti. Naudojant „Pagrindinį raktą” komandų (ARM/DISARM) vykdymas turės uždelsimą.
 
 **Protegus2**
@@ -1306,7 +1306,7 @@ Kontaktinių raktų registravimas su skaitytuvu CZ-Dallas.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Įgalinti lygiagrečius pranešimus</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Lygiagretus siuntimas</strong><span class="trik-term-note">)</span></span></span> – pažymėkite langelį ir bus leidžiama vienu metu perduoti pranešimus pagrindiniu kanalu (į CSP) ir į Protegus2.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Protegus2 cloud prieigos kodas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Aplikacijos prieigos kodas</strong><span class="trik-term-note">)</span></span></span> – prisijungimo su Protegus2 6 skaitmenų kodas (gamyklinis kodas - 123456).
+- <span class="trik-term"><span class="trik-term-app"><strong>Protegus2 cloud prieigos kodas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Aplikacijos prieigos kodas</strong><span class="trik-term-note">)</span></span></span> – 6 skaitmenų prisijungimo prie Protegus2 kodas (gamyklinis kodas - 123456).
 
 **SMS atsakymų tekstai**
 
@@ -1355,7 +1355,7 @@ Kontaktinių raktų registravimas su skaitytuvu CZ-Dallas.
 
     <img alt="TrikdisConfig lango Moduliai skirtukas Klaviatūros. Kairėje klaviatūrų lentelė su laukais Serijos nr., Klaviatūros tipas, Sritis ir Pašalinti. Dešinėje Klaviatūros parametrai: Klaviatūros tipas Paradox/Proteg, Greitas įjungimas įjungtas, Neteisingi kodai iki blokavimo 3, Blokavimo laikas 1 min, Pavojaus tipas, Medicinos tipas ir Gaisro tipas – Tylus." src="./image65.webp" style="width:7.086614173228346in;height:3.6496062992125986in" />
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Serijinis</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Serijos Nr</strong><span class="trik-term-note">)</span></span></span> – klaviatūros serijinis numeris, kurį centralė aptinka automatiškai. Norint ištrinti klaviatūrą, reikia įrašyti nulius arba nuspausti „**Pašalinti**“.
+- <span class="trik-term"><span class="trik-term-app"><strong>Serijinis</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Serijos Nr</strong><span class="trik-term-note">)</span></span></span> – klaviatūros serijinis numeris, kurį centralė aptinka automatiškai. Norint ištrinti klaviatūrą, reikia nuspausti „**Pašalinti**“. Programoje TrikdisConfig taip pat galima įrašyti nulius.
 
 - **Klaviatūros tipas** – klaviatūros tipas, kurį nuskaito centralė.
 
@@ -1371,7 +1371,7 @@ Kontaktinių raktų registravimas su skaitytuvu CZ-Dallas.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>6-skaitmenų naudotojo kodas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>6 skaitmenų klaviatūros kodas</strong><span class="trik-term-note">)</span></span></span> – pažymėkite langelį ir vartotojo klaviatūros kodas bus 6 skaitmenų ilgio. Jei esamas kodas buvo 4 skaitmenų tai papildomai bus naudojami pirmi du esamo kodo skaitmenys (kodas 1234 taps 123412). Visi 4 skaitmenų vartotojų kodai bus pakeisti pagal aprašytą metodą.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Prievartos (duress) kodo tipas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Įsibrovimo kodo tipas</strong><span class="trik-term-note">)</span></span></span> – pasirinkite įsibrovimo kodo tipą. Jei esate priversti įjungti ar išjungti sistemos apsaugą, įvedę prieigos kodą su prievartos parinktimi, sistema įjungs arba išjungs apsaugą ir nedelsdama perduos tylųjį perspėjimą į CSP.
+- <span class="trik-term"><span class="trik-term-app"><strong>Prievartos (duress) kodo tipas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Įsibrovimo kodo tipas</strong><span class="trik-term-note">)</span></span></span> – pasirinkite prievartos kodo tipą. Jei esate priversti įjungti ar išjungti sistemos apsaugą, įvedę prieigos kodą su prievartos parinktimi, sistema įjungs arba išjungs apsaugą ir nedelsdama perduos tylųjį perspėjimą į CSP.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Įjungimas be kodo</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Greitas įjungimas</strong><span class="trik-term-note">)</span></span></span> – naudojami mygtukai ARM, STAY, SLEEP greitam apsaugos sistemos įjungimui be kodo įvedimo.
 
@@ -1387,7 +1387,7 @@ Kontaktinių raktų registravimas su skaitytuvu CZ-Dallas.
 
 - **Žemos įtampos skaitytuvas (1IO/2IO)** – pažymėkite langelį, kad pakeistumėte ryšio protokolą tarp apsaugos centralės ir skaitytuvo, jei prijungtas RFID skaitytuvas neveikia.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Naudoti piršto skaitytuvą</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Leisti pirštų antspaudus</strong><span class="trik-term-note">)</span></span></span> – pažymėkite langelį, jei bus prijungtas pirštų atspaudų skaitytuvas su Wiegand 26/34 protokolu.
+- <span class="trik-term"><span class="trik-term-app"><strong>Naudoti piršto skaitytuvą</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Leisti pirštų antspaudus</strong><span class="trik-term-note">)</span></span></span> – pažymėkite langelį, jei bus prijungtas pirštų antspaudų skaitytuvas su Wiegand 26/34 protokolu.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Nekeiskite simbolių rinkinio</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Nekeisti koduotės</strong><span class="trik-term-note">)</span></span></span> - pažymėkite langelį, jei nenorite keisti SK-LCD TouchPad klaviatūros zonų ir sričių pavadinimų teksto kodavimo.
 
@@ -1441,7 +1441,7 @@ Kontaktinių raktų registravimas su skaitytuvu CZ-Dallas.
 
     <img alt="TrikdisConfig langas „Moduliai“, skirtukas „E485 parametrai“. Skiltyje „Komunikatoriaus tinklo nustatymai“ pažymėtas „DHCP režimas“; laukuose „Statinis IP“, „Potinklio kaukė“ ir „Numatytasis šliuzas“ nurodyta 0.0.0.0." src="./image67.webp" style="width:7.086614173228346in;height:2.0866141732283463in" />
 
-- **DHCP režimas** – modulio E485 registracijos prie LAN tinklo režimas (rankinis arba automatinis). Pažymėkite langelį (automatinis registracijos režimas) centralė „FLEXi” SP3 automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jai bus priskirtas IP adresas.
+- **DHCP režimas** – modulio E485 registracijos prie LAN tinklo režimas (rankinis arba automatinis). Pažymėjus langelį (automatinis registracijos režimas), centralė „FLEXi” SP3 automatiškai nuskaitys tinklo nustatymus (potinklio kaukę, šliuzą) ir jai bus priskirtas IP adresas.
 
 - **Statinis IP** – statinis IP adresas įrašomas pasirinkus rankinį registracijos režimą.
 
@@ -1476,7 +1476,7 @@ Centralės „FLEXi“ SP3 veikimo programa yra 4 revizijos SP3_xxx4_0121.fw (ve
     1. Įjunkite centralės „FLEXi“ SP3 maitinimą ir palaukite 1 minutę.
     2. Programėlėje Protegus atidarykite **Nustatymai → Išplėstiniai nustatymai** ir paspauskite **Nuskaityti**.
     3. Atidarykite **Plėtikliai → RS485 moduliai**. Jei sąraše yra **RF-LORA**, paspauskite jį: jei rodoma **Programinės įrangos (FW) versija**, modulis jau priregistruotas ir daugiau nieko daryti nereikia.
-    4. Jei RF-LORA sąraše nėra, paspauskite **&lt;Pridėti modulį&gt;**, lauke **Įrenginys** pasirinkite **RF-LORA**, į lauką **Serijinis numeris** įrašykite RF-LORA serijos numerį (jį rasite ant gaminio ir pakuotės etiketės) ir paspauskite **Gerai**.
+    4. Paspauskite **&lt;Pridėti modulį&gt;**, lauke **Įrenginys** pasirinkite **RF-LORA**, į lauką **Serijinis numeris** įrašykite RF-LORA serijos numerį (jį rasite ant gaminio ir pakuotės etiketės) ir paspauskite **Gerai**.
     5. Paspauskite **Išplėstiniai nustatymai → Įrašyti**.
     6. Palaukite 1 minutę, kol „FLEXi“ SP3 ir RF-LORA susijungs, tada paspauskite **Nuskaityti**.
     7. Lange **Plėtikliai → RS485 moduliai** paspauskite RF-LORA eilutę. Jei rodoma **Programinės įrangos (FW) versija**, modulis priregistruotas.
@@ -1491,7 +1491,7 @@ Centralės „FLEXi“ SP3 veikimo programa yra 4 revizijos SP3_xxx4_0121.fw (ve
 
     4.  Prijunkite „FLEXi” SP3 per USB Mini-B kabelį (SP3_8xx plokštėms – USB Type-C) prie kompiuterio.
 
-    5.  **„Modulių“** sąraše turi atsirasti **„RF-LORA imtuvas“** ir rodomas RF-LORA serijos numeris ir mikroprogramos versija**.** Jei matote RF-LORA siųstuvo-imtuvo programinės įrangos versiją, galite praleisti 6–13 veiksmus.
+    5.  **„Modulių“** sąraše turi atsirasti **„RF-LORA imtuvas“**, jo serijos numeris ir mikroprogramos versija**.** Jei matote RF-LORA siųstuvo-imtuvo programinės įrangos versiją, galite praleisti 6–13 veiksmus.
 
         <img alt="TrikdisConfig lango Moduliai skirtukas RS485 moduliai. Raudonu rėmeliu pažymėtoje pirmoje eilutėje Modulis yra RF-LORA imtuvas, Sritis 1, o Mikroprogramos versija RF-Lora 433 02.39." src="./image69.webp" style="width:7.086614173228346in;height:1.7480314960629921in" />
 
@@ -1503,7 +1503,7 @@ Centralės „FLEXi“ SP3 veikimo programa yra 4 revizijos SP3_xxx4_0121.fw (ve
 
     8.  Nuspauskite **Įrašyti \[F5\]**.
 
-    9.  Ištraukite USB Mini-B kabelį.
+    9.  Ištraukite USB kabelį.
 
     10.  Palaukite 1 minutę, kad „FLEXi” SP3 ir RF-LORA susijungtų tarpusavyje.
 
@@ -1517,7 +1517,7 @@ Centralės „FLEXi“ SP3 veikimo programa yra 4 revizijos SP3_xxx4_0121.fw (ve
 
     14. Modulis RF-LORA priregistruotas prie „FLEXi” SP3.
 
-    15. Ištraukite USB Mini-B kabelį.
+    15. Ištraukite USB kabelį.
 
     16. Nuspauskite **„Atsijungti“**.
 
@@ -1548,7 +1548,7 @@ Centralės „FLEXi“ SP3 veikimo programa yra 4 revizijos SP3_xxx4_0121.fw (ve
 
     Dabar atliksime nuotolinį prisijungimą su TrikdisConfig prie centralės „FLEXi“ SP3.
 
-    !!! note
+    !!! warning "Svarbu"
         Nuotolinis konfigūravimas veiks tik tuomet, kai „FLEXi” SP3:
 
         1.  Įstatyta aktyvuota SIM kortelė ir įvestas arba išjungtas PIN kodas
@@ -1569,7 +1569,7 @@ Centralės „FLEXi“ SP3 veikimo programa yra 4 revizijos SP3_xxx4_0121.fw (ve
 
     Paspauskite **„Konfigūravimas“**.
 
-    Atsidariusiame lange paspauskite **Skaityti \[F4\]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą.
+    Atsidariusiame lange paspauskite **Skaityti \[F4\]**. Programai paprašius, įveskite administratoriaus arba montuotojo kodą.
 
     Pereikite į langą **„Bevieliai jutikliai“**.
 
@@ -1668,7 +1668,7 @@ Bevielių jutiklių registravimą galima atlikti visiems iš karto. Įdėkite į
 
 10.  Jei reikia primokyti kitą jutiklį, nuspauskite „**TAMPER**“ mygtuką jutiklyje.
 
-11.  Jei jutiklių primokymas baigtas, nuspauskite ir palaikykite mygtuką **„LEARN“,** kol LED indikatorius “**DATA/TROUBLE**” nustos mirksėti žaliai/raudonai. Imtuvas RF-LORA išėjo iš registravimo režimo.
+11.  Jei jutiklių primokymas baigtas, nuspauskite ir palaikykite mygtuką **„LEARN“,** kol LED indikatorius “**DATA/TROUBLE**” nustos mirksėti žaliai/raudonai. Atleiskite mygtuką **„LEARN“**. Imtuvas RF-LORA išėjo iš registravimo režimo.
 
 Tada patikrinkite rezultatą:
 
@@ -1754,7 +1754,7 @@ Kai apsauga įjungta STAY režimu, „Vidaus (nakties)“ zona nesaugoma.
 
 - **Gaisro** – gaisro jutikliams prijungti. Pažeidus šią zoną, nedelsiant bus formuojami OUT išėjimų „Sirena“ ir „Blykstė“ signalai bei siunčiamas įvykio pranešimas.
 
-  - **Jungiklis** – kodinei klaviatūrai ar kitam jungikliui prijungti. Jungikliu pažeidus šią zoną, bus perjungtas apsaugos režimas į įjungta arba išjungta. Apsauga įsijungs saugoti per nustatytą **Išėjimo laiką**.
+  - **Jungiklis** – kodinei klaviatūrai ar kitam jungikliui prijungti. Jungikliu pažeidus šią zoną, bus perjungtas apsaugos režimas į įjungta arba išjungta. Apsauga įsijungs pasibaigus nustatytam **Išėjimo laikui**.
 
   - **24 valandų** – stiklo dūžio ir/arba kenkimo (angl. tamper detector) jutikliams prijungti. Pažeidus šią zoną, nedelsiant bus formuojami OUT išėjimų „Sirena“ ir „Blykstė“ signalai bei siunčiamas įvykio pranešimas.
 
@@ -1762,9 +1762,9 @@ Kai apsauga įjungta STAY režimu, „Vidaus (nakties)“ zona nesaugoma.
 
   - <span class="trik-term"><span class="trik-term-app"><strong>Tylioji 24h</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Tylioji 24</strong><span class="trik-term-note">)</span></span></span> – pavojaus mygtukams prijungti. Pažeidus šią zoną, nepriklausomai nuo apsaugos sistemos būsenos, nedelsiant bus siunčiamas įvykio pranešimas, tačiau „Sirena“ ir „Blykstė“ išėjimų signalai nebus formuojami.
 
-- **Tipas** – iš sąrašo pasirinkite prie zonos įėjimo IN prijungtos grandinės tipą: NC – normaliai uždaras kontaktas; NO – normaliai atviras kontaktas; EOL – su varža grandinės gale; EOL_T – su varža grandinės gale ir tamperio stebėjimu; ATZ – dviejų zonų normaliai uždara grandinė su varžomis linijos gale, be tamperio sekimo funkcijos (naudojant šį tipą, įėjimų sąraše reikia pasirinkti antrąją ATZ zoną); ATZ_T – dviejų zonų normaliai uždara grandinė su varžomis linijos gale, su tamperio sekimo funkcija (naudojant šį tipą, įėjimų sąraše reikia pasirinkti antrąją ATZ zoną); 3EOL – su varža grandinės gale ir tamperio sekimo funkcija (nustatymas skirtas kai yra naudojamas PIR jutiklis su „anti-masking“ funkcija).
+- **Tipas** – iš sąrašo pasirinkite prie zonos įėjimo IN prijungtos grandinės tipą: NC – normaliai uždaras kontaktas; NO – normaliai atviras kontaktas; EOL – su varža grandinės gale; EOL_T – su varža grandinės gale ir tamperio stebėjimu; ATZ – dviejų zonų normaliai uždara grandinė su varžomis linijos gale, be tamperio sekimo funkcijos (naudojant šį tipą, įėjimų sąraše reikia pasirinkti antrąją ATZ zoną); ATZ_T – dviejų zonų normaliai uždara grandinė su varžomis linijos gale, su tamperio sekimo funkcija (naudojant šį tipą, įėjimų sąraše reikia pasirinkti antrąją ATZ zoną); 3EOL – su varža grandinės gale ir tamperio sekimo funkcija (nustatymas skirtas atvejams, kai naudojamas PIR jutiklis su „anti-masking“ funkcija).
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Įjungti varpelį</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Varpelis</strong><span class="trik-term-note">)</span></span></span> – pažymėjus lauką varnele bus įjungtas zonos suveikimo varpelis. Kai zona bus aktyvuojama klaviatūra skleis garso signalą.
+- <span class="trik-term"><span class="trik-term-app"><strong>Įjungti varpelį</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Varpelis</strong><span class="trik-term-note">)</span></span></span> – pažymėjus lauką varnele bus įjungtas zonos suveikimo varpelis. Kai zona bus aktyvuojama, klaviatūra skleis garso signalą.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Galima atjungti (bypass)</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Apėjimas</strong><span class="trik-term-note">)</span></span></span> – uždėkite varnelę, jei norite leisti zoną apeiti (angl. bypass) ir nereaguoti į jos suveikimus.
 
@@ -1784,7 +1784,7 @@ Kai apsauga įjungta STAY režimu, „Vidaus (nakties)“ zona nesaugoma.
 
 <img alt="TrikdisConfig programos langas 'Zonų įėjimai', skirtukas 'SMS ir skambučiai'. Lentelėje matomos zonų įvykių ir grįžčių eilutės bei vartotojo SMS ir skambučių pasirinkimo langeliai." src="./image83.webp" style="width:7.086614173228346in;height:2.2598425196850394in" />
 
-Šis langas bus rodomas, jei bent vieno vartotojo telefono numeris yra aprašytas [lange *„Vartotojai ir pranešimai”*](#Users_window)*.*
+Šis langas bus rodomas, jei bent vieno vartotojo telefono numeris yra įrašytas [lange *„Vartotojai ir pranešimai”*](#Users_window)*.*
 
 - **Zn** – zonos numeris su įvykių identifikavimo žodžiu. Gali būti *„Įvykis“* arba „*Grįžtis*“.
 
@@ -1918,7 +1918,7 @@ SMS žinutės tekste yra svarbios didžiosios ir mažosios raidės.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Įjungta</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Įj.</strong><span class="trik-term-note">)</span></span></span> – pažymėkite lauką varnele, kad skaitytuvas galėtų valdyti nurodytą PGM išėjimą.
 
-- **Kodas -** pažymėkite lauką varnele, kad skaitytuvas galėtų valdyti nurodytą PGM išėjimą su kodu.
+- **Kodas -** pažymėkite lauką varnele, kad vartotojo kodu būtų galima valdyti nurodytą PGM išėjimą arba apsaugos režimą.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>PGM</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Išėjimas</strong><span class="trik-term-note">)</span></span></span> – nurodykite PGM išėjimą, kurį valdys skaitytuvas. PGM išėjimui turi būti nustatytas **Nuotolinio valdymo** režimas.
 
@@ -1988,7 +1988,7 @@ SMS žinutės tekste yra svarbios didžiosios ir mažosios raidės.
 
 <img alt="TrikdisConfig langas „PGM išėjimai“, skirtukas „SMS ir skambučiai“. Eilutėse „1 Įvykis“, „1 Grįžtis“ ir paskesniuose išėjimų įvykiuose „Vartotojas 1“ turi „SMS“ ir „Skamb.“ žymimuosius langelius; matomi langeliai nepažymėti." src="./image89.webp" style="width:7.086614173228346in;height:2.090551181102362in" />
 
-Šis langas bus rodomas, jei bent vieno vartotojo telefono numeris yra aprašytas [lange „Vartotojai ir pranešimai”](#Users_window). Tik pirmiems 8 vartotojams galima padaryti šiuos nustatymus.
+Šis langas bus rodomas, jei bent vieno vartotojo telefono numeris yra įrašytas [lange „Vartotojai ir pranešimai”](#Users_window). Tik pirmiems 8 vartotojams galima padaryti šiuos nustatymus.
 
 - **PGM** – rodomas OUT išėjimo numeris ir įjungimo/išjungimo įvykio tipas („Įvykis“ – OUT išėjimo įjungimo įvykis ir „Grįžtis“ – OUT išjungimo įvykis).
 
@@ -2018,9 +2018,9 @@ SMS žinutės tekste yra svarbios didžiosios ir mažosios raidės.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Pavadinimas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Jutiklio pavadinimas</strong><span class="trik-term-note">)</span></span></span> – suteikite temperatūros jutikliui pavadinimą.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Maks. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Maks.</strong><span class="trik-term-note">)</span></span></span> – didžiausia ribinė temperatūros jutiklio reikšmė, kurią viršijus, bus formuojamas pranešimas apie įvykį. Kad būtų formuojamas pranešimas, turi būti įjungta <span class="trik-term"><span class="trik-term-app"><strong>Siųsti įvykį, kai pasiekiama maksimumas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Maks</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Maks. temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Maks.</strong><span class="trik-term-note">)</span></span></span> – didžiausia ribinė matuojama reikšmė (temperatūra, drėgmė arba įtampa), kurią viršijus, bus formuojamas pranešimas apie įvykį. Kad būtų formuojamas pranešimas, turi būti įjungta <span class="trik-term"><span class="trik-term-app"><strong>Siųsti įvykį, kai pasiekiama maksimumas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Maks</strong><span class="trik-term-note">)</span></span></span>.
 
-- <span class="trik-term"><span class="trik-term-app"><strong>Minimali temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Min.</strong><span class="trik-term-note">)</span></span></span> – mažiausia ribinė temperatūros jutiklio reikšmė, žemiau kurios nukritus, bus formuojamas pranešimas apie įvykį. Kad būtų formuojamas pranešimas, turi būti įjungta <span class="trik-term"><span class="trik-term-app"><strong>Siųsti įvykį, kai pasiekiamas minimumas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Min</strong><span class="trik-term-note">)</span></span></span>.
+- <span class="trik-term"><span class="trik-term-app"><strong>Minimali temp.</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Min.</strong><span class="trik-term-note">)</span></span></span> – mažiausia ribinė matuojama reikšmė (temperatūra, drėgmė arba įtampa), žemiau kurios nukritus, bus formuojamas pranešimas apie įvykį. Kad būtų formuojamas pranešimas, turi būti įjungta <span class="trik-term"><span class="trik-term-app"><strong>Siųsti įvykį, kai pasiekiamas minimumas</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Min</strong><span class="trik-term-note">)</span></span></span>.
 
 - <span class="trik-term"><span class="trik-term-app"><strong>Delsa</strong></span><span class="trik-term-tc"><span class="trik-term-note"> (TrikdisConfig: </span><strong>Uždelsimas</strong><span class="trik-term-note">)</span></span></span> - įvykis bus išsiųstas, jei per nustatytą laiką bus viršyta jutiklio išmatuota (MAX arba MIN) reikšmė. Uždelsimo laikas nurodomas minutėmis.
 
@@ -2061,7 +2061,7 @@ SMS žinutės tekste yra svarbios didžiosios ir mažosios raidės.
 
 <img alt="TrikdisConfig lango „Sistemos įvykiai“ skirtukas „SMS ir skambučiai“. Įvykio ir grįžties eilutėse, įskaitant „Battery low“ ir „Battery restore“, prie „Vartotojas 1“ yra SMS ir skambučio žymimieji langeliai. Matomi langeliai nepažymėti." src="./image92.webp" style="width:7.086614173228346in;height:2.452755905511811in" />
 
-Šis langas bus rodomas, jei bent vieno vartotojo telefono numeris yra aprašytas [lange „Vartotojai ir pranešimai”](#Users_window)*.*
+Šis langas bus rodomas, jei bent vieno vartotojo telefono numeris yra įrašytas [lange „Vartotojai ir pranešimai”](#Users_window)*.*
 
 - **Nr.** – įvykio numeris ir identifikavimo žodis (*Įvykis*, *Grįžtis*).
 
@@ -2093,9 +2093,9 @@ Norint atkurti centralės gamyklinius nustatymus, reikia nuspausti programos Tri
 
 <img alt="TrikdisConfig lango apačia: raudonu rėmeliu pažymėtas mygtukas 'Atkurti' prie užrašo 'Gamintojo parametrai'." src="./image94.webp" style="width:7.086614173228346in;height:1.1023622047244095in" />
 
-### Nuotolinis valdymas su TrikdisConfig
+### Nuotolinis konfigūravimas su TrikdisConfig <span id="513-nuotolinis-valdymas-su-trikdisconfig"></span>
 
-!!! note
+!!! warning "Svarbu"
     Nuotolinė konfigūracija veiks tik tuo atveju, jei:
 
     1.  Įstatyta aktyvuota SIM kortelė su įvestu PIN arba išjungtu PIN kodo
@@ -2106,9 +2106,9 @@ Norint atkurti centralės gamyklinius nustatymus, reikia nuspausti programos Tri
 
     3.  Įjungtas maitinimas („**PWR**" LED mirksi žaliai);
 
-    4.  Prisiregistravęs prie tinklo („**NET**" LED šviečia žaliai, kai
+    4.  Prisiregistravęs prie tinklo („**NET**" LED nuolat šviečia žaliai, kai
         prisiregistravęs prie mobiliojo ryšio tinklo; ir/arba „**MOD**" LED
-        šviečia žaliai, kai prisijungęs prie WIFI tinklo).
+        nuolat šviečia žaliai, kai prisijungęs prie WIFI tinklo).
 
 1.  Kompiuteryje paleiskite konfigūravimo programą TrikdisConfig.
 
@@ -2120,19 +2120,19 @@ Norint atkurti centralės gamyklinius nustatymus, reikia nuspausti programos Tri
 
 4.  Paspauskite „**Konfigūravimas**“.
 
-5.  Atsidariusiame lange paspauskite **Skaityti \[F4\]**. Programai paprašius, įveskite administratoriaus arba instaliuotojo kodą. Kad slaptažodis būtų išsaugotas, pažymėkite **Įsiminti slaptažodį**.
+5.  Atsidariusiame lange paspauskite **Skaityti \[F4\]**. Programai paprašius, įveskite administratoriaus arba montuotojo kodą. Kad slaptažodis būtų išsaugotas, pažymėkite **Įsiminti slaptažodį**.
 
 6.  Nustatykite norimus nustatymus ir pabaigę nuspauskite **Įrašyti \[F5\]**.
 
 ### Apsaugos centralės testavimas
 
-Kai konfigūravimas ir instaliavimas baigtas, atlikite sistemos patikrą:
+Kai konfigūravimas ir instaliavimas baigti, atlikite sistemos patikrą:
 
 1.  Sugeneruokite įvykį:
 
     - įjungdami/išjungdami saugojimo režimą su apsaugos centralės klaviatūra;
 
-    - suveiksmindami centralės zoną esant įjungtam saugojimo režimui.
+    - sukeldami zonos aliarmą, kai apsauga įjungta.
 
 2.  Patikrinkite, ar įvykiai buvo gauti Centriniame stebėjimo pulte ir/arba Protegus2 programėlėje.
 
@@ -2143,7 +2143,7 @@ Kai konfigūravimas ir instaliavimas baigtas, atlikite sistemos patikrą:
 ### Programinės įrangos atnaujinimas
 
 !!! note
-    Prijungus „FLEXi” SP3 prie TrikdisConfig, programa pasiūlys atnaujinti įrenginio veikimo programą, jeigu yra atnaujinimų. Šiam veikimui reikalingas interneto ryšys. / Jei jūsų kompiuteryje yra instaliuota antivirusinė programa, ji gali blokuoti automatinio gamyklinės programinės įrangos atnaujinimo funkciją. Šiuo atveju turėsite perkonfigūruoti savo antivirusinę programą.
+    Prijungus „FLEXi” SP3 prie TrikdisConfig, programa pasiūlys atnaujinti įrenginio veikimo programą, jeigu yra atnaujinimų. Šiai funkcijai reikalingas interneto ryšys. / Jei jūsų kompiuteryje yra instaliuota antivirusinė programa, ji gali blokuoti automatinio gamyklinės programinės įrangos atnaujinimo funkciją. Šiuo atveju turėsite perkonfigūruoti savo antivirusinę programą.
 
 „FLEXi” SP3 veikimo programą galima atnaujinti ar pakeisti ir rankiniu būdu. Po atnaujinimo išlieka visi ankstesni „FLEXi” SP3 parametrai. Veikimo programą įrašant rankiniu būdu, ji gali būti pakeista į naujesnę arba senesnę versiją.
 
@@ -2173,7 +2173,7 @@ Garantija taikoma, jei centralė buvo įrengta kvalifikuotų specialistų pagal 
 
 Centralė remontui pateikiama gamintojo pakuotėje kartu su defektavimo aktu, nurodžius gedimo pobūdį.
 
-Pasibaigus garantiniam laikotarpiui, centralės techninė priežiūra ir remontas atliekamas pirkėjo sąskaita.
+Pasibaigus garantiniam laikotarpiui, centralės techninė priežiūra ir remontas atliekami pirkėjo sąskaita.
 
 Garantija gali būti nutraukta anksčiau laiko, jeigu:
 
@@ -2207,7 +2207,7 @@ Centralė „FLEXi” SP3 – elektros įrenginys, todėl ją įrengti ir aptarn
 
 Atliekant centralės įrengimo darbus, jos maitinimas privalo būti išjungtas!
 
-Patalpose centralė turi būti įrengta ribotos prieigos vietose ir saugiu atstumu nuo jautrios elektroninės įrangos. Centralė nėra atspari vibracijoms, kitam mechaniniam poveikiui, drėgmei ir agresyviai cheminei aplinkai. Centralė tenkina standarto EN 50131 keliamus reikalavimus taikomus II-ai atsparumo aplinkos poveikiui klasei.
+Patalpose centralė turi būti įrengta ribotos prieigos vietose ir saugiu atstumu nuo jautrios elektroninės įrangos. Centralė nėra atspari vibracijoms, kitam mechaniniam poveikiui, drėgmei ir agresyviai cheminei aplinkai. Centralė tenkina standarto EN 50131 keliamus reikalavimus taikomus II atsparumo aplinkos poveikiui klasei.
 
 !!! warning
 
